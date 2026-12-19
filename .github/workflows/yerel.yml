@@ -1,0 +1,63 @@
+name: Pêvek Yerel eklentisi
+
+# Boş "Pêvek Yerel" CloudStream eklentisini derler: siteleri içinde taşımaz, kullanıcının telefonundaki
+# Pêvek yerel sunucusundan okur. Yalnız Pêvek'in kendi deposunda çalışır; kullanıcı depolarında hiçbir şey yapmaz.
+on:
+  push:
+    branches: [main, master]
+    paths: ['engine/**', 'tools/yerel-eklenti.mjs', 'tools/imza.mjs', '.github/workflows/yerel.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pevek-yerel
+  cancel-in-progress: true
+
+jobs:
+  yerel:
+    if: github.repository == 'nojen-tv/pevek-eklentileri'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 20
+
+      - name: Modülü üret
+        run: node tools/yerel-eklenti.mjs
+
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Android SDK'yı bul
+        run: |
+          SDK="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
+          test -d "$SDK" || { echo "Android SDK bulunamadı"; exit 1; }
+          echo "ANDROID_HOME=$SDK" >> "$GITHUB_ENV"
+          echo "sdk.dir=$SDK" > local.properties
+
+      - uses: gradle/actions/setup-gradle@v6
+        with:
+          gradle-version: '8.13'
+
+      - name: Derle
+        run: gradle :PevekYerel:make --no-daemon --stacktrace
+
+      - name: Sürüm sayfasına koy
+        # Sabit etiket; "en son sürüm" yapılmaz (uygulama güncellemesi en son sürümdeki APK'yı okur).
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          F=$(find generated/PevekYerel/build -name 'PevekYerel.cs3' | head -1)
+          test -n "$F" || { echo "PevekYerel.cs3 üretilmedi"; exit 1; }
+          if gh release view yerel-eklenti >/dev/null 2>&1; then
+            gh release upload yerel-eklenti "$F" --clobber
+          else
+            gh release create yerel-eklenti "$F" --latest=false --title "Pêvek Yerel (CloudStream)" \
+              --notes "GitHub'sız kip için CloudStream eklentisi. Siteleri içinde taşımaz; Pêvek'in yerel sunucusundan okur. Pêvek bu adresi kendisi verir."
+          fi
