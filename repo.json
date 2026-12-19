@@ -1,0 +1,8 @@
+{
+  "name": "yeliseyup",
+  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri · Pêvek ile yapılmıştır",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins.json"
+  ]
+}

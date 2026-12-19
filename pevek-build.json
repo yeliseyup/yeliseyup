@@ -1,0 +1,14 @@
+{
+  "builtAt": "2026-12-19T08:03:08.304Z",
+  "repo": "yeliseyup/yeliseyup",
+  "sites": 3,
+  "bundles": 0,
+  "cloudstreamModules": [
+    "Selcukflix",
+    "SetFilmIzle",
+    "YabanciDizi"
+  ],
+  "nuvioProviders": 3,
+  "nuvioPackets": [],
+  "errors": []
+}
