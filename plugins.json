@@ -1,1 +1,65 @@
-[]
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=selcukflix.app&sz=128",
+        "fileHash": "sha256-63cc61474239914464a023f98e9e656f975e54cb3a6d1b9ad89d20d1c71745fe",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+        "fileSize": 355716,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "yeliseyup"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 35006,
+        "internalName": "Selcukflix",
+        "description": "Selcukflix (selcukflix.app) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/Selcukflix.cs3",
+        "name": "Selcukflix"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=setfilmizle.ltd&sz=128",
+        "fileHash": "sha256-cd9e208718ac136a4b3da0635a8dc642f3d216757a1827f8472e9a30865760d2",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+        "fileSize": 355977,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "yeliseyup"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 35002,
+        "internalName": "SetFilmIzle",
+        "description": "Set Film izle (setfilmizle.ltd) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/SetFilmIzle.cs3",
+        "name": "SetFilmIzle"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=yabancidizi.news&sz=128",
+        "fileHash": "sha256-9befa8e17ffb6919790cdd5f0866f1a5654e00bd7e621f6f8a5e5854cd09255d",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+        "fileSize": 356021,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "yeliseyup"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 35003,
+        "internalName": "YabanciDizi",
+        "description": "yabanc\u0131 dizi (yabancidizi.news) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/YabanciDizi.cs3",
+        "name": "YabanciDizi"
+    }
+]
