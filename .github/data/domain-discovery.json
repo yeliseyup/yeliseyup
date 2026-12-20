@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-20T17:49:06.173802+00:00",
+  "lastChecked": "2026-12-20T17:56:29.379724+00:00",
   "searchEngines": [
     "Bing",
     "Yandex",
@@ -9,7 +9,9 @@
     "Yahoo",
     "Startpage"
   ],
-  "configuredSearchApis": [],
+  "configuredSearchApis": [
+    "Tavily API"
+  ],
   "searchedPlugins": 1,
   "priorityTarget": "HDFilmCehennemi",
   "scanMode": "priority-only",
