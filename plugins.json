@@ -1596,10 +1596,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-bb0addd3326511c315bf2d84608a7e6a21ff528c2363c89bec004b6f2584b8d4",
+    "fileHash": "sha256-c97bc3f4b8153ff1de7f817616ce700916e4e195a43a084ea3558973f5683bc5",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "fileSize": 130333,
+    "fileSize": 263026,
     "status": 3,
     "language": "tr",
     "authors": [
@@ -1611,12 +1611,12 @@
       "Anime",
       "Documentary"
     ],
-    "version": 9,
+    "version": 10,
     "internalName": "HDFilmCehennemi",
     "description": "H D Film Cehennemi · TurkSinema ayrı sağlayıcı paketi",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/HDFilmCehennemi.cs3?v=bb0addd33265",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/HDFilmCehennemi.cs3",
     "name": "HDFilmCehennemi",
-    "hash": "bb0addd3326511c315bf2d84608a7e6a21ff528c2363c89bec004b6f2584b8d4"
+    "hash": "c97bc3f4b8153ff1de7f817616ce700916e4e195a43a084ea3558973f5683bc5"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
