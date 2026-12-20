@@ -5461,7 +5461,7 @@
   {
     "id": "ekitaplar",
     "name": "E-KİTAPLAR",
-    "version": "2.2.0",
+    "version": 2,
     "lang": "tr",
     "type": "novel",
     "site": "https://e-kitaplar.com/",
@@ -5478,7 +5478,7 @@
   {
     "id": "webnoveloku",
     "name": "WebNovelOku",
-    "version": "2.2.0",
+    "version": 2,
     "lang": "tr",
     "type": "novel",
     "site": "https://www.webnoveloku.com/",
@@ -5495,7 +5495,7 @@
   {
     "id": "penguinsquad",
     "name": "Penguin Squad",
-    "version": "1.2.0",
+    "version": 1,
     "lang": "tr",
     "type": "manga",
     "site": "https://penguin-squad.com",
@@ -5512,7 +5512,7 @@
   {
     "id": "ragnarscans",
     "name": "Ragnar Scans",
-    "version": "2.2.0",
+    "version": 2,
     "lang": "tr",
     "type": "manga",
     "site": "https://ragnarscans.net/",
@@ -5529,7 +5529,7 @@
   {
     "id": "tortugaceviri",
     "name": "Tortuga Çeviri",
-    "version": "1.0.0",
+    "version": 1,
     "lang": "tr",
     "type": "manga",
     "site": "https://tortugaceviri.com/",
@@ -5546,7 +5546,7 @@
   {
     "id": "epiknovel",
     "name": "Epik Novel",
-    "version": "1.0.0",
+    "version": 1,
     "lang": "tr",
     "type": "novel",
     "site": "https://www.epiknovel.com/",
@@ -5563,7 +5563,7 @@
   {
     "id": "uzaymanga",
     "name": "Uzay Manga",
-    "version": "1.0.0",
+    "version": 1,
     "lang": "tr",
     "type": "manga",
     "site": "https://uzaymanga.com/",
@@ -5580,7 +5580,7 @@
   {
     "id": "turkcemanga",
     "name": "Türkçe Manga",
-    "version": "1.0.0",
+    "version": 1,
     "lang": "tr",
     "type": "manga",
     "site": "https://turkcemanga.com/",
