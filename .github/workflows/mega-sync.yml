@@ -1,0 +1,43 @@
+name: MegaWio Manifest Sync
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: megawio-manifest-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu al
+        uses: actions/checkout@v4
+        with:
+          ref: builds
+          fetch-depth: 0
+
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: MegaWio kaynaklarını birleştir ve dosyaları doğrula
+        run: python .github/scripts/mega_sync.py
+
+      - name: Değişiklikleri kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add plugins.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: sync MegaWio plugin catalog [skip ci]"
+            git push origin HEAD:builds
+          else
+            echo "Yeni değişiklik yok."
+          fi
