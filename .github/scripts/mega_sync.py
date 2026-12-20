@@ -140,6 +140,11 @@ def main():
                     merged = dict(old)
                     merged.update(item)
 
+                    # Keep the repository's display branding across source syncs.
+                    old_name = old.get("name", "")
+                    if isinstance(old_name, str) and old_name.startswith("Yeliseyup • "):
+                        merged["name"] = old_name
+
                     # Yeliseyup logosunu koru.
                     old_icon = old.get("iconUrl", "")
                     if "yeliseyup/yeliseyup" in str(old_icon):
