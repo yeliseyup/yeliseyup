@@ -20,10 +20,11 @@ A successful build produces `.cs3` artifacts under each module's `build/` direct
 
 - `YeliseyupPrelinger`: Internet Archive Prelinger public-domain archive search.
 - `YeliseyupNASA`: NASA Images and Video Library public media search.
+- `YeliseyupWikimedia`: Wikimedia Commons public video file search and playback.
 - `YeliseyupSmokeTest`: build-pipeline smoke test.
 
 CI also runs when migration inventory or repository tests change.
 
 ## Inventory distinction
 
-Only `YeliseyupNASA` and `YeliseyupPrelinger` are provider pilots. `YeliseyupSmokeTest` is a build-pipeline utility and is not counted as a content provider.
+Only `YeliseyupNASA`, `YeliseyupPrelinger`, and `YeliseyupWikimedia` are provider pilots. `YeliseyupSmokeTest` is a build-pipeline utility and is not counted as a content provider.
