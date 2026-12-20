@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: hdfilm-playback-rebuild
+  group: yeliseyup-plugin-sync
   cancel-in-progress: false
 
 jobs:
