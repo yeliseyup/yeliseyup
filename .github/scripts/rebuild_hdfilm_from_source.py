@@ -59,7 +59,7 @@ if MODE == "patch-source":
     }"""
     new_home = """    fun parseHomePage(doc: Document): List<SearchResponse> {
         val items = mutableListOf<SearchResponse>()
-        for (el in doc.select("a[href]:has(img), .film-card a, .movie-card a, .poster a, a.poster, a.card")) {
+        for (el in doc.select("div.section-content a.poster, div.section-content a.card, a.poster, a.card, a[href]:has(img)")) {
             parseSearchElement(el)?.let { items.add(it) }
         }
         return items.distinctBy { it.url }
@@ -68,35 +68,6 @@ if MODE == "patch-source":
         raise SystemExit("Could not locate legacy homepage parser")
     p = p.replace(old_home, new_home)
     old_element = """    fun parseSearchElement(element: Element): SearchResponse? {
-        val linkEl = if (element.tagName() == "a") element else element.selectFirst("a") ?: return null
-        val href = fixUrlNull(linkEl.attr("href")) ?: return null
-        val title = element.selectFirst("h2.title, h3.title, h4.title, div.title, .poster-title")?.text()?.trim()
-            ?: linkEl.attr("title").ifEmpty { null }
-            ?: element.selectFirst("img")?.attr("alt")?.trim()
-            ?: return null
-
-        val posterUrl = fixUrlNull(
-            element.selectFirst("img")?.let {
-                it.attr("data-src").ifEmpty { null }
-                    ?: it.attr("srcset").split(",").firstOrNull()?.trim()?.split(" ")?.firstOrNull()
-                    ?: it.attr("src")
-            }
-        )
-
-        val isTv = href.contains("/dizi/")
-        val type = if (isTv) TvType.TvSeries else TvType.Movie
-
-        return if (type == TvType.TvSeries) {
-            newTvSeriesSearchResponse(title, href, type) {
-                this.posterUrl = posterUrl
-            }
-        } else {
-            newMovieSearchResponse(title, href, type) {
-                this.posterUrl = posterUrl
-            }
-        }
-    }"""
-    new_element = """    fun parseSearchElement(element: Element): SearchResponse? {
         val linkEl = if (element.tagName() == "a") element else element.selectFirst("a") ?: return null
         val href = fixUrlNull(linkEl.attr("href")) ?: return null
         if (!href.startsWith(mainUrl) || href.contains("/category/") || href.contains("/tag/") ||
@@ -130,9 +101,94 @@ if MODE == "patch-source":
             newMovieSearchResponse(title, href, type) { this.posterUrl = posterUrl }
         }
     }"""
+    new_element = """    fun parseSearchElement(element: Element): SearchResponse? {
+        val linkEl = if (element.tagName() == "a") element else element.selectFirst("a") ?: return null
+        val href = fixUrlNull(linkEl.attr("href")) ?: return null
+        if (!href.startsWith(mainUrl) || href.contains("/category/") || href.contains("/tag/") ||
+            href.contains("/page/") || href.contains("/wp-") || href.contains("/uye/")) return null
+
+        val card = if (element.tagName() == "a") element else element
+        val image = linkEl.selectFirst("img") ?: card.selectFirst("img")
+        val title = linkEl.selectFirst("strong.poster-title, h4.title, .title")?.text()?.trim()
+            ?.takeIf { it.isNotBlank() }
+            ?: card.selectFirst("strong.poster-title, h1, h2, h3, h4, .title, .film-title, .movie-title")?.text()?.trim()
+                ?.takeIf { it.isNotBlank() }
+            ?: linkEl.attr("title").takeIf { it.isNotBlank() }
+            ?: image?.attr("alt")?.trim()?.takeIf { it.isNotBlank() }
+            ?: linkEl.text().trim().takeIf { it.isNotBlank() }
+            ?: return null
+
+        val posterUrl = fixUrlNull(image?.let {
+            it.attr("data-src").ifEmpty { null }
+                ?: it.attr("data-lazy-src").ifEmpty { null }
+                ?: it.attr("data-original").ifEmpty { null }
+                ?: it.attr("srcset").split(",").firstOrNull()?.trim()?.split(" ")?.firstOrNull()
+                ?: it.attr("src")
+        }?.replace("/thumb/", "/list/"))
+        val isTv = href.contains("/dizi/") || href.contains("/bolum/") ||
+            href.contains("sezon") || href.contains("bolum")
+        val type = if (isTv) TvType.TvSeries else TvType.Movie
+        return if (type == TvType.TvSeries) {
+            newTvSeriesSearchResponse(title, href, type) { this.posterUrl = posterUrl }
+        } else {
+            newMovieSearchResponse(title, href, type) { this.posterUrl = posterUrl }
+        }
+    }"""
     if old_element not in p:
         raise SystemExit("Could not locate legacy result parser")
     p = p.replace(old_element, new_element)
+
+    old_search = """            for (rawHtml in res.results.orEmpty()) {
+                val doc = Jsoup.parse(rawHtml)
+                doc.selectFirst("a.search-result")?.let { a ->
+                    val url = fixUrlNull(a.attr("href")) ?: return@let
+                    val title = a.selectFirst("h4.title, .title")?.text()?.trim() ?: a.attr("aria-label")
+                    val poster = fixUrlNull(
+                        a.selectFirst("img")?.let { img ->
+                            img.attr("src").ifEmpty { null }
+                                ?: img.attr("srcset").split(",").firstOrNull()?.trim()?.split(" ")?.firstOrNull()
+                        }
+                    )
+                    val isTv = url.contains("/dizi/")
+                    val type = if (isTv) TvType.TvSeries else TvType.Movie
+
+                    if (type == TvType.TvSeries) {
+                        searchResponses.add(newTvSeriesSearchResponse(title, url, type) {
+                            this.posterUrl = poster
+                        })
+                    } else {
+                        searchResponses.add(newMovieSearchResponse(title, url, type) {
+                            this.posterUrl = poster
+                        })
+                    }
+                }
+            }"""
+    new_search = """            for (rawHtml in res.results.orEmpty()) {
+                val doc = Jsoup.parse(rawHtml)
+                val a = doc.selectFirst("a.search-result") ?: doc.selectFirst("a[href]") ?: continue
+                val url = fixUrlNull(a.attr("href")) ?: continue
+                val title = a.selectFirst("strong.poster-title, h4.title, .title")?.text()?.trim()
+                    ?.takeIf { it.isNotBlank() }
+                    ?: a.attr("aria-label").takeIf { it.isNotBlank() }
+                    ?: a.attr("title").takeIf { it.isNotBlank() }
+                    ?: a.selectFirst("img")?.attr("alt")?.takeIf { it.isNotBlank() }
+                    ?: continue
+                val poster = fixUrlNull(a.selectFirst("img")?.let { img ->
+                    img.attr("data-src").ifEmpty { null }
+                        ?: img.attr("src").ifEmpty { null }
+                        ?: img.attr("srcset").split(",").firstOrNull()?.trim()?.split(" ")?.firstOrNull()
+                }?.replace("/thumb/", "/list/"))
+                val isTv = url.contains("/dizi/") || url.contains("/bolum/")
+                val type = if (isTv) TvType.TvSeries else TvType.Movie
+                if (type == TvType.TvSeries) {
+                    searchResponses.add(newTvSeriesSearchResponse(title, url, type) { this.posterUrl = poster })
+                } else {
+                    searchResponses.add(newMovieSearchResponse(title, url, type) { this.posterUrl = poster })
+                }
+            }"""
+    if old_search not in p:
+        raise SystemExit("Could not locate legacy search result parser")
+    p = p.replace(old_search, new_search)
 
     provider.write_text(p)
 
