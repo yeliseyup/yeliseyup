@@ -1,11 +1,12 @@
 {
-  "lastChecked": "2026-12-20T16:56:06.671042+00:00",
+  "lastChecked": "2026-12-20T17:14:36.134791+00:00",
   "searchEngines": [
-    "Bing"
+    "Bing",
+    "Yandex"
   ],
   "searchedPlugins": 256,
-  "candidatePlugins": 32,
-  "candidateCount": 141,
+  "candidatePlugins": 39,
+  "candidateCount": 161,
   "results": [
     {
       "plugin": "7Reels",
@@ -33,9 +34,9 @@
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://7reelscasino.org/",
-          "domain": "7reelscasino.org",
-          "title": "7Reels  Casino -- Online Spielautomaten -- Echtgeld-Spiel - Großer …",
+          "url": "https://7reelsguide.com/",
+          "domain": "7reelsguide.com",
+          "title": "7Reels  Casino Review 2026: Bonus, Login & Fast Payouts",
           "source": "Bing",
           "score": 135,
           "status": "UNVERIFIED"
@@ -57,9 +58,9 @@
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://kick.com/7reels",
-          "domain": "kick.com",
-          "title": "7reels  Live Stream - Watch Live on KICK",
+          "url": "https://malwaretips.com/blogs/7reels-cc-review-free-movies-hidden-risks-and-red-flags/",
+          "domain": "malwaretips.com",
+          "title": "Is  7reels .cc Safe?  7reels  Free Movies, Pop-Ups and Legality",
           "source": "Bing",
           "score": 65,
           "status": "UNVERIFIED"
@@ -67,31 +68,55 @@
       ]
     },
     {
-      "plugin": "Anizm",
+      "plugin": "AnimeciX",
       "oldDomains": [
-        "anizm.com.tr",
+        "animecix.tv",
         "api.invidious.io",
         "inv.nadeko.net",
         "invidious.f5.si",
         "invidious.nerdvpn.de",
-        "pl.puffytr.tr"
+        "tau-video.xyz"
       ],
       "searchEngine": "Bing",
       "candidates": [
         {
-          "url": "https://anizm.net/takvim",
-          "domain": "anizm.net",
-          "title": "Anime Takvimi |  Anizm",
+          "url": "https://ecchicix.com/",
+          "domain": "ecchicix.com",
+          "title": "AnimeciX  - Türkçe Anime Bilgi ve Paylaşım Platformu",
           "source": "Bing",
-          "score": 135,
+          "score": 65,
           "status": "UNVERIFIED"
         },
         {
-          "url": "http://anizm.com/",
-          "domain": "anizm.com",
-          "title": "anizm .com",
+          "url": "https://apps.apple.com/tr/app/animecix-sosyal/id6823966794?l=tr",
+          "domain": "apps.apple.com",
+          "title": "‎ AnimeciX  - Sosyal Uygulaması - App Store",
           "source": "Bing",
-          "score": 135,
+          "score": 65,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://mangacix.net/",
+          "domain": "mangacix.net",
+          "title": "AnimeciX",
+          "source": "Bing",
+          "score": 65,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://www.appbrain.com/app/animecix-t%C3%BCrk%C3%A7e-anime/com.onmuapps.animecix",
+          "domain": "appbrain.com",
+          "title": "AnimeciX  - Türkçe Anime for Android - Free App - AppBrain",
+          "source": "Bing",
+          "score": 65,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://www.bluestacks.com/tr/apps/social/animecix-turkce-anime-on-pc.html",
+          "domain": "bluestacks.com",
+          "title": "AnimeciX  - Türkçe Anime yükleyin ve PC & Mac üzerinde",
+          "source": "Bing",
+          "score": 65,
           "status": "UNVERIFIED"
         }
       ]
@@ -134,6 +159,119 @@
           "title": "Bingebang  – Free Streaming Site | Movies & TV Shows",
           "source": "Bing",
           "score": 135,
+          "status": "UNVERIFIED"
+        }
+      ]
+    },
+    {
+      "plugin": "CanliTV",
+      "oldDomains": [
+        "360tv-live.lg.mncdn.com",
+        "api.cdnlivetv.tv",
+        "api.wecollege.net",
+        "b01c02nl.mediatriple.net",
+        "bigbullapp.github.io",
+        "canli.edessatv.com",
+        "canli.sercemtv.com.tr",
+        "canli.tgrthaber.com",
+        "canli.tvden.com.tr",
+        "cdn-kanalavrupa.yayin.com.tr",
+        "cdnlivetv.tv",
+        "ciner.daioncdn.net",
+        "db.wecollege.net",
+        "demiroren.daioncdn.net",
+        "diziboxen.top",
+        "dogus.daioncdn.net",
+        "dygvideo.dygdigital.com",
+        "edge1.socialsmart.tv",
+        "edge2.taksimbilisim.com",
+        "hls.4utv.live",
+        "iptv-org.github.io",
+        "kanal24-live.lg.mncdn.com",
+        "kanal7-live.daioncdn.net",
+        "kool.ws",
+        "live.artidijitalmedya.com",
+        "live.yoltv.com",
+        "livetv.powerapp.com.tr",
+        "meclistv-live.ercdn.net",
+        "nrttn172.kesintisizyayin.com",
+        "ntv.cx",
+        "number1.radyotvonline.net",
+        "opensubtitles-v3.strem.io",
+        "pl.vixolity.com",
+        "playerx.info",
+        "playlist.fasttvcdn.com",
+        "radyotelekomtv.com",
+        "rmtftbjlne.turknet.ercdn.net",
+        "rnttwmjcin.turknet.ercdn.net",
+        "saran-live.ercdn.net",
+        "showtv.com.tr",
+        "speedrestapi.com",
+        "sprbox.top",
+        "stream.ilketv.com.tr",
+        "subtitles.vidy.st",
+        "tabii.com",
+        "tjktv-live.tjk.org",
+        "trkvz-live.ercdn.net",
+        "tv-trt1.medya.trt.com.tr",
+        "tv-trt2.medya.trt.com.tr",
+        "tv-trtarabi.medya.trt.com.tr",
+        "tv-trtavaz.medya.trt.com.tr",
+        "tv-trtbelgesel.medya.trt.com.tr",
+        "tv-trtcocuk.medya.trt.com.tr",
+        "tv-trtdiyanetcocuk.medya.trt.com.tr",
+        "tv-trthaber.medya.trt.com.tr",
+        "tv-trtkurdi.medya.trt.com.tr",
+        "tv-trtmuzik.medya.trt.com.tr",
+        "tv-trtspor1.medya.trt.com.tr",
+        "tv-trtturk.medya.trt.com.tr",
+        "tv-trtworld.medya.trt.com.tr",
+        "tv.ensonhaber.com",
+        "tv4-live.lg.mncdn.com",
+        "tv5.com.tr",
+        "tv8.daioncdn.net",
+        "tvnet-live.lg.mncdn.com",
+        "tytturk-live.ercdn.net",
+        "uycyyuuzyh.turknet.ercdn.net",
+        "video.sibnet.ru",
+        "videopark.top",
+        "vidmoly.biz",
+        "vidy.st",
+        "vkvideo.ru",
+        "zindikurmanci.zaroktv.com.tr"
+      ],
+      "searchEngine": "Bing",
+      "candidates": [
+        {
+          "url": "https://canlitv.com/televizyonlar",
+          "domain": "canlitv.com",
+          "title": "Canlı Televizyon Kanalları |  Canlitv .com",
+          "source": "Bing",
+          "score": 135,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://www.canlitv.me/category/ulusalkanallar",
+          "domain": "canlitv.me",
+          "title": "Ulusal Televizyon Kanalları -  CanliTV .ME",
+          "source": "Bing",
+          "score": 135,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://tr.canlitv.watch/kanallar/yerel",
+          "domain": "tr.canlitv.watch",
+          "title": "Yerel TV Kanalları",
+          "source": "Bing",
+          "score": 70,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://can-live.com/category/291/turkey-tv-channels.html",
+          "domain": "can-live.com",
+          "title": "Turkey TV Channels, Watch Live Turkey TV - Canlive",
+          "source": "Bing",
+          "score": 25,
           "status": "UNVERIFIED"
         }
       ]
@@ -310,22 +448,6 @@
           "source": "Bing",
           "score": 135,
           "status": "UNVERIFIED"
-        },
-        {
-          "url": "https://www.similarweb.com/website/cinecat.eu/competitors/",
-          "domain": "similarweb.com",
-          "title": "cinecat .eu Competitors - Top Sites Like  cinecat .eu | Similarweb",
-          "source": "Bing",
-          "score": 65,
-          "status": "UNVERIFIED"
-        },
-        {
-          "url": "https://cinekat.io/",
-          "domain": "cinekat.io",
-          "title": "CineKat - Movie Guessing Game | Play with Friends",
-          "source": "Bing",
-          "score": 25,
-          "status": "UNVERIFIED"
         }
       ]
     },
@@ -465,25 +587,17 @@
           "status": "UNVERIFIED"
         },
         {
+          "url": "https://www.cinestream.com.mx/",
+          "domain": "cinestream.com.mx",
+          "title": "CineStream  — Explorador de Streaming & Subtítulos",
+          "source": "Bing",
+          "score": 110,
+          "status": "UNVERIFIED"
+        },
+        {
           "url": "https://www.cinestream.com/",
           "domain": "cinestream.com",
           "title": "www. cinestream .com",
-          "source": "Bing",
-          "score": 110,
-          "status": "UNVERIFIED"
-        },
-        {
-          "url": "https://cine-stream.vercel.app/",
-          "domain": "cine-stream.vercel.app",
-          "title": "Cine stream",
-          "source": "Bing",
-          "score": 110,
-          "status": "UNVERIFIED"
-        },
-        {
-          "url": "https://www.cinestream.it/",
-          "domain": "cinestream.it",
-          "title": "CineStream",
           "source": "Bing",
           "score": 110,
           "status": "UNVERIFIED"
@@ -663,25 +777,9 @@
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://clipbox-official.com/",
-          "domain": "clipbox-official.com",
-          "title": "Clipbox オフィシャルサイト",
-          "source": "Bing",
-          "score": 110,
-          "status": "UNVERIFIED"
-        },
-        {
-          "url": "https://clipbox.co.za/",
-          "domain": "clipbox.co.za",
-          "title": "Clipbox",
-          "source": "Bing",
-          "score": 110,
-          "status": "UNVERIFIED"
-        },
-        {
-          "url": "https://clipbox.gg/login",
-          "domain": "clipbox.gg",
-          "title": "Sign in |  ClipBox",
+          "url": "http://clipbox.org/",
+          "domain": "clipbox.org",
+          "title": "clipbox .org",
           "source": "Bing",
           "score": 110,
           "status": "UNVERIFIED"
@@ -695,6 +793,22 @@
           "status": "UNVERIFIED"
         },
         {
+          "url": "https://clipbox.gg/login",
+          "domain": "clipbox.gg",
+          "title": "Sign in |  ClipBox",
+          "source": "Bing",
+          "score": 110,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://clipbox-official.com/",
+          "domain": "clipbox-official.com",
+          "title": "Clipbox オフィシャルサイト",
+          "source": "Bing",
+          "score": 110,
+          "status": "UNVERIFIED"
+        },
+        {
           "url": "https://apkpure.com/clipbox/org.clipbox.player",
           "domain": "apkpure.com",
           "title": "ClipBox  APK for Android Download - APKPure.com",
@@ -703,17 +817,17 @@
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://troypoint.com/clipbox-apk-1/",
-          "domain": "troypoint.com",
-          "title": "How to Install  ClipBox  APK on Android TV & Firestick - TROYPOINT",
+          "url": "https://apkpure.net/clipbox/org.clipbox.player",
+          "domain": "apkpure.net",
+          "title": "ClipBox  APK Download for Android - Latest Version",
           "source": "Bing",
           "score": 40,
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://apkpure.net/clipbox/org.clipbox.player",
-          "domain": "apkpure.net",
-          "title": "ClipBox  APK Download for Android - Latest Version",
+          "url": "https://apps.microsoft.com/detail/9n9n9555zdgh",
+          "domain": "apps.microsoft.com",
+          "title": "ClipBox  - Free download and install on Windows | Microsoft Store",
           "source": "Bing",
           "score": 40,
           "status": "UNVERIFIED"
@@ -741,19 +855,19 @@
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://ddizi-offcial.cyou/",
-          "domain": "ddizi-offcial.cyou",
-          "title": "Ddizi  — Watch Movies and TV Shows Online",
+          "url": "http://websites.milonic.com/ddizi.pw/",
+          "domain": "websites.milonic.com",
+          "title": "Ddizi , dizi izle, dizi seyret, dizi, canlı dizi,  ddizi .im",
           "source": "Bing",
-          "score": 135,
+          "score": 65,
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://ddizici.net/trend",
-          "domain": "ddizici.net",
-          "title": "Trend Diziler ve Filmler -  DDizi",
+          "url": "https://www.nowtv.com.tr/dizi-izle",
+          "domain": "nowtv.com.tr",
+          "title": "Dizi İzle | HD Dizi Seyret | NOW Yerli Dizi İzle",
           "source": "Bing",
-          "score": 135,
+          "score": 65,
           "status": "UNVERIFIED"
         },
         {
@@ -762,6 +876,140 @@
           "title": "ddizi .im -  Ddizi , dizi izle, dizi seyret,... -  Ddizi  - Sur.ly",
           "source": "Bing",
           "score": 65,
+          "status": "UNVERIFIED"
+        }
+      ]
+    },
+    {
+      "plugin": "DiziBox",
+      "oldDomains": [
+        "api.invidious.io",
+        "dizibox.live",
+        "inv.nadeko.net",
+        "invidious.f5.si",
+        "invidious.nerdvpn.de",
+        "wiojelt-auth.hdf-worker.workers.dev"
+      ],
+      "searchEngine": "Bing",
+      "candidates": [
+        {
+          "url": "https://diziboxizle.com/",
+          "domain": "diziboxizle.com",
+          "title": "Dizibox  İzle - Güncel Yabancı Dizi izle, HD Diziler izle",
+          "source": "Bing",
+          "score": 135,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://www.dizibox.com.tr/",
+          "domain": "dizibox.com.tr",
+          "title": "www. dizibox .com.tr",
+          "source": "Bing",
+          "score": 135,
+          "status": "UNVERIFIED"
+        }
+      ]
+    },
+    {
+      "plugin": "Diziizle",
+      "oldDomains": [
+        "api.wecollege.net",
+        "db.wecollege.net",
+        "diziizle3.biz",
+        "dygvideo.dygdigital.com",
+        "opensubtitles-v3.strem.io",
+        "pilavyerplay.top",
+        "pl.vixolity.com",
+        "playerx.info",
+        "subtitles.vidy.st",
+        "video.sibnet.ru",
+        "videopark.top",
+        "vidmoly.biz",
+        "vidy.st"
+      ],
+      "searchEngine": "Bing",
+      "candidates": [
+        {
+          "url": "https://www.diziizle.you/diziler/",
+          "domain": "diziizle.you",
+          "title": "Tüm Diziler – A'dan Z'ye Yerli Dizi Arşivi |  Diziizle .net",
+          "source": "Bing",
+          "score": 110,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://ddizitv.sbs/",
+          "domain": "ddizitv.sbs",
+          "title": "DDiziTV - Ddizi,  dizi izle , dizi seyret, dizi, canlı dizi, ddizitv.sbs",
+          "source": "Bing",
+          "score": 40,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://www.diziler.com/",
+          "domain": "diziler.com",
+          "title": "Türkiye'nin en kapsamlı dizi sitesi -  dizi izle  -  Diziler .com",
+          "source": "Bing",
+          "score": 40,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://www.nowtv.com.tr/dizi-izle",
+          "domain": "nowtv.com.tr",
+          "title": "Dizi İzle  | HD Dizi Seyret | NOW Yerli  Dizi İzle",
+          "source": "Bing",
+          "score": 40,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://www.kanald.com.tr/diziler",
+          "domain": "kanald.com.tr",
+          "title": "Dizi İzle  -  Yerli Diziler HD Kalitesinde Kanal D 'de - Yeni Diziler",
+          "source": "Bing",
+          "score": 40,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://www.atv.com.tr/diziler",
+          "domain": "atv.com.tr",
+          "title": "Dizi İzle  - Full HD kesintisiz yerli  dizi izle  |  atv",
+          "source": "Bing",
+          "score": 40,
+          "status": "UNVERIFIED"
+        }
+      ]
+    },
+    {
+      "plugin": "DiziMom",
+      "oldDomains": [
+        "api.invidious.io",
+        "ddizimom.icu",
+        "hdmomplayer.com",
+        "hdplayersystem.com",
+        "hdstreamable.com",
+        "inv.nadeko.net",
+        "invidious.f5.si",
+        "invidious.nerdvpn.de",
+        "peacemakerst.com",
+        "teve2.com.tr",
+        "videoseyred.in"
+      ],
+      "searchEngine": "Bing",
+      "candidates": [
+        {
+          "url": "https://www.dizimom.live/flowers-izle/",
+          "domain": "dizimom.live",
+          "title": "www. dizimom .live",
+          "source": "Bing",
+          "score": 110,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://www.semrush.com/website/dizimom.plus/overview/?msockid=0ec67e5ec051611c33e1666bc17b6007",
+          "domain": "semrush.com",
+          "title": "dizimom .plus Website Traffic, Ranking, Analytics ... - Semrush",
+          "source": "Bing",
+          "score": 40,
           "status": "UNVERIFIED"
         }
       ]
@@ -796,7 +1044,7 @@
         {
           "url": "https://dizipal863.com/",
           "domain": "dizipal863.com",
-          "title": "Dizipal  -  Dizipal  Güncel,  Dizipal  yeni adres,  Dizipal  Orjinal.  Dizipal  ...",
+          "title": "Dizipal  -  Dizipal  Güncel,  Dizipal  yeni adres,  Dizipal  Orjinal ...",
           "source": "Bing",
           "score": 110,
           "status": "UNVERIFIED"
@@ -824,94 +1072,6 @@
           "source": "Bing",
           "score": 110,
           "status": "UNVERIFIED"
-        },
-        {
-          "url": "https://dizipalw2.com/diziler",
-          "domain": "dizipalw2.com",
-          "title": "Diziler -  Dizipal",
-          "source": "Bing",
-          "score": 110,
-          "status": "UNVERIFIED"
-        },
-        {
-          "url": "https://dizipal.co/",
-          "domain": "dizipal.co",
-          "title": "301 Moved Permanently",
-          "source": "Bing",
-          "score": 70,
-          "status": "UNVERIFIED"
-        },
-        {
-          "url": "http://www.ww1.dizipal.com/",
-          "domain": "ww1.dizipal.com",
-          "title": "Loading...",
-          "source": "Bing",
-          "score": 70,
-          "status": "UNVERIFIED"
-        }
-      ]
-    },
-    {
-      "plugin": "Dmax",
-      "oldDomains": [
-        "api.invidious.io",
-        "dmax.com.tr",
-        "dygvideo.dygdigital.com",
-        "img-dmax.mncdn.com",
-        "inv.nadeko.net",
-        "invidious.f5.si",
-        "invidious.nerdvpn.de",
-        "wiojelt-auth.hdf-worker.workers.dev"
-      ],
-      "searchEngine": "Bing",
-      "candidates": [
-        {
-          "url": "https://www.dmaxengines.com/",
-          "domain": "dmaxengines.com",
-          "title": "DMAX  Ltd",
-          "source": "Bing",
-          "score": 25,
-          "status": "UNVERIFIED"
-        },
-        {
-          "url": "https://dmaxstore.com/",
-          "domain": "dmaxstore.com",
-          "title": "Duramax Diesel Parts | Diesel Parts | DmaxStore",
-          "source": "Bing",
-          "score": 25,
-          "status": "UNVERIFIED"
-        },
-        {
-          "url": "https://dmax.de/",
-          "domain": "dmax.de",
-          "title": "Bleibt echt |  DMAX  | Kostenlos  DMAX  Sendungen in der Mediathek …",
-          "source": "Bing",
-          "score": 25,
-          "status": "UNVERIFIED"
-        },
-        {
-          "url": "https://dmax.marca.com/",
-          "domain": "dmax.marca.com",
-          "title": "DMAX  - Ver episodios completos online",
-          "source": "Bing",
-          "score": 25,
-          "status": "UNVERIFIED"
-        },
-        {
-          "url": "https://dmax.it/",
-          "domain": "dmax.it",
-          "title": "DMAX .it è il sito di  DMAX , canale 52 del digitale terrestre",
-          "source": "Bing",
-          "score": 25,
-          "status": "UNVERIFIED"
-        },
-        {
-          "url": "https://www.dmaxcinema.net/",
-          "domain": "dmaxcinema.net",
-          "title": "DMAX  Cinema, Gainesville, Texas",
-          "source": "Bing",
-          "score": 25,
-          "status": "UNVERIFIED"
         }
       ]
     },
@@ -937,17 +1097,17 @@
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://www.dramaboxdb.com/",
-          "domain": "dramaboxdb.com",
-          "title": "DramaBox",
+          "url": "https://drama.box/",
+          "domain": "drama.box",
+          "title": "DramaBox  | AI Short-Drama Production & Global Distribution",
           "source": "Bing",
           "score": 135,
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://drama.box/",
-          "domain": "drama.box",
-          "title": "DramaBox  | AI Short-Drama Production & Global Distribution",
+          "url": "https://www.dramaboxdb.com/",
+          "domain": "dramaboxdb.com",
+          "title": "DramaBox",
           "source": "Bing",
           "score": 135,
           "status": "UNVERIFIED"
@@ -959,13 +1119,58 @@
           "source": "Bing",
           "score": 135,
           "status": "UNVERIFIED"
+        }
+      ]
+    },
+    {
+      "plugin": "Filmizle",
+      "oldDomains": [
+        "api.wecollege.net",
+        "db.wecollege.net",
+        "dygvideo.dygdigital.com",
+        "hd.player.rest",
+        "hdfilmizle.biz",
+        "opensubtitles-v3.strem.io",
+        "pl.vixolity.com",
+        "playerx.info",
+        "subtitles.vidy.st",
+        "video.sibnet.ru",
+        "videopark.top",
+        "vidmoly.biz",
+        "vidy.st"
+      ],
+      "searchEngine": "Bing",
+      "candidates": [
+        {
+          "url": "https://fullfilmizlede.com/",
+          "domain": "fullfilmizlede.com",
+          "title": "Film izle  - Full HD Kalitesindeki Filmler FullFilmizle'de",
+          "source": "Bing",
+          "score": 110,
+          "status": "UNVERIFIED"
         },
         {
-          "url": "https://dramix.tv/en/provider/dramabox",
-          "domain": "dramix.tv",
-          "title": "Watch  DramaBox  dramas for free | Dramix",
+          "url": "https://jetfilmizle.sbs/filmler",
+          "domain": "jetfilmizle.sbs",
+          "title": "Film izle  - JetFilmizle",
           "source": "Bing",
-          "score": 65,
+          "score": 110,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://www.justwatch.com/tr/filmler",
+          "domain": "justwatch.com",
+          "title": "Film Izle  - JustWatch",
+          "source": "Bing",
+          "score": 40,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://filminifullhdizle.com/",
+          "domain": "filminifullhdizle.com",
+          "title": "Film izle  | Full HD Kalitesinde Ücretsiz Film Keyfi",
+          "source": "Bing",
+          "score": 40,
           "status": "UNVERIFIED"
         }
       ]
@@ -985,7 +1190,7 @@
         {
           "url": "https://freedrama.now/",
           "domain": "freedrama.now",
-          "title": "FreeDrama  — Free Short Drama Guide — Every Vertical Series, …",
+          "title": "FreeDrama  — Free Short Drama Guide — Every Vertical Series ...",
           "source": "Bing",
           "score": 110,
           "status": "UNVERIFIED"
@@ -999,17 +1204,9 @@
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://freedrama.ai/en/categories",
+          "url": "https://freedrama.ai/en/new",
           "domain": "freedrama.ai",
-          "title": "Short Series by Genre -  FreeDrama .ai",
-          "source": "Bing",
-          "score": 110,
-          "status": "UNVERIFIED"
-        },
-        {
-          "url": "https://freedrama.net/",
-          "domain": "freedrama.net",
-          "title": "Freedrama  free stage play scripts",
+          "title": "New Vertical Dramas Today -  FreeDrama .ai",
           "source": "Bing",
           "score": 110,
           "status": "UNVERIFIED"
@@ -1018,6 +1215,14 @@
           "url": "https://freedrama.site/genres",
           "domain": "freedrama.site",
           "title": "Short Drama Genres & Themes |  FreeDrama",
+          "source": "Bing",
+          "score": 110,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://freedrama.net/",
+          "domain": "freedrama.net",
+          "title": "Freedrama  free stage play scripts",
           "source": "Bing",
           "score": 110,
           "status": "UNVERIFIED"
@@ -1042,67 +1247,52 @@
           "source": "Bing",
           "score": 135,
           "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://hdcehennemi.com/kategori/genel/",
+          "domain": "hdcehennemi.com",
+          "title": "Genel Filmleri 2026 - 2027  Hdfilmcehennemi  izle",
+          "source": "Bing",
+          "score": 65,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://www.film.scriptsat.com.tr/",
+          "domain": "film.scriptsat.com.tr",
+          "title": "HDFilmCehennemi  - HD Film İzle, En Yeni Filmler",
+          "source": "Bing",
+          "score": 65,
+          "status": "UNVERIFIED"
         }
       ]
     },
     {
-      "plugin": "JestYayin",
+      "plugin": "hiDRAMA",
       "oldDomains": [
-        "100baywintv.live",
-        "andro.evrenesoglu99.click",
-        "ardasporgiris.site",
-        "betmatiktv155.com",
-        "betmatiktv156.com",
-        "beyazelma78.com",
-        "canlimaclar559.sbs",
-        "cdn.prod.website-files.com",
-        "crex1.vercel.app",
-        "daddylive.pk",
-        "data-reality.com",
-        "dembed.top",
-        "dlhd.pk",
-        "dlhd.st",
-        "dlive.sx",
-        "dlstreams.st",
-        "embed.beyazelma78.com",
-        "htspor.com",
-        "i.imgur.com",
-        "inatgiris.com",
-        "intersportv1.live",
-        "jestyayin970.com",
-        "kralsportshd.com",
-        "mackeyfi559.sbs",
-        "mahsunsports.com",
-        "ntvs.cx",
-        "papazsports1022.pro",
-        "patronhd8.cfd",
-        "selcuksportshd.is",
-        "streamea.st",
-        "t2m.co",
-        "taraftarium24.ch",
-        "top1.newkso.ru",
-        "top2.newkso.ru",
-        "top2new.newkso.ru",
-        "upload.wikimedia.org",
-        "wiojelt-auth.hdf-worker.workers.dev",
-        "zbahistv65.com"
+        "api.invidious.io",
+        "inv.nadeko.net",
+        "invidious.f5.si",
+        "invidious.nerdvpn.de",
+        "m.hishort.tv",
+        "shortserverpro.hishort.tv",
+        "wiojelt.github.io"
       ],
       "searchEngine": "Bing",
       "candidates": [
         {
-          "url": "https://jestyayin.org/",
-          "domain": "jestyayin.org",
-          "title": "Jestyayın 946 Giriş - Jestyayın İzle - Jestyayin946.com",
+          "url": "https://hidrama.ai/",
+          "domain": "hidrama.ai",
+          "title": "hidrama .ai - AI 短剧制作平台",
           "source": "Bing",
           "score": 110,
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://www.jestyayin983.com/",
-          "domain": "jestyayin983.com",
-          "title": "Jestyayın | Canlı Maç izle, Beinsports izle",
+          "url": "https://xnxubdvpnsbrowser.com/",
+          "domain": "xnxubdvpnsbrowser.com",
+          "title": "Hidrama",
           "source": "Bing",
-          "score": 70,
+          "score": 40,
           "status": "UNVERIFIED"
         }
       ]
@@ -1116,33 +1306,17 @@
       "searchEngine": "Bing",
       "candidates": [
         {
-          "url": "https://apps.apple.com/us/app/kick-live-streaming/id6446202561",
-          "domain": "apps.apple.com",
-          "title": "KICK  - Live Streaming - App Store",
+          "url": "https://about.kick.com/download",
+          "domain": "about.kick.com",
+          "title": "Download the  KICK  Mobile & TV App - Watch & Stream  KICK",
           "source": "Bing",
           "score": 25,
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://live.kick.com/",
-          "domain": "live.kick.com",
-          "title": "Kick  - Studio",
-          "source": "Bing",
-          "score": 25,
-          "status": "UNVERIFIED"
-        },
-        {
-          "url": "https://com-kick-mobile.en.uptodown.com/android",
-          "domain": "com-kick-mobile.en.uptodown.com",
-          "title": "Kick : Live Streaming for Android - Download the APK from Uptodown",
-          "source": "Bing",
-          "score": 25,
-          "status": "UNVERIFIED"
-        },
-        {
-          "url": "https://au.linkedin.com/company/kick-streaming",
-          "domain": "au.linkedin.com",
-          "title": "KICK  - LinkedIn",
+          "url": "https://www.kick.co/",
+          "domain": "kick.co",
+          "title": "Kick  | Self-driving accounting",
           "source": "Bing",
           "score": 25,
           "status": "UNVERIFIED"
@@ -1151,14 +1325,6 @@
           "url": "https://use.kick.co/login",
           "domain": "use.kick.co",
           "title": "Kick",
-          "source": "Bing",
-          "score": 25,
-          "status": "UNVERIFIED"
-        },
-        {
-          "url": "https://about.kick.com/download",
-          "domain": "about.kick.com",
-          "title": "Download the  KICK  Mobile & TV App - Watch & Stream  KICK",
           "source": "Bing",
           "score": 25,
           "status": "UNVERIFIED"
@@ -1172,14 +1338,6 @@
       ],
       "searchEngine": "Bing",
       "candidates": [
-        {
-          "url": "https://www.kool.com/",
-          "domain": "kool.com",
-          "title": "Kool  - Home",
-          "source": "Bing",
-          "score": 25,
-          "status": "UNVERIFIED"
-        },
         {
           "url": "http://kool.corrections.ky.gov/",
           "domain": "kool.corrections.ky.gov",
@@ -1197,17 +1355,25 @@
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://www.kool97fm.com/",
-          "domain": "kool97fm.com",
-          "title": "Home - KOOL97FM",
+          "url": "https://www.kool.com/Login/",
+          "domain": "kool.com",
+          "title": "Kool  - Login",
           "source": "Bing",
           "score": 25,
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://kool-kool.com/",
-          "domain": "kool-kool.com",
-          "title": "Kool - Kool",
+          "url": "https://www.koolandthegang.com/",
+          "domain": "koolandthegang.com",
+          "title": "Kool  & the Gang — official site",
+          "source": "Bing",
+          "score": 25,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://kool108.iheart.com/",
+          "domain": "kool108.iheart.com",
+          "title": "KOOL  108 - Minnesota's Christmas Station",
           "source": "Bing",
           "score": 25,
           "status": "UNVERIFIED"
@@ -1247,6 +1413,14 @@
           "title": "Movie and TV show tracker |  LoveFilm",
           "source": "Bing",
           "score": 110,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://www.bbc.com/news/technology-40925062",
+          "domain": "bbc.com",
+          "title": "Lovefilm By Post DVD rental service to close  -  BBC",
+          "source": "Bing",
+          "score": 40,
           "status": "UNVERIFIED"
         },
         {
@@ -1294,6 +1468,30 @@
           "source": "Bing",
           "score": 135,
           "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://mapplegame.com/",
+          "domain": "mapplegame.com",
+          "title": "mapple  - the daily capital guessing game",
+          "source": "Bing",
+          "score": 135,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://labs.mapple.com/mapplexml.html",
+          "domain": "labs.mapple.com",
+          "title": "MAPPLE 法務局地図ビューア - マップル",
+          "source": "Bing",
+          "score": 135,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://www.ipaddress.com/website/mapple.tv/",
+          "domain": "ipaddress.com",
+          "title": "Mapple .tv -  Mapple  — Movies, TV, Anime & More",
+          "source": "Bing",
+          "score": 65,
+          "status": "UNVERIFIED"
         }
       ]
     },
@@ -1318,11 +1516,47 @@
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://baike.baidu.com/item/NetShort/67415410",
-          "domain": "baike.baidu.com",
-          "title": "NetShort _百度百科",
+          "url": "https://www.apkmirror.com/apk/netstory-pte-ltd/netshort-popular-dramas-tv/",
+          "domain": "apkmirror.com",
+          "title": "Download  NetShort  - Popular Dramas & TV APKs for Android",
           "source": "Bing",
           "score": 65,
+          "status": "UNVERIFIED"
+        }
+      ]
+    },
+    {
+      "plugin": "NowTV",
+      "oldDomains": [
+        "api.wecollege.net",
+        "db.wecollege.net",
+        "dygvideo.dygdigital.com",
+        "nowtv.com.tr",
+        "opensubtitles-v3.strem.io",
+        "pl.vixolity.com",
+        "playerx.info",
+        "subtitles.vidy.st",
+        "video.sibnet.ru",
+        "videopark.top",
+        "vidmoly.biz",
+        "vidy.st"
+      ],
+      "searchEngine": "Bing",
+      "candidates": [
+        {
+          "url": "https://www.nowtv.now.com/",
+          "domain": "nowtv.now.com",
+          "title": "Now TV  Home Page |  Now TV",
+          "source": "Bing",
+          "score": 135,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://www.nowtv.com/",
+          "domain": "nowtv.com",
+          "title": "NOW - Watch TV, Movies & Live Sports online",
+          "source": "Bing",
+          "score": 70,
           "status": "UNVERIFIED"
         }
       ]
@@ -1423,32 +1657,32 @@
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://rumble.fm/login",
-          "domain": "rumble.fm",
-          "title": "Login -  Rumble",
-          "source": "Bing",
-          "score": 25,
-          "status": "UNVERIFIED"
-        },
-        {
-          "url": "https://investors.rumble.com/",
-          "domain": "investors.rumble.com",
-          "title": "Home -  Rumble  IR",
-          "source": "Bing",
-          "score": 25,
-          "status": "UNVERIFIED"
-        },
-        {
-          "url": "https://www.rumble.cloud/",
-          "domain": "rumble.cloud",
-          "title": "Rumble  Cloud is now",
-          "source": "Bing",
-          "score": 25,
-          "status": "UNVERIFIED"
-        },
-        {
           "url": "https://rumble.org/",
           "domain": "rumble.org",
+          "title": "Home -  Rumble",
+          "source": "Bing",
+          "score": 25,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://rumble.fm/",
+          "domain": "rumble.fm",
+          "title": "Rumble  | Explore",
+          "source": "Bing",
+          "score": 25,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://www.rumble.sh/",
+          "domain": "rumble.sh",
+          "title": "Rumble  | Multiplayer Party Games Online",
+          "source": "Bing",
+          "score": 25,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://www.rum.group/",
+          "domain": "rum.group",
           "title": "Home -  Rumble",
           "source": "Bing",
           "score": 25,
@@ -1578,42 +1812,6 @@
       ]
     },
     {
-      "plugin": "StarTV",
-      "oldDomains": [
-        "api.wecollege.net",
-        "db.wecollege.net",
-        "dygvideo.dygdigital.com",
-        "opensubtitles-v3.strem.io",
-        "pl.vixolity.com",
-        "playerx.info",
-        "startv.com.tr",
-        "subtitles.vidy.st",
-        "video.sibnet.ru",
-        "videopark.top",
-        "vidmoly.biz",
-        "vidy.st"
-      ],
-      "searchEngine": "Bing",
-      "candidates": [
-        {
-          "url": "https://www.startv.net/",
-          "domain": "startv.net",
-          "title": "StarTv",
-          "source": "Bing",
-          "score": 135,
-          "status": "UNVERIFIED"
-        },
-        {
-          "url": "https://www.star.gr/tv",
-          "domain": "star.gr",
-          "title": "Star TV  | Δείτε live και on-demand το πρόγραμμα του  Star",
-          "source": "Bing",
-          "score": 65,
-          "status": "UNVERIFIED"
-        }
-      ]
-    },
-    {
       "plugin": "Streamed",
       "oldDomains": [
         "ardasporgiris.site",
@@ -1654,9 +1852,9 @@
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://www.streamed.com/",
-          "domain": "streamed.com",
-          "title": "Streamed .com — Streaming Media Stream | An eCorp Venture",
+          "url": "https://streamed.net/",
+          "domain": "streamed.net",
+          "title": "Streamed .net — Streaming Media Stream | An eCorp Venture",
           "source": "Bing",
           "score": 135,
           "status": "UNVERIFIED"
@@ -1670,9 +1868,9 @@
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://web.streamedup.com/webclient/",
-          "domain": "web.streamedup.com",
-          "title": "STREAMED",
+          "url": "https://streamedup.com/",
+          "domain": "streamedup.com",
+          "title": "STREAMED （ストリームド） | 領収書や通帳をスキャンするだけ、 …",
           "source": "Bing",
           "score": 135,
           "status": "UNVERIFIED"
@@ -1680,7 +1878,7 @@
         {
           "url": "https://torrentfreak.com/streamed-the-live-sports-engine-behind-many-pirate-sites-shuts-down/",
           "domain": "torrentfreak.com",
-          "title": "Streamed , the Live Sports Engine Behind Many Pirate ... - TorrentFreak",
+          "title": "Streamed , the Live Sports Engine Behind Many Pirate Sites ...",
           "source": "Bing",
           "score": 65,
           "status": "UNVERIFIED"
@@ -1692,50 +1890,11 @@
           "source": "Bing",
           "score": 65,
           "status": "UNVERIFIED"
-        }
-      ]
-    },
-    {
-      "plugin": "StreamImdb",
-      "oldDomains": [
-        "api.wecollege.net",
-        "db.wecollege.net",
-        "dygvideo.dygdigital.com",
-        "katalog.bigbullapp.com",
-        "nextgencloudfabric.com",
-        "opensubtitles-v3.strem.io",
-        "pl.vixolity.com",
-        "playerx.info",
-        "streamimdb.ru",
-        "subtitles.vidy.st",
-        "video.sibnet.ru",
-        "videopark.top",
-        "vidmoly.biz",
-        "vidy.st",
-        "ydfvfdizipanel.ru"
-      ],
-      "searchEngine": "Bing",
-      "candidates": [
-        {
-          "url": "https://www.ipaddress.com/website/streamimdb.ru/",
-          "domain": "ipaddress.com",
-          "title": "StreamIMDB .ru - Browse Latest Movies & TV Shows |  StreamIMDB",
-          "source": "Bing",
-          "score": 65,
-          "status": "UNVERIFIED"
         },
         {
-          "url": "https://www.similarweb.com/website/streamimdb.ru/competitors/",
-          "domain": "similarweb.com",
-          "title": "Top Sites Like  streamimdb .ru - Similarweb",
-          "source": "Bing",
-          "score": 65,
-          "status": "UNVERIFIED"
-        },
-        {
-          "url": "https://tools.malwaretips.com/url-scan/streamimdb.com",
-          "domain": "tools.malwaretips.com",
-          "title": "Streamimdb .com: Scam or Legit? Read This or Get Scammed",
+          "url": "https://dictionary.cambridge.org/dictionary/english/streamed",
+          "domain": "dictionary.cambridge.org",
+          "title": "STREAMED  | English meaning - Cambridge Dictionary",
           "source": "Bing",
           "score": 65,
           "status": "UNVERIFIED"
@@ -1794,14 +1953,6 @@
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://taraftarium24us.com/",
-          "domain": "taraftarium24us.com",
-          "title": "Taraftarium24  - Taraftarium - Justin tv - Bedava Maç izle",
-          "source": "Bing",
-          "score": 135,
-          "status": "UNVERIFIED"
-        },
-        {
           "url": "https://taraftarium-24.com/",
           "domain": "taraftarium-24.com",
           "title": "Taraftarium24  – Canlı Maç İzle, Maç Linkleri ve TV Kanalları",
@@ -1810,9 +1961,17 @@
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://taraftarium24linki.com/",
-          "domain": "taraftarium24linki.com",
-          "title": "Taraftarium24  - Taraftarium - Canlı Maç İzle",
+          "url": "https://taraftarium24yayin.com/",
+          "domain": "taraftarium24yayin.com",
+          "title": "Taraftarium24  - Canlı maç izle - Alisports",
+          "source": "Bing",
+          "score": 135,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://taraftarium24us.com/",
+          "domain": "taraftarium24us.com",
+          "title": "Taraftarium24  - Taraftarium - Justin tv - Bedava Maç izle",
           "source": "Bing",
           "score": 135,
           "status": "UNVERIFIED"
@@ -1834,9 +1993,9 @@
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://www.taraftarium.com.tr/taraftarium24-2/",
-          "domain": "taraftarium.com.tr",
-          "title": "Taraftarium24  - Taraftarium",
+          "url": "http://taraftarium.pro/",
+          "domain": "taraftarium.pro",
+          "title": "Taraftarium24  - Taraftarium - Canlı Maç İzle",
           "source": "Bing",
           "score": 65,
           "status": "UNVERIFIED"
@@ -1901,6 +2060,14 @@
           "status": "UNVERIFIED"
         },
         {
+          "url": "https://timstreams.st/",
+          "domain": "timstreams.st",
+          "title": "timstreams .st",
+          "source": "Bing",
+          "score": 135,
+          "status": "UNVERIFIED"
+        },
+        {
           "url": "https://timstreams.blog/",
           "domain": "timstreams.blog",
           "title": "TimStreams  — Free Real-Time Event Streaming Platform",
@@ -1914,6 +2081,134 @@
           "title": "TimStreams  - Live Sports & TV",
           "source": "Bing",
           "score": 65,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://www.istreameast.com.co/",
+          "domain": "istreameast.com.co",
+          "title": "iStreamEast - HD Sports Streaming: Soccer,UFC, NFL, NBA, F1, …",
+          "source": "Bing",
+          "score": 25,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://timstream.org/",
+          "domain": "timstream.org",
+          "title": "timstream",
+          "source": "Bing",
+          "score": 25,
+          "status": "UNVERIFIED"
+        }
+      ]
+    },
+    {
+      "plugin": "TrDiziIzle",
+      "oldDomains": [
+        "api.invidious.io",
+        "dizibal.org",
+        "dizibol.org",
+        "dizifilmizle.org",
+        "dizirella.one",
+        "filmizletv.com",
+        "inv.nadeko.net",
+        "invidious.f5.si",
+        "invidious.nerdvpn.de",
+        "liderfilmizle.vip",
+        "pilavyerplay.top",
+        "play2.pilavyerplay.top",
+        "trdiziizle.tv",
+        "wiojelt-auth.hdf-worker.workers.dev"
+      ],
+      "searchEngine": "Bing",
+      "candidates": [
+        {
+          "url": "https://trdiziizle.web.tv/",
+          "domain": "trdiziizle.web.tv",
+          "title": "trdiziizle  | web.tv",
+          "source": "Bing",
+          "score": 135,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://yerlidiziler.com.tr/",
+          "domain": "yerlidiziler.com.tr",
+          "title": "Dizi, Dizi izle,  Trdiziizle , canlı dizi, Dizi tr2, Yerli diziler",
+          "source": "Bing",
+          "score": 65,
+          "status": "UNVERIFIED"
+        }
+      ]
+    },
+    {
+      "plugin": "TRGoals",
+      "oldDomains": [
+        "100baywintv.live",
+        "ardasporgiris.site",
+        "betmatiktv155.com",
+        "betmatiktv156.com",
+        "beyazelma78.com",
+        "canlimaclar559.sbs",
+        "cdn.prod.website-files.com",
+        "crex1.vercel.app",
+        "daddylive.pk",
+        "dembed.top",
+        "dlhd.pk",
+        "dlhd.st",
+        "dlive.sx",
+        "dlstreams.st",
+        "embed.beyazelma78.com",
+        "htspor.com",
+        "i.imgur.com",
+        "inatgiris.com",
+        "intersportv1.live",
+        "mackeyfi559.sbs",
+        "mahsunsports.com",
+        "ntvs.cx",
+        "papazsports1022.pro",
+        "patronhd8.cfd",
+        "selcuksportshd.is",
+        "streamea.st",
+        "taraftarium24.ch",
+        "top1.newkso.ru",
+        "top2.newkso.ru",
+        "top2new.newkso.ru",
+        "trgoals183.top",
+        "upload.wikimedia.org",
+        "wiojelt-auth.hdf-worker.workers.dev",
+        "zbahistv65.com"
+      ],
+      "searchEngine": "Bing",
+      "candidates": [
+        {
+          "url": "https://www.trgoals184.top/",
+          "domain": "trgoals184.top",
+          "title": "TRGoals , TRGoolTV Canlı Maç izle",
+          "source": "Bing",
+          "score": 110,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://trgoals.org/bugunku-maclar/page/3/",
+          "domain": "trgoals.org",
+          "title": "Bugünkü Maçlar -  Trgoals",
+          "source": "Bing",
+          "score": 110,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://www.trgoals.xyz/",
+          "domain": "trgoals.xyz",
+          "title": "Loading...",
+          "source": "Bing",
+          "score": 70,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://www.sporekrani.com/haberler/80094/trgoals-canli-mac-izle",
+          "domain": "sporekrani.com",
+          "title": "Trgoals Canlı Maç İzle  - Spor Ekranı Haberler",
+          "source": "Bing",
+          "score": 40,
           "status": "UNVERIFIED"
         }
       ]
@@ -1937,25 +2232,381 @@
       "searchEngine": "Bing",
       "candidates": [
         {
-          "url": "https://www.tabii.com/tr/watch/live/trt1?trackId=150002",
+          "url": "https://www.tabii.com/tr/watch/live/trt1?trackId=150005",
           "domain": "tabii.com",
           "title": "TRT 1  Canlı İzle - tabii",
           "source": "Bing",
           "score": 25,
           "status": "UNVERIFIED"
-        },
+        }
+      ]
+    },
+    {
+      "plugin": "TryDrama",
+      "oldDomains": [
+        "api.invidious.io",
+        "dramadunyam.com",
+        "inv.nadeko.net",
+        "invidious.f5.si",
+        "invidious.nerdvpn.de",
+        "trydrama.net"
+      ],
+      "searchEngine": "Bing",
+      "candidates": [
         {
-          "url": "https://canlitv.com/trt1-izle",
-          "domain": "canlitv.com",
-          "title": "TRT 1  Canlı izle | Canlitv.com",
+          "url": "https://trydrama.io/",
+          "domain": "trydrama.io",
+          "title": "Try DRAMA  — AI Expression Editor Demo |  trydrama .io",
           "source": "Bing",
-          "score": 25,
+          "score": 135,
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://trt1.web.tv/",
-          "domain": "trt1.web.tv",
-          "title": "TRT 1  Live Watch | web.tv",
+          "url": "https://huggingface.co/spaces/trydrama/DRAMA",
+          "domain": "huggingface.co",
+          "title": "DRAMA AI Expression Editor - a Hugging Face Space by  trydrama",
+          "source": "Bing",
+          "score": 65,
+          "status": "UNVERIFIED"
+        }
+      ]
+    },
+    {
+      "plugin": "TvDiziler",
+      "oldDomains": [
+        "0123movie.space",
+        "111movies.net",
+        "2embed.cc",
+        "4k.filmizleeeee.cfd",
+        "4kfilmizlesene.nl",
+        "4khdhub.one",
+        "666filmizle.org",
+        "94c8cb9f702d-tmdb-addon.baby-beamup.club",
+        "a.111477.xyz",
+        "a.prectv71.lol",
+        "abstream.to",
+        "aiometadata.elfhosted.com",
+        "airflix1.com",
+        "akwam.it",
+        "allanime.uns.bio",
+        "allmovieland.link",
+        "allmovieland.one",
+        "anidao.to",
+        "anidb.app",
+        "anikage.cc",
+        "anikototv.to",
+        "anime-kitsu.strem.fun",
+        "animecix.tv",
+        "animekizz.live",
+        "animepahe.pw",
+        "animesalt.ac",
+        "animetosho.xyz",
+        "anineko.to",
+        "anizium.co",
+        "anizone.to",
+        "api-play-270325.ppzj-youtube.cfd",
+        "api.ani.zip",
+        "api.animeuzayi.com",
+        "api.anizium.co",
+        "api.asiaflix.net",
+        "api.diziasya.com",
+        "api.gofile.io",
+        "api.hlowb.com",
+        "api.malsync.moe",
+        "api.simkl.com",
+        "api.speedracelight.com",
+        "api3.devcorp.me",
+        "archive.org",
+        "arm.haglund.dev",
+        "asiaflix.net",
+        "asianload.cfd",
+        "asyaanimeleri.pw",
+        "asyaanimeleri.top",
+        "asyalog.co",
+        "asyawatch.com",
+        "av1encodes.com",
+        "belgeselx.com",
+        "bibiemb.xyz",
+        "bingebang.tv",
+        "bollyflix.free",
+        "bollywood.eu.org",
+        "bulgu.net",
+        "bysekoze.com",
+        "cdn.jwplayer.com",
+        "cdn.mov2day.xyz",
+        "cinecat.eu",
+        "cinemacity.cc",
+        "cinemaos.tech",
+        "cinemeta-catalogs.strem.io",
+        "cizgiduo.online",
+        "cizgimax.online",
+        "cizgipass5.online",
+        "closeload.filmmakinesi.to",
+        "cloudnestra.com",
+        "cloudorchestranova.com",
+        "contentx.me",
+        "ctgmovies.com",
+        "data.simkl.in",
+        "ddizi.im",
+        "deokwave.com",
+        "diziasya.com",
+        "dizibal.com",
+        "dizibal.org",
+        "dizibol.com",
+        "dizibol.org",
+        "dizibox.live",
+        "diziboxen.help",
+        "dizifilmizle.org",
+        "dizikorea3.com",
+        "dizilabmedia.click",
+        "dizilla.now",
+        "dizilla.to",
+        "dizimom.diy",
+        "dizipal1582.com",
+        "dizirella.net",
+        "diziyou.one",
+        "dmax.com.tr",
+        "dtpasn.asia",
+        "dudefilms.garden",
+        "dygvideo.dygdigital.com",
+        "dzen.ru",
+        "embed.smashystream.com",
+        "embed.streamxtv.tech",
+        "embedload.cfd",
+        "enc-dec.app",
+        "fastplay.mom",
+        "febbox.com",
+        "feed.animetosho.xyz",
+        "fibwatch.art",
+        "filemoon.sx",
+        "filmboom.top",
+        "filmizletv.com",
+        "filmmakinesi.to",
+        "filmmodu.one",
+        "flixcloud.cc",
+        "flixnetwork.is",
+        "fmoviesunblocked.net",
+        "four.contentx.me",
+        "four.pichive.online",
+        "four.playru.net",
+        "fsharetv.cc",
+        "fullhdfilm.org",
+        "fullhdfilmizlesene.now",
+        "gofile.io",
+        "graphql.anilist.co",
+        "h5.aoneroom.com",
+        "hanatyury.online",
+        "hdfilmcehennemi.mobi",
+        "hdfilmcehennemi.nl",
+        "hdfilmdelisi.one",
+        "hdfilmizle.best",
+        "hdfilmizle.ink",
+        "hdfilmizle.vip",
+        "hdghartv.cc",
+        "hdmomplayer.com",
+        "hdmovie2a.cfd",
+        "hdplayersystem.com",
+        "hdstreamable.com",
+        "hexa.su",
+        "hindmovie.fit",
+        "hubcloud.cx",
+        "if9.ppzj-youtube.cfd",
+        "images.metahub.space",
+        "imagestoo.com",
+        "img-dmax.mncdn.com",
+        "img.nfmirrorcdn.top",
+        "imgcdn.kim",
+        "ironsdk.net",
+        "jetfilmizle.now",
+        "kisskh.nl",
+        "kultfilmler.net",
+        "kwik.cx",
+        "levidia.ch",
+        "liderfilmizle.com",
+        "live.metahub.space",
+        "lulustream.com",
+        "m4uhd.vip",
+        "mapple.fun",
+        "mappletv.uk",
+        "mariuannastluisborg.autos",
+        "megaplay.buzz",
+        "mlsbd.co",
+        "molop.art",
+        "mostraguarda.stream",
+        "movies2watch.mx",
+        "moviesleech.art",
+        "moviesmod.zone",
+        "multiembed.mov",
+        "multimovies.makeup",
+        "net52.cc",
+        "netfilmizle.com",
+        "new.gdflix",
+        "new1.gdflix",
+        "new18.gdflix",
+        "new2.rogmovies.click",
+        "new2.vegamovies.futbol",
+        "new3.gdflix.io",
+        "new3.moviesdrive.christmas",
+        "new4.movies4u.clinic",
+        "nextgencloudfabric.com",
+        "odnoklassniki.ru",
+        "opensubtitles-v3.strem.io",
+        "opensubtitles.stremio.homes",
+        "otakuhg.site",
+        "otakuvid.online",
+        "p.rapidplay.website",
+        "pahe.win",
+        "peacemakerst.com",
+        "peachify.top",
+        "pepepeyo.xyz",
+        "pichive.online",
+        "pilavyerplay.top",
+        "play.xpass.top",
+        "player.videasy.net",
+        "player.videasy.to",
+        "player.vidmody.com",
+        "player.vidzee.wtf",
+        "playerdkorea.xyz",
+        "playerwish.com",
+        "playhydrax.com",
+        "playmogo.com",
+        "playru.net",
+        "primesrc.me",
+        "projectfreetv.sx",
+        "prox.anikage.cc",
+        "rapidvid.net",
+        "rarefilmm.com",
+        "reanime.to",
+        "rivestream.live",
+        "rivestream.org",
+        "rtally.link",
+        "rumble.com",
+        "s2.superadjacentsoddenly.xyz",
+        "selcukflix.net",
+        "setfilmizle.ltd",
+        "setplay.shop",
+        "sezonlukdizi.cc",
+        "showbox.media",
+        "simkl.com",
+        "simkl.in",
+        "sinema.gg",
+        "sinemakolik.com",
+        "skymovieshd.forex",
+        "sn.dplayer82.site",
+        "sn.hotlinger.com",
+        "sobreatsesuyp.com",
+        "speedrestapi.com",
+        "sprboxs.bar",
+        "sprspr.help",
+        "sspplus.redzones.icu",
+        "streamdata.vaplayer.ru",
+        "streameeeeee.site",
+        "streamplayer.club",
+        "streamx-backend-myr0.onrender.com",
+        "streamxtv.sbs",
+        "streamzy.org",
+        "strmup.cc",
+        "sub.wyzie.io",
+        "subsense.nepiraw.com",
+        "supervideo.cc",
+        "sw2.deokwave.com",
+        "tau-video.xyz",
+        "teve2.com.tr",
+        "tga-hd.api.hashhackers.com",
+        "theemoviedb.hexa.su",
+        "themoviedb.org",
+        "tlctv.com.tr",
+        "tokyoinsider.com",
+        "toon-stream.site",
+        "torrentio.strem.fun",
+        "torrentsdb.com",
+        "toustream-play.chickenkiller.com",
+        "tranimaci.com",
+        "translate.googleapis.com",
+        "trdiziizle.tv",
+        "trstx.org",
+        "turbo.imgz.me",
+        "turkanime.tv",
+        "turkcealtyazi.net",
+        "tv.imgcdn.kim",
+        "tvdiziler.tv",
+        "uhdmovies.autos",
+        "urlshortlink.top",
+        "usa.eat-peach.sbs",
+        "uwu.eat-peach.sbs",
+        "v3-cinemeta.strem.io",
+        "vcloud.fit",
+        "vibeplayer.site",
+        "vidcore.io",
+        "vidcore.net",
+        "video.sibnet.ru",
+        "videoseyred.in",
+        "videostr.net",
+        "vidfast.pro",
+        "vidfast.vc",
+        "vidhideplus.com",
+        "vidking.net",
+        "vidlink.pro",
+        "vidlux.xyz",
+        "vidmixi.com",
+        "vidmody.com",
+        "vidmoly.net",
+        "vidmoxy.com",
+        "vidora.su",
+        "vidpapi.xyz",
+        "vidrame.pro",
+        "vidrock.ru",
+        "vidsrc-embed.ru",
+        "vidsrc.cc",
+        "vidsrc.me",
+        "vidsrc.to",
+        "vidsync.xyz",
+        "vidtube.site",
+        "vidup.to",
+        "vidwish.live",
+        "vivibebe.site",
+        "vixsrc.to",
+        "vkvideo.ru",
+        "watch.turkeyplayer.com",
+        "watch2movies.net",
+        "web.sidexfee.com",
+        "web.wootly.ch",
+        "webdramaturkey2.com",
+        "webteizle.info",
+        "wootly.ch",
+        "wsrv.nl",
+        "ww4.m4ufree.lat",
+        "wyziesub.com",
+        "xyz.com",
+        "yabancidizi.news",
+        "ydfvfdizipanel.ru",
+        "yesilcamtv.com.tr",
+        "yildizkisafilm.org",
+        "zinkmovies.org",
+        "zizicoi.online"
+      ],
+      "searchEngine": "Bing",
+      "candidates": [
+        {
+          "url": "https://www.sinemalar.com/tv-dizileri",
+          "domain": "sinemalar.com",
+          "title": "TV Dizileri , Yerli Diziler - Sinemalar.com",
+          "source": "Bing",
+          "score": 65,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://dizivibe.com/diziler/",
+          "domain": "dizivibe.com",
+          "title": "Dizi Arşivi: Tüm  TV Dizileri  | DiziVibe",
+          "source": "Bing",
+          "score": 65,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://www.nowtv.com.tr/dizi-izle",
+          "domain": "nowtv.com.tr",
+          "title": "Dizi İzle | HD Dizi Seyret | NOW Yerli Dizi İzle",
           "source": "Bing",
           "score": 25,
           "status": "UNVERIFIED"
@@ -1982,9 +2633,9 @@
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://go.twitch.tv/twitch/about",
-          "domain": "go.twitch.tv",
-          "title": "Twitch  About -  Twitch",
+          "url": "http://app.twitch.tv/",
+          "domain": "app.twitch.tv",
+          "title": "Twitch",
           "source": "Bing",
           "score": 25,
           "status": "UNVERIFIED"
@@ -1998,17 +2649,9 @@
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://twitch.facepunch.com/",
-          "domain": "twitch.facepunch.com",
-          "title": "Rust |  Twitch  Drops",
-          "source": "Bing",
-          "score": 25,
-          "status": "UNVERIFIED"
-        },
-        {
-          "url": "https://dev.twitch.tv/",
-          "domain": "dev.twitch.tv",
-          "title": "Home |  Twitch  Developers",
+          "url": "https://go.twitch.tv/twitch/about",
+          "domain": "go.twitch.tv",
+          "title": "Twitch  About -  Twitch",
           "source": "Bing",
           "score": 25,
           "status": "UNVERIFIED"
@@ -2016,108 +2659,106 @@
       ]
     },
     {
-      "plugin": "Velarium",
+      "plugin": "Weboo",
       "oldDomains": [
-        "api.invidious.io",
-        "enc-dec.app",
-        "inv.nadeko.net",
-        "invidious.f5.si",
-        "invidious.nerdvpn.de",
-        "lightflix.app",
+        "api.wecollege.net",
+        "db.wecollege.net",
+        "dygvideo.dygdigital.com",
         "opensubtitles-v3.strem.io",
-        "velarium.cc",
-        "vidfast.vc",
-        "wiojelt-auth.hdf-worker.workers.dev"
+        "pl.vixolity.com",
+        "playerx.info",
+        "subtitles.vidy.st",
+        "video.sibnet.ru",
+        "videopark.top",
+        "vidmoly.biz",
+        "vidy.st",
+        "weboo.com.tr"
       ],
       "searchEngine": "Bing",
       "candidates": [
         {
-          "url": "https://velariumawnings.com/",
-          "domain": "velariumawnings.com",
-          "title": "Velarium  - Smarter Awning Solutions for Modern RV Living",
+          "url": "https://weboo.ai/",
+          "domain": "weboo.ai",
+          "title": "Weboo  | Custom Websites in 5 Days, Money-Back Guarantee",
           "source": "Bing",
           "score": 135,
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://fop5.velarium.com/",
-          "domain": "fop5.velarium.com",
-          "title": "Velarium  - Login",
+          "url": "https://weboo.in/",
+          "domain": "weboo.in",
+          "title": "Weboo  Tech – AI-Powered IT Services for Smarter Business Growth",
           "source": "Bing",
           "score": 135,
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://www.velariumenergy.com/",
-          "domain": "velariumenergy.com",
-          "title": "Velarium",
+          "url": "https://weboo.one/",
+          "domain": "weboo.one",
+          "title": "weboo .one - AI Business Operating System for Marketing, Sales",
           "source": "Bing",
           "score": 135,
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://pass.velarium.com/",
-          "domain": "pass.velarium.com",
-          "title": "Velarium  - Login",
+          "url": "https://webook.com/en",
+          "domain": "webook.com",
+          "title": "webook.com | Book football matches, events, experiences, restaurants ...",
           "source": "Bing",
           "score": 135,
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://ufcw5.velarium.com/",
-          "domain": "ufcw5.velarium.com",
-          "title": "Velarium",
+          "url": "https://weboo.dev/",
+          "domain": "weboo.dev",
+          "title": "WEBOO .DEV",
           "source": "Bing",
           "score": 135,
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://www.velarium.com/",
-          "domain": "velarium.com",
-          "title": "Union Management Software for Labor Unions |  Velarium  VUE",
+          "url": "https://weboo.com.au/home/",
+          "domain": "weboo.com.au",
+          "title": "Home -  Weboo",
           "source": "Bing",
           "score": 135,
-          "status": "UNVERIFIED"
-        },
-        {
-          "url": "https://www.merriam-webster.com/dictionary/velarium",
-          "domain": "merriam-webster.com",
-          "title": "VELARIUM  Definition & Meaning -  Merriam-Webster",
-          "source": "Bing",
-          "score": 65,
-          "status": "UNVERIFIED"
-        },
-        {
-          "url": "https://myromelife.com/en/guide/colosseo-velarium",
-          "domain": "myromelife.com",
-          "title": "The Colosseum  Velarium : How the Awning System Worked",
-          "source": "Bing",
-          "score": 65,
           "status": "UNVERIFIED"
         }
       ]
     },
     {
-      "plugin": "WebDramaTurkey",
+      "plugin": "YabanciDizi",
       "oldDomains": [
-        "abstream.to",
         "api.invidious.io",
-        "bulgu.net",
-        "dtpasn.asia",
         "inv.nadeko.net",
         "invidious.f5.si",
         "invidious.nerdvpn.de",
-        "vkvideo.ru",
-        "webdramaturkey2.com"
+        "ybncidizi.com"
       ],
       "searchEngine": "Bing",
       "candidates": [
         {
-          "url": "https://status.webdrama.io/",
-          "domain": "status.webdrama.io",
-          "title": "Web Drama Turkey  - Site Durumu",
+          "url": "https://yabancidizi.site/",
+          "domain": "yabancidizi.site",
+          "title": "yabancidizi .site",
           "source": "Bing",
-          "score": 40,
+          "score": 110,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://yabancidizi-izl.com/",
+          "domain": "yabancidizi-izl.com",
+          "title": "Yabancı Dizi  | Popüler ve Yeni Yabancı Dizileri izle",
+          "source": "Bing",
+          "score": 70,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://yabancidizi.fan/",
+          "domain": "yabancidizi.fan",
+          "title": "Dizi izle - HD  Yabancı Dizi  izle, Türkçe Altyazılı",
+          "source": "Bing",
+          "score": 70,
           "status": "UNVERIFIED"
         }
       ]
@@ -2127,919 +2768,1149 @@
     {
       "plugin": "AniArşiv",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "AnimeTR",
       "errors": [
-        "Bing: sonuç bulunamadı"
-      ]
-    },
-    {
-      "plugin": "AnimeciX",
-      "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "Animeler",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
+      ]
+    },
+    {
+      "plugin": "Animexe",
+      "errors": [
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
+      ]
+    },
+    {
+      "plugin": "Anizm",
+      "errors": [
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
+      ]
+    },
+    {
+      "plugin": "AsyaAnimeleri",
+      "errors": [
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
+      ]
+    },
+    {
+      "plugin": "AsyaDizi",
+      "errors": [
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "AsyaFilmIzle",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "AsyaMax",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "AsyaWatch",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "Asyadizileriizle",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "BelgeselX",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "BiCaps",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "BigBullPremium",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "BirAsyaDizi",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "BuzFilmizle3",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "CanliDizi",
       "errors": [
-        "Bing: sonuç bulunamadı"
-      ]
-    },
-    {
-      "plugin": "CanliTV",
-      "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "CizgiSite",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "CizgiVeDizi",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "DDiziBox",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "DDizimag",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
+      ]
+    },
+    {
+      "plugin": "Dmax",
+      "errors": [
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "DiziAbi",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
+      ]
+    },
+    {
+      "plugin": "DiziBak",
+      "errors": [
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "DiziBal",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "DiziCaN",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
+      ]
+    },
+    {
+      "plugin": "DiziBol",
+      "errors": [
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "DiziCehennemi",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "DiziDad",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "DiziFilmIzle",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "DiziLife",
       "errors": [
-        "Bing: sonuç bulunamadı"
-      ]
-    },
-    {
-      "plugin": "DiziMom",
-      "errors": [
-        "Bing: sonuç bulunamadı"
-      ]
-    },
-    {
-      "plugin": "DiziPod",
-      "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "DiziRoll",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
+      ]
+    },
+    {
+      "plugin": "DiziPod",
+      "errors": [
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "DiziSol",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
+      ]
+    },
+    {
+      "plugin": "DiziWatch",
+      "errors": [
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "DiziYou",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "Diziasia",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "Dizibaba",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "DiziboxIzle",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "Dizifon",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
-      "plugin": "Diziizle",
+      "plugin": "Dizigom",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "Dizikorea3",
       "errors": [
-        "Bing: sonuç bulunamadı"
-      ]
-    },
-    {
-      "plugin": "Dizilab",
-      "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "Dizilla",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "Dizimanya",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "DiziRella",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "Dizist",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "DramaDizilerim",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "DramaVakti",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "FilmBurada",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "FilmDozu",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
+      ]
+    },
+    {
+      "plugin": "FilmEkseni",
+      "errors": [
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "FilmKovasi",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "FilmMakinesi",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
+      ]
+    },
+    {
+      "plugin": "FilmMakinesi2",
+      "errors": [
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "FilmModu",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "FilmciBaba",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "Filmgecesi",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "FilmiFullizle",
       "errors": [
-        "Bing: sonuç bulunamadı"
-      ]
-    },
-    {
-      "plugin": "Filmizle",
-      "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "FilmizleCH",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
-      "plugin": "Filmmirasim",
+      "plugin": "FilmizleHell",
       "errors": [
-        "Bing: sonuç bulunamadı"
-      ]
-    },
-    {
-      "plugin": "FullHDFilm",
-      "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "Filmizyon",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
+      ]
+    },
+    {
+      "plugin": "Filmmirasim",
+      "errors": [
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
+      ]
+    },
+    {
+      "plugin": "FullHDFilm",
+      "errors": [
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "FullHDFilmizlesene",
       "errors": [
-        "Bing: sonuç bulunamadı"
-      ]
-    },
-    {
-      "plugin": "HDFilmCehennemi2",
-      "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "HDFilmDelisi",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
+      ]
+    },
+    {
+      "plugin": "HDFilmCehennemi2",
+      "errors": [
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "HDFilmizleBest",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "InatTV",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "Izle7",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "IzleFilm",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "JetFilmizle",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "KanalD",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "KoreanTurk",
       "errors": [
-        "Bing: sonuç bulunamadı"
-      ]
-    },
-    {
-      "plugin": "KralFilmizle",
-      "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "KultFilmler",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
+      ]
+    },
+    {
+      "plugin": "KralFilmizle",
+      "errors": [
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "MinikaCocuk",
       "errors": [
-        "Bing: sonuç bulunamadı"
-      ]
-    },
-    {
-      "plugin": "MinikaGO",
-      "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "NetFilmizle",
       "errors": [
-        "Bing: sonuç bulunamadı"
-      ]
-    },
-    {
-      "plugin": "NowTV",
-      "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "Onepacetr",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "OnlineDizi",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "OnlineFilmizle",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "OpenAnime",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "RecTV",
       "errors": [
-        "Bing: sonuç bulunamadı"
-      ]
-    },
-    {
-      "plugin": "RoketDizi",
-      "errors": [
-        "Bing: sonuç bulunamadı"
-      ]
-    },
-    {
-      "plugin": "SeiCode",
-      "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "SelcukFlix",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
+      ]
+    },
+    {
+      "plugin": "SeiCode",
+      "errors": [
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "SetFilmIzle",
       "errors": [
-        "Bing: sonuç bulunamadı"
-      ]
-    },
-    {
-      "plugin": "Shortizle",
-      "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "SezonlukDizi",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
+      ]
+    },
+    {
+      "plugin": "Shortizle",
+      "errors": [
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "ShowTV",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "SinemaCX",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
+      ]
+    },
+    {
+      "plugin": "SinemaIzle",
+      "errors": [
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "Sinemakolik",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "Sinemetrik",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "Sinezy",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
+      ]
+    },
+    {
+      "plugin": "StarTV",
+      "errors": [
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
+      ]
+    },
+    {
+      "plugin": "SonAnime",
+      "errors": [
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
+      ]
+    },
+    {
+      "plugin": "StreamImdb",
+      "errors": [
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "Tlctr",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
-      "plugin": "TrDiziIzle",
+      "plugin": "Toruko",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "TurkAnimeTV",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "TurkceCizgiFilmArsivi",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "TurkceDizi",
       "errors": [
-        "Bing: sonuç bulunamadı"
-      ]
-    },
-    {
-      "plugin": "TvDiziler",
-      "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "UltraFilmizle",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "VenusFilmizle",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "WebFilmizle",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "WebdramaTurkey2",
       "errors": [
-        "Bing: sonuç bulunamadı"
-      ]
-    },
-    {
-      "plugin": "Weboo",
-      "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "WebteIzle",
       "errors": [
-        "Bing: sonuç bulunamadı"
-      ]
-    },
-    {
-      "plugin": "YabanciDizi",
-      "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "YerliDiziler",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "YesilCamTv",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "YouTubeDiziFilm",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "ZipFilmizle",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "TurkishCineStream",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "DiziPalHub",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "HDFilmIzleInk",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "HDFilmIzleVip",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "LiderFilmIzle",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "PowerSinema",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "SinemaTV",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "Catcast TV",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
+      ]
+    },
+    {
+      "plugin": "Deokwave",
+      "errors": [
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "TRanimaci",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
-      "plugin": "ArdaSpor",
+      "plugin": "WebDramaTurkey",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
+      ]
+    },
+    {
+      "plugin": "Wfilmizle",
+      "errors": [
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "BasketballReplays",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "BasketballVideo",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "BetmatikTV",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
+      ]
+    },
+    {
+      "plugin": "BeyazElma",
+      "errors": [
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "DomatesTV",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
+      ]
+    },
+    {
+      "plugin": "JestYayin",
+      "errors": [
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
+      ]
+    },
+    {
+      "plugin": "KralSporHD",
+      "errors": [
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "MahsunSports",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "NetVGold",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "PapazSports",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "PatronHD",
       "errors": [
-        "Bing: sonuç bulunamadı"
-      ]
-    },
-    {
-      "plugin": "TRGoals",
-      "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "LeoTV",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "AtomSpor",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "StbTV",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "AslanTV",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "KoalaTV",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
+      ]
+    },
+    {
+      "plugin": "NewTVLive",
+      "errors": [
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "çiftd2m",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "Anizium",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "TürkAnime (o7)",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "TrAnimeİzle",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
-      "plugin": "TRasyalog",
+      "plugin": "DiziAsya",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "DiziKorea",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "HintFilmİzle",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
-      "plugin": "TryDrama",
+      "plugin": "WioShort",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "greatDRAMA",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "dmaxDRAMA",
       "errors": [
-        "Bing: sonuç bulunamadı"
-      ]
-    },
-    {
-      "plugin": "hiDRAMA",
-      "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "loveDRAMA",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "MinuteDrama",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "oiDRAMA",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "MuseDrama",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "CineSimkl",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "FlixNetwork",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "MovieBoxProvider",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
+      ]
+    },
+    {
+      "plugin": "Velarium",
+      "errors": [
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
+      ]
+    },
+    {
+      "plugin": "LightFlix",
+      "errors": [
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "CizgiMax",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
-      "plugin": "CizgiFilmIzleInfo",
+      "plugin": "IzleOyna",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "CizgiPortal",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
-      "plugin": "CizgiDiziNet",
+      "plugin": "CizgiFilmIzleInfo",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     },
     {
       "plugin": "CizgiFilmTv",
       "errors": [
-        "Bing: sonuç bulunamadı"
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
+      ]
+    },
+    {
+      "plugin": "CizgiDiziNet",
+      "errors": [
+        "Bing: sonuç bulunamadı",
+        "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     }
   ],
