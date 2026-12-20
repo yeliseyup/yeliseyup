@@ -1527,26 +1527,24 @@
     "hash": "df8364de8db7194088baa7495b4a28432fc381982d637bb30f322d212907b1ae"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?sz=128&domain=hdfilmcehennemi.is",
-    "fileHash": "sha256-f83293305f4b673786284d1768908127ca9ccff712e27736d699a73e16edbdb6",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-deabd7b1f3afb556d6736ee11dbc919b02661c189ae8e81d9ea010d66540069e",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Emre-Kahveci/CloudStreamHub",
-    "fileSize": 170681,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 263026,
     "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt",
-      "CloudStreamTR",
-      "keyiflerolsun"
+      "F0Rextasy"
     ],
     "tvTypes": [
       "Movie",
       "TvSeries"
     ],
-    "version": 112,
+    "version": 37,
     "internalName": "HDFilmCehennemi",
-    "description": "H D Film Cehennemi · TurkSinema ayrı sağlayıcı paketi",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmCehennemi/HDFilmCehennemi.cs3",
+    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmCehennemi.cs3",
     "name": "Yeliseyup • HDFilmCehennemi",
     "hash": "f83293305f4b673786284d1768908127ca9ccff712e27736d699a73e16edbdb6"
   },
