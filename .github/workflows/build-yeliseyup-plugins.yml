@@ -1,0 +1,55 @@
+name: Build Yeliseyup plugin sources
+
+on:
+  push:
+    branches: [builds]
+    paths:
+      - '.github/workflows/build-yeliseyup-plugins.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Yeliseyup source branch
+        uses: actions/checkout@v4
+        with:
+          ref: yeliseyup-original-platform
+          path: source
+      - name: Set up JDK 11
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '11'
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '7.4'
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+      - name: Build Yeliseyup source modules
+        working-directory: source/plugins-src
+        run: gradle clean make makePluginsJson --no-daemon
+      - name: Verify generated packages
+        shell: bash
+        run: |
+          set -euo pipefail
+          mapfile -t packages < <(find source/plugins-src -type f -name '*.cs3' -path '*/build/*' | sort)
+          test "${#packages[@]}" -gt 0
+          for package in "${packages[@]}"; do
+            unzip -t "$package" >/dev/null
+          done
+          test -s source/plugins-src/build/plugins.json
+          echo "Verified ${#packages[@]} generated package(s)."
+      - name: Publish generated CS3 packages
+        uses: actions/upload-artifact@v4
+        with:
+          name: yeliseyup-cs3-packages
+          path: |
+            source/plugins-src/**/build/*.cs3
+            source/plugins-src/build/plugins.json
+          if-no-files-found: error
+          retention-days: 30
