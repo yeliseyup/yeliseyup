@@ -51,11 +51,15 @@ def main():
     rows = inventory()
     OUT.mkdir(parents=True, exist_ok=True)
     catalog_count = len(json.loads(CATALOG.read_text(encoding="utf-8")))
+    plugin_root = ROOT / "plugins-src"
+    pilot_modules = sorted(p.name for p in plugin_root.iterdir() if p.is_dir() and (p / "build.gradle").is_file())
     summary = {
         "registryEntries": len(rows),
         "catalogEntries": catalog_count,
         "existingPackagesPresent": sum(r["existingPackagePresent"] for r in rows),
         "independentSourceModulesPresent": sum(r["sourceModulePresent"] for r in rows),
+        "independentPilotModules": pilot_modules,
+        "independentPilotModuleCount": len(pilot_modules),
         "buildVerified": sum(r["buildVerified"] for r in rows),
         "cloudStreamVerified": sum(r["cloudStreamVerified"] for r in rows),
         "migrationStatusCounts": {},
@@ -74,7 +78,8 @@ def main():
         f"| Registry entries | {summary['registryEntries']} |",
         f"| Catalog entries | {summary['catalogEntries']} |",
         f"| Existing package files | {summary['existingPackagesPresent']} |",
-        f"| Independent Kotlin source modules | {summary['independentSourceModulesPresent']} |",
+        f"| Independent Kotlin source modules in 260-provider migration | {summary['independentSourceModulesPresent']} |",
+        f"| Separately built Yeliseyup pilot modules | {summary['independentPilotModuleCount']} |",
         f"| Build verified | {summary['buildVerified']} |",
         f"| CloudStream verified | {summary['cloudStreamVerified']} |",
         "", "## Provider details", "",
