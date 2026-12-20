@@ -33,17 +33,17 @@ if MODE == "patch-source":
             raise SystemExit(f"Expected exactly one provider occurrence, found {n}: {old}")
         p = p.replace(old, new)
     old_main = """    override val mainPage = mainPageOf(
-        "${mainUrl}/" to "Son Eklenenler",
-        "${mainUrl}/category/tavsiye-filmler-izle6/" to "Tavsiye Filmler",
-        "${mainUrl}/category/populer-diziler-5/" to "Popüler Diziler",
-        "${mainUrl}/hd-film-izle-3/" to "Film Arşivi"
+        "${mainUrl}/" to "Son Eklenen Filmler",
+        "${mainUrl}/category/film-izle-2/" to "Filmler",
+        "${mainUrl}/yabancidiziizle-5/" to "Diziler",
+        "${mainUrl}/dil/turkce-dublajli-film-izleyin-6/" to "Türkçe Dublaj",
+        "${mainUrl}/dil/turkce-altyazili-filmleri-izleme-sitesi-3/" to "Türkçe Altyazılı"
     )"""
     new_main = """    override val mainPage = mainPageOf(
         "${mainUrl}/" to "Yeni Eklenenler",
         "${mainUrl}/category/tavsiye-filmler-izle6/" to "Tavsiye Filmler",
-        "${mainUrl}/imdb-7-puan-uzeri-filmler-4/" to "IMDb 7+ Filmler",
-        "${mainUrl}/en-cok-begenilen-filmleri-izle-5/" to "En Çok Beğenilenler",
-        "${mainUrl}/category/populer-diziler-5/" to "Popüler Diziler"
+        "${mainUrl}/category/populer-diziler-5/" to "Popüler Diziler",
+        "${mainUrl}/hd-film-izle-3/" to "Film Arşivi"
     )"""
     if old_main not in p:
         raise SystemExit("Could not locate legacy main page routes")
