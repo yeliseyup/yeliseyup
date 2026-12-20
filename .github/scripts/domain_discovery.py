@@ -404,6 +404,12 @@ def verify_candidate(url, plugin_name, old_domains):
                 or any(len(key) >= 6 and key in normalized for key in old_keys)
             ),
             "accessRestricted": exc.code in (401, 403, 429),
+            "legalRestricted": exc.code == 451,
+            "reachabilityStatus": (
+                "LEGAL_RESTRICTION" if exc.code == 451
+                else "ACCESS_RESTRICTED" if exc.code in (401, 403, 429)
+                else "HTTP_ERROR"
+            ),
             "verificationError": str(exc)[:120],
         }
     except Exception as exc:
@@ -411,6 +417,8 @@ def verify_candidate(url, plugin_name, old_domains):
             "httpStatus": None,
             "identityMatch": False,
             "accessRestricted": False,
+            "legalRestricted": False,
+            "reachabilityStatus": "UNREACHABLE",
             "verificationError": str(exc)[:120],
         }
 
