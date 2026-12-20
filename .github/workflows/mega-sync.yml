@@ -1,61 +1,35 @@
-name: Yeliseyup Mega Plugin Sync
+name: Yeliseyup Internal Catalog Audit
 
 on:
   push:
-    branches: [builds]
+    branches: [independent-yeliseyup]
     paths:
       - 'plugins.json'
       - 'sources.json'
       - 'plugins/**'
+      - 'plugins-src/**'
       - '.github/scripts/**'
-      - '.github/workflows/mega-sync.yml'
+      - '.github/workflows/**'
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
-  group: yeliseyup-plugin-sync
+  group: yeliseyup-internal-catalog-audit
   cancel-in-progress: false
 
 jobs:
-  sync:
+  audit:
     runs-on: ubuntu-latest
     steps:
-      - name: Depoyu al
+      - name: Checkout Yeliseyup
         uses: actions/checkout@v4
         with:
-          ref: builds
-          fetch-depth: 0
-
-      - name: Python kur
+          ref: independent-yeliseyup
+      - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-
-
-      - name: Derle, doğrula ve Yeliseyup deposuna yayımla
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for attempt in 1 2 3; do
-            echo "Yayın denemesi: $attempt"
-            git fetch origin builds
-            git reset --hard origin/builds
-            python .github/scripts/mega_sync.py
-            python .github/scripts/rebrand_wiospor_package.py
-            python .github/scripts/independence_check.py
-            git add plugins.json sources.json plugins/ .github/data/
-            if git diff --cached --quiet; then
-              echo "Yeni değişiklik yok; depo doğrulandı."
-              exit 0
-            fi
-            git commit -m "chore: update Yeliseyup internal catalog [skip ci]"
-            if git push origin HEAD:builds; then
-              echo "Yeliseyup kataloğu yayımlandı."
-              exit 0
-            fi
-            echo "Dal bu sırada değişti; en güncel builds dalından yeniden denenecek."
-          done
-          echo "Üç yayın denemesi de başarısız."
-          exit 1
+      - name: Verify local sources, package integrity and provenance
+        run: python .github/scripts/audit_independence.py
