@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-20T18:18:09.613834+00:00",
+  "lastChecked": "2026-12-20T18:19:05.802587+00:00",
   "searchEngines": [
     "Bing",
     "Yandex",
@@ -24,6 +24,14 @@
       "oldDomains": [
         "hdfilmcehennemi.is"
       ],
+      "baselineChecks": [
+        {
+          "domain": "hdfilmcehennemi.is",
+          "httpStatus": null,
+          "identityMatch": false,
+          "verificationError": "HTTP Error 403: Forbidden"
+        }
+      ],
       "searchEngines": [
         "Bing",
         "Tavily API"
@@ -41,7 +49,7 @@
           "score": 135,
           "httpStatus": null,
           "identityMatch": false,
-          "verificationError": "HTTP Error 451: Unavailable For Legal Reasons",
+          "verificationError": "HTTP Error 403: Forbidden",
           "sourceCount": 2,
           "status": "UNVERIFIED"
         },
