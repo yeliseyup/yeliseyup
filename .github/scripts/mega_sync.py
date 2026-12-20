@@ -19,7 +19,6 @@ SOURCES = [
     ("WioKids", "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/plugins.json"),
     ("Live Hub", "https://raw.githubusercontent.com/sika200581/cloudstream-live-hub/main/plugins.json"),
     ("WioKitap", "https://raw.githubusercontent.com/Wiojelt/WioKitap/main/plugins.json"),
-    ("PltStream", "https://raw.githubusercontent.com/pltmustafa/plt-stream/builds/plugins.json"),
 ]
 
 USER_AGENT = "Yeliseyup-MegaWio-Sync/1.0"
@@ -85,6 +84,14 @@ def main():
         for original in source_items:
             if not isinstance(original, dict):
                 skipped_bad += 1
+                continue
+
+            if source_name == "WioKitap" and (
+                not isinstance(original.get("version"), int)
+                or not original.get("internalName")
+            ):
+                skipped_bad += 1
+                print(f"  ATLANDI (CloudStream uyumsuz): {original.get('name', 'isimsiz')}")
                 continue
 
             item = dict(original)
