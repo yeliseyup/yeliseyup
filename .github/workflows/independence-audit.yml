@@ -1,0 +1,32 @@
+name: Yeliseyup Independence Audit
+
+on:
+  push:
+    branches: [independent-yeliseyup]
+    paths:
+      - 'plugins.json'
+      - 'sources.json'
+      - 'plugins/**'
+      - 'plugins-src/**'
+      - '.github/scripts/audit_independence.py'
+      - '.github/workflows/independence-audit.yml'
+      - '.github/workflows/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Yeliseyup
+        uses: actions/checkout@v4
+        with:
+          ref: independent-yeliseyup
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Strict independence and package integrity audit
+        run: python .github/scripts/audit_independence.py
