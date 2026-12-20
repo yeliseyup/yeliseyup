@@ -153,15 +153,18 @@ def main():
             elif info.filename.endswith(".dex"):
                 body, n = patch_dex(body)
                 total += n
-            elif info.filename.endswith((".json", ".txt", ".xml", ".properties")):
+            elif info.filename == "manifest.json":
+                meta = json.loads(body.decode("utf-8"))
+                if meta.get("name") == "WioSpor":
+                    meta["name"] = "Yeliseyup"
+                    total += 1
+                body = json.dumps(meta, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+            elif info.filename.endswith((".txt", ".xml", ".properties")):
                 body = body.replace(OLD, NEW).replace(OLD_HEADER, NEW_HEADER)
             dst.writestr(info, body)
 
     if total < 1:
-        with zipfile.ZipFile(io.BytesIO(original), "r") as inspect_zip:
-            print("Package entries:", inspect_zip.namelist())
-            print("Package manifest:", inspect_zip.read("manifest.json").decode("utf-8", "replace"))
-        raise SystemExit("Paket içinde değiştirilecek WioSpor sınıf metni bulunamadı; paket değiştirilmedi.")
+        raise SystemExit("Paket içinde değiştirilecek WioSpor metadata alanı bulunamadı; paket değiştirilmedi.")
     PACKAGE.write_bytes(output.getvalue())
 
     catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
