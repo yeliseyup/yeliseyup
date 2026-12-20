@@ -166,7 +166,7 @@
     "version": 10,
     "internalName": "AsyaAnimeleri",
     "description": "AsyaAnimeleri · Türkçe altyazılı anime sağlayıcısı",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioAsya/builds/AsyaAnimeleri.cs3?v=e319da56670c",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AsyaAnimeleri/AsyaAnimeleri.cs3",
     "name": "AsyaAnimeleri",
     "hash": "e319da56670c523e59fd30615e1db05c9b3b193e0adcd14858148221e09c37bd"
   },
@@ -293,7 +293,7 @@
     "version": 10,
     "internalName": "BelgeselX",
     "description": "Belgesel X · TurkSinema ayrı sağlayıcı paketi",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/BelgeselX.cs3?v=5a281f86ddd5",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BelgeselX/BelgeselX.cs3",
     "name": "BelgeselX",
     "hash": "5a281f86ddd532e4e352c7e1847ae0efbe5d8d90e27b104b093a6c49317dd3a1"
   },
@@ -436,8 +436,8 @@
     ],
     "version": 3,
     "internalName": "CizgiSite",
-    "description": "cizgi.site Türkçe çizgi film kaynağı",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/CizgiSite.cs3?v=84e130b67dae",
+    "description": "WioKids · cizgi.site Türkçe çizgi film kaynağı",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CizgiSite/CizgiSite.cs3",
     "name": "CizgiSite",
     "hash": "84e130b67daec665e58da48e18682caffcc481dbf97e48d133468715336547f1"
   },
@@ -460,7 +460,7 @@
     "version": 27,
     "internalName": "CizgiVeDizi",
     "description": "Çizgi, anime, dizi ve film kataloğu; güncel merkez player ve bölüm kaynaklarını çözer.",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/CizgiVeDizi.cs3?v=3deedf8ca96c",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CizgiVeDizi/CizgiVeDizi.cs3",
     "name": "CizgiVeDizi",
     "hash": "2c31d7b5669cb19d7604ad0c9c689ad00f7726767425abd42b75d197978079ef"
   },
@@ -524,7 +524,7 @@
     "version": 1,
     "internalName": "Dmax",
     "description": "DMAX · Belgesel, Macera, Canlı TV & Popüler Programlar (dmax.com.tr)",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/Dmax.cs3?v=f03c1d5fdb4f",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dmax/Dmax.cs3",
     "name": "Dmax",
     "hash": "f03c1d5fdb4f7fac476a763e6686cd58e40dc5d6a950f65e05797a43e7b52f13"
   },
@@ -548,7 +548,7 @@
     "version": 8,
     "internalName": "DDizi",
     "description": "D Dizi · TurkSinema ayrı sağlayıcı paketi",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/DDizi.cs3?v=3881353583d1",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DDizi/DDizi.cs3",
     "name": "DDizi",
     "hash": "3881353583d130d0a9b1346a24361ef46b99e1a9b0b6778089a2bbc1f4585090"
   },
@@ -631,7 +631,7 @@
     "version": 8,
     "internalName": "DiziBol",
     "description": "DiziBol; bazı filmlerde kaynak bulunmayabilir ve bu ayrıntı sayfasında belirtilir.",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/DiziBol.cs3?v=80d33a6d0d43",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziBol/DiziBol.cs3",
     "name": "DiziBol",
     "hash": "80d33a6d0d4328d257388e82694888c4603b32a03f6cfd90c6a20fadee172654"
   },
@@ -756,7 +756,7 @@
     "version": 11,
     "internalName": "DiziMom",
     "description": "Dizi Mom · TurkSinema ayrı sağlayıcı paketi",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/DiziMom.cs3?v=9db0c2057c9b",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziMom/DiziMom.cs3",
     "name": "DiziMom",
     "hash": "0a9dda18b541163e905dfeab79af438db375df139d1b92659b07de3acfc18786"
   },
@@ -861,7 +861,7 @@
     "version": 12,
     "internalName": "DiziWatch",
     "description": "DiziWatch · Anime ve Dizi sağlayıcısı",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/DiziWatch.cs3?v=22a24ab5f0d8",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziWatch/DiziWatch.cs3",
     "name": "DiziWatch",
     "hash": "22a24ab5f0d8789a675b0b225bb8138fed61781fd3296cc5c0b7c4069249056e"
   },
@@ -885,7 +885,7 @@
     "version": 10,
     "internalName": "DiziYou",
     "description": "Dizi You · TurkSinema ayrı sağlayıcı paketi",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/DiziYou.cs3?v=b80d5a39f73b",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziYou/DiziYou.cs3",
     "name": "DiziYou",
     "hash": "cae5d8b46f89574196ae2c89f11d557be6cb7c88fe15248a3ae4c06c692c8ba5"
   },
@@ -949,7 +949,7 @@
     "version": 11,
     "internalName": "DiziBox",
     "description": "Dizi Box · TurkSinema ayrı sağlayıcı paketi",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/DiziBox.cs3?v=cadb8a6abaa0",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziBox/DiziBox.cs3",
     "name": "DiziBox",
     "hash": "cadb8a6abaa06517b21cd0ded9e7420466090beb42d037fd2566f79289585257"
   },
@@ -1094,7 +1094,7 @@
     "version": 18,
     "internalName": "Dizilla",
     "description": "Dizilla · TurkSinema ayrı sağlayıcı paketi",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/Dizilla.cs3?v=379b7a648abf",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizilla/Dizilla.cs3",
     "name": "Dizilla",
     "hash": "379b7a648abfba824e87810c00dfc53120669ddff3bce5bdc2dd91d37a7ba01c"
   },
@@ -1138,7 +1138,7 @@
     "version": 11,
     "internalName": "DiziRella",
     "description": "DiziRella · TurkSinema ayrı sağlayıcı paketi",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/DiziRella.cs3?v=986928647db7",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziRella/DiziRella.cs3",
     "name": "DiziRella",
     "hash": "986928647db780ee7165199dfaf416e265def505c6b681cdf0f31d9cc36e80ae"
   },
@@ -1180,7 +1180,7 @@
     "version": 18,
     "internalName": "DramaDizilerim",
     "description": "DramaDizilerim kısa dizi, Asya dizileri, GoodShort ve ReelShort Türkçe dublaj/altyazılı akışları.",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/DramaDizilerim.cs3?v=768bc901ccf9",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DramaDizilerim/DramaDizilerim.cs3",
     "name": "DramaDizilerim",
     "filesize": 116873,
     "hash": "768bc901ccf983d9cba63f2ff45c2dfb16736fb9bf110042a77f1c8fe9f39663"
@@ -1203,7 +1203,7 @@
     "version": 2,
     "internalName": "DramaDunyam",
     "description": "Drama Dünyam – Türkçe dublajlı ve altyazılı dikey kısa drama dizileri.",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/DramaDunyam.cs3?v=3eb403e20577",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DramaDunyam/DramaDunyam.cs3",
     "name": "Drama Dünyam",
     "filesize": 115963,
     "hash": "3eb403e20577cf9311da0add0a860c1e750dc0cc06d0b1bdaf5829a4c8126419"
@@ -1226,7 +1226,7 @@
     "version": 1,
     "internalName": "DramaVakti",
     "description": "DramaVakti · Türkçe dublajlı ve altyazılı dikey kısa dizi ve mini drama akışları.",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/DramaVakti.cs3?v=d0b953cd1958",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DramaVakti/DramaVakti.cs3",
     "name": "DramaVakti",
     "filesize": 107653,
     "hash": "d0b953cd19588a1e34f479fda4094e7bd444e49d90de89d0c7a620d69304565c"
@@ -1332,7 +1332,7 @@
     "version": 9,
     "internalName": "FilmMakinesi",
     "description": "Film Makinesi · TurkSinema ayrı sağlayıcı paketi",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/FilmMakinesi.cs3?v=2bb02623ee4b",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmMakinesi/FilmMakinesi.cs3",
     "name": "FilmMakinesi",
     "hash": "2bb02623ee4be04968e27e8b601c955162781e1efa0931ec45a69c4b290c71fb"
   },
@@ -1376,7 +1376,7 @@
     "version": 8,
     "internalName": "FilmModu",
     "description": "Film Modu · TurkSinema ayrı sağlayıcı paketi",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/FilmModu.cs3?v=e8dd82237e33",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmModu/FilmModu.cs3",
     "name": "FilmModu",
     "hash": "e8dd82237e3398b260413768f3fab981b4fb582211a945dd14b22f0b98058c8b"
   },
@@ -1566,7 +1566,7 @@
     "version": 10,
     "internalName": "FullHDFilm",
     "description": "Full H D Film · TurkSinema ayrı sağlayıcı paketi",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/FullHDFilm.cs3?v=e142363eceb1",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FullHDFilm/FullHDFilm.cs3",
     "name": "FullHDFilm",
     "hash": "e142363eceb1b479b9901d8d9701cf955a33417f4f277d9986793d7577956a92"
   },
@@ -1590,7 +1590,7 @@
     "version": 12,
     "internalName": "FullHDFilmizlesene",
     "description": "Full H D Filmizlesene · TurkSinema ayrı sağlayıcı paketi",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/FullHDFilmizlesene.cs3?v=e6bc82db13d0",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FullHDFilmizlesene/FullHDFilmizlesene.cs3",
     "name": "FullHDFilmizlesene",
     "hash": "df8364de8db7194088baa7495b4a28432fc381982d637bb30f322d212907b1ae"
   },
@@ -1614,7 +1614,7 @@
     "version": 9,
     "internalName": "HDFilmCehennemi",
     "description": "H D Film Cehennemi · TurkSinema ayrı sağlayıcı paketi",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/HDFilmCehennemi.cs3?v=bb0addd33265",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmCehennemi/HDFilmCehennemi.cs3",
     "name": "HDFilmCehennemi",
     "hash": "bb0addd3326511c315bf2d84608a7e6a21ff528c2363c89bec004b6f2584b8d4"
   },
@@ -1659,7 +1659,7 @@
     "version": 7,
     "internalName": "HDFilmDelisi",
     "description": "H D Film Delisi · TurkSinema ayrı sağlayıcı paketi",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/HDFilmDelisi.cs3?v=87ca54d40dd8",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmDelisi/HDFilmDelisi.cs3",
     "name": "HDFilmDelisi",
     "hash": "87ca54d40dd82417261f8b5f12d230165b35450acce039413858e0f20d3ff065"
   },
@@ -1683,7 +1683,7 @@
     "version": 1,
     "internalName": "HDFilmizleBest",
     "description": "H D Filmizle Best · TurkSinema ayrı sağlayıcı paketi",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/HDFilmizleBest.cs3?v=a9a142a4715b",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmizleBest/HDFilmizleBest.cs3",
     "name": "HDFilmizleBest",
     "hash": "a9a142a4715bd92b3440fdfa3207e9532ea0e1c2c5ed367617db23435b8cf72f"
   },
@@ -1769,7 +1769,7 @@
     "version": 9,
     "internalName": "JetFilmizle",
     "description": "Jet Filmizle · TurkSinema ayrı sağlayıcı paketi",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/JetFilmizle.cs3?v=223227635bf0",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/JetFilmizle/JetFilmizle.cs3",
     "name": "JetFilmizle",
     "hash": "223227635bf0c2cdc7038cba81f6f00edf2e5615a594e596e9336ba7c46c364e"
   },
@@ -1854,7 +1854,7 @@
     "version": 7,
     "internalName": "KultFilmler",
     "description": "Kult Filmler · TurkSinema ayrı sağlayıcı paketi",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/KultFilmler.cs3?v=dd311e265a47",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KultFilmler/KultFilmler.cs3",
     "name": "KultFilmler",
     "hash": "dd311e265a47220e0858f3950a580ffac594d856b41a18948426cf4d2d806e0c"
   },
@@ -1896,7 +1896,7 @@
     "version": 1,
     "internalName": "MiniDiziIzle",
     "description": "Mini Dizi İzle – Türkçe dublajlı ve altyazılı mini dizi platformu.",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/MiniDiziIzle.cs3?v=8aac6b2adcf4",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MiniDiziIzle/MiniDiziIzle.cs3",
     "name": "Mini Dizi İzle",
     "filesize": 110753,
     "hash": "8aac6b2adcf4f331ab3b4897bddfe28ebba62d842ca39ff07ccb4d99257f9c4e"
@@ -1919,8 +1919,8 @@
     ],
     "version": 3,
     "internalName": "MinikaCocuk",
-    "description": "Minika Çocuk resmî program ve video kataloğu",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/MinikaCocuk.cs3?v=e8e399326fda",
+    "description": "WioKids · Minika Çocuk resmî program ve video kataloğu",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MinikaCocuk/MinikaCocuk.cs3",
     "name": "MinikaCocuk",
     "hash": "e8e399326fdabf12a93b92e11e3aead40ab4a15f4012d25c85cfb08b39ddd6f1"
   },
@@ -1942,8 +1942,8 @@
     ],
     "version": 3,
     "internalName": "MinikaGO",
-    "description": "Minika GO resmî program ve video kataloğu",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/MinikaGO.cs3?v=fa5f07b2a399",
+    "description": "WioKids · Minika GO resmî program ve video kataloğu",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MinikaGO/MinikaGO.cs3",
     "name": "MinikaGO",
     "hash": "fa5f07b2a3992222c6182ad0210fc2b5908ddf750e859d78f4c8a75b792d4c04"
   },
@@ -2110,7 +2110,7 @@
     "version": 5,
     "internalName": "RecTV",
     "description": "RecTV - Canlı TV, Spor, Film ve Dizi sağlayıcısı.",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/RecTV.cs3?v=bfbdab89f458",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RecTV/RecTV.cs3",
     "name": "RecTV",
     "hash": "bfbdab89f458c2443f5a471a31a7c9a87b89bf8c7a13e6780f843273f4153441",
     "filesize": 145660
@@ -2174,7 +2174,7 @@
     "version": 9,
     "internalName": "SelcukFlix",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/SelcukFlix.cs3?v=82301d734fd7",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SelcukFlix/SelcukFlix.cs3",
     "name": "SelcukFlix",
     "hash": "82301d734fd7108c9de4e1d351804dcf44298c46ffcee63d7ff9cfde5f8100e7"
   },
@@ -2198,7 +2198,7 @@
     "version": 11,
     "internalName": "SetFilmIzle",
     "description": "Set Film Izle · TurkSinema ayrı sağlayıcı paketi",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/SetFilmIzle.cs3?v=d496ce77c2df",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SetFilmIzle/SetFilmIzle.cs3",
     "name": "SetFilmIzle",
     "hash": "d496ce77c2df948ea754a16a404bcb58a48c29b02bed77b4cadf62df53ca520c"
   },
@@ -2222,7 +2222,7 @@
     "version": 10,
     "internalName": "SezonlukDizi",
     "description": "Sezonluk Dizi · TurkSinema ayrı sağlayıcı paketi",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/SezonlukDizi.cs3?v=98d81130e276",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SezonlukDizi/SezonlukDizi.cs3",
     "name": "SezonlukDizi",
     "hash": "98d81130e276abdaef899bb4395d7efef182b57606cb265096ec4c27a4b93f6a"
   },
@@ -2451,7 +2451,7 @@
     "version": 7,
     "internalName": "Tlctr",
     "description": "Tlctr · TurkSinema ayrı sağlayıcı paketi",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/Tlctr.cs3?v=f81006b91b12",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Tlctr/Tlctr.cs3",
     "name": "Tlctr",
     "hash": "f81006b91b12dc76737309eece58fc7e1053a95db2c29d87ed42dfee1def7ece"
   },
@@ -2556,7 +2556,7 @@
     "version": 9,
     "internalName": "TrDiziIzle",
     "description": "TrDiziİzle · TurkSinema ayrı sağlayıcı paketi",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/TrDiziIzle.cs3?v=43085f24e496",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TrDiziIzle/TrDiziIzle.cs3",
     "name": "TrDiziIzle",
     "hash": "43085f24e496bd549e9c16a727f2fe2a5561e8d6aa96fcf4d4a5d41235c816c9"
   },
@@ -2599,8 +2599,8 @@
     ],
     "version": 1,
     "internalName": "TurkceCizgiFilmArsivi",
-    "description": "Turkcecizgifilmarsivi.online çizgi film ve animasyon arşivi",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/TurkceCizgiFilmArsivi.cs3?v=243d686ac1c3",
+    "description": "WioKids · Turkcecizgifilmarsivi.online çizgi film ve animasyon arşivi",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TurkceCizgiFilmArsivi/TurkceCizgiFilmArsivi.cs3",
     "name": "TurkceCizgiFilmArsivi",
     "hash": "243d686ac1c3c47a3385180bdd05e5bfbbe4a5d85cffb9eccebe70227031c80d"
   },
@@ -2643,7 +2643,7 @@
     "version": 1,
     "internalName": "TvDiziler",
     "description": "Yerli dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/TvDiziler.cs3?v=09aa49b326aa",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TvDiziler/TvDiziler.cs3",
     "name": "TvDiziler",
     "hash": "09aa49b326aa151d9c73f58d6c4dec50cf40bb13e688cfb0c4da38f578d8f5e8"
   },
@@ -2766,7 +2766,7 @@
     "version": 16,
     "internalName": "WebteIzle",
     "description": "WebteIzle tekil sağlayıcı; katalog ve oynatma isteklerinde Cloudflare çözücü kullanır.",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/WebteIzle.cs3?v=86a07d90d8c3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WebteIzle/WebteIzle.cs3",
     "name": "WebteIzle",
     "hash": "86a07d90d8c3ce6b6efd34a9dc32d9401aad08f1d1c5983f90ee393015100012"
   },
@@ -2790,7 +2790,7 @@
     "version": 7,
     "internalName": "YabanciDizi",
     "description": "Yabanci Dizi · TurkSinema ayrı sağlayıcı paketi",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/YabanciDizi.cs3?v=2a42218e15b7",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YabanciDizi/YabanciDizi.cs3",
     "name": "YabanciDizi",
     "hash": "2a42218e15b76d1da7d74bab1051b36c04b1bb35c2f1fab94e7e74c753f64efe"
   },
@@ -2831,7 +2831,7 @@
     "version": 1,
     "internalName": "YesilCamTv",
     "description": "Yeşilçam TV · Klasik Türk Sineması, Kemal Sunal, Cüneyt Arkın arşivi",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/YesilCamTv.cs3?v=55e75de0e2bf",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YesilCamTv/YesilCamTv.cs3",
     "name": "YesilCamTv",
     "hash": "55e75de0e2bfb58e0fb3e8b52ef70fddee6d91760cccef21f35fa560dbd32013"
   },
@@ -2877,15 +2877,15 @@
     "name": "ZipFilmizle"
   },
   {
-    "name": "Yeliseyup Sinema",
+    "name": "0 WioSinema",
     "internalName": "WioSinema",
     "version": 104,
-    "description": "Türkçe film ve dizi sağlayıcıları tek katalogda. Seçili kaynaklar ve alternatif eşleşmeler taranır.",
+    "description": "WioSinema - Türkçe film ve dizi sağlayıcıları tek katalogda. Seçili kaynaklar ve alternatif eşleşmeler taranır.",
     "authors": [
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/WioSinema.cs3?v=27ef4c08d95b",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WioSinema/WioSinema.cs3",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo.png",
     "tvTypes": [
       "Movie",
@@ -2900,7 +2900,7 @@
     "hash": "27ef4c08d95b0e809c4ee51a69ec789153d457d0f4bdfa4b0f0f3de23af787c1"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioCinema/builds/TurkishCineStream.cs3?v=8490832e53db",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TurkishCineStream/TurkishCineStream.cs3",
     "status": 1,
     "version": 26,
     "name": "TurkishCineStream",
@@ -2924,7 +2924,7 @@
     "fileHash": "sha256-8490832e53db8193c6f1ab039c33c620f7b9946b5ac2d50b782c995f21edcced"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/DiziPalHub.cs3?v=c9bc8c46b45f",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziPalHub/DiziPalHub.cs3",
     "status": 3,
     "version": 29,
     "name": "DiziPalHub",
@@ -2948,7 +2948,7 @@
     "hash": "dbdc3c873c07758118ce656e50a23e43a0d2bad88b2caf66b39f6ed2cfefcb37"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/HDFilmIzleInk.cs3?v=90520e065def",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmIzleInk/HDFilmIzleInk.cs3",
     "status": 3,
     "version": 11,
     "name": "HDFilmIzleInk",
@@ -2972,7 +2972,7 @@
     "hash": "90520e065def4b52c12328074d1c4c7269865ad9c81bb46588385264a77f9996"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/HDFilmIzleVip.cs3?v=9f2a0e4a4ca1",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmIzleVip/HDFilmIzleVip.cs3",
     "status": 3,
     "version": 11,
     "name": "HDFilmIzleVip",
@@ -2996,7 +2996,7 @@
     "hash": "9f2a0e4a4ca1156025a3c73adb3c9a2dac9ddc1912026d7d38097d1b44ec0ea1"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/LiderFilmIzle.cs3?v=e4760e93c9c2",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/LiderFilmIzle/LiderFilmIzle.cs3",
     "status": 3,
     "version": 10,
     "name": "LiderFilmIzle",
@@ -3020,7 +3020,7 @@
     "hash": "e4760e93c9c2070783a163d3902d23fc1e48e8fbeac9e0d66d229f0aec5ede1a"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/PowerSinema.cs3?v=8a946b6541ef",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/PowerSinema/PowerSinema.cs3",
     "status": 3,
     "version": 1,
     "name": "PowerSinema",
@@ -3051,7 +3051,7 @@
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/SinemaTV.cs3?v=d1460d24bf25",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SinemaTV/SinemaTV.cs3",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/sinematv.png",
     "tvTypes": [
       "Movie",
@@ -3067,7 +3067,7 @@
     "hash": "d1460d24bf2543ac1c399f7cddcb8bbd07e21fef15c0fa0b053b840e12aa87d9"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/Catcast.cs3?v=5a332e04a042",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Catcast/Catcast.cs3",
     "status": 3,
     "version": 3,
     "name": "Catcast TV",
@@ -3143,7 +3143,7 @@
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioAsya",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioAsya/builds/WebDramaTurkey.cs3?v=28bcd85f3102",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WebDramaTurkey/WebDramaTurkey.cs3",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/WebDramaTurkey.svg",
     "tvTypes": [
       "AsianDrama",
@@ -3159,7 +3159,7 @@
     "hash": "28bcd85f3102b983a77f7e3ab215bbf91f0a278c2772fb07f7ba6bc05e5eb5eb"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/Wfilmizle.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Wfilmizle/Wfilmizle.cs3",
     "status": 3,
     "version": 1,
     "name": "Wfilmizle",
@@ -3179,15 +3179,15 @@
     "fileHash": "sha256-bd878abbac6dd544a9cf6dd96f7c7dc1826d202cd81bb3c40209cbcf88e94cdc"
   },
   {
-    "name": "Yeliseyup Spor",
+    "name": "0 WioSpor",
     "internalName": "WioSpor",
     "version": 59,
-    "description": "Tek eklenti ile tüm spor sağlayıcıları, canlı skorlar ve kanallar.",
+    "description": "WioSpor · Tek eklenti ile tüm spor sağlayıcıları, canlı skorlar ve kanallar.",
     "authors": [
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/WioSpor.cs3?v=e4302eff29c9",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WioSpor/WioSpor.cs3",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/assets/wiospor.png",
     "tvTypes": [
       "Live"
@@ -3228,7 +3228,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "ğŸŸ¢ Kaynak: ArdaSpor Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â·",
+    "description": "ğŸŸ¢ Kaynak: ArdaSpor Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â· @wiojelt",
     "fileSize": 182830,
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "language": "tr",
@@ -3269,7 +3269,7 @@
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/BasketballVideo.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BasketballVideo/BasketballVideo.cs3",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/BasketballVideo.png",
     "tvTypes": [
       "Movie",
@@ -3302,7 +3302,7 @@
     "fileHash": "sha256-ff17447c948bcd73f6935236ff878d83d903d9b2958fba35284dc0997c0ae9ca"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/BeyazElma.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BeyazElma/BeyazElma.cs3",
     "status": 3,
     "version": 12,
     "name": "BeyazElma",
@@ -3310,7 +3310,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "ğŸŸ¢ Kaynak: BeyazElma Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â·",
+    "description": "ğŸŸ¢ Kaynak: BeyazElma Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â· @wiojelt",
     "fileSize": 219121,
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "language": "tr",
@@ -3388,7 +3388,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "ğŸ‘‘ Kaynak: KralSporHD Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â·",
+    "description": "ğŸ‘‘ Kaynak: KralSporHD Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â· @wiojelt",
     "fileSize": 176010,
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "language": "tr",
@@ -3408,7 +3408,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "ğŸŸ¢ Kaynak: MahsunSports Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â·",
+    "description": "ğŸŸ¢ Kaynak: MahsunSports Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â· @wiojelt",
     "fileSize": 178888,
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "language": "tr",
@@ -3463,7 +3463,7 @@
     "name": "PatronHD",
     "internalName": "PatronHD",
     "version": 17,
-    "description": "ğŸ”´ Kaynak: PatronHD / Patronspor Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â·",
+    "description": "ğŸ”´ Kaynak: PatronHD / Patronspor Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â· @wiojelt",
     "authors": [
       "Wiojelt"
     ],
@@ -3488,7 +3488,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "ğŸŸ¢ Kaynak: SelÃ§ukSports Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â·",
+    "description": "ğŸŸ¢ Kaynak: SelÃ§ukSports Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â· @wiojelt",
     "fileSize": 174401,
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "language": "tr",
@@ -3528,7 +3528,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "ğŸ”´ Kaynak: Taraftarium24 Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â·",
+    "description": "ğŸ”´ Kaynak: Taraftarium24 Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â· @wiojelt",
     "fileSize": 175648,
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "language": "tr",
@@ -3623,7 +3623,7 @@
     "apiVersion": 1
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/StbTV.cs3?v=64e0adef2cc4",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/StbTV/StbTV.cs3",
     "status": 3,
     "version": 7,
     "name": "StbTV",
@@ -3643,7 +3643,7 @@
     "fileHash": "sha256-64e0adef2cc49216088b7f9df6002528f1af14bb75fe2c6a5a8054076bbd63ca"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/AslanTV.cs3?v=3abc75e13cc7",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AslanTV/AslanTV.cs3",
     "status": 3,
     "version": 11,
     "name": "AslanTV",
@@ -3651,7 +3651,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "🟢 Kaynak: Aslan TV · Derleme izni ve emeği için yapımcısına teşekkürler ♥ · · WARP gerekebilir.",
+    "description": "🟢 Kaynak: Aslan TV · Derleme izni ve emeği için yapımcısına teşekkürler ♥ · @wiojelt · WARP gerekebilir.",
     "fileSize": 266087,
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "language": "tr",
@@ -3663,7 +3663,7 @@
     "fileHash": "sha256-3abc75e13cc76b6867f12ef6afa5ea3fc5f6910088724459163d7bd4a806ed0d"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/KoalaTV.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KoalaTV/KoalaTV.cs3",
     "status": 3,
     "version": 6,
     "name": "KoalaTV",
@@ -3683,7 +3683,7 @@
     "fileHash": "sha256-8cc2717110a762a90b41b3cdeb651d409d208a93e5e14f4f2557caaad787fe70"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/NewTVLive.cs3?v=14c87b0a0e42",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/NewTVLive/NewTVLive.cs3",
     "status": 3,
     "version": 4,
     "name": "NewTVLive",
@@ -3713,7 +3713,7 @@
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/CiftD2M.cs3?v=b6896901f518",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CiftD2M/CiftD2M.cs3",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/assets/ciftd2m.png",
     "tvTypes": [
       "Live"
@@ -3735,7 +3735,7 @@
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/TimStreams.cs3?v=0512185930a0",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TimStreams/TimStreams.cs3",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/assets/logo.png",
     "tvTypes": [
       "Live"
@@ -3749,7 +3749,7 @@
     "hash": "0512185930a054789a25b0daad7cefa8814a756f060595eb01700751baa38dd5"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioAnime/main/Anizium.cs3?v=dcf7907863f6_1796845417",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Anizium/Anizium.cs3",
     "status": 3,
     "version": 4,
     "name": "Anizium",
@@ -3772,7 +3772,7 @@
     "hash": "dcf7907863f66a8a8740d9916f633d5acfe2156072792c2b8dc411be0cad893d"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioAnime/main/TurkAnime.cs3?v=c0414e91cd83",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TurkAnime/TurkAnime.cs3",
     "status": 1,
     "version": 9,
     "name": "TürkAnime (o7)",
@@ -3841,7 +3841,7 @@
     "hash": "26cb586a210ed8b616738d000744203dfbaa14266c8867b2b7df40fbbba91f08"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioAsya/builds/DiziKorea.cs3?v=e2d6cc1031b5",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziKorea/DiziKorea.cs3",
     "status": 1,
     "version": 10,
     "name": "DiziKorea",
@@ -3865,7 +3865,7 @@
     "hash": "e2d6cc1031b5ace39dfa097d9429fe1b529882f71545f7f87018a4e8344d8890"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioAsya/builds/TRasyalog.cs3?v=c6c1e83192ae",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TRasyalog/TRasyalog.cs3",
     "status": 3,
     "version": 9,
     "name": "TRasyalog",
@@ -3889,7 +3889,7 @@
     "hash": "c6c1e83192ae7adfaa390b2360470b289c4bb38243ecb79c81f038871e94ae5c"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioAsya/builds/HintFilmIzle.cs3?v=3b0d59a0f9bd",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HintFilmIzle/HintFilmIzle.cs3",
     "status": 3,
     "version": 2,
     "name": "HintFilmİzle",
@@ -3920,7 +3920,7 @@
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/NetShort.cs3?v=19c979b74aaf",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/NetShort/NetShort.cs3",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/logo.svg",
     "tvTypes": [
       "TvSeries",
@@ -3935,15 +3935,15 @@
     "hash": "19c979b74aaf13528df524f8e379503304a221fd2053e12b3eda22b77ad68e94"
   },
   {
-    "name": "Yeliseyup Kısa Drama",
+    "name": "WioShort",
     "internalName": "WioShort",
     "version": 6,
-    "description": "Kısa Drama · Dikey kısa dizi ve mini drama Türkçe dublaj/altyazılı akışları.",
+    "description": "WioShort · Dikey kısa dizi ve mini drama Türkçe dublaj/altyazılı akışları.",
     "authors": [
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/WioShort.cs3?v=8d8342228837",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WioShort/WioShort.cs3",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/logo.png",
     "tvTypes": [
       "AsianDrama",
@@ -3966,7 +3966,7 @@
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/TryDrama.cs3?v=5b1bc8d36e1b",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TryDrama/TryDrama.cs3",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/trdrama.png",
     "tvTypes": [
       "AsianDrama",
@@ -3989,7 +3989,7 @@
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/greatDRAMA.cs3?v=2d3b343011dc",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/GreatDrama/greatDRAMA.cs3",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/greatDRAMA.png",
     "tvTypes": [
       "AsianDrama",
@@ -4012,7 +4012,7 @@
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/DramaBox.cs3?v=3f215dab7dfa",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DramaBox/DramaBox.cs3",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/dboxDRAMA.png",
     "tvTypes": [
       "AsianDrama",
@@ -4035,7 +4035,7 @@
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/dmaxDRAMA.cs3?v=de539d603190",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DmaxDrama/dmaxDRAMA.cs3",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/dmaxDRAMA.png",
     "tvTypes": [
       "AsianDrama",
@@ -4058,7 +4058,7 @@
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/hiDRAMA.cs3?v=dd7a806741bf",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HiDrama/hiDRAMA.cs3",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/hiDRAMA.png",
     "tvTypes": [
       "AsianDrama",
@@ -4081,7 +4081,7 @@
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/loveDRAMA.cs3?v=95f437e3f257",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/LoveDrama/loveDRAMA.cs3",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/loveDRAMA.png",
     "tvTypes": [
       "AsianDrama",
@@ -4104,7 +4104,7 @@
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/MinuteDrama.cs3?v=dc92a8a9354a",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MinuteDrama/MinuteDrama.cs3",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/mtDRAMA.png",
     "tvTypes": [
       "AsianDrama",
@@ -4127,7 +4127,7 @@
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/freeDRAMA.cs3?v=5f3be1add82c",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FreeDrama/freeDRAMA.cs3",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/freeDRAMA.png",
     "tvTypes": [
       "AsianDrama",
@@ -4150,7 +4150,7 @@
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/oiDRAMA.cs3?v=3b72f04b0ba1",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/OiDrama/oiDRAMA.cs3",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/oiDRAMA.png",
     "tvTypes": [
       "AsianDrama",
@@ -4173,7 +4173,7 @@
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/MicroDrama.cs3?v=344d173b9703",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MicroDrama/MicroDrama.cs3",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/microdrama.png",
     "tvTypes": [
       "AsianDrama",
@@ -4196,7 +4196,7 @@
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/MuseDrama.cs3?v=e557c4e2567d",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MuseDrama/MuseDrama.cs3",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/musedrama.png",
     "tvTypes": [
       "AsianDrama",
@@ -4219,7 +4219,7 @@
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/MyDrama.cs3?v=8156294f1a79",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MyDrama/MyDrama.cs3",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/logo.png",
     "tvTypes": [
       "AsianDrama",
@@ -4242,7 +4242,7 @@
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/ShotShort.cs3?v=92d5fdfde5df",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ShotShort/ShotShort.cs3",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/shotshort.png",
     "tvTypes": [
       "AsianDrama",
@@ -4265,7 +4265,7 @@
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/ShortMax.cs3?v=9190e6921f7d",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ShortMax/ShortMax.cs3",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/ShortMax.png",
     "tvTypes": [
       "AsianDrama",
@@ -4897,7 +4897,7 @@
     "fileSize": 17160,
     "internalName": "ArcanaWioShort",
     "language": "tr",
-    "name": "Arcana Drama",
+    "name": "(Arcana Drama) WioShort",
     "repositoryUrl": "https://github.com/banadabi/arcanadrama-addons",
     "status": 1,
     "tvTypes": [
@@ -4927,10 +4927,10 @@
     "version": 4
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioCinema/builds/WioCinema.cs3?v=e591da5c3453_1795816295",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WioCinema/WioCinema.cs3",
     "status": 3,
     "version": 10,
-    "name": "Yeliseyup Cinema",
+    "name": "0 WioCinema",
     "internalName": "WioCinema",
     "pluginClassName": "dev.wiojelt.wiocinema.WioCinemaPlugin",
     "authors": [
@@ -4950,7 +4950,7 @@
     "hash": "6411d6a697ee933a387e98c2773eeaa287488c2c63715b3d98d671e8855ac58f"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioCinema/builds/BingeBang.cs3?v=aecd055fdfe2_1795816295",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BingeBang/BingeBang.cs3",
     "status": 3,
     "version": 1,
     "name": "BingeBang",
@@ -4972,7 +4972,7 @@
     "hash": "eaab420873e962c643bca5a79f41ebf2949008aea47f61248527bbdb83c71d80"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioCinema/builds/CineCat.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CineCat/CineCat.cs3",
     "status": 3,
     "version": 2,
     "name": "CineCat",
@@ -4994,7 +4994,7 @@
     "fileHash": "sha256-112463879207b1648cc5db7d094498f3d36fadeadcecae1afdd038dc83273a9b"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioCinema/builds/CineSimkl.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CineSimkl/CineSimkl.cs3",
     "status": 3,
     "version": 7,
     "name": "CineSimkl",
@@ -5041,7 +5041,7 @@
     "fileHash": "sha256-30dc643628702d6b2fe139339e59996783c95a0c1d41efe0a31872ae4d10908b"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioCinema/builds/ClipBox.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ClipBox/ClipBox.cs3",
     "status": 3,
     "version": 7,
     "name": "ClipBox",
@@ -5064,7 +5064,7 @@
     "fileHash": "sha256-58b02a7562755d3f3949110f1a29545f903d1e29ffa04f164e579c1105b9e313"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioCinema/builds/FlixNetwork.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FlixNetwork/FlixNetwork.cs3",
     "status": 3,
     "version": 7,
     "name": "FlixNetwork",
@@ -5087,7 +5087,7 @@
     "fileHash": "sha256-e9a820f249e100917a1064f9b807fb5737a2d9259b8f5d092dbe4035072b75fe"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioCinema/builds/Mapple.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Mapple/Mapple.cs3",
     "status": 3,
     "version": 4,
     "name": "Mapple",
@@ -5112,7 +5112,7 @@
     "internalName": "MovieBoxProvider",
     "name": "MovieBoxProvider",
     "version": 47,
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioCinema/builds/MovieBoxProvider.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MovieBoxProvider/MovieBoxProvider.cs3",
     "repositoryUrl": "https://github.com/Wiojelt/WioCinema",
     "fileHash": "sha256-5ddbfba13f10d1bb92df74d475c6c04a7c11dc108a91d72230a33aa71352b98c",
     "fileSize": 82602,
@@ -5128,7 +5128,7 @@
     ]
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioCinema/builds/RareFilmm.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RareFilmm/RareFilmm.cs3",
     "status": 3,
     "version": 7,
     "name": "RareFilmm",
@@ -5159,7 +5159,7 @@
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioCinema",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioCinema/builds/Velarium.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Velarium/Velarium.cs3",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/velarium.png",
     "tvTypes": [
       "Movie",
@@ -5180,7 +5180,7 @@
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioCinema",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioCinema/builds/SevenReels.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SevenReels/SevenReels.cs3",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/7reels.png",
     "tvTypes": [
       "Movie",
@@ -5200,7 +5200,7 @@
     "status": 1,
     "fileSize": 141318,
     "fileHash": "sha256-0e026f683e8f447cd07293d04817ebe928bb8c0b46a44df745ef29e5a4912beb",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioCinema/builds/LightFlix.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/LightFlix/LightFlix.cs3",
     "repositoryUrl": "https://github.com/Wiojelt/WioCinema",
     "language": "en",
     "tvTypes": [
@@ -5215,7 +5215,7 @@
     "apiVersion": 1
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/CizgiMax.cs3?v=6fd839ff30f7",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CizgiMax/CizgiMax.cs3",
     "status": 3,
     "version": 11,
     "name": "CizgiMax",
@@ -5239,7 +5239,7 @@
     "hash": "50a1a08fe9e20915bb08d9c8d36b4348f37a8b9e8e682d819e9c7fb5befa1a9f"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/CizgiPortal.cs3?v=5cc9e719367b",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CizgiPortal/CizgiPortal.cs3",
     "status": 3,
     "version": 4,
     "name": "CizgiPortal",
@@ -5247,7 +5247,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "Çizgi Portal çizgi dizi ve film kaynağı",
+    "description": "WioKids · Çizgi Portal çizgi dizi ve film kaynağı",
     "fileSize": 107088,
     "repositoryUrl": "https://github.com/Wiojelt/WioKids",
     "language": "tr",
@@ -5262,7 +5262,7 @@
     "hash": "5cc9e719367b1126f22e5d0bf3c6202fd75c400e5c15fce89c5776b010ece5cd"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/CizgiFilmIzleInfo.cs3?v=920e4ba209a7",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CizgiFilmIzleInfo/CizgiFilmIzleInfo.cs3",
     "status": 3,
     "version": 3,
     "name": "CizgiFilmIzleInfo",
@@ -5270,7 +5270,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "Cizgifilmizle.info çizgi film arşivi",
+    "description": "WioKids · Cizgifilmizle.info çizgi film arşivi",
     "fileSize": 108219,
     "repositoryUrl": "https://github.com/Wiojelt/WioKids",
     "language": "tr",
@@ -5285,7 +5285,7 @@
     "hash": "920e4ba209a722233db05b6b4620deb779afda46964331cd61f987b36de3b11b"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/IzleOyna.cs3?v=bcd8b61b979d",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/IzleOyna/IzleOyna.cs3",
     "status": 3,
     "version": 3,
     "name": "IzleOyna",
@@ -5293,7 +5293,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "IzleOyna çizgi film kaynağı",
+    "description": "WioKids · IzleOyna çizgi film kaynağı",
     "fileSize": 103804,
     "repositoryUrl": "https://github.com/Wiojelt/WioKids",
     "language": "tr",
@@ -5308,7 +5308,7 @@
     "hash": "bcd8b61b979deae506e570fa9c6678ad35613fbc72b6b75c3d7cf679c3e7786f"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/CizgiFilmTv.cs3?v=f79fbf793139",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CizgiFilmTv/CizgiFilmTv.cs3",
     "status": 3,
     "version": 3,
     "name": "CizgiFilmTv",
@@ -5316,7 +5316,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "Cizgifilm.tv çizgi film kataloğu",
+    "description": "WioKids · Cizgifilm.tv çizgi film kataloğu",
     "fileSize": 107818,
     "repositoryUrl": "https://github.com/Wiojelt/WioKids",
     "language": "tr",
@@ -5331,7 +5331,7 @@
     "hash": "f79fbf79313915f019c93aa99e9cfb982e22a00953965b90ba956d4128d192af"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/CizgiDiziNet.cs3?v=32f05da2f9e1",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CizgiDiziNet/CizgiDiziNet.cs3",
     "status": 3,
     "version": 7,
     "name": "CizgiDiziNet",
@@ -5339,7 +5339,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "ÇizgiDizi.net çizgi dizi arşivi",
+    "description": "WioKids · ÇizgiDizi.net çizgi dizi arşivi",
     "fileSize": 140000,
     "repositoryUrl": "https://github.com/Wiojelt/WioKids",
     "language": "tr",
