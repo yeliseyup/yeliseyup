@@ -328,7 +328,7 @@ entry.update({
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmCehennemi/HDFilmCehennemi.cs3",
     "repositoryUrl": "https://github.com/Emre-Kahveci/CloudStreamHub",
     "authors": ["Wiojelt", "CloudStreamTR", "keyiflerolsun"],
-    "iconUrl": "https://www.google.com/s2/favicons?sz=128&domain=hdfilmcehennemi.is",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "language": "tr",
     "tvTypes": ["Movie", "TvSeries"]
 })
