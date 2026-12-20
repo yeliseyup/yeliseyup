@@ -162,31 +162,82 @@ def search_yandex(query, common):
         raise RuntimeError("Yandex sonuçları ayrıştırılamadı")
     return results
 
+def search_html_engine(query, common, engine, address, anchor_pattern):
+    page = get_page(address)
+    lower = page[:20000].lower()
+    if any(token in lower for token in ("captcha", "unusual traffic", "robot check", "verify you are human")):
+        raise RuntimeError(engine + " CAPTCHA/robot kontrolü")
+    results = []
+    blocks = re.findall(anchor_pattern, page, re.I | re.S)
+    for href, title in blocks:
+        add_result(results, href, re.sub(r"<.*?>", " ", title), engine, common)
+    if not results:
+        raise RuntimeError(engine + " sonuçları alınamadı veya HTML değişti")
+    return results
+
+
+def search_duckduckgo(query, common):
+    address = "https://html.duckduckgo.com/html/?" + urllib.parse.urlencode({"q": query})
+    return search_html_engine(query, common, "DuckDuckGo", address,
+        r'<a[^>]+class="[^"]*result__a[^"]*"[^>]+href="([^"]+)"[^>]*>(.*?)</a>')
+
+
+def search_brave(query, common):
+    address = "https://search.brave.com/search?" + urllib.parse.urlencode({"q": query, "source": "web"})
+    return search_html_engine(query, common, "Brave", address,
+        r'<a[^>]+href="(https?://[^"]+)"[^>]+class="[^"]*(?:heading|title)[^"]*"[^>]*>(.*?)</a>')
+
+
+def search_mojeek(query, common):
+    address = "https://www.mojeek.com/search?" + urllib.parse.urlencode({"q": query})
+    return search_html_engine(query, common, "Mojeek", address,
+        r'<a[^>]+class="[^"]*title[^"]*"[^>]+href="([^"]+)"[^>]*>(.*?)</a>')
+
+
+def search_yahoo(query, common):
+    address = "https://search.yahoo.com/search?" + urllib.parse.urlencode({"p": query})
+    return search_html_engine(query, common, "Yahoo", address,
+        r'<h3[^>]*>\s*<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>')
+
+
+def search_startpage(query, common):
+    address = "https://www.startpage.com/sp/search?" + urllib.parse.urlencode({"query": query})
+    return search_html_engine(query, common, "Startpage", address,
+        r'<a[^>]+class="[^"]*result-link[^"]*"[^>]+href="([^"]+)"[^>]*>(.*?)</a>')
+
+
 def search_all(query, common):
-    # Tek kaynağa güvenme: iki arama motorunun sonuçlarını birleştir.
+    # Birbirinden bağımsız yedi arama kaynağını dene; çalışanların tüm sonuçlarını birleştir.
+    engines = (
+        ("Bing", search_bing),
+        ("Yandex", search_yandex),
+        ("DuckDuckGo", search_duckduckgo),
+        ("Brave", search_brave),
+        ("Mojeek", search_mojeek),
+        ("Yahoo", search_yahoo),
+        ("Startpage", search_startpage),
+    )
     merged = {}
     errors = []
     used = []
-    for engine, function in (
-        ("Bing", search_bing),
-        ("Yandex", search_yandex),
-    ):
-        try:
-            results = function(query, common)
-            if results:
-                used.append(engine)
-            for item in results:
-                host = item["domain"]
-                if host not in merged:
-                    merged[host] = {**item, "sources": [engine]}
-                elif engine not in merged[host]["sources"]:
-                    merged[host]["sources"].append(engine)
-        except Exception as exc:
-            errors.append(engine + ": " + str(exc)[:120])
-            print("  Kaynak atlandı:", engine, str(exc)[:100])
-        time.sleep(1)
-
-    return list(merged.values()), used, errors
+    with concurrent.futures.ThreadPoolExecutor(max_workers=len(engines)) as pool:
+        jobs = {pool.submit(function, query, common): engine for engine, function in engines}
+        for future in concurrent.futures.as_completed(jobs):
+            engine = jobs[future]
+            try:
+                results = future.result()
+                if results:
+                    used.append(engine)
+                for item in results:
+                    host = item["domain"]
+                    if host not in merged:
+                        merged[host] = {**item, "sources": [engine]}
+                    elif engine not in merged[host]["sources"]:
+                        merged[host]["sources"].append(engine)
+            except Exception as exc:
+                errors.append(engine + ": " + str(exc)[:120])
+                print("  Kaynak atlandı:", engine, str(exc)[:100])
+    return list(merged.values()), sorted(used), errors
 
 
 def verify_candidate(url, plugin_name, old_domains):
@@ -369,7 +420,7 @@ def main():
 
     report = {
         "lastChecked": datetime.now(timezone.utc).isoformat(),
-        "searchEngines": ["Bing", "Yandex"],
+        "searchEngines": ["Bing", "Yandex", "DuckDuckGo", "Brave", "Mojeek", "Yahoo", "Startpage"],
         "searchedPlugins": searched,
         "candidatePlugins": len(results),
         "candidateCount": sum(
@@ -378,7 +429,7 @@ def main():
         "results": results,
         "errors": errors,
         "note": (
-            "Adaylar Bing ve Yandex sonuçları birleştirilerek bulunur. "
+            "Adaylar Bing, Yandex, DuckDuckGo, Brave, Mojeek, Yahoo ve Startpage sonuçları birleştirilerek bulunur. "
             "VERIFIED için iki kaynaktan bulunma, başarılı HTTP yanıtı "
             "ve sayfa içeriğinde eklenti kimliği eşleşmesi gerekir. "
             "Hiçbir eklenti dosyası otomatik değiştirilmez."
