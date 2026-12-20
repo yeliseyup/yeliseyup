@@ -1,0 +1,39 @@
+name: HDFilmCehennemi plugin repair
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [builds]
+    paths:
+      - ".github/scripts/patch_hdfilm_plugin.py"
+      - ".github/workflows/hdfilm-plugin-repair.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout builds
+        uses: actions/checkout@v4
+        with:
+          ref: builds
+          fetch-depth: 0
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify and patch the original plugin
+        run: python .github/scripts/patch_hdfilm_plugin.py
+      - name: Commit repaired plugin and manifest
+        run: |
+          if git diff --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add HDFilmCehennemi.cs3 plugins.json
+          git commit -m "fix: update HDFilmCehennemi site domain"
+          git push origin builds
