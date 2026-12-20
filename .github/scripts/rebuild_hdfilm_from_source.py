@@ -229,7 +229,7 @@ if MODE == "patch-source":
                     referer = data
                 ).text
 
-                var iframe = Regex("""data-src=\\"([^\\"]+)""")
+                var iframe = Regex("""data-src="([^"]+)""")
                     .find(apiGet)?.groupValues?.get(1)
                     ?.replace("\\", "") ?: continue
                 if (iframe.contains("?rapidrame_id=")) {
