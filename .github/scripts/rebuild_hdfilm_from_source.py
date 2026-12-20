@@ -42,8 +42,8 @@ if MODE == "patch-source":
     new_main = """    override val mainPage = mainPageOf(
         "${mainUrl}/" to "Yeni Eklenenler",
         "${mainUrl}/category/tavsiye-filmler-izle6/" to "Tavsiye Filmler",
-        "${mainUrl}/category/1080p-hd-film-izle-6/" to "1080p Filmler",
-        "${mainUrl}/yabancidiziizle-17/" to "Son Eklenen Diziler",
+        "${mainUrl}/imdb-7-puan-uzeri-filmler-4/" to "IMDb 7+ Filmler",
+        "${mainUrl}/en-cok-begenilen-filmleri-izle-5/" to "En Çok Beğenilenler",
         "${mainUrl}/category/populer-diziler-5/" to "Popüler Diziler"
     )"""
     if old_main not in p:
