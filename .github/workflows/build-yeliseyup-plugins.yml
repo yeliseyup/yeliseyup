@@ -5,7 +5,6 @@ on:
     branches: [builds]
     paths:
       - '.github/workflows/build-yeliseyup-plugins.yml'
-      - '.github/workflows/build-yeliseyup-plugins.yml'
   pull_request:
     paths:
       - 'plugins-src/**'
@@ -42,6 +41,12 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '7.4'
+          cache-disabled: true
+      - name: Clear potentially corrupted Gradle and Kotlin DSL caches
+        shell: bash
+        run: |
+          rm -rf "${GRADLE_USER_HOME:-$HOME/.gradle}/caches"
+          rm -rf "${GRADLE_USER_HOME:-$HOME/.gradle}/kotlin-dsl"
       - name: Build Yeliseyup source modules
         working-directory: source/plugins-src
         run: gradle clean make makePluginsJson --no-daemon --stacktrace --info
