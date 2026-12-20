@@ -1867,20 +1867,7 @@
   },
   "HDFilmCehennemi": {
     "domains": [
-      "127.0.0.1",
-      "api.invidious.io",
-      "drive.google.com",
-      "example.com",
-      "inv.nadeko.net",
-      "invidious.f5.si",
-      "invidious.nerdvpn.de",
-      "kreosus.com",
-      "ornekadres.com",
-      "raw.githubusercontent.com",
-      "strawpoll.com",
-      "t.me",
-      "www.hdfilmcehennemi.is",
-      "www.youtube.com"
+      "www.hdfilmcehennemi.is"
     ],
     "error": null
   },
