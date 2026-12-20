@@ -1527,28 +1527,28 @@
     "hash": "df8364de8db7194088baa7495b4a28432fc381982d637bb30f322d212907b1ae"
   },
   {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-6c02f82c7328fcd59287da02ad7572d3276e06a0c7ea246752d4a1420dd0ba70",
+    "iconUrl": "https://www.google.com/s2/favicons?sz=128&domain=hdfilmcehennemi.is",
+    "fileHash": "sha256-118a5ee0218515877c8c2c39aa831731ba09a5e5aa913ffbd5e683e377532e85",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "fileSize": 130334,
+    "repositoryUrl": "https://github.com/Emre-Kahveci/CloudStreamHub",
+    "fileSize": 169887,
     "status": 3,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "Wiojelt",
+      "CloudStreamTR",
+      "keyiflerolsun"
     ],
     "tvTypes": [
       "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
+      "TvSeries"
     ],
-    "version": 12,
+    "version": 112,
     "internalName": "HDFilmCehennemi",
     "description": "H D Film Cehennemi · TurkSinema ayrı sağlayıcı paketi",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmCehennemi/HDFilmCehennemi.cs3",
     "name": "Yeliseyup • HDFilmCehennemi",
-    "hash": "6c02f82c7328fcd59287da02ad7572d3276e06a0c7ea246752d4a1420dd0ba70"
+    "hash": "118a5ee0218515877c8c2c39aa831731ba09a5e5aa913ffbd5e683e377532e85"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
