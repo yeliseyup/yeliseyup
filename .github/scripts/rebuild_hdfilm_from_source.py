@@ -67,46 +67,11 @@ if MODE == "patch-source":
     if old_home not in p:
         raise SystemExit("Could not locate legacy homepage parser")
     p = p.replace(old_home, new_home)
-    old_element = """    fun parseSearchElement(element: Element): SearchResponse? {
-        val linkEl = if (element.tagName() == "a") element else element.selectFirst("a") ?: return null
-        val href = fixUrlNull(linkEl.attr("href")) ?: return null
-        if (!href.startsWith(mainUrl) || href.contains("/category/") || href.contains("/tag/") ||
-            href.contains("/page/") || href.contains("/wp-") || href.contains("/uye/")) return null
-
-        val card = if (element.tagName() == "a") element.parent() else element
-        val image = element.selectFirst("img") ?: linkEl.selectFirst("img") ?: card?.selectFirst("img")
-        val title = card?.selectFirst("h1, h2, h3, h4, .title, .film-title, .movie-title")?.text()?.trim()
-            ?.takeIf { it.isNotBlank() }
-            ?: element.selectFirst("h1, h2, h3, h4, .title, .film-title, .movie-title")?.text()?.trim()
-                ?.takeIf { it.isNotBlank() }
-            ?: linkEl.attr("title").takeIf { it.isNotBlank() }
-            ?: image?.attr("alt")?.trim()?.takeIf { it.isNotBlank() }
-            ?: linkEl.text().trim().takeIf { it.isNotBlank() }
-            ?: card?.text()?.trim()?.takeIf { it.isNotBlank() }
-            ?: return null
-
-        val posterUrl = fixUrlNull(image?.let {
-            it.attr("data-src").ifEmpty { null }
-                ?: it.attr("data-lazy-src").ifEmpty { null }
-                ?: it.attr("data-original").ifEmpty { null }
-                ?: it.attr("srcset").split(",").firstOrNull()?.trim()?.split(" ")?.firstOrNull()
-                ?: it.attr("src")
-        })
-        val isTv = href.contains("/dizi/") || href.contains("/bolum/") ||
-            href.contains("sezon") || href.contains("bolum")
-        val type = if (isTv) TvType.TvSeries else TvType.Movie
-        return if (type == TvType.TvSeries) {
-            newTvSeriesSearchResponse(title, href, type) { this.posterUrl = posterUrl }
-        } else {
-            newMovieSearchResponse(title, href, type) { this.posterUrl = posterUrl }
-        }
-    }"""
     new_element = """    fun parseSearchElement(element: Element): SearchResponse? {
         val linkEl = if (element.tagName() == "a") element else element.selectFirst("a") ?: return null
         val href = fixUrlNull(linkEl.attr("href")) ?: return null
         if (!href.startsWith(mainUrl) || href.contains("/category/") || href.contains("/tag/") ||
             href.contains("/page/") || href.contains("/wp-") || href.contains("/uye/")) return null
-
         val card = if (element.tagName() == "a") element else element
         val image = linkEl.selectFirst("img") ?: card.selectFirst("img")
         val title = linkEl.selectFirst("strong.poster-title, h4.title, .title")?.text()?.trim()
@@ -117,7 +82,6 @@ if MODE == "patch-source":
             ?: image?.attr("alt")?.trim()?.takeIf { it.isNotBlank() }
             ?: linkEl.text().trim().takeIf { it.isNotBlank() }
             ?: return null
-
         val posterUrl = fixUrlNull(image?.let {
             it.attr("data-src").ifEmpty { null }
                 ?: it.attr("data-lazy-src").ifEmpty { null }
@@ -134,9 +98,13 @@ if MODE == "patch-source":
             newMovieSearchResponse(title, href, type) { this.posterUrl = posterUrl }
         }
     }"""
-    if old_element not in p:
-        raise SystemExit("Could not locate legacy result parser")
-    p = p.replace(old_element, new_element)
+    element_pattern = re.compile(
+        r"    fun parseSearchElement\(element: Element\): SearchResponse\? \{.*?^    \}",
+        re.S | re.M
+    )
+    p, element_count = element_pattern.subn(lambda _: new_element, p, count=1)
+    if element_count != 1:
+        raise SystemExit("Could not locate parseSearchElement function in pinned upstream source")
 
     new_search = """            for (rawHtml in res.results.orEmpty()) {
                 val doc = Jsoup.parse(rawHtml)
