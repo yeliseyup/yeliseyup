@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 import json
+import argparse
 import os
 import threading
 import re
@@ -471,6 +472,11 @@ def scan_plugin(plugin, baseline, common):
     return None, errors
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--priority-only", action="store_true", help="Yalnızca HDFilmCehennemi alan adını ara.")
+    parser.add_argument("--remaining-only", action="store_true", help="Öncelikli hedef dışındaki eklentileri tara.")
+    args = parser.parse_args()
+
     plugins = read_json(MANIFEST, [])
     baseline = read_json(BASELINE, {})
 
@@ -500,16 +506,48 @@ def main():
         and str(plugin.get("name") or "").strip()
     ]
 
+    priority_name = "hdfilmcehennemi"
+    priority_targets = [
+        plugin for plugin in targets
+        if str(plugin.get("name") or "").strip().casefold() == priority_name
+        or str(plugin.get("internalName") or "").strip().casefold() == priority_name
+    ]
+    remaining_targets = [plugin for plugin in targets if plugin not in priority_targets]
+
+    if args.priority_only and args.remaining_only:
+        parser.error("--priority-only ve --remaining-only birlikte kullanılamaz")
+    if args.priority_only:
+        targets = priority_targets
+    elif args.remaining_only:
+        targets = remaining_targets
+    else:
+        # Hedef eklentiyi her zaman ilk sırada, tek başına tara.
+        targets = priority_targets + remaining_targets
+
     results = []
     errors = []
     searched = 0
 
-    # Aynı anda az sayıda eklenti taranır; arama motorları zorlanmaz.
-    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
-        futures = {
-            pool.submit(scan_plugin, plugin, baseline, common): plugin
-            for plugin in targets
-        }
+    if args.priority_only or (not args.remaining_only and priority_targets):
+        # HDFilmCehennemi diğer eklentilerden önce ve tek başına taranır.
+        for plugin in priority_targets:
+            searched += 1
+            try:
+                result, engine_errors = scan_plugin(plugin, baseline, common)
+                if result:
+                    results.append(result)
+                if engine_errors:
+                    errors.append({"plugin": plugin.get("name"), "errors": engine_errors})
+            except Exception as exc:
+                errors.append({"plugin": plugin.get("name"), "error": str(exc)[:180]})
+
+    # Öncelikli arama tamamlandıktan sonra kalan eklentileri tara.
+    if not args.priority_only:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+            futures = {
+                pool.submit(scan_plugin, plugin, baseline, common): plugin
+                for plugin in remaining_targets
+            }
 
         for future in concurrent.futures.as_completed(futures):
             plugin = futures[future]
@@ -546,7 +584,7 @@ def main():
         "lastChecked": datetime.now(timezone.utc).isoformat(),
         "searchEngines": ["Bing", "Yandex", "DuckDuckGo", "Brave", "Mojeek", "Yahoo", "Startpage"],
         "configuredSearchApis": configured_apis,
-        "searchedPlugins": searched,
+        "searchedPlugins": searched,\n        "priorityTarget": "HDFilmCehennemi",\n        "scanMode": "priority-only" if args.priority_only else ("remaining-only" if args.remaining_only else "priority-then-full"),
         "candidatePlugins": len(results),
         "candidateCount": sum(
             len(x["candidates"]) for x in results
