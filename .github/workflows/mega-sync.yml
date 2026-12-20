@@ -27,6 +27,12 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Yeni CloudStream depolarını keşfet
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FORCE_DISCOVERY: ${{ github.event_name == 'workflow_dispatch' }}
+        run: python .github/scripts/discover_sources.py
+
       - name: Eklentileri senkronize et
         run: python .github/scripts/mega_sync.py
 
@@ -34,7 +40,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add plugins.json .github/data/plugin-status.json
+          git add plugins.json sources.json .github/data/
           if ! git diff --cached --quiet; then
             git commit -m "chore: update Yeliseyup plugin catalog [skip ci]"
             git push origin HEAD:builds
