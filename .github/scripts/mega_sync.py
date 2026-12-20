@@ -118,6 +118,27 @@ def main():
 
                 digest = "sha256-" + hashlib.sha256(body).hexdigest()
                 item = dict(incoming)
+
+                # Host every distributable package on Yeliseyup itself.
+                # Keep author and repository metadata intact for attribution.
+                identity = (
+                    item.get("internalName")
+                    or item.get("pluginClassName")
+                    or item.get("name")
+                )
+                safe_name = re.sub(r"[^A-Za-z0-9._-]+", "_", str(identity or "")).strip("._-")
+                if not safe_name:
+                    raise ValueError("Eklenti için güvenli dosya adı üretilemedi.")
+                relative_path = f"plugins/{safe_name}/{safe_name}.cs3"
+                package_path = ROOT / relative_path
+                package_path.parent.mkdir(parents=True, exist_ok=True)
+                if not package_path.exists() or package_path.read_bytes() != body:
+                    package_path.write_bytes(body)
+
+                item["url"] = (
+                    "https://raw.githubusercontent.com/yeliseyup/yeliseyup/"
+                    f"builds/{relative_path}"
+                )
                 item["fileSize"] = len(body)
                 item["fileHash"] = digest
                 item.setdefault("status", 1)
