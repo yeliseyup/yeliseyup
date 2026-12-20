@@ -183,14 +183,15 @@ if MODE == "patch-source":
         if (videoData.isBlank()) return
 
         callback(
-            ExtractorLink(
+            newExtractorLink(
                 source = source,
                 name = source,
                 url = base64Decode(videoData),
-                referer = "${mainUrl}/",
-                quality = Qualities.Unknown.value,
                 type = INFER_TYPE
-            )
+            ) {
+                this.referer = "${mainUrl}/"
+                this.quality = Qualities.Unknown.value
+            }
         )
 
         val subData = script.substringAfter("tracks: [").substringBefore("]")
