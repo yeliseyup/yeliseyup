@@ -84,6 +84,34 @@ def verify(item, body):
     return actual_hash
 
 
+def download_verified(item, upstream, filename):
+    candidates = [upstream]
+    repository = str(item.get("repositoryUrl") or "").rstrip("/")
+    parsed = urllib.parse.urlparse(repository)
+    if parsed.hostname == "github.com":
+        parts = [part for part in parsed.path.split("/") if part]
+        if len(parts) >= 2:
+            owner, repo = parts[0], parts[1]
+            for branch in ("builds", "main", "master"):
+                candidate = (
+                    "https://raw.githubusercontent.com/"
+                    + owner + "/" + repo + "/" + branch + "/"
+                    + urllib.parse.quote(filename)
+                )
+                if candidate not in candidates:
+                    candidates.append(candidate)
+
+    errors = []
+    for candidate in candidates:
+        try:
+            body = download(candidate)
+            digest = verify(item, body)
+            return body, digest
+        except Exception as exc:
+            errors.append(f"{candidate}: {exc}")
+    raise RuntimeError(" | ".join(errors[-4:]))
+
+
 def main():
     plugins = read_json(MANIFEST, [])
     if not isinstance(plugins, list):
@@ -122,8 +150,7 @@ def main():
         reserved.add(relative)
 
         try:
-            body = download(upstream)
-            digest = verify(item, body)
+            body, digest = download_verified(item, upstream, filename)
             destination = ROOT / relative
             destination.parent.mkdir(parents=True, exist_ok=True)
             if not destination.exists() or destination.read_bytes() != body:
