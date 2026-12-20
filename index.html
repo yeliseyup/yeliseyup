@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>Yeliseyup Kontrol Paneli</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--panel:#121d30;--line:#25344b;--muted:#9aabc2;--text:#edf4ff;--accent:#62a6ff;--green:#39c98a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 15% 0,#172c4c 0,transparent 34%),var(--bg);color:var(--text);font:15px system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:1100px;margin:auto;padding:26px 18px 60px}.top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:13px}.logo{width:48px;height:48px;border-radius:15px;background:linear-gradient(135deg,#4f9cff,#7759e8);display:grid;place-items:center;font-weight:900;font-size:22px;box-shadow:0 8px 28px #397fe944}
+h1{font-size:23px;margin:0} .sub{color:var(--muted);margin-top:3px;font-size:13px}
+a{color:#9cc7ff;text-decoration:none}a:hover{text-decoration:underline}
+button,.search{border:1px solid var(--line);border-radius:12px;background:#17253b;color:var(--text);padding:11px 14px;font:inherit}
+button{cursor:pointer}button:hover{border-color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:25px 0}
+.card{background:linear-gradient(180deg,#152238,#111b2d);border:1px solid var(--line);border-radius:17px;padding:18px}
+.kicker{color:var(--muted);font-size:13px}.number{font-size:30px;font-weight:750;margin-top:8px}.status{display:flex;align-items:center;gap:8px;margin-top:8px}.dot{width:9px;height:9px;border-radius:50%;background:var(--green);display:inline-block}
+.section{margin-top:22px}.section-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+h2{font-size:18px;margin:0}.search{width:min(100%,360px);background:#0e1828}
+.list{display:grid;gap:9px}.plugin{display:flex;justify-content:space-between;align-items:center;gap:14px;background:#111c2e;border:1px solid var(--line);padding:13px 15px;border-radius:12px}.plugin b{font-size:14px}.meta{color:var(--muted);font-size:12px;margin-top:3px}.pill{font-size:11px;color:#b6d5ff;background:#1b3555;border-radius:20px;padding:5px 9px;white-space:nowrap}
+.note{color:var(--muted);font-size:12px;line-height:1.6;margin-top:22px}.error{color:#ffb2b2}.footer{border-top:1px solid var(--line);margin-top:28px;padding-top:18px;color:var(--muted);font-size:12px}
+@media(max-width:700px){.grid{grid-template-columns:1fr}.number{font-size:26px}.plugin{align-items:flex-start}}
+</style>
+</head>
+<body><main>
+<header class="top">
+ <div class="brand"><div class="logo">Y</div><div><h1>Yeliseyup Kontrol Paneli</h1><div class="sub">CloudStream eklenti deposu · Yönetim görünümü</div></div></div>
+ <button id="refresh">↻ Yenile</button>
+</header>
+<section class="grid">
+ <div class="card"><div class="kicker">Toplam eklenti</div><div class="number" id="count">—</div><div class="sub">plugins.json üzerinden okunur</div></div>
+ <div class="card"><div class="kicker">Depo</div><div class="number" style="font-size:19px;margin-top:14px">Yeliseyup</div><div class="sub"><a target="_blank" rel="noopener" href="https://github.com/yeliseyup/yeliseyup">GitHub deposunu aç ↗</a></div></div>
+ <div class="card"><div class="kicker">Son otomatik senkronizasyon</div><div class="status"><span class="dot" id="runDot"></span><b id="runState">Kontrol ediliyor…</b></div><div class="sub" id="runTime">GitHub Actions</div></div>
+</section>
+<section class="section">
+ <div class="section-head"><h2>Eklentiler</h2><input class="search" id="search" placeholder="Eklenti ara…" autocomplete="off"></div>
+ <div class="list" id="plugins"><div class="card">Eklentiler yükleniyor…</div></div>
+ <div class="note" id="loadNote">Liste, herkese açık Yeliseyup manifestinden okunur.</div>
+</section>
+<div class="footer">© Yeliseyup · Bu panel yalnızca herkese açık depo verilerini görüntüler. Eklentilerin orijinal geliştirici bilgileri manifestteki gibi korunur.</div>
+</main>
+<script>
+const MANIFEST="https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins.json";
+const RUNS="https://api.github.com/repos/yeliseyup/yeliseyup/actions/workflows/mega-sync.yml/runs?per_page=1";
+let all=[];
+function pluginName(p){return p.name||p.internalName||p.pluginClassName||p.id||"İsimsiz eklenti"}
+function render(){
+ const q=document.getElementById("search").value.trim().toLocaleLowerCase("tr");
+ const shown=all.filter(p=>pluginName(p).toLocaleLowerCase("tr").includes(q));
+ const root=document.getElementById("plugins");root.innerHTML="";
+ if(!shown.length){root.innerHTML='<div class="card">Aramanla eşleşen eklenti bulunamadı.</div>';return}
+ shown.slice(0,250).forEach(p=>{
+  const item=document.createElement("div");item.className="plugin";
+  const left=document.createElement("div");const name=document.createElement("b");name.textContent=pluginName(p);
+  const meta=document.createElement("div");meta.className="meta";meta.textContent=[p.version?("Sürüm "+p.version):"",p.language||""].filter(Boolean).join(" · ")||"CloudStream eklentisi";
+  left.append(name,meta);const tag=document.createElement("span");tag.className="pill";tag.textContent="Eklenti";
+  item.append(left,tag);root.append(item);
+ });
+ if(shown.length>250){const more=document.createElement("div");more.className="note";more.textContent="İlk 250 sonuç gösteriliyor. Daha dar arama yapabilirsin.";root.append(more)}
+}
+async function loadManifest(){
+ const note=document.getElementById("loadNote");
+ try{
+  const r=await fetch(MANIFEST,{cache:"no-store"});if(!r.ok)throw new Error("Manifest alınamadı ("+r.status+")");
+  const data=await r.json();all=Array.isArray(data)?data:(data.plugins||[]);
+  document.getElementById("count").textContent=all.length.toLocaleString("tr-TR");render();
+  note.textContent="Manifest başarıyla güncellendi. Son kontrol: "+new Date().toLocaleString("tr-TR");
+ }catch(e){note.className="note error";note.textContent="Eklenti listesi yüklenemedi: "+e.message+" · İnternet bağlantını kontrol edip Yenile'ye bas."}
+}
+async function loadRun(){
+ try{
+  const r=await fetch(RUNS,{headers:{"Accept":"application/vnd.github+json"},cache:"no-store"});if(!r.ok)throw new Error("GitHub API yanıtı: "+r.status);
+  const d=await r.json(),run=d.workflow_runs?.[0];
+  if(!run){document.getElementById("runState").textContent="Henüz çalıştırma yok";return}
+  const ok=run.conclusion==="success";document.getElementById("runDot").style.background=ok?"var(--green)":"#f0ad4e";
+  document.getElementById("runState").textContent=run.status==="in_progress"?"Çalışıyor":(ok?"Başarılı":(run.conclusion||run.status));
+  document.getElementById("runTime").innerHTML="";
+  const a=document.createElement("a");a.href=run.html_url;a.target="_blank";a.rel="noopener";a.textContent=new Date(run.updated_at).toLocaleString("tr-TR")+" · Çalıştırmayı aç ↗";document.getElementById("runTime").append(a);
+ }catch(e){document.getElementById("runState").textContent="Durum alınamadı";document.getElementById("runTime").textContent="GitHub Actions bilgisi şu an okunamadı."}
+}
+async function refresh(){document.getElementById("refresh").textContent="Yükleniyor…";await Promise.all([loadManifest(),loadRun()]);document.getElementById("refresh").textContent="↻ Yenile"}
+document.getElementById("refresh").addEventListener("click",refresh);
+document.getElementById("search").addEventListener("input",render);
+refresh();
+</script></body></html>
