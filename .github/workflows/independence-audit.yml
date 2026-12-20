@@ -6,6 +6,8 @@ on:
     paths:
       - 'plugins.json'
       - 'sources.json'
+      - 'plugins/**'
+      - 'plugins-src/**'
       - '.github/scripts/audit_independence.py'
       - '.github/workflows/independence-audit.yml'
       - '.github/workflows/**'
@@ -26,5 +28,5 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Audit catalog and build workflows
+      - name: Strict independence and package integrity audit
         run: python .github/scripts/audit_independence.py
