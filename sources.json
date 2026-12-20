@@ -1,102 +1,12 @@
 [
-  {
-    "name": "WioSinema",
-    "manifest": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/plugins.json"
-  },
-  {
-    "name": "WioSpor",
-    "manifest": "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/plugins.json"
-  },
-  {
-    "name": "WioAnime",
-    "manifest": "https://raw.githubusercontent.com/Wiojelt/WioAnime/main/catalogs/plugins.json"
-  },
-  {
-    "name": "WioAsya",
-    "manifest": "https://raw.githubusercontent.com/Wiojelt/WioAsya/builds/plugins.json"
-  },
-  {
-    "name": "WioDrama",
-    "manifest": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/plugins.json"
-  },
-  {
-    "name": "ArcanaDrama",
-    "manifest": "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/plugins.json"
-  },
-  {
-    "name": "WioCinema",
-    "manifest": "https://raw.githubusercontent.com/Wiojelt/WioCinema/builds/plugins.json"
-  },
-  {
-    "name": "WioKids",
-    "manifest": "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/plugins.json"
-  },
-  {
-    "name": "Live Hub",
-    "manifest": "https://raw.githubusercontent.com/sika200581/cloudstream-live-hub/main/plugins.json"
-  },
-  {
-    "name": "WioKitap",
-    "manifest": "https://raw.githubusercontent.com/Wiojelt/WioKitap/main/plugins.json"
-  },
-  {
-    "name": "Discovered: qnhouu/qnhouu.github.io",
-    "manifest": "https://raw.githubusercontent.com/qnhouu/qnhouu.github.io/main/plugins.json"
-  },
-  {
-    "name": "Discovered: dreaming144/cruisr-builds",
-    "manifest": "https://raw.githubusercontent.com/dreaming144/cruisr-builds/main/plugins.json"
-  },
-  {
-    "name": "Discovered: himadarski/c3-plugins",
-    "manifest": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/plugins.json"
-  },
-  {
-    "name": "Discovered: arasif10/cloudstream-extensions",
-    "manifest": "https://raw.githubusercontent.com/arasif10/cloudstream-extensions/builds/plugins.json"
-  },
-  {
-    "name": "Discovered: kingpoky/cloudstream-repo",
-    "manifest": "https://raw.githubusercontent.com/kingpoky/cloudstream-repo/builds/plugins.json"
-  },
-  {
-    "name": "Discovered: lepotane/MRC-builds",
-    "manifest": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/plugins.json"
-  },
-  {
-    "name": "Discovered: sevouz/My-CloudStream-Plugins",
-    "manifest": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/master/plugins.json"
-  },
-  {
-    "name": "Discovered: elhaoy8474-png/arabic-extensions",
-    "manifest": "https://raw.githubusercontent.com/elhaoy8474-png/arabic-extensions/main/plugins.json"
-  },
-  {
-    "name": "Discovered: ExtremeBoyGG/nonton-indo",
-    "manifest": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/main/plugins.json"
-  },
-  {
-    "name": "Discovered: AaronStoneA113/my-cloudstream-repo",
-    "manifest": "https://raw.githubusercontent.com/AaronStoneA113/my-cloudstream-repo/main/plugins.json"
-  },
-  {
-    "name": "Discovered: TheGreatNicoco/NicoStream",
-    "manifest": "https://raw.githubusercontent.com/TheGreatNicoco/NicoStream/main/plugins.json"
-  },
-  {
-    "name": "Discovered: GD2021/CDEScript",
-    "manifest": "https://raw.githubusercontent.com/GD2021/CDEScript/main/plugins.json"
-  },
-  {
-    "name": "Discovered: alozfudi/tes1",
-    "manifest": "https://raw.githubusercontent.com/alozfudi/tes1/main/plugins.json"
-  },
-  {
-    "name": "Discovered: Mochizhouuu/MochiExt",
-    "manifest": "https://raw.githubusercontent.com/Mochizhouuu/MochiExt/main/plugins.json"
-  },
-  {
-    "name": "Discovered: rigaz29/cloudstream-sub-indo",
-    "manifest": "https://raw.githubusercontent.com/rigaz29/cloudstream-sub-indo/main/plugins.json"
-  }
+  {"name":"WioSinema","manifest":"https://raw.githubusercontent.com/Wiojelt/WioSinema/main/plugins.json"},
+  {"name":"WioSpor","manifest":"https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/plugins.json"},
+  {"name":"WioAnime","manifest":"https://raw.githubusercontent.com/Wiojelt/WioAnime/main/catalogs/plugins.json"},
+  {"name":"WioAsya","manifest":"https://raw.githubusercontent.com/Wiojelt/WioAsya/builds/plugins.json"},
+  {"name":"WioDrama","manifest":"https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/plugins.json"},
+  {"name":"ArcanaDrama","manifest":"https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/plugins.json"},
+  {"name":"WioCinema","manifest":"https://raw.githubusercontent.com/Wiojelt/WioCinema/builds/plugins.json"},
+  {"name":"WioKids","manifest":"https://raw.githubusercontent.com/Wiojelt/WioKids/builds/plugins.json"},
+  {"name":"Live Hub","manifest":"https://raw.githubusercontent.com/sika200581/cloudstream-live-hub/main/plugins.json"},
+  {"name":"WioKitap","manifest":"https://raw.githubusercontent.com/Wiojelt/WioKitap/main/plugins.json"}
 ]

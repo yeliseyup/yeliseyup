@@ -27,11 +27,6 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Yeni CloudStream depolarını keşfet
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          FORCE_DISCOVERY: ${{ github.event_name == 'workflow_dispatch' }}
-        run: python .github/scripts/discover_sources.py
 
       - name: Eklentileri senkronize et
         run: python .github/scripts/mega_sync.py
