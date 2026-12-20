@@ -1,6 +1,8 @@
 name: Yeliseyup Mega Plugin Sync
 
 on:
+  push:
+    branches: [builds]
   schedule:
     - cron: '*/15 * * * *'
   workflow_dispatch:
