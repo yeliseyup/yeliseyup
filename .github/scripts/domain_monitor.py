@@ -25,7 +25,7 @@ IGNORED_HOSTS = {
     "api.invidious.io", "inv.nadeko.net", "invidious.f5.si",
     "invidious.nerdvpn.de", "raw.githubusercontent.com",
     "drive.google.com", "youtube.com", "youtu.be",
-    "t.me", "strawpoll.com", "kreosus.com",
+    "t.me", "strawpoll.com", "kreosus.com", "wiojelt.github.io",
 }
 
 def is_ignored_host(host):
