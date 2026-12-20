@@ -1,6 +1,8 @@
 buildscript {
     repositories {
         google()
+        // Google-hosted Maven Central mirror reduces transient Maven Central 429 failures.
+        maven { url 'https://maven-central.storage-download.googleapis.com/maven2' }
         mavenCentral()
         maven { url 'https://jitpack.io' }
     }
@@ -15,6 +17,8 @@ buildscript {
 allprojects {
     repositories {
         google()
+        // Keep the mirror before Maven Central for transitive dependencies as well.
+        maven { url 'https://maven-central.storage-download.googleapis.com/maven2' }
         mavenCentral()
         maven { url 'https://jitpack.io' }
     }
