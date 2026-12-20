@@ -591,6 +591,34 @@ def main():
 
     results.sort(key=lambda x: x["plugin"].lower())
 
+    # Promote only independently verified, reachable, identity-matched domains.
+    promoted = []
+    for result in results:
+        verified_domains = [
+            item.get("domain") for item in result.get("candidates", [])
+            if item.get("status") == "VERIFIED" and item.get("domain")
+        ]
+        if not verified_domains:
+            continue
+        entry = baseline.get(result["plugin"], {})
+        current = set(entry.get("domains", [])) if isinstance(entry, dict) else set()
+        additions = set(verified_domains) - current
+        if additions:
+            baseline[result["plugin"]] = {
+                "domains": sorted(current | additions),
+                "error": None,
+            }
+            promoted.extend(
+                {"plugin": result["plugin"], "domain": host}
+                for host in sorted(additions)
+            )
+    if promoted:
+        BASELINE.write_text(
+            json.dumps(baseline, ensure_ascii=False, indent=2) + "\\n",
+            encoding="utf-8",
+        )
+        print("Otomatik doğrulanmış alan adı kaydı:", len(promoted))
+
     configured_apis = [
         name for name, present in (
             ("Brave API", bool(os.environ.get("BRAVE_SEARCH_API_KEY"))),
@@ -613,6 +641,7 @@ def main():
         "candidateCount": sum(
             len(x["candidates"]) for x in results
         ),
+        "promotedVerifiedDomains": promoted,
         "results": results,
         "errors": errors,
         "note": (
@@ -620,7 +649,7 @@ def main():
             "Sorgular 24 saat önbelleğe alınır; 429 ve geçici 5xx hatalarında kademeli yeniden deneme uygulanır. "
             "VERIFIED için iki kaynaktan bulunma, başarılı HTTP yanıtı ve kimlik eşleşmesi gerekir; "
             "tek kaynaklı fakat erişilebilir ve kimliği eşleşen adaylar LIKELY olarak raporlanır. "
-            "Hiçbir eklenti dosyası otomatik değiştirilmez."
+            "Yalnızca VERIFIED adaylar alan adı izleme listesine otomatik eklenir; üçüncü taraf .cs3 dosyaları değiştirilmez."
         ),
     }
 
