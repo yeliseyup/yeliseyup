@@ -178,8 +178,8 @@ if MODE == "patch-source":
             .find { it.data().contains("sources:") }
             ?.data() ?: return
         val videoData = getAndUnpack(script)
-            .substringAfter("file_link=\\"")
-            .substringBefore("\\";")
+            .substringAfter("file_link=\"")
+            .substringBefore("\";")
         if (videoData.isBlank()) return
 
         callback(
