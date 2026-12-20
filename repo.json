@@ -1,7 +1,7 @@
 {
   "name": "Yeliseyup",
   "description": "CloudStream Türkçe eklentileri",
-  "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+  "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
   "manifestVersion": 1,
   "pluginLists": [
     "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins.json"
