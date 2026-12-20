@@ -173,7 +173,7 @@ if MODE == "patch-source":
         subtitleCallback: (SubtitleFile) -> Unit,
         callback: (ExtractorLink) -> Unit
     ) {
-        val script = app.get(url, referer = "$" + "{mainUrl}/").document
+        val script = app.get(url, referer = "${mainUrl}/").document
             .select("script")
             .find { it.data().contains("sources:") }
             ?.data() ?: return
@@ -187,7 +187,7 @@ if MODE == "patch-source":
                 source = source,
                 name = source,
                 url = base64Decode(videoData),
-                referer = "$" + "{mainUrl}/",
+                referer = "${mainUrl}/",
                 quality = Qualities.Unknown.value,
                 type = INFER_TYPE
             )
@@ -221,7 +221,7 @@ if MODE == "patch-source":
                 if (videoId.isEmpty()) continue
 
                 val apiGet = app.get(
-                    "$" + "{mainUrl}/video/$" + "{videoId}/",
+                    "${mainUrl}/video/${videoId}/",
                     headers = mapOf(
                         "Content-Type" to "application/json",
                         "X-Requested-With" to "fetch"
@@ -233,7 +233,7 @@ if MODE == "patch-source":
                     .find(apiGet)?.groupValues?.get(1)
                     ?.replace("\\", "") ?: continue
                 if (iframe.contains("?rapidrame_id=")) {
-                    iframe = "$" + "{mainUrl}/playerr/" + iframe.substringAfter("?rapidrame_id=")
+                    iframe = "${mainUrl}/playerr/" + iframe.substringAfter("?rapidrame_id=")
                 }
 
                 val before = found
