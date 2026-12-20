@@ -44,7 +44,7 @@ jobs:
           gradle-version: '7.4'
       - name: Build Yeliseyup source modules
         working-directory: source/plugins-src
-        run: gradle clean make makePluginsJson --no-daemon
+        run: gradle clean make makePluginsJson --no-daemon --stacktrace --info
       - name: Verify generated packages
         shell: bash
         run: |
