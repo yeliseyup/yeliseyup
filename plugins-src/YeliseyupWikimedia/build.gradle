@@ -1,0 +1,8 @@
+version = 1
+
+cloudstream {
+    description = 'Wikimedia Commons üzerindeki açık lisanslı ve kamu malı video dosyalarını arar.'
+    authors = ['Yeliseyup']
+    status = 1
+    tvTypes = ['Movie']
+}
