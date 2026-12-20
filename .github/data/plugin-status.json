@@ -1,1248 +1,1451 @@
 {
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/ATV.cs3": {
-    "name": "ATV",
+    "name": "Yeliseyup • ATV",
     "source": "BigBull",
     "available": true,
     "fileSize": 200511,
     "fileHash": "sha256-884a2b87907c86ef95aeb38e0285db7f2fd93217c5b6111749e398a275e6a5d8"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AniArsiv.cs3": {
-    "name": "AniArsiv",
+    "name": "Yeliseyup • AniArsiv",
     "source": "BigBull",
     "available": true,
     "fileSize": 197982,
     "fileHash": "sha256-1f56f4ef17ad7b10c54fbddbf91168c861a21f94b0678dfb3a5fca8f84c2a3d3"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AnimeTR.cs3": {
-    "name": "AnimeTR",
+    "name": "Yeliseyup • AnimeTR",
     "source": "BigBull",
     "available": true,
     "fileSize": 210512,
     "fileHash": "sha256-c31dc6f5855bd64db7f1e3185672ec06ea35f5d3d36b87e0b6799dc555270f20"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AnimeciX.cs3": {
-    "name": "AnimeciX",
+    "name": "Yeliseyup • AnimeciX",
     "source": "BigBull",
     "available": true,
     "fileSize": 205019,
     "fileHash": "sha256-358f9c593f687eae81e898f883eafa8715171c913fba6c89d593c4610c0bf90a"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Animeler.cs3": {
-    "name": "Animeler",
+    "name": "Yeliseyup • Animeler",
     "source": "BigBull",
     "available": true,
     "fileSize": 198511,
     "fileHash": "sha256-808d69a81d9920a335cd5eb5dc21f877bfcf9bbb85c8a333e06690f98f34ecce"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Animexe.cs3": {
-    "name": "Animexe",
+    "name": "Yeliseyup • Animexe",
     "source": "BigBull",
     "available": true,
     "fileSize": 206862,
     "fileHash": "sha256-1ad541332665a49219d917f2a7bc1ba2b660c30cc4f999863eae343989bb64e1"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Anizm.cs3": {
-    "name": "Anizm",
+    "name": "Yeliseyup • Anizm",
     "source": "BigBull",
     "available": true,
     "fileSize": 209088,
     "fileHash": "sha256-2a98aae0ecf5a6c6c449e227fedc4c20a3de15dd0b07349d11e165b02573cf3e"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaAnimeleri.cs3": {
-    "name": "AsyaAnimeleri",
+    "name": "Yeliseyup • AsyaAnimeleri",
     "source": "BigBull",
     "available": true,
     "fileSize": 212390,
     "fileHash": "sha256-4d76299ce8f421260a1984ee44953ee316582134a18f01945dacc819cebc6dbd"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaDizi.cs3": {
-    "name": "AsyaDizi",
+    "name": "Yeliseyup • AsyaDizi",
     "source": "BigBull",
     "available": true,
     "fileSize": 212350,
     "fileHash": "sha256-6bea8872311d754b8ceb67fb15ec8ce8c8ef420333db26ef54085344b84a2246"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaFilmIzle.cs3": {
-    "name": "AsyaFilmIzle",
+    "name": "Yeliseyup • AsyaFilmIzle",
     "source": "BigBull",
     "available": true,
     "fileSize": 198016,
     "fileHash": "sha256-8a1242dc3b5c2de5f7f1b4b16c12fa7c9ee3eff9456ebc224349e4302c6e8070"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaMax.cs3": {
-    "name": "AsyaMax",
+    "name": "Yeliseyup • AsyaMax",
     "source": "BigBull",
     "available": true,
     "fileSize": 204073,
     "fileHash": "sha256-24d3ddc354bc6c5316ddf31f69d1298f11ba7a9b519601effb231426168e8c7e"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaWatch.cs3": {
-    "name": "AsyaWatch",
+    "name": "Yeliseyup • AsyaWatch",
     "source": "BigBull",
     "available": true,
     "fileSize": 214520,
     "fileHash": "sha256-3beaa4c0fa292226fa3bc1cd53c5d87f6d244072033b93823ee83c85adb18c48"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Asyadizileriizle.cs3": {
-    "name": "Asyadizileriizle",
+    "name": "Yeliseyup • Asyadizileriizle",
     "source": "BigBull",
     "available": true,
     "fileSize": 216215,
     "fileHash": "sha256-88807e5944941e3e4df65d96678edc53aeb0304e90a9d6b82236308a9a489aab"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BelgeselX.cs3": {
-    "name": "BelgeselX",
+    "name": "Yeliseyup • BelgeselX",
     "source": "BigBull",
     "available": true,
     "fileSize": 209216,
     "fileHash": "sha256-03579c161d51389201d99cd1dc17bf83a83bf17723ee6752e2fbfa5c2784dd9b"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BiCaps.cs3": {
-    "name": "BiCaps",
+    "name": "Yeliseyup • BiCaps",
     "source": "BigBull",
     "available": true,
     "fileSize": 204370,
     "fileHash": "sha256-63a17008fe2bf0664b684dc8cc6ea3cddbe58262a35f87442efeadc6938a40e4"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BigBullPremium.cs3": {
-    "name": "BigBullPremium",
+    "name": "Yeliseyup • BigBullPremium",
     "source": "BigBull",
     "available": true,
     "fileSize": 254696,
     "fileHash": "sha256-8e3530c2c63083d7a498840726c12b377dcb6179bd5bc7806a4546d69ea6b1bf"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BirAsyaDizi.cs3": {
-    "name": "BirAsyaDizi",
+    "name": "Yeliseyup • BirAsyaDizi",
     "source": "BigBull",
     "available": true,
     "fileSize": 216329,
     "fileHash": "sha256-03b212fcd73bda0eedff648d89cc64fb7746b309278b14efcf31fad678a81835"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BuzFilmizle3.cs3": {
-    "name": "BuzFilmizle3",
+    "name": "Yeliseyup • BuzFilmizle3",
     "source": "BigBull",
     "available": true,
     "fileSize": 199911,
     "fileHash": "sha256-c06210969d4606d2f9f49802dcbd45e0cabaa1d43577e42a76d05ad05d57cb4b"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CanliDizi.cs3": {
-    "name": "CanliDizi",
+    "name": "Yeliseyup • CanliDizi",
     "source": "BigBull",
     "available": true,
     "fileSize": 204688,
     "fileHash": "sha256-2ed2abe6aa9d83a35b5908770020df568e9b653db1a36c3da0df70597a7a6784"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CanliTV.cs3": {
-    "name": "CanliTV",
+    "name": "Yeliseyup • CanliTV",
     "source": "BigBull",
     "available": true,
     "fileSize": 323829,
     "fileHash": "sha256-b0c692bba81ecf459147d131b85a550e886c50271d5ede6e68dcf48414568e41"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CizgiSite.cs3": {
-    "name": "CizgiSite",
+    "name": "Yeliseyup • CizgiSite",
     "source": "BigBull",
     "available": true,
     "fileSize": 202139,
     "fileHash": "sha256-ab2529acb021719ae9dfc614a6ede3a1b92d088c1425553cea491344497d53d6"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CizgiVeDizi.cs3": {
-    "name": "CizgiVeDizi",
+    "name": "Yeliseyup • CizgiVeDizi",
     "source": "BigBull",
     "available": true,
     "fileSize": 223059,
     "fileHash": "sha256-b06c63dbaa994ea3dfee1d2d55bcf4370139fdc41147b3e45863334c132b78dc"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDiziBox.cs3": {
-    "name": "DDiziBox",
+    "name": "Yeliseyup • DDiziBox",
     "source": "BigBull",
     "available": true,
     "fileSize": 198065,
     "fileHash": "sha256-4f5565c8bfd74fa73658f927a19d97c3cc2a4258594dc000bb73d2ce24618d33"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDizimag.cs3": {
-    "name": "DDizimag",
+    "name": "Yeliseyup • DDizimag",
     "source": "BigBull",
     "available": true,
     "fileSize": 197861,
     "fileHash": "sha256-b0be8e43dc3907547635f93b7052acbcccbcad3371bdd4ba7d575756444bccab"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DMAX.cs3": {
-    "name": "DMAX",
+    "name": "Yeliseyup • DMAX",
     "source": "BigBull",
     "available": true,
     "fileSize": 199987,
     "fileHash": "sha256-3d9e4447853309bc5b2d2d7ac7a85149f2c1875ce73c462f7dcdd545741b5780"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Ddizi.cs3": {
-    "name": "Ddizi",
+    "name": "Yeliseyup • Ddizi",
     "source": "BigBull",
     "available": true,
     "fileSize": 210105,
     "fileHash": "sha256-1ca50b6bd41fdf64d0c3585a8eda34f4436ad1cd0aa9022dfb3d2b61a652e04c"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziAbi.cs3": {
-    "name": "DiziAbi",
+    "name": "Yeliseyup • DiziAbi",
     "source": "BigBull",
     "available": true,
     "fileSize": 207135,
     "fileHash": "sha256-43350f42b107b0143a70c5bd798c2505ed8b96a9a2715e2a64cb21c5d0012a18"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziBak.cs3": {
-    "name": "DiziBak",
+    "name": "Yeliseyup • DiziBak",
     "source": "BigBull",
     "available": true,
     "fileSize": 215095,
     "fileHash": "sha256-205462ee1a8782aa87b6bff088e07cb1bf9c998753bbbad1e30c550f43a1c737"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziBal.cs3": {
-    "name": "DiziBal",
+    "name": "Yeliseyup • DiziBal",
     "source": "BigBull",
     "available": true,
     "fileSize": 205023,
     "fileHash": "sha256-600e8528e1ae2b388149db5ef76807f0f8eca3ebc2728ca9528ad258bb93610a"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziBol.cs3": {
-    "name": "DiziBol",
+    "name": "Yeliseyup • DiziBol",
     "source": "BigBull",
     "available": true,
     "fileSize": 204900,
     "fileHash": "sha256-77a18e8f477662991526dfdc1f694e981ab1921458e0c67fce4286b9b805bf49"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziCaN.cs3": {
-    "name": "DiziCaN",
+    "name": "Yeliseyup • DiziCaN",
     "source": "BigBull",
     "available": true,
     "fileSize": 224348,
     "fileHash": "sha256-7ce29c9cedaccc16e8d7e93f73cb52ac82747832a940e283791666c65bce39c5"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziCehennemi.cs3": {
-    "name": "DiziCehennemi",
+    "name": "Yeliseyup • DiziCehennemi",
     "source": "BigBull",
     "available": true,
     "fileSize": 209024,
     "fileHash": "sha256-62970bd829c0577378fe3c2642480983d5e2db5f3e207ff2573cbf4343aeda71"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziDad.cs3": {
-    "name": "DiziDad",
+    "name": "Yeliseyup • DiziDad",
     "source": "BigBull",
     "available": true,
     "fileSize": 200656,
     "fileHash": "sha256-7754695736adb7fb5c24130d23ccd4bc5a22120e11def7fffc332d5d57333559"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziFilmIzle.cs3": {
-    "name": "DiziFilmIzle",
+    "name": "Yeliseyup • DiziFilmIzle",
     "source": "BigBull",
     "available": true,
     "fileSize": 210791,
     "fileHash": "sha256-25d67bd569d3ce58db6584e4544dda16fa02c857cf64adce73b4bfacbe38a579"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziLife.cs3": {
-    "name": "DiziLife",
+    "name": "Yeliseyup • DiziLife",
     "source": "BigBull",
     "available": true,
     "fileSize": 204813,
     "fileHash": "sha256-d7223a77ae2cb6ceb9632bd9c006f2f701e513d2dfeaeaf01629ac5a5f27ac5a"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziMom.cs3": {
-    "name": "DiziMom",
+    "name": "Yeliseyup • DiziMom",
     "source": "BigBull",
     "available": true,
     "fileSize": 202144,
     "fileHash": "sha256-1cd12406512fc1284cb3f94a596cb847bfc9cbdd5fa76b9733ad83ea0b198ddf"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziPal.cs3": {
-    "name": "DiziPal",
+    "name": "Yeliseyup • DiziPal",
     "source": "BigBull",
     "available": true,
     "fileSize": 226517,
     "fileHash": "sha256-3f2ab87625102744264f643ab6165aa567a5af89c49e0ffbd454152f4fba8283"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziPod.cs3": {
-    "name": "DiziPod",
+    "name": "Yeliseyup • DiziPod",
     "source": "BigBull",
     "available": true,
     "fileSize": 216116,
     "fileHash": "sha256-f98ca6724b2abbfb8a8980ad8656ac7cc7df09249537707bb0d82a0b6cba904e"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziRoll.cs3": {
-    "name": "DiziRoll",
+    "name": "Yeliseyup • DiziRoll",
     "source": "BigBull",
     "available": true,
     "fileSize": 207386,
     "fileHash": "sha256-d3b743f2a5d2bcaf216307ba47a94d48fa3ebc937623e5e8907e9b8c2e1ca807"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziSol.cs3": {
-    "name": "DiziSol",
+    "name": "Yeliseyup • DiziSol",
     "source": "BigBull",
     "available": true,
     "fileSize": 205266,
     "fileHash": "sha256-d2ce6c185c2ff70130c09227546f3dc2972e07f56e3e9e22596db407b1981481"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziWatch.cs3": {
-    "name": "DiziWatch",
+    "name": "Yeliseyup • DiziWatch",
     "source": "BigBull",
     "available": true,
     "fileSize": 203445,
     "fileHash": "sha256-d726cb77cbf1f987e888f4f5a3a3700848a197b959ebfaeff0bde726cb8ce8ca"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziYou.cs3": {
-    "name": "DiziYou",
+    "name": "Yeliseyup • DiziYou",
     "source": "BigBull",
     "available": true,
     "fileSize": 198861,
     "fileHash": "sha256-15914f0fffa9bd00a4236927afe1b0173119fa49f28f754bbe4a1ec1da8a6d38"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Diziasia.cs3": {
-    "name": "Diziasia",
+    "name": "Yeliseyup • Diziasia",
     "source": "BigBull",
     "available": true,
     "fileSize": 206394,
     "fileHash": "sha256-b459e9aa68937cd16fa4372ae39fe9297106627deaf7327f5b44db029f2013ae"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizibaba.cs3": {
-    "name": "Dizibaba",
+    "name": "Yeliseyup • Dizibaba",
     "source": "BigBull",
     "available": true,
     "fileSize": 194234,
     "fileHash": "sha256-018daf9fe6d0e986870e0c47a553e9d88a3a12fc847f5b4ffe88935f3ed1502d"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizibox.cs3": {
-    "name": "Dizibox",
+    "name": "Yeliseyup • Dizibox",
     "source": "BigBull",
     "available": true,
     "fileSize": 206260,
     "fileHash": "sha256-b957636d5958819541da4d597bc50391e10e1eb9cc8b1a92857dce41724a1de8"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziboxIzle.cs3": {
-    "name": "DiziboxIzle",
+    "name": "Yeliseyup • DiziboxIzle",
     "source": "BigBull",
     "available": true,
     "fileSize": 200892,
     "fileHash": "sha256-e2f1d810db56b01bc25601582b3567ff8ebd94aef166e38d377fe52a2d94f5c6"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizifon.cs3": {
-    "name": "Dizifon",
+    "name": "Yeliseyup • Dizifon",
     "source": "BigBull",
     "available": true,
     "fileSize": 219521,
     "fileHash": "sha256-70924fb4f2e3c686a504355bd7667611e5a50a86c46b2e5cbe5df39c4d484952"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizigom.cs3": {
-    "name": "Dizigom",
+    "name": "Yeliseyup • Dizigom",
     "source": "BigBull",
     "available": true,
     "fileSize": 206114,
     "fileHash": "sha256-d1f858472a1a9f4cd20248dcf3798a842de08b1041ef292d063664228381126a"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Diziizle.cs3": {
-    "name": "Diziizle",
+    "name": "Yeliseyup • Diziizle",
     "source": "BigBull",
     "available": true,
     "fileSize": 198933,
     "fileHash": "sha256-22bb99b939d423f89104a3dc8a1d8b55b580a93a4d764a1b83add0c65ece55d2"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizikorea3.cs3": {
-    "name": "Dizikorea3",
+    "name": "Yeliseyup • Dizikorea3",
     "source": "BigBull",
     "available": true,
     "fileSize": 207478,
     "fileHash": "sha256-1453e89bd137afcec78402c62e8b56b0cc330cf22facc4634776a372482dfb48"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizilab.cs3": {
-    "name": "Dizilab",
+    "name": "Yeliseyup • Dizilab",
     "source": "BigBull",
     "available": true,
     "fileSize": 199929,
     "fileHash": "sha256-f9b9fb79393d4d1db51f8657314bbbfd1e1e20551df01bf7657e1746cb068ba0"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizilla.cs3": {
-    "name": "Dizilla",
+    "name": "Yeliseyup • Dizilla",
     "source": "BigBull",
     "available": true,
     "fileSize": 213852,
     "fileHash": "sha256-ba4bffc1d0fc477869ab0da9a0e6ebc15a09db755374632acbe62ffe4eaaa974"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizimanya.cs3": {
-    "name": "Dizimanya",
+    "name": "Yeliseyup • Dizimanya",
     "source": "BigBull",
     "available": true,
     "fileSize": 202400,
     "fileHash": "sha256-cec377d5360f55f31f501752384f81cc8dcbadee0ef97de5e8a9994b0afabffe"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizirella.cs3": {
-    "name": "Dizirella",
+    "name": "Yeliseyup • Dizirella",
     "source": "BigBull",
     "available": true,
     "fileSize": 209201,
     "fileHash": "sha256-86777fe8419b638030d8c67fc376171601e89999156c6d3a244e47e2139c566e"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizist.cs3": {
-    "name": "Dizist",
+    "name": "Yeliseyup • Dizist",
     "source": "BigBull",
     "available": true,
     "fileSize": 216498,
     "fileHash": "sha256-c0ef3d9103755e81edebd610fb8485f611f36e535fe2cecccdece589d5d9fab2"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DramaDizilerim.cs3": {
-    "name": "DramaDizilerim",
+    "name": "Yeliseyup • DramaDizilerim",
     "source": "BigBull",
     "available": true,
     "fileSize": 204730,
     "fileHash": "sha256-5bbe459756b1469774c499ef83574315508bf8cadc8158b7654c794899ef7e16"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DramaDunyam.cs3": {
-    "name": "DramaDunyam",
+    "name": "Yeliseyup • DramaDunyam",
     "source": "BigBull",
     "available": true,
     "fileSize": 194167,
     "fileHash": "sha256-05e8dfef7da590e4a78a7cb3ed77005bc1a5bc6a0e0d47e74be2434eff87e53c"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DramaVakti.cs3": {
-    "name": "DramaVakti",
+    "name": "Yeliseyup • DramaVakti",
     "source": "BigBull",
     "available": true,
     "fileSize": 195302,
     "fileHash": "sha256-4b1388530dd1c23c7269b02c4b47bc3cbfbae43efeb0b55c69aad6b4655dc509"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmBurada.cs3": {
-    "name": "FilmBurada",
+    "name": "Yeliseyup • FilmBurada",
     "source": "BigBull",
     "available": true,
     "fileSize": 203511,
     "fileHash": "sha256-a4a24fc04ca29ce67e83fc9c54140e7c65e9326caa76337e205f29824309b95f"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmDozu.cs3": {
-    "name": "FilmDozu",
+    "name": "Yeliseyup • FilmDozu",
     "source": "BigBull",
     "available": true,
     "fileSize": 193113,
     "fileHash": "sha256-270408fa02ed05efaffb987b98d09b062fc27ac8770104f882d7ed16eff2e04f"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmEkseni.cs3": {
-    "name": "FilmEkseni",
+    "name": "Yeliseyup • FilmEkseni",
     "source": "BigBull",
     "available": true,
     "fileSize": 206129,
     "fileHash": "sha256-6fcf3d007c71a691c4d67b0c0018b80dc4e0f2f6c4a74e1cf9907b20284d86ea"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmKovasi.cs3": {
-    "name": "FilmKovasi",
+    "name": "Yeliseyup • FilmKovasi",
     "source": "BigBull",
     "available": true,
     "fileSize": 201276,
     "fileHash": "sha256-5c04ce293cff8605dff41b329b4df1165c5e397ccb42502c6da064938d004eef"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmMakinesi.cs3": {
-    "name": "FilmMakinesi",
+    "name": "Yeliseyup • FilmMakinesi",
     "source": "BigBull",
     "available": true,
     "fileSize": 243166,
     "fileHash": "sha256-42d8f9ca7fb3bace641c9ee1aa92bc500bf86d4b1baa7ee8751acaa3860a23fc"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmMakinesi2.cs3": {
-    "name": "FilmMakinesi2",
+    "name": "Yeliseyup • FilmMakinesi2",
     "source": "BigBull",
     "available": true,
     "fileSize": 200206,
     "fileHash": "sha256-545dab9311cc8536761a02d499f32c3b5bb64852cc9248bc732cc8b1450715de"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmModu.cs3": {
-    "name": "FilmModu",
+    "name": "Yeliseyup • FilmModu",
     "source": "BigBull",
     "available": true,
     "fileSize": 194880,
     "fileHash": "sha256-84ad78c24bdae0853ea62c7135616f74815e1c1943dec7321f462818102cacbe"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmciBaba.cs3": {
-    "name": "FilmciBaba",
+    "name": "Yeliseyup • FilmciBaba",
     "source": "BigBull",
     "available": true,
     "fileSize": 200410,
     "fileHash": "sha256-a7fc8148e4057755e6d079a60005dc560e5c98f7ce7b447b1be74cf5f6dce178"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmgecesi.cs3": {
-    "name": "Filmgecesi",
+    "name": "Yeliseyup • Filmgecesi",
     "source": "BigBull",
     "available": true,
     "fileSize": 200609,
     "fileHash": "sha256-8ab77a3328d25f0fbcf7bf149981e8f97ac7e4f6d6b864bf32ad5ecfab127660"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmiFullizle.cs3": {
-    "name": "FilmiFullizle",
+    "name": "Yeliseyup • FilmiFullizle",
     "source": "BigBull",
     "available": true,
     "fileSize": 195329,
     "fileHash": "sha256-944f0e49e816385b861af63ed724a91a703b3fd62bbb8b761107627dda58cfaf"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmizle.cs3": {
-    "name": "Filmizle",
+    "name": "Yeliseyup • Filmizle",
     "source": "BigBull",
     "available": true,
     "fileSize": 199078,
     "fileHash": "sha256-0af83be2dd30ed032cd48f68d32ae1dbbc4e48c8aa5749ffd58a703a32434ff0"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmizleCH.cs3": {
-    "name": "FilmizleCH",
+    "name": "Yeliseyup • FilmizleCH",
     "source": "BigBull",
     "available": true,
     "fileSize": 227698,
     "fileHash": "sha256-bdb2d52fa1c9ca9d6a18b4520d741361757796674b404a85ee0b29203c0f73dc"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmizleHell.cs3": {
-    "name": "FilmizleHell",
+    "name": "Yeliseyup • FilmizleHell",
     "source": "BigBull",
     "available": true,
     "fileSize": 193736,
     "fileHash": "sha256-b0747c3cb59291ab1e4d2d0d921d0cd4cee3c635b19a01e2df60a9763aa2f2fc"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmizyon.cs3": {
-    "name": "Filmizyon",
+    "name": "Yeliseyup • Filmizyon",
     "source": "BigBull",
     "available": true,
     "fileSize": 201311,
     "fileHash": "sha256-f4f3926ea47cb7cc5273a900823110ebc15a59c5deaa6dc77e68b3011baf5daa"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmmirasim.cs3": {
-    "name": "Filmmirasim",
+    "name": "Yeliseyup • Filmmirasim",
     "source": "BigBull",
     "available": true,
     "fileSize": 191873,
     "fileHash": "sha256-c7b4f103c06329ce4f370f0b24d6ff2999f85b1657a921ae94a4d8dd8e624da5"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FullHDFilm.cs3": {
-    "name": "FullHDFilm",
+    "name": "Yeliseyup • FullHDFilm",
     "source": "BigBull",
     "available": true,
     "fileSize": 207654,
     "fileHash": "sha256-a3995dc6724c07029c44b9a19a080cbe45921c15242644367168333e67ba1c9d"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FullHDFilmizlesene.cs3": {
-    "name": "FullHDFilmizlesene",
+    "name": "Yeliseyup • FullHDFilmizlesene",
     "source": "BigBull",
     "available": true,
     "fileSize": 199605,
     "fileHash": "sha256-b47bc78163f70fa0472c3f0cc9a04c1e7d73e37b0bee3a202c331a281af2ef54"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmCehennemi.cs3": {
-    "name": "HDFilmCehennemi",
+    "name": "Yeliseyup • HDFilmCehennemi",
     "source": "BigBull",
     "available": true,
     "fileSize": 263026,
     "fileHash": "sha256-deabd7b1f3afb556d6736ee11dbc919b02661c189ae8e81d9ea010d66540069e"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmCehennemi2.cs3": {
-    "name": "HDFilmCehennemi2",
+    "name": "Yeliseyup • HDFilmCehennemi2",
     "source": "BigBull",
     "available": true,
     "fileSize": 219364,
     "fileHash": "sha256-6c2199ccdfa8e59f0556454148a7d4b8a5b8f88008f03439d937654f89bc4aef"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmDelisi.cs3": {
-    "name": "HDFilmDelisi",
+    "name": "Yeliseyup • HDFilmDelisi",
     "source": "BigBull",
     "available": true,
     "fileSize": 207268,
     "fileHash": "sha256-b32c46c691b7551c1653f5158b8f7374245268007a1388cf8fe2d1f9f40b3581"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmizleBest.cs3": {
-    "name": "HDFilmizleBest",
+    "name": "Yeliseyup • HDFilmizleBest",
     "source": "BigBull",
     "available": true,
     "fileSize": 207537,
     "fileHash": "sha256-e196f10e84879900c7c9bb095ff7a76640c3d6dca6eb509318fda7ca591e422f"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/InatTV.cs3": {
-    "name": "InatTV",
+    "name": "Yeliseyup • InatTV",
     "source": "BigBull",
     "available": true,
     "fileSize": 279620,
     "fileHash": "sha256-8f43a14b3acad54456587f86adfe703a4a3553e741f34215fad43d1bf0597fa2"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Izle7.cs3": {
-    "name": "Izle7",
+    "name": "Yeliseyup • Izle7",
     "source": "BigBull",
     "available": true,
     "fileSize": 195897,
     "fileHash": "sha256-5927b5a6c7a3f09bca23c90af76558ac080ecd8440c6653fee4d9f49188fff75"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/IzleFilm.cs3": {
-    "name": "IzleFilm",
+    "name": "Yeliseyup • IzleFilm",
     "source": "BigBull",
     "available": true,
     "fileSize": 192369,
     "fileHash": "sha256-f631179e7773bade5b8b06e1aec63701f602d0ae7e0805409f059286a3421a5e"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/JetFilmizle.cs3": {
-    "name": "JetFilmizle",
+    "name": "Yeliseyup • JetFilmizle",
     "source": "BigBull",
     "available": true,
     "fileSize": 214091,
     "fileHash": "sha256-0efc20f8041a68a460c991f5dd62bdd040513ca2a05f9242b5d39c20a0947255"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/KanalD.cs3": {
-    "name": "KanalD",
+    "name": "Yeliseyup • KanalD",
     "source": "BigBull",
     "available": true,
     "fileSize": 198722,
     "fileHash": "sha256-86ba6f9b5350cc0aecc9607766e181ed0d334546ae76e6028fc904463f845c1b"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/KoreanTurk.cs3": {
-    "name": "KoreanTurk",
+    "name": "Yeliseyup • KoreanTurk",
     "source": "BigBull",
     "available": true,
     "fileSize": 202330,
     "fileHash": "sha256-1fc47308d16601cfdb2a93b59f5ed64d7ceefc7c76726b842f0f33db3bc8c01a"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/KralFilmizle.cs3": {
-    "name": "KralFilmizle",
+    "name": "Yeliseyup • KralFilmizle",
     "source": "BigBull",
     "available": true,
     "fileSize": 194364,
     "fileHash": "sha256-ec21795d9d0e0fd8b62b712c1971c02d1c60a832852a1e5cc3702f02538b83b9"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Kultfilmler.cs3": {
-    "name": "Kultfilmler",
+    "name": "Yeliseyup • Kultfilmler",
     "source": "BigBull",
     "available": true,
     "fileSize": 198597,
     "fileHash": "sha256-44ee9cc67822a2117ebb836097ecae9be95b7d7c17f0cd55a371a972806d5ecc"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/LoveFilm.cs3": {
-    "name": "LoveFilm",
+    "name": "Yeliseyup • LoveFilm",
     "source": "BigBull",
     "available": true,
     "fileSize": 206646,
     "fileHash": "sha256-db8c4c93f4b1d074808bb4af60e56b009deddc3a8128691787993b5513c881cb"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/MiniDiziIzle.cs3": {
-    "name": "MiniDiziIzle",
+    "name": "Yeliseyup • MiniDiziIzle",
     "source": "BigBull",
     "available": true,
     "fileSize": 196773,
     "fileHash": "sha256-2bf6f65780963e949183837444b84ed37d493ce310d750a34bb8b63fad38e2cb"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/MinikaCocuk.cs3": {
-    "name": "MinikaCocuk",
+    "name": "Yeliseyup • MinikaCocuk",
     "source": "BigBull",
     "available": true,
     "fileSize": 195901,
     "fileHash": "sha256-59c5869fc797239f932e611e80d2113aa72f2b4fb8f0eeda61a4e9f9b1f9d463"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/MinikaGO.cs3": {
-    "name": "MinikaGO",
+    "name": "Yeliseyup • MinikaGO",
     "source": "BigBull",
     "available": true,
     "fileSize": 191717,
     "fileHash": "sha256-2b73ff13be85a4b3dc98e0a9fecb655706af5cb746f707796306f0c8d0daf3ec"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/NetFilmizle.cs3": {
-    "name": "NetFilmizle",
+    "name": "Yeliseyup • NetFilmizle",
     "source": "BigBull",
     "available": true,
     "fileSize": 204016,
     "fileHash": "sha256-539e3aa520f532bdeeb0073305d94b443bc655e5928e30088ab1670f05083052"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/NowTV.cs3": {
-    "name": "NowTV",
+    "name": "Yeliseyup • NowTV",
     "source": "BigBull",
     "available": true,
     "fileSize": 197244,
     "fileHash": "sha256-1c2ff2aae83e73ff3f363e9fb92a06eca6c329f592f19d03248cf50205726b2a"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Onepacetr.cs3": {
-    "name": "Onepacetr",
+    "name": "Yeliseyup • Onepacetr",
     "source": "BigBull",
     "available": true,
     "fileSize": 195320,
     "fileHash": "sha256-3ce1518a5657de14f8983308238cbbcaf08e7c81e06d8642daeb92efc2ab18ee"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/OnlineDizi.cs3": {
-    "name": "OnlineDizi",
+    "name": "Yeliseyup • OnlineDizi",
     "source": "BigBull",
     "available": true,
     "fileSize": 204039,
     "fileHash": "sha256-371ac225f2a43c18fcd59e3bd839de63de6364601e451da72f8b77af8708c9d1"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/OnlineFilmizle.cs3": {
-    "name": "OnlineFilmizle",
+    "name": "Yeliseyup • OnlineFilmizle",
     "source": "BigBull",
     "available": true,
     "fileSize": 190408,
     "fileHash": "sha256-9a8a50833af8bbfb9b5275638928a83ea79fee2aba7da34e4af446929a65db27"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/OpenAnime.cs3": {
-    "name": "OpenAnime",
+    "name": "Yeliseyup • OpenAnime",
     "source": "BigBull",
     "available": true,
     "fileSize": 207190,
     "fileHash": "sha256-4527bdd0a2565d9437365291e1c432c5404a21a0eef81af61b28d0c4d9e3682c"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/PuhuTV.cs3": {
-    "name": "PuhuTV",
+    "name": "Yeliseyup • PuhuTV",
     "source": "BigBull",
     "available": true,
     "fileSize": 199292,
     "fileHash": "sha256-5fc39eb552ba25974fb4539cfd314f88c4ff65b35cc104e18bd30ca685ebba91"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Rectv.cs3": {
-    "name": "Rectv",
+    "name": "Yeliseyup • Rectv",
     "source": "BigBull",
     "available": true,
     "fileSize": 207422,
     "fileHash": "sha256-96fe04514d33483a86875161b2a5e57660768038f2d3f6407ad941a9d590dd77"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/RoketDizi.cs3": {
-    "name": "RoketDizi",
+    "name": "Yeliseyup • RoketDizi",
     "source": "BigBull",
     "available": true,
     "fileSize": 210079,
     "fileHash": "sha256-49ad5da68cc1007652ebd82df67042460928c6c24524d7663f1d1dff1485374d"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SeiCode.cs3": {
-    "name": "SeiCode",
+    "name": "Yeliseyup • SeiCode",
     "source": "BigBull",
     "available": true,
     "fileSize": 196949,
     "fileHash": "sha256-47b662d10e2bfad195d7154456eddd5541a79a8b8d18e15f49b27bc15e923014"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SelcukFlix.cs3": {
-    "name": "SelcukFlix",
+    "name": "Yeliseyup • SelcukFlix",
     "source": "BigBull",
     "available": true,
     "fileSize": 217999,
     "fileHash": "sha256-2f809807b326bfa4822dbac52f8fc53d7d4d7e9c96ca79e9bd9a5ae31b97d4fb"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SetFilmIzle.cs3": {
-    "name": "SetFilmIzle",
+    "name": "Yeliseyup • SetFilmIzle",
     "source": "BigBull",
     "available": true,
     "fileSize": 202974,
     "fileHash": "sha256-9a4484e31c9500b72e3789ab71603454ec3351e7a87eb4bd2de5694220f060e0"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Sezonlukdizi.cs3": {
-    "name": "Sezonlukdizi",
+    "name": "Yeliseyup • Sezonlukdizi",
     "source": "BigBull",
     "available": true,
     "fileSize": 215091,
     "fileHash": "sha256-e2c52763eac7a2ade0c9ef6a3cd2c0a6dfce578d5ffa4d63f61155c3e8c31948"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Shortizle.cs3": {
-    "name": "Shortizle",
+    "name": "Yeliseyup • Shortizle",
     "source": "BigBull",
     "available": true,
     "fileSize": 196695,
     "fileHash": "sha256-bd960a7cae13fb5162e84e9c241ba9a4ae234df597055f845b64377bd75843c0"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/ShowTV.cs3": {
-    "name": "ShowTV",
+    "name": "Yeliseyup • ShowTV",
     "source": "BigBull",
     "available": true,
     "fileSize": 191480,
     "fileHash": "sha256-5e006d90ae4845c69301fea9d557d50b48d247bf3460820812ed0fb9709a44d0"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SinemaCX.cs3": {
-    "name": "SinemaCX",
+    "name": "Yeliseyup • SinemaCX",
     "source": "BigBull",
     "available": true,
     "fileSize": 197680,
     "fileHash": "sha256-d8102b9bd4837c330a7053f899143c147792093e6ac7c2c564356d8d2cdfff83"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SinemaIzle.cs3": {
-    "name": "SinemaIzle",
+    "name": "Yeliseyup • SinemaIzle",
     "source": "BigBull",
     "available": true,
     "fileSize": 206165,
     "fileHash": "sha256-808a048a26a251f68f62d79a707826348916af4df7a0f26bef468ca74d882bc9"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Sinemakolik.cs3": {
-    "name": "Sinemakolik",
+    "name": "Yeliseyup • Sinemakolik",
     "source": "BigBull",
     "available": true,
     "fileSize": 196506,
     "fileHash": "sha256-dad60c634e54d0a13e72e70611949af1f547b3e9b9c985a8dbb10b5c873e1dd1"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Sinemetrik.cs3": {
-    "name": "Sinemetrik",
+    "name": "Yeliseyup • Sinemetrik",
     "source": "BigBull",
     "available": true,
     "fileSize": 215732,
     "fileHash": "sha256-6fe4da7c38dcc11e584de4354a482030c1e63e79bdce726f0a5581e0b3ad4c46"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Sinezy.cs3": {
-    "name": "Sinezy",
+    "name": "Yeliseyup • Sinezy",
     "source": "BigBull",
     "available": true,
     "fileSize": 199481,
     "fileHash": "sha256-341292c66c2629edbe34977b00c52938308f2d96d15c94169f4a63e5858e013f"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SonAnime.cs3": {
-    "name": "SonAnime",
+    "name": "Yeliseyup • SonAnime",
     "source": "BigBull",
     "available": true,
     "fileSize": 204865,
     "fileHash": "sha256-786f3c27fcad45d1e38f099e736fd378a8b88cfac7afe0902c2107cc17f267c2"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/StarTV.cs3": {
-    "name": "StarTV",
+    "name": "Yeliseyup • StarTV",
     "source": "BigBull",
     "available": true,
     "fileSize": 194429,
     "fileHash": "sha256-f2b1fea80cea467efe7b8ccc0055431115085e829d3d16d9cf96d45b88225f10"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/StreamImdb.cs3": {
-    "name": "StreamImdb",
+    "name": "Yeliseyup • StreamImdb",
     "source": "BigBull",
     "available": true,
     "fileSize": 224188,
     "fileHash": "sha256-43e70bd8f1bebc6dabeef5592230d80bae9400fab9ea0b18ac4c4f836c6a8730"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TLCtr.cs3": {
-    "name": "TLCtr",
+    "name": "Yeliseyup • TLCtr",
     "source": "BigBull",
     "available": true,
     "fileSize": 199480,
     "fileHash": "sha256-7f28f5c1b8afb2a77448e7a7c686b6f060ebb6bcb16b4dcec30c3d92260212fe"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TRT1.cs3": {
-    "name": "TRT1",
+    "name": "Yeliseyup • TRT1",
     "source": "BigBull",
     "available": true,
     "fileSize": 204424,
     "fileHash": "sha256-a50fda7d1e2c7de29f159c68041f885e15fbeb534867cc7bbab34a29f48e61be"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TV2.cs3": {
-    "name": "TV2",
+    "name": "Yeliseyup • TV2",
     "source": "BigBull",
     "available": true,
     "fileSize": 196689,
     "fileHash": "sha256-f4fce648233ba0ff9f7dc9a39c686e7b9c4606dfeeaf42ea38d03d801c13ce1d"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TV8.cs3": {
-    "name": "TV8",
+    "name": "Yeliseyup • TV8",
     "source": "BigBull",
     "available": true,
     "fileSize": 193413,
     "fileHash": "sha256-a4d0e631621507fef140fb4efdbd02ee7c62a971fe25dcc8874b35306587cd80"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Toruko.cs3": {
-    "name": "Toruko",
+    "name": "Yeliseyup • Toruko",
     "source": "BigBull",
     "available": true,
     "fileSize": 199723,
     "fileHash": "sha256-93ea80623a2aebf3bf5b73464553d3110f118c4edc38faf3086b2a0f212aebcb"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TrDiziIzle.cs3": {
-    "name": "TrDiziIzle",
+    "name": "Yeliseyup • TrDiziIzle",
     "source": "BigBull",
     "available": true,
     "fileSize": 201169,
     "fileHash": "sha256-ae4b0b8fdf00494c01b9087589223bc5f04efcf08c96d49ce2c0a339985167f9"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TurkAnimeTV.cs3": {
-    "name": "TurkAnimeTV",
+    "name": "Yeliseyup • TurkAnimeTV",
     "source": "BigBull",
     "available": true,
     "fileSize": 203708,
     "fileHash": "sha256-fbe68e55d7e9efde5e856b600309b966fc7d9e3685a890d834bdca6f16cd09b2"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TurkceCizgiFilmArsivi.cs3": {
-    "name": "TurkceCizgiFilmArsivi",
+    "name": "Yeliseyup • TurkceCizgiFilmArsivi",
     "source": "BigBull",
     "available": true,
     "fileSize": 205015,
     "fileHash": "sha256-e9c3452048560ea3658991fd6026b3a5ccc7402ec47f2c6efb40a2e09e352f23"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TurkceDizi.cs3": {
-    "name": "TurkceDizi",
+    "name": "Yeliseyup • TurkceDizi",
     "source": "BigBull",
     "available": true,
     "fileSize": 211727,
     "fileHash": "sha256-063917e1003bc6bb2ee54e334fee2cac4e14dc0185a127c646150e70d3f21233"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TvDiziler.cs3": {
-    "name": "TvDiziler",
+    "name": "Yeliseyup • TvDiziler",
     "source": "BigBull",
     "available": true,
     "fileSize": 200989,
     "fileHash": "sha256-89aa6c4a2a9562cb3f1fcdbede8ba2d12ad00ac5c2a9031c7212338f67d69ee0"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/UltraFilmizle.cs3": {
-    "name": "UltraFilmizle",
+    "name": "Yeliseyup • UltraFilmizle",
     "source": "BigBull",
     "available": true,
     "fileSize": 200286,
     "fileHash": "sha256-c80bf9bb7deb509453b75ee19fa1b78b523b845516925885c438c6ed35416670"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/VenusFilmizle.cs3": {
-    "name": "VenusFilmizle",
+    "name": "Yeliseyup • VenusFilmizle",
     "source": "BigBull",
     "available": true,
     "fileSize": 201677,
     "fileHash": "sha256-7f35a80972713acbb86d48ad6026b3ad6aa9ee973387fdb2dc0b62f40ab3f162"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/WebFilmizle.cs3": {
-    "name": "WebFilmizle",
+    "name": "Yeliseyup • WebFilmizle",
     "source": "BigBull",
     "available": true,
     "fileSize": 199224,
     "fileHash": "sha256-9ed15db5dbf9b3115ef6c45384b955d2051b6f4a8a52d9961e4fdd5cfec551ca"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/WebdramaTurkey2.cs3": {
-    "name": "WebdramaTurkey2",
+    "name": "Yeliseyup • WebdramaTurkey2",
     "source": "BigBull",
     "available": true,
     "fileSize": 211566,
     "fileHash": "sha256-baf0e7951a0e344097d850bb070fdc5ad8fe05a3ca3ea48cda0484f1e3ed13ad"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Weboo.cs3": {
-    "name": "Weboo",
+    "name": "Yeliseyup • Weboo",
     "source": "BigBull",
     "available": true,
     "fileSize": 205170,
     "fileHash": "sha256-23f14d410370fde2f9566eb8ee32a87f357b9600ef3ede7d65d4242287376eed"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/WebteIzle.cs3": {
-    "name": "WebteIzle",
+    "name": "Yeliseyup • WebteIzle",
     "source": "BigBull",
     "available": true,
     "fileSize": 204084,
     "fileHash": "sha256-8b4872e7e33ceb7d6201f0dbb8bbb439332054738892c5301d296e7230b88524"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Yabancidizi.cs3": {
-    "name": "Yabancidizi",
+    "name": "Yeliseyup • Yabancidizi",
     "source": "BigBull",
     "available": true,
     "fileSize": 216841,
     "fileHash": "sha256-9b4cf11ea5b9915ca29474f1450bb1c1bc4030db38a826b36769a191585a4246"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/YerliDiziler.cs3": {
-    "name": "YerliDiziler",
+    "name": "Yeliseyup • YerliDiziler",
     "source": "BigBull",
     "available": true,
     "fileSize": 205836,
     "fileHash": "sha256-360af23f72622997bc8fda206a00d6afe4468bcb336f4552b64431b1af4331e3"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/YesilCamTv.cs3": {
-    "name": "YesilCamTv",
+    "name": "Yeliseyup • YesilCamTv",
     "source": "BigBull",
     "available": true,
     "fileSize": 203099,
     "fileHash": "sha256-611e3a68ab249e0fb06e5a6f7cdffdfb7d4c56d51d7d5d6b8709d3c0af8d1f4b"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/YouTubeDiziFilm.cs3": {
-    "name": "YouTubeDiziFilm",
+    "name": "Yeliseyup • YouTubeDiziFilm",
     "source": "BigBull",
     "available": true,
     "fileSize": 210850,
     "fileHash": "sha256-a1bce81a6141ea7aa0884d0a29782cbe017cc71794c8a87bdd65d87cac4b749e"
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/ZipFilmizle.cs3": {
-    "name": "ZipFilmizle",
+    "name": "Yeliseyup • ZipFilmizle",
     "source": "BigBull",
     "available": true,
     "fileSize": 199860,
     "fileHash": "sha256-eb61b56aba3a2c2ea087b89087d7fd920eaaea99e8ac8f646a833b82ec60d736"
   },
   "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/Bollyflix.cs3": {
-    "name": "Bollyflix",
+    "name": "Yeliseyup • Bollyflix",
     "source": "CSX",
     "available": true,
     "fileSize": 38129,
     "fileHash": "sha256-507b486b195b98903b0cec0fca811c27fdff6cf200f6f94a662c64dd8abe0e59"
   },
   "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/CineStream.cs3": {
-    "name": "CineStream",
+    "name": "Yeliseyup • CineStream",
     "source": "CSX",
     "available": true,
     "fileSize": 695013,
     "fileHash": "sha256-30dc643628702d6b2fe139339e59996783c95a0c1d41efe0a31872ae4d10908b"
   },
   "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/MoviesDrive.cs3": {
-    "name": "MoviesDrive",
+    "name": "Yeliseyup • MoviesDrive",
     "source": "CSX",
     "available": true,
     "fileSize": 47290,
     "fileHash": "sha256-52758210caa1cf0a6dc929d0f73fec5919e0ab66e5eddf6386ed30f7c771980a"
   },
   "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/Moviesmod.cs3": {
-    "name": "Moviesmod",
+    "name": "Yeliseyup • Moviesmod",
     "source": "CSX",
     "available": true,
     "fileSize": 44518,
     "fileHash": "sha256-9433fd970480a53f52f3ec4b49d3213c7bda5a26b109dc80ef82cd2ec13a37a7"
   },
   "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/VegaMovies.cs3": {
-    "name": "VegaMovies",
+    "name": "Yeliseyup • VegaMovies",
     "source": "CSX",
     "available": true,
     "fileSize": 41565,
     "fileHash": "sha256-b78635ef4f2f66c134184552fe5e4956cc02ec1c5ce6d6811cccfd3747367883"
   },
+  "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/BasketballVideo.cs3": {
+    "name": "Yeliseyup • BasketballVideo",
+    "source": "WioSpor",
+    "available": true,
+    "fileSize": 170982,
+    "fileHash": "sha256-1114aa4a1ffda6b58c2dda5bbf7db27b6b12d1bec86d6de0881930d8e413d2d6"
+  },
+  "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/AslanTV.cs3?v=3abc75e13cc7": {
+    "name": "Yeliseyup • AslanTV",
+    "source": "WioSpor",
+    "available": true,
+    "fileSize": 266087,
+    "fileHash": "sha256-3abc75e13cc76b6867f12ef6afa5ea3fc5f6910088724459163d7bd4a806ed0d"
+  },
+  "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/BeyazElma.cs3": {
+    "name": "Yeliseyup • BeyazElma",
+    "source": "WioSpor",
+    "available": true,
+    "fileSize": 219121,
+    "fileHash": "sha256-4948e352375d04fad0510847b0127aa8226176e7ac1aaf048ae7ff7d058adcd6"
+  },
+  "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/CiftD2M.cs3?v=b6896901f518": {
+    "name": "Yeliseyup • çiftd2m",
+    "source": "WioSpor",
+    "available": true,
+    "fileSize": 181360,
+    "fileHash": "sha256-b6896901f518629155cb285e3e4d2f5a48364439b433b537e9e13ea607a14ab8"
+  },
+  "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/KoalaTV.cs3": {
+    "name": "Yeliseyup • KoalaTV",
+    "source": "WioSpor",
+    "available": true,
+    "fileSize": 547246,
+    "fileHash": "sha256-8cc2717110a762a90b41b3cdeb651d409d208a93e5e14f4f2557caaad787fe70"
+  },
+  "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/NewTVLive.cs3?v=14c87b0a0e42": {
+    "name": "Yeliseyup • NewTVLive",
+    "source": "WioSpor",
+    "available": true,
+    "fileSize": 180687,
+    "fileHash": "sha256-14c87b0a0e4208ad437a63f47661315f31ebe809c2d4f6fcf79519b392758390"
+  },
+  "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/StbTV.cs3?v=64e0adef2cc4": {
+    "name": "Yeliseyup • StbTV",
+    "source": "WioSpor",
+    "available": true,
+    "fileSize": 284811,
+    "fileHash": "sha256-64e0adef2cc49216088b7f9df6002528f1af14bb75fe2c6a5a8054076bbd63ca"
+  },
+  "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/WioSpor.cs3?v=e4302eff29c9": {
+    "name": "Yeliseyup • 0 WioSpor",
+    "source": "WioSpor",
+    "available": true,
+    "fileSize": 846426,
+    "fileHash": "sha256-e4302eff29c9dfceca56cfae059d296bfb078c6f71103fc34d5d8e29c15bc59c"
+  },
+  "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/RecTV.cs3?v=bfbdab89f458": {
+    "name": "Yeliseyup • RecTV",
+    "source": "WioSpor",
+    "available": true,
+    "fileSize": 145660,
+    "fileHash": "sha256-bfbdab89f458c2443f5a471a31a7c9a87b89bf8c7a13e6780f843273f4153441"
+  },
+  "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/TimStreams.cs3?v=0512185930a0": {
+    "name": "Yeliseyup • TimStreams",
+    "source": "WioSpor",
+    "available": true,
+    "fileSize": 181013,
+    "fileHash": "sha256-0512185930a054789a25b0daad7cefa8814a756f060595eb01700751baa38dd5"
+  },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaAnyShort.cs3?v=3e16234fefbe25ba6d21ad0ec355140dce1b007e9e5d19e5c03dbd7048435471": {
-    "name": "(Arcana Drama) AnyShort",
+    "name": "Yeliseyup • (Arcana Drama) AnyShort",
     "source": "ArcanaDrama",
     "available": true,
     "fileSize": 54469,
     "fileHash": "sha256-3e16234fefbe25ba6d21ad0ec355140dce1b007e9e5d19e5c03dbd7048435471"
   },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaBamcle.cs3?v=f93847a1b8822762c94c01a4d867a922928a21155373441ba34a02abd06eccfa": {
-    "name": "(Arcana Drama) Bamcle",
+    "name": "Yeliseyup • (Arcana Drama) Bamcle",
     "source": "ArcanaDrama",
     "available": true,
     "fileSize": 17134,
     "fileHash": "sha256-f93847a1b8822762c94c01a4d867a922928a21155373441ba34a02abd06eccfa"
   },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaDirectDrama.cs3?v=a5f89d7b7c8d749e6eef94f4d443a308196d76d16e5704f434011b11b74142f5": {
-    "name": "(Arcana Drama) DirectDrama",
+    "name": "Yeliseyup • (Arcana Drama) DirectDrama",
     "source": "ArcanaDrama",
     "available": true,
     "fileSize": 69491,
     "fileHash": "sha256-a5f89d7b7c8d749e6eef94f4d443a308196d76d16e5704f434011b11b74142f5"
   },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaDmaxDrama.cs3?v=3a7ea592827b148395e0b10de0f187dc65cc98e04a15f6304944b6bcb9f16e7d": {
-    "name": "(Arcana Drama) DmaxDrama",
+    "name": "Yeliseyup • (Arcana Drama) DmaxDrama",
     "source": "ArcanaDrama",
     "available": true,
     "fileSize": 16292,
     "fileHash": "sha256-3a7ea592827b148395e0b10de0f187dc65cc98e04a15f6304944b6bcb9f16e7d"
   },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaDramaBox.cs3?v=9a873606cb207251d22cd17c8835be34d1830a7eab7288b49d21e3d273496576": {
-    "name": "(Arcana Drama) DramaBox",
+    "name": "Yeliseyup • (Arcana Drama) DramaBox",
     "source": "ArcanaDrama",
     "available": true,
     "fileSize": 24126,
     "fileHash": "sha256-9a873606cb207251d22cd17c8835be34d1830a7eab7288b49d21e3d273496576"
   },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaDramaDizilerim.cs3?v=c8d02f8d56cc2efa691916daddf5aa569bba363245321f8716f33e0d89b038c6": {
-    "name": "(Arcana Drama) Dizilerim",
+    "name": "Yeliseyup • (Arcana Drama) Dizilerim",
     "source": "ArcanaDrama",
     "available": true,
     "fileSize": 53526,
     "fileHash": "sha256-c8d02f8d56cc2efa691916daddf5aa569bba363245321f8716f33e0d89b038c6"
   },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaDramaDunyam.cs3?v=6bc08a482bc2ba07d22132bc9a803fbbea551f6947472df96241da52ba2696ce": {
-    "name": "(Arcana Drama) DramaDünyam",
+    "name": "Yeliseyup • (Arcana Drama) DramaDünyam",
     "source": "ArcanaDrama",
     "available": true,
     "fileSize": 72093,
     "fileHash": "sha256-6bc08a482bc2ba07d22132bc9a803fbbea551f6947472df96241da52ba2696ce"
   },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaDramaTR.cs3?v=42bc02a1abe37b104308cacd59e976bfd69e7d73eb27373aec73ecf38a459e0e": {
-    "name": "(Arcana Drama) TR",
+    "name": "Yeliseyup • (Arcana Drama) TR",
     "source": "ArcanaDrama",
     "available": true,
     "fileSize": 34354,
     "fileHash": "sha256-42bc02a1abe37b104308cacd59e976bfd69e7d73eb27373aec73ecf38a459e0e"
   },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaDramaVakti.cs3?v=8ef656f93f3e58b662d3a585b346d95d36112b910651f176faeb48657f534fbd": {
-    "name": "(Arcana Drama) Vakti",
+    "name": "Yeliseyup • (Arcana Drama) Vakti",
     "source": "ArcanaDrama",
     "available": true,
     "fileSize": 46849,
     "fileHash": "sha256-8ef656f93f3e58b662d3a585b346d95d36112b910651f176faeb48657f534fbd"
   },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaDramaWaveTR.cs3?v=85c99f1b54e632fd34d185692576e406f6de777ca8333d8dffe06a0a037ef5a6": {
-    "name": "(Arcana Drama) WaveTR",
+    "name": "Yeliseyup • (Arcana Drama) WaveTR",
     "source": "ArcanaDrama",
     "available": true,
     "fileSize": 25918,
     "fileHash": "sha256-85c99f1b54e632fd34d185692576e406f6de777ca8333d8dffe06a0a037ef5a6"
   },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaDramacix.cs3?v=ec6051b06299e3909a883da27659ecf6c66419ac6b6a99a720600cc62cc9b7af": {
-    "name": "(Arcana Drama) Cix",
+    "name": "Yeliseyup • (Arcana Drama) Cix",
     "source": "ArcanaDrama",
     "available": true,
     "fileSize": 75393,
     "fileHash": "sha256-ec6051b06299e3909a883da27659ecf6c66419ac6b6a99a720600cc62cc9b7af"
   },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaFreeDrama.cs3?v=b07aaf0a0c4132cbe611f0d5fd255909bb308d485cdbb209a70c1036be00beb5": {
-    "name": "(Arcana Drama) FreeDrama",
+    "name": "Yeliseyup • (Arcana Drama) FreeDrama",
     "source": "ArcanaDrama",
     "available": true,
     "fileSize": 15414,
     "fileHash": "sha256-b07aaf0a0c4132cbe611f0d5fd255909bb308d485cdbb209a70c1036be00beb5"
   },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaFullDrama.cs3?v=bdd5a252e76c17260ed5b41c72437d0ebb4d2166d27ee31881b57847ed82201f": {
-    "name": "(Arcana Drama) FullDrama",
+    "name": "Yeliseyup • (Arcana Drama) FullDrama",
     "source": "ArcanaDrama",
     "available": true,
     "fileSize": 57282,
     "fileHash": "sha256-bdd5a252e76c17260ed5b41c72437d0ebb4d2166d27ee31881b57847ed82201f"
   },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaGreatDrama.cs3?v=33a111c0f1ba633c10db32ba836a849e857dd6fb576998d17ca9cd3cd24be440": {
-    "name": "(Arcana Drama) GreatDrama",
+    "name": "Yeliseyup • (Arcana Drama) GreatDrama",
     "source": "ArcanaDrama",
     "available": true,
     "fileSize": 11212,
     "fileHash": "sha256-33a111c0f1ba633c10db32ba836a849e857dd6fb576998d17ca9cd3cd24be440"
   },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaHiDrama.cs3?v=3fc4f3c88ec6289166025ecbb6085bc6970481152f3e64476f6e553372fa0fcb": {
-    "name": "(Arcana Drama) HiDrama",
+    "name": "Yeliseyup • (Arcana Drama) HiDrama",
     "source": "ArcanaDrama",
     "available": true,
     "fileSize": 15256,
     "fileHash": "sha256-3fc4f3c88ec6289166025ecbb6085bc6970481152f3e64476f6e553372fa0fcb"
   },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaIzleGec.cs3?v=7ed67e7346232fe3bcc477637e3892eededbf320188976091b80e7bc043ac017": {
-    "name": "(Arcana Drama) İzleGeç",
+    "name": "Yeliseyup • (Arcana Drama) İzleGeç",
     "source": "ArcanaDrama",
     "available": true,
     "fileSize": 30951,
     "fileHash": "sha256-7ed67e7346232fe3bcc477637e3892eededbf320188976091b80e7bc043ac017"
   },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaLiderDrama.cs3?v=cd54c9ddf895a9e1559950995a5793cd737ff6bb5fe543f317faef0656b7ed53": {
-    "name": "(Arcana Drama) LiderDrama",
+    "name": "Yeliseyup • (Arcana Drama) LiderDrama",
     "source": "ArcanaDrama",
     "available": true,
     "fileSize": 105329,
     "fileHash": "sha256-cd54c9ddf895a9e1559950995a5793cd737ff6bb5fe543f317faef0656b7ed53"
   },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaLiderShort.cs3?v=1cd5051b318a7b2954d9b8fd94cb7af64759d1e3c5ef2b70a5e98f8bf2b48161": {
-    "name": "(Arcana Drama) LiderShort",
+    "name": "Yeliseyup • (Arcana Drama) LiderShort",
     "source": "ArcanaDrama",
     "available": true,
     "fileSize": 56019,
     "fileHash": "sha256-1cd5051b318a7b2954d9b8fd94cb7af64759d1e3c5ef2b70a5e98f8bf2b48161"
   },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaLoveDrama.cs3?v=b490f2dccfb41b993fd26a4260b65cddae8a40390c8d03561c186132eeb87a9c": {
-    "name": "(Arcana Drama) LoveDrama",
+    "name": "Yeliseyup • (Arcana Drama) LoveDrama",
     "source": "ArcanaDrama",
     "available": true,
     "fileSize": 11877,
     "fileHash": "sha256-b490f2dccfb41b993fd26a4260b65cddae8a40390c8d03561c186132eeb87a9c"
   },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaMicroDrama.cs3?v=5384d3c05cb76262d5610d23bd6c4884772980b8865ec84e326e25d554cfea2a": {
-    "name": "(Arcana Drama) MicroDrama",
+    "name": "Yeliseyup • (Arcana Drama) MicroDrama",
     "source": "ArcanaDrama",
     "available": true,
     "fileSize": 11055,
     "fileHash": "sha256-5384d3c05cb76262d5610d23bd6c4884772980b8865ec84e326e25d554cfea2a"
   },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaMiniDiziIzle.cs3?v=8dafad7854d98be2dbc1f3b378f6733b00b7f694b3607fb594d0b3c2a85d75be": {
-    "name": "(Arcana Drama) MiniDiziİzle",
+    "name": "Yeliseyup • (Arcana Drama) MiniDiziİzle",
     "source": "ArcanaDrama",
     "available": true,
     "fileSize": 58226,
     "fileHash": "sha256-8dafad7854d98be2dbc1f3b378f6733b00b7f694b3607fb594d0b3c2a85d75be"
   },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaMinuteDrama.cs3?v=beb4918fe511c2e67416bfbbf55abd0e0af0d4185a1201b29eb3759644a6ffc6": {
-    "name": "(Arcana Drama) MinuteDrama",
+    "name": "Yeliseyup • (Arcana Drama) MinuteDrama",
     "source": "ArcanaDrama",
     "available": true,
     "fileSize": 20583,
     "fileHash": "sha256-beb4918fe511c2e67416bfbbf55abd0e0af0d4185a1201b29eb3759644a6ffc6"
   },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaMuseDrama.cs3?v=5ac94bca82f6869b95a9da35e87327f69c7b3f03815f816fff39646085186fb8": {
-    "name": "(Arcana Drama) MuseDrama",
+    "name": "Yeliseyup • (Arcana Drama) MuseDrama",
     "source": "ArcanaDrama",
     "available": true,
     "fileSize": 18972,
     "fileHash": "sha256-5ac94bca82f6869b95a9da35e87327f69c7b3f03815f816fff39646085186fb8"
   },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaMyDrama.cs3?v=4b0198224c31ccf94a525193bc675dfbd8a97065d83a8ab5f9f744bc664412e7": {
-    "name": "(Arcana Drama) MyDrama",
+    "name": "Yeliseyup • (Arcana Drama) MyDrama",
     "source": "ArcanaDrama",
     "available": true,
     "fileSize": 19056,
     "fileHash": "sha256-4b0198224c31ccf94a525193bc675dfbd8a97065d83a8ab5f9f744bc664412e7"
   },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaNarto.cs3?v=706c839082cde124f2b4531115cf4bcf92224dbd709cb4f9638bfed8bd75e101": {
-    "name": "(Arcana Drama) Narto",
+    "name": "Yeliseyup • (Arcana Drama) Narto",
     "source": "ArcanaDrama",
     "available": true,
     "fileSize": 56764,
     "fileHash": "sha256-706c839082cde124f2b4531115cf4bcf92224dbd709cb4f9638bfed8bd75e101"
   },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaNetShort.cs3?v=fd9e6d30acf8afe45fb22195e486b5b276986ba159b43dda567777a0e5268d16": {
-    "name": "(Arcana Drama) NetShort",
+    "name": "Yeliseyup • (Arcana Drama) NetShort",
     "source": "ArcanaDrama",
     "available": true,
     "fileSize": 27153,
     "fileHash": "sha256-fd9e6d30acf8afe45fb22195e486b5b276986ba159b43dda567777a0e5268d16"
   },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaOiDrama.cs3?v=31c5e5eb700d5b3d92064405b2f4dd724d9def03b913b6844ddc41e559bc2253": {
-    "name": "(Arcana Drama) OiDrama",
+    "name": "Yeliseyup • (Arcana Drama) OiDrama",
     "source": "ArcanaDrama",
     "available": true,
     "fileSize": 16711,
     "fileHash": "sha256-31c5e5eb700d5b3d92064405b2f4dd724d9def03b913b6844ddc41e559bc2253"
   },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaShortMax.cs3?v=237d16123c1d954f915f6d3e24b8618e5191713e4ad381fa7874184354a72304": {
-    "name": "(Arcana Drama) ShortMax",
+    "name": "Yeliseyup • (Arcana Drama) ShortMax",
     "source": "ArcanaDrama",
     "available": true,
     "fileSize": 13723,
     "fileHash": "sha256-237d16123c1d954f915f6d3e24b8618e5191713e4ad381fa7874184354a72304"
   },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaShortizle.cs3?v=7fe7540579262bf8468484ef54f12ef3ec44919d8510cc5158c4a6fca630dbf0": {
-    "name": "(Arcana Drama) Shortİzle",
+    "name": "Yeliseyup • (Arcana Drama) Shortİzle",
     "source": "ArcanaDrama",
     "available": true,
     "fileSize": 49928,
     "fileHash": "sha256-7fe7540579262bf8468484ef54f12ef3ec44919d8510cc5158c4a6fca630dbf0"
   },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaShotShort.cs3?v=328c48b582055cff7be4392fc31dedc25d74deff9ea9ebb46b1228f85f0148af": {
-    "name": "(Arcana Drama) ShotShort",
+    "name": "Yeliseyup • (Arcana Drama) ShotShort",
     "source": "ArcanaDrama",
     "available": true,
     "fileSize": 19821,
     "fileHash": "sha256-328c48b582055cff7be4392fc31dedc25d74deff9ea9ebb46b1228f85f0148af"
   },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaTryDrama.cs3?v=6ecc13ac788c9c292a3230a1a7e86aa105f41aa2ab8443f54058ddaf24cc1392": {
-    "name": "(Arcana Drama) TryDrama",
+    "name": "Yeliseyup • (Arcana Drama) TryDrama",
     "source": "ArcanaDrama",
     "available": true,
     "fileSize": 20978,
     "fileHash": "sha256-6ecc13ac788c9c292a3230a1a7e86aa105f41aa2ab8443f54058ddaf24cc1392"
   },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaVerticalShorts.cs3?v=84a054f20a518b95cc014e684534c955e5235292d3bb1db054d05535d7991040": {
-    "name": "(Arcana Drama) VerticalShorts",
+    "name": "Yeliseyup • (Arcana Drama) VerticalShorts",
     "source": "ArcanaDrama",
     "available": true,
     "fileSize": 83288,
     "fileHash": "sha256-84a054f20a518b95cc014e684534c955e5235292d3bb1db054d05535d7991040"
   },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaWioShort.cs3?v=0c01871e93e56bf3866c877f2626e9e62a1e3c88e0c0441794670b085f624a31": {
-    "name": "(Arcana Drama) WioShort",
+    "name": "Yeliseyup • (Arcana Drama) WioShort",
     "source": "ArcanaDrama",
     "available": true,
     "fileSize": 17160,
     "fileHash": "sha256-0c01871e93e56bf3866c877f2626e9e62a1e3c88e0c0441794670b085f624a31"
   },
   "https://raw.githubusercontent.com/sika200581/cloudstream-live-hub/main/KickDiscover.cs3": {
-    "name": "Kick Discover",
+    "name": "Yeliseyup • Kick Discover",
     "source": "Live Hub",
     "available": true,
     "fileSize": 56239,
     "fileHash": "sha256-da5e511983c2e57fe6468aec66addea05d645b60b8c0f3d830ae42be8be12efc"
   },
   "https://raw.githubusercontent.com/sika200581/cloudstream-live-hub/main/LiveHub-v4.cs3": {
-    "name": "Live Hub",
+    "name": "Yeliseyup • Live Hub",
     "source": "Live Hub",
     "available": true,
     "fileSize": 124518,
     "fileHash": "sha256-3b47e07ae249aa29f447743f5a219e2636b90fc3e7c10bd9e8c64920d492704c"
   },
   "https://raw.githubusercontent.com/sika200581/cloudstream-live-hub/main/RumbleDiscover-v6.cs3": {
-    "name": "Rumble Discover",
+    "name": "Yeliseyup • Rumble Discover",
     "source": "Live Hub",
     "available": true,
     "fileSize": 26484,
     "fileHash": "sha256-23739964011e2eba2b6420e5fd83e777d1ea4538081b91f3d000eeb3adadd265"
   },
   "https://raw.githubusercontent.com/sika200581/cloudstream-live-hub/main/TwitchDiscover.cs3": {
-    "name": "Twitch Discover",
+    "name": "Yeliseyup • Twitch Discover",
     "source": "Live Hub",
     "available": true,
     "fileSize": 48413,
     "fileHash": "sha256-69f300f6d1748e879f066166090ee9134929707ef811493a4d517294cfc7a5b4"
   },
   "https://raw.githubusercontent.com/sika200581/cloudstream-live-hub/main/YouTubeLiveDiscover.cs3": {
-    "name": "YouTube Live Discover",
+    "name": "Yeliseyup • YouTube Live Discover",
     "source": "Live Hub",
     "available": true,
     "fileSize": 23562,
     "fileHash": "sha256-8e9b41982506eed58707dce20f3da133e4d671a6eb160b9da450182054776790"
+  },
+  "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/ArdaSpor.cs3?v=2944961cee66": {
+    "name": "Yeliseyup • ArdaSpor",
+    "source": "WioSpor",
+    "available": true,
+    "fileSize": 182830,
+    "fileHash": "sha256-2944961cee6655da0dacfd17feb7dd52a0739e5fcba1367c03766bae0a1843de"
+  },
+  "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/AtomSpor.cs3?v=bd733112e552": {
+    "name": "Yeliseyup • AtomSpor",
+    "source": "WioSpor",
+    "available": true,
+    "fileSize": 158179,
+    "fileHash": "sha256-bd733112e5527ee491ce087b139624711e7e575f504233d91a41f2a6be1a8a26"
+  },
+  "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/BasketballReplays.cs3?v=7842f847e93a": {
+    "name": "Yeliseyup • BasketballReplays",
+    "source": "WioSpor",
+    "available": true,
+    "fileSize": 190236,
+    "fileHash": "sha256-7842f847e93a3c44a18d8150a4fd5eb2ba77bd0739795867f23b041411f17715"
+  },
+  "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/BetmatikTV.cs3?v=ff17447c948b": {
+    "name": "Yeliseyup • BetmatikTV",
+    "source": "WioSpor",
+    "available": true,
+    "fileSize": 219083,
+    "fileHash": "sha256-ff17447c948bcd73f6935236ff878d83d903d9b2958fba35284dc0997c0ae9ca"
+  },
+  "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/BirdirbirIPTV.cs3?v=a57408a2254d": {
+    "name": "Yeliseyup • 1 v10 Spor",
+    "source": "WioSpor",
+    "available": true,
+    "fileSize": 238394,
+    "fileHash": "sha256-a57408a2254d21cabdfa52c8c08b051d7b2745e1cc54397a3f936741addf1a58"
+  },
+  "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/DomatesTV.cs3?v=a458f3331ff4": {
+    "name": "Yeliseyup • DomatesTV",
+    "source": "WioSpor",
+    "available": true,
+    "fileSize": 171289,
+    "fileHash": "sha256-a458f3331ff41fd1191a3ba07a5aaeabde10dc4b6aff953a8687abc2e1a0622c"
+  },
+  "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/JestYayin.cs3?v=b42b08a9105f": {
+    "name": "Yeliseyup • JestYayin",
+    "source": "WioSpor",
+    "available": true,
+    "fileSize": 235405,
+    "fileHash": "sha256-b42b08a9105f61305057fa928f01f7eff94e95fba04fd4dbaba7a37d990aacfa"
+  },
+  "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/KoolTV.cs3?v=bf354d6dcbf4": {
+    "name": "Yeliseyup • Kool TV",
+    "source": "WioSpor",
+    "available": true,
+    "fileSize": 26410,
+    "fileHash": "sha256-bf354d6dcbf40c47e473f8987ac62503ec63fbc71fb0dda686fa4dc38fc766f7"
+  },
+  "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/KralSporHD.cs3?v=62c6cd0bd055": {
+    "name": "Yeliseyup • KralSporHD",
+    "source": "WioSpor",
+    "available": true,
+    "fileSize": 176010,
+    "fileHash": "sha256-62c6cd0bd05570fa39c84f529de619ac61fe2b2d7fab83603311ab4af35ebb29"
+  },
+  "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/LeoTV.cs3?v=dbce2939ae71": {
+    "name": "Yeliseyup • LeoTV",
+    "source": "WioSpor",
+    "available": true,
+    "fileSize": 157849,
+    "fileHash": "sha256-dbce2939ae71d3d7e2f3ba69eab4e09a36689050eca6e5a91202280afddb9b3e"
+  },
+  "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/MahsunSports.cs3?v=25e1f1d1f863": {
+    "name": "Yeliseyup • MahsunSports",
+    "source": "WioSpor",
+    "available": true,
+    "fileSize": 178888,
+    "fileHash": "sha256-25e1f1d1f863015e5c530db2be18148158281e4663e845bc46eea7be0306ded6"
+  },
+  "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/NetVGold.cs3?v=c9c5ba8d9cae": {
+    "name": "Yeliseyup • NetVGold",
+    "source": "WioSpor",
+    "available": true,
+    "fileSize": 230988,
+    "fileHash": "sha256-c9c5ba8d9caedc95e76ac87f121001d2f6b7da9316bedfcd144204945ee9bb24"
+  },
+  "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/PapazSports.cs3?v=1c6e2b5b8aca": {
+    "name": "Yeliseyup • PapazSports",
+    "source": "WioSpor",
+    "available": true,
+    "fileSize": 230234,
+    "fileHash": "sha256-1c6e2b5b8aca897fbe20b8e39636c1cb6d2cb155a02314a8efb5ab4aa82823d3"
+  },
+  "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/PatronHD.cs3?v=ee04166393f2": {
+    "name": "Yeliseyup • PatronHD",
+    "source": "WioSpor",
+    "available": true,
+    "fileSize": 219044,
+    "fileHash": "sha256-ee04166393f2320c11ed8722d209ab4b7ba0a2f1a1b32fbc5ed08560824d49b3"
+  },
+  "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/SelcukSports.cs3?v=2c7813632c35": {
+    "name": "Yeliseyup • SelcukSports",
+    "source": "WioSpor",
+    "available": true,
+    "fileSize": 174401,
+    "fileHash": "sha256-2c7813632c35dc645d652c03923124455b8acde7a8454cc922e65670b6ecf4b8"
+  },
+  "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/Streamed.cs3?v=779e29401bfa": {
+    "name": "Yeliseyup • Streamed",
+    "source": "WioSpor",
+    "available": true,
+    "fileSize": 169440,
+    "fileHash": "sha256-779e29401bfa0617bce8094d3ab5dfff85dfea354e79d88a70e24ed9fa4614b0"
+  },
+  "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/TRGoals.cs3?v=b6fd54dc05d4": {
+    "name": "Yeliseyup • TRGoals",
+    "source": "WioSpor",
+    "available": true,
+    "fileSize": 232719,
+    "fileHash": "sha256-b6fd54dc05d497e55c6476e00e7a594cdb69df610d2ba5c58e5ab378904c7dbd"
+  },
+  "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/Taraftarium24.cs3?v=e56f19bb0def": {
+    "name": "Yeliseyup • Taraftarium24",
+    "source": "WioSpor",
+    "available": true,
+    "fileSize": 175648,
+    "fileHash": "sha256-e56f19bb0defe1e321e964a5b30fc72759c5351c169fdfc8d476ffca858c4d69"
+  },
+  "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/VionTV.cs3?v=0ecdb893ac01": {
+    "name": "Yeliseyup • Mien TV",
+    "source": "WioSpor",
+    "available": true,
+    "fileSize": 161916,
+    "fileHash": "sha256-0ecdb893ac016c5083bba8be4487afac722132f6b7d3c5d9fde4e65cd57bf034"
   }
 }
