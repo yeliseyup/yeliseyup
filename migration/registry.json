@@ -1,0 +1,3912 @@
+{
+  "schemaVersion": 1,
+  "project": "Yeliseyup Original Platform",
+  "total": 260,
+  "policy": "Registry preserves provenance only. It does not assert ownership of existing third-party code or packages.",
+  "plugins": [
+    {
+      "id": "atv",
+      "currentName": "Yeliseyup • ATV",
+      "internalName": "ATV",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ATV/ATV.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "animetr",
+      "currentName": "Yeliseyup • AnimeTR",
+      "internalName": "AnimeTR",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AnimeTR/AnimeTR.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "animeler",
+      "currentName": "Yeliseyup • Animeler",
+      "internalName": "Animeler",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Animeler/Animeler.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "animexe",
+      "currentName": "Yeliseyup • Animexe",
+      "internalName": "Animexe",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Animexe/Animexe.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "anizmprovider",
+      "currentName": "Yeliseyup • Anizm",
+      "internalName": "AnizmProvider",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioAnime",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AnizmProvider/AnizmProvider.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "asyaanimeleri",
+      "currentName": "Yeliseyup • AsyaAnimeleri",
+      "internalName": "AsyaAnimeleri",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AsyaAnimeleri/AsyaAnimeleri.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "asyadizi",
+      "currentName": "Yeliseyup • AsyaDizi",
+      "internalName": "AsyaDizi",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AsyaDizi/AsyaDizi.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "asyafilmizle",
+      "currentName": "Yeliseyup • AsyaFilmIzle",
+      "internalName": "AsyaFilmIzle",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AsyaFilmIzle/AsyaFilmIzle.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "asyamax",
+      "currentName": "Yeliseyup • AsyaMax",
+      "internalName": "AsyaMax",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AsyaMax/AsyaMax.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "asyadizileriizle",
+      "currentName": "Yeliseyup • Asyadizileriizle",
+      "internalName": "Asyadizileriizle",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Asyadizileriizle/Asyadizileriizle.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "belgeselx",
+      "currentName": "Yeliseyup • BelgeselX",
+      "internalName": "BelgeselX",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BelgeselX/BelgeselX.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "bicaps",
+      "currentName": "Yeliseyup • BiCaps",
+      "internalName": "BiCaps",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BiCaps/BiCaps.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "bigbullpremium",
+      "currentName": "Yeliseyup • BigBullPremium",
+      "internalName": "BigBullPremium",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BigBullPremium/BigBullPremium.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "birasyadizi",
+      "currentName": "Yeliseyup • BirAsyaDizi",
+      "internalName": "BirAsyaDizi",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BirAsyaDizi/BirAsyaDizi.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "buzfilmizle3",
+      "currentName": "Yeliseyup • BuzFilmizle3",
+      "internalName": "BuzFilmizle3",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BuzFilmizle3/BuzFilmizle3.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "canlidizi",
+      "currentName": "Yeliseyup • CanliDizi",
+      "internalName": "CanliDizi",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CanliDizi/CanliDizi.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "canlitv",
+      "currentName": "Yeliseyup • CanliTV",
+      "internalName": "CanliTV",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CanliTV/CanliTV.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "cizgisite",
+      "currentName": "Yeliseyup • CizgiSite",
+      "internalName": "CizgiSite",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CizgiSite/CizgiSite.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "cizgivedizi",
+      "currentName": "Yeliseyup • CizgiVeDizi",
+      "internalName": "CizgiVeDizi",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CizgiVeDizi/CizgiVeDizi.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "ddizibox",
+      "currentName": "Yeliseyup • DDiziBox",
+      "internalName": "DDiziBox",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DDiziBox/DDiziBox.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "ddizimag",
+      "currentName": "Yeliseyup • DDizimag",
+      "internalName": "DDizimag",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DDizimag/DDizimag.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "dmax",
+      "currentName": "Yeliseyup • Dmax",
+      "internalName": "DMAX",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DMAX/DMAX.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "ddizi",
+      "currentName": "Yeliseyup • DDizi",
+      "internalName": "Ddizi",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Ddizi/Ddizi.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "diziabi",
+      "currentName": "Yeliseyup • DiziAbi",
+      "internalName": "DiziAbi",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziAbi/DiziAbi.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "dizibak",
+      "currentName": "Yeliseyup • DiziBak",
+      "internalName": "DiziBak",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziBak/DiziBak.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "dizibal",
+      "currentName": "Yeliseyup • DiziBal",
+      "internalName": "DiziBal",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziBal/DiziBal.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "dizibol",
+      "currentName": "Yeliseyup • DiziBol",
+      "internalName": "DiziBol",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziBol/DiziBol.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "dizican",
+      "currentName": "Yeliseyup • DiziCaN",
+      "internalName": "DiziCaN",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziCaN/DiziCaN.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "dizicehennemi",
+      "currentName": "Yeliseyup • DiziCehennemi",
+      "internalName": "DiziCehennemi",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziCehennemi/DiziCehennemi.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "dizidad",
+      "currentName": "Yeliseyup • DiziDad",
+      "internalName": "DiziDad",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziDad/DiziDad.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "dizifilmizle",
+      "currentName": "Yeliseyup • DiziFilmIzle",
+      "internalName": "DiziFilmIzle",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziFilmIzle/DiziFilmIzle.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "dizilife",
+      "currentName": "Yeliseyup • DiziLife",
+      "internalName": "DiziLife",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziLife/DiziLife.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "dizimom",
+      "currentName": "Yeliseyup • DiziMom",
+      "internalName": "DiziMom",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziMom/DiziMom.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "dizipal",
+      "currentName": "Yeliseyup • DiziPal",
+      "internalName": "DiziPal",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziPal/DiziPal.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "dizipod",
+      "currentName": "Yeliseyup • DiziPod",
+      "internalName": "DiziPod",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziPod/DiziPod.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "diziroll",
+      "currentName": "Yeliseyup • DiziRoll",
+      "internalName": "DiziRoll",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziRoll/DiziRoll.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "dizisol",
+      "currentName": "Yeliseyup • DiziSol",
+      "internalName": "DiziSol",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziSol/DiziSol.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "diziwatch",
+      "currentName": "Yeliseyup • DiziWatch",
+      "internalName": "DiziWatch",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziWatch/DiziWatch.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "diziyou",
+      "currentName": "Yeliseyup • DiziYou",
+      "internalName": "DiziYou",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziYou/DiziYou.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "diziasia",
+      "currentName": "Yeliseyup • Diziasia",
+      "internalName": "Diziasia",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Diziasia/Diziasia.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "dizibaba",
+      "currentName": "Yeliseyup • Dizibaba",
+      "internalName": "Dizibaba",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizibaba/Dizibaba.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "dizibox",
+      "currentName": "Yeliseyup • DiziBox",
+      "internalName": "Dizibox",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizibox/Dizibox.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "diziboxizle",
+      "currentName": "Yeliseyup • DiziboxIzle",
+      "internalName": "DiziboxIzle",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziboxIzle/DiziboxIzle.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "dizifon",
+      "currentName": "Yeliseyup • Dizifon",
+      "internalName": "Dizifon",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizifon/Dizifon.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "dizigom",
+      "currentName": "Yeliseyup • Dizigom",
+      "internalName": "Dizigom",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizigom/Dizigom.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "diziizle",
+      "currentName": "Yeliseyup • Diziizle",
+      "internalName": "Diziizle",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Diziizle/Diziizle.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "dizikorea3",
+      "currentName": "Yeliseyup • Dizikorea3",
+      "internalName": "Dizikorea3",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizikorea3/Dizikorea3.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "dizilab",
+      "currentName": "Yeliseyup • Dizilab",
+      "internalName": "Dizilab",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizilab/Dizilab.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "dizilla",
+      "currentName": "Yeliseyup • Dizilla",
+      "internalName": "Dizilla",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizilla/Dizilla.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "dizimanya",
+      "currentName": "Yeliseyup • Dizimanya",
+      "internalName": "Dizimanya",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizimanya/Dizimanya.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "dizirella",
+      "currentName": "Yeliseyup • DiziRella",
+      "internalName": "Dizirella",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizirella/Dizirella.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "dizist",
+      "currentName": "Yeliseyup • Dizist",
+      "internalName": "Dizist",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizist/Dizist.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "dramadizilerim",
+      "currentName": "Yeliseyup • DramaDizilerim",
+      "internalName": "DramaDizilerim",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DramaDizilerim/DramaDizilerim.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "dramadunyam",
+      "currentName": "Yeliseyup • Drama Dünyam",
+      "internalName": "DramaDunyam",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DramaDunyam/DramaDunyam.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "dramavakti",
+      "currentName": "Yeliseyup • DramaVakti",
+      "internalName": "DramaVakti",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DramaVakti/DramaVakti.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "filmburada",
+      "currentName": "Yeliseyup • FilmBurada",
+      "internalName": "FilmBurada",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmBurada/FilmBurada.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "filmdozu",
+      "currentName": "Yeliseyup • FilmDozu",
+      "internalName": "FilmDozu",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmDozu/FilmDozu.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "filmekseni",
+      "currentName": "Yeliseyup • FilmEkseni",
+      "internalName": "FilmEkseni",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmEkseni/FilmEkseni.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "filmkovasi",
+      "currentName": "Yeliseyup • FilmKovasi",
+      "internalName": "FilmKovasi",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmKovasi/FilmKovasi.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "filmmakinesi",
+      "currentName": "Yeliseyup • FilmMakinesi",
+      "internalName": "FilmMakinesi",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmMakinesi/FilmMakinesi.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "filmmakinesi2",
+      "currentName": "Yeliseyup • FilmMakinesi2",
+      "internalName": "FilmMakinesi2",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmMakinesi2/FilmMakinesi2.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "filmmodu",
+      "currentName": "Yeliseyup • FilmModu",
+      "internalName": "FilmModu",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmModu/FilmModu.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "filmcibaba",
+      "currentName": "Yeliseyup • FilmciBaba",
+      "internalName": "FilmciBaba",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmciBaba/FilmciBaba.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "filmgecesi",
+      "currentName": "Yeliseyup • Filmgecesi",
+      "internalName": "Filmgecesi",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Filmgecesi/Filmgecesi.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "filmifullizle",
+      "currentName": "Yeliseyup • FilmiFullizle",
+      "internalName": "FilmiFullizle",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmiFullizle/FilmiFullizle.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "filmizle",
+      "currentName": "Yeliseyup • Filmizle",
+      "internalName": "Filmizle",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Filmizle/Filmizle.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "filmizlech",
+      "currentName": "Yeliseyup • FilmizleCH",
+      "internalName": "FilmizleCH",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmizleCH/FilmizleCH.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "filmizlehell",
+      "currentName": "Yeliseyup • FilmizleHell",
+      "internalName": "FilmizleHell",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmizleHell/FilmizleHell.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "filmizyon",
+      "currentName": "Yeliseyup • Filmizyon",
+      "internalName": "Filmizyon",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Filmizyon/Filmizyon.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "filmmirasim",
+      "currentName": "Yeliseyup • Filmmirasim",
+      "internalName": "Filmmirasim",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Filmmirasim/Filmmirasim.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "fullhdfilm",
+      "currentName": "Yeliseyup • FullHDFilm",
+      "internalName": "FullHDFilm",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FullHDFilm/FullHDFilm.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "fullhdfilmizlesene",
+      "currentName": "Yeliseyup • FullHDFilmizlesene",
+      "internalName": "FullHDFilmizlesene",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FullHDFilmizlesene/FullHDFilmizlesene.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "hdfilmcehennemi",
+      "currentName": "Yeliseyup • HDFilmCehennemi",
+      "internalName": "HDFilmCehennemi",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmCehennemi/HDFilmCehennemi.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "hdfilmcehennemi2",
+      "currentName": "Yeliseyup • HDFilmCehennemi2",
+      "internalName": "HDFilmCehennemi2",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmCehennemi2/HDFilmCehennemi2.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "hdfilmdelisi",
+      "currentName": "Yeliseyup • HDFilmDelisi",
+      "internalName": "HDFilmDelisi",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmDelisi/HDFilmDelisi.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "hdfilmizlebest",
+      "currentName": "Yeliseyup • HDFilmizleBest",
+      "internalName": "HDFilmizleBest",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmizleBest/HDFilmizleBest.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "inattv",
+      "currentName": "Yeliseyup • InatTV",
+      "internalName": "InatTV",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/InatTV/InatTV.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "izle7",
+      "currentName": "Yeliseyup • Izle7",
+      "internalName": "Izle7",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Izle7/Izle7.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "izlefilm",
+      "currentName": "Yeliseyup • IzleFilm",
+      "internalName": "IzleFilm",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/IzleFilm/IzleFilm.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "jetfilmizle",
+      "currentName": "Yeliseyup • JetFilmizle",
+      "internalName": "JetFilmizle",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/JetFilmizle/JetFilmizle.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "kanald",
+      "currentName": "Yeliseyup • KanalD",
+      "internalName": "KanalD",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KanalD/KanalD.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "koreanturk",
+      "currentName": "Yeliseyup • KoreanTurk",
+      "internalName": "KoreanTurk",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KoreanTurk/KoreanTurk.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "kralfilmizle",
+      "currentName": "Yeliseyup • KralFilmizle",
+      "internalName": "KralFilmizle",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KralFilmizle/KralFilmizle.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "kultfilmler",
+      "currentName": "Yeliseyup • KultFilmler",
+      "internalName": "Kultfilmler",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Kultfilmler/Kultfilmler.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "lovefilm",
+      "currentName": "Yeliseyup • LoveFilm",
+      "internalName": "LoveFilm",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/LoveFilm/LoveFilm.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "minidiziizle",
+      "currentName": "Yeliseyup • Mini Dizi İzle",
+      "internalName": "MiniDiziIzle",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MiniDiziIzle/MiniDiziIzle.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "minikacocuk",
+      "currentName": "Yeliseyup • MinikaCocuk",
+      "internalName": "MinikaCocuk",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MinikaCocuk/MinikaCocuk.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "minikago",
+      "currentName": "Yeliseyup • MinikaGO",
+      "internalName": "MinikaGO",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MinikaGO/MinikaGO.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "netfilmizle",
+      "currentName": "Yeliseyup • NetFilmizle",
+      "internalName": "NetFilmizle",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/NetFilmizle/NetFilmizle.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "nowtv",
+      "currentName": "Yeliseyup • NowTV",
+      "internalName": "NowTV",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/NowTV/NowTV.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "onepacetr",
+      "currentName": "Yeliseyup • Onepacetr",
+      "internalName": "Onepacetr",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Onepacetr/Onepacetr.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "onlinedizi",
+      "currentName": "Yeliseyup • OnlineDizi",
+      "internalName": "OnlineDizi",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/OnlineDizi/OnlineDizi.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "onlinefilmizle",
+      "currentName": "Yeliseyup • OnlineFilmizle",
+      "internalName": "OnlineFilmizle",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/OnlineFilmizle/OnlineFilmizle.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "puhutv",
+      "currentName": "Yeliseyup • PuhuTV",
+      "internalName": "PuhuTV",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/PuhuTV/PuhuTV.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "rectv",
+      "currentName": "Yeliseyup • RecTV",
+      "internalName": "RecTV",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSpor",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RecTV/RecTV.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "roketdizi",
+      "currentName": "Yeliseyup • RoketDizi",
+      "internalName": "RoketDizi",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RoketDizi/RoketDizi.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "seicode",
+      "currentName": "Yeliseyup • SeiCode",
+      "internalName": "SeiCode",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SeiCode/SeiCode.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "selcukflix",
+      "currentName": "Yeliseyup • SelcukFlix",
+      "internalName": "SelcukFlix",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SelcukFlix/SelcukFlix.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "setfilmizle",
+      "currentName": "Yeliseyup • SetFilmIzle",
+      "internalName": "SetFilmIzle",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SetFilmIzle/SetFilmIzle.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "sezonlukdizi",
+      "currentName": "Yeliseyup • SezonlukDizi",
+      "internalName": "Sezonlukdizi",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Sezonlukdizi/Sezonlukdizi.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "shortizle",
+      "currentName": "Yeliseyup • Shortizle",
+      "internalName": "Shortizle",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Shortizle/Shortizle.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "showtv",
+      "currentName": "Yeliseyup • ShowTV",
+      "internalName": "ShowTV",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ShowTV/ShowTV.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "sinemacx",
+      "currentName": "Yeliseyup • SinemaCX",
+      "internalName": "SinemaCX",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SinemaCX/SinemaCX.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "sinemaizle",
+      "currentName": "Yeliseyup • SinemaIzle",
+      "internalName": "SinemaIzle",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SinemaIzle/SinemaIzle.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "sinemakolik",
+      "currentName": "Yeliseyup • Sinemakolik",
+      "internalName": "Sinemakolik",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Sinemakolik/Sinemakolik.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "sinemetrik",
+      "currentName": "Yeliseyup • Sinemetrik",
+      "internalName": "Sinemetrik",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Sinemetrik/Sinemetrik.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "sinezy",
+      "currentName": "Yeliseyup • Sinezy",
+      "internalName": "Sinezy",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Sinezy/Sinezy.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "sonanime",
+      "currentName": "Yeliseyup • SonAnime",
+      "internalName": "SonAnime",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SonAnime/SonAnime.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "startv",
+      "currentName": "Yeliseyup • StarTV",
+      "internalName": "StarTV",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/StarTV/StarTV.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "streamimdb",
+      "currentName": "Yeliseyup • StreamImdb",
+      "internalName": "StreamImdb",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/StreamImdb/StreamImdb.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "tlctr",
+      "currentName": "Yeliseyup • Tlctr",
+      "internalName": "TLCtr",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TLCtr/TLCtr.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "trt1",
+      "currentName": "Yeliseyup • TRT1",
+      "internalName": "TRT1",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TRT1/TRT1.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "tv2",
+      "currentName": "Yeliseyup • TV2",
+      "internalName": "TV2",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TV2/TV2.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "tv8",
+      "currentName": "Yeliseyup • TV8",
+      "internalName": "TV8",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TV8/TV8.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "toruko",
+      "currentName": "Yeliseyup • Toruko",
+      "internalName": "Toruko",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Toruko/Toruko.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "trdiziizle",
+      "currentName": "Yeliseyup • TrDiziIzle",
+      "internalName": "TrDiziIzle",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TrDiziIzle/TrDiziIzle.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "turkanimetv",
+      "currentName": "Yeliseyup • TurkAnimeTV",
+      "internalName": "TurkAnimeTV",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TurkAnimeTV/TurkAnimeTV.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "turkcecizgifilmarsivi",
+      "currentName": "Yeliseyup • TurkceCizgiFilmArsivi",
+      "internalName": "TurkceCizgiFilmArsivi",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TurkceCizgiFilmArsivi/TurkceCizgiFilmArsivi.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "turkcedizi",
+      "currentName": "Yeliseyup • TurkceDizi",
+      "internalName": "TurkceDizi",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TurkceDizi/TurkceDizi.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "tvdiziler",
+      "currentName": "Yeliseyup • TvDiziler",
+      "internalName": "TvDiziler",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TvDiziler/TvDiziler.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "ultrafilmizle",
+      "currentName": "Yeliseyup • UltraFilmizle",
+      "internalName": "UltraFilmizle",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/UltraFilmizle/UltraFilmizle.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "venusfilmizle",
+      "currentName": "Yeliseyup • VenusFilmizle",
+      "internalName": "VenusFilmizle",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/VenusFilmizle/VenusFilmizle.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "webfilmizle",
+      "currentName": "Yeliseyup • WebFilmizle",
+      "internalName": "WebFilmizle",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WebFilmizle/WebFilmizle.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "webdramaturkey2",
+      "currentName": "Yeliseyup • WebdramaTurkey2",
+      "internalName": "WebdramaTurkey2",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WebdramaTurkey2/WebdramaTurkey2.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "weboo",
+      "currentName": "Yeliseyup • Weboo",
+      "internalName": "Weboo",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Weboo/Weboo.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "webteizle",
+      "currentName": "Yeliseyup • WebteIzle",
+      "internalName": "WebteIzle",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WebteIzle/WebteIzle.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "yabancidizi",
+      "currentName": "Yeliseyup • YabanciDizi",
+      "internalName": "Yabancidizi",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Yabancidizi/Yabancidizi.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "yerlidiziler",
+      "currentName": "Yeliseyup • YerliDiziler",
+      "internalName": "YerliDiziler",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YerliDiziler/YerliDiziler.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "yesilcamtv",
+      "currentName": "Yeliseyup • YesilCamTv",
+      "internalName": "YesilCamTv",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YesilCamTv/YesilCamTv.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "youtubedizifilm",
+      "currentName": "Yeliseyup • YouTubeDiziFilm",
+      "internalName": "YouTubeDiziFilm",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YouTubeDiziFilm/YouTubeDiziFilm.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "zipfilmizle",
+      "currentName": "Yeliseyup • ZipFilmizle",
+      "internalName": "ZipFilmizle",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ZipFilmizle/ZipFilmizle.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "wiosinema",
+      "currentName": "Yeliseyup • Sinema Merkezi",
+      "internalName": "WioSinema",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSinema",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WioSinema/WioSinema.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "turkishcinestream",
+      "currentName": "Yeliseyup • TurkishCineStream",
+      "internalName": "TurkishCineStream",
+      "currentAuthors": [
+        "Wiojelt",
+        "megix"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioCinema",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TurkishCineStream/TurkishCineStream.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "dizipalhub",
+      "currentName": "Yeliseyup • DiziPalHub",
+      "internalName": "DiziPalHub",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSinema",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziPalHub/DiziPalHub.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "hdfilmizleink",
+      "currentName": "Yeliseyup • HDFilmIzleInk",
+      "internalName": "HDFilmIzleInk",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSinema",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmIzleInk/HDFilmIzleInk.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "hdfilmizlevip",
+      "currentName": "Yeliseyup • HDFilmIzleVip",
+      "internalName": "HDFilmIzleVip",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSinema",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmIzleVip/HDFilmIzleVip.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "liderfilmizle",
+      "currentName": "Yeliseyup • LiderFilmIzle",
+      "internalName": "LiderFilmIzle",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSinema",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/LiderFilmIzle/LiderFilmIzle.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "powersinema",
+      "currentName": "Yeliseyup • PowerSinema",
+      "internalName": "PowerSinema",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSinema",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/PowerSinema/PowerSinema.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "sinematv",
+      "currentName": "Yeliseyup • SinemaTV",
+      "internalName": "SinemaTV",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSinema",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SinemaTV/SinemaTV.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "catcast",
+      "currentName": "Yeliseyup • Catcast TV",
+      "internalName": "Catcast",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSinema",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Catcast/Catcast.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "deokwave",
+      "currentName": "Yeliseyup • Deokwave",
+      "internalName": "Deokwave",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioAnime",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Deokwave/Deokwave.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "tranimaci",
+      "currentName": "Yeliseyup • TRanimaci",
+      "internalName": "TRanimaci",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioAnime",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TRanimaci/TRanimaci.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "webdramaturkey",
+      "currentName": "Yeliseyup • WebDramaTurkey",
+      "internalName": "WebDramaTurkey",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioAsya",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WebDramaTurkey/WebDramaTurkey.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "wfilmizle",
+      "currentName": "Yeliseyup • Wfilmizle",
+      "internalName": "Wfilmizle",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSinema",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Wfilmizle/Wfilmizle.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "wiospor",
+      "currentName": "Yeliseyup • Spor Merkezi",
+      "internalName": "WioSpor",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSpor",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WioSpor/WioSpor.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "ardaspor",
+      "currentName": "Yeliseyup • ArdaSpor",
+      "internalName": "ArdaSpor",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSpor",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArdaSpor/ArdaSpor.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "basketballvideo",
+      "currentName": "Yeliseyup • BasketballVideo",
+      "internalName": "BasketballVideo",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSpor",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BasketballVideo/BasketballVideo.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "betmatiktv",
+      "currentName": "Yeliseyup • BetmatikTV",
+      "internalName": "BetmatikTV",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSpor",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BetmatikTV/BetmatikTV.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "beyazelma",
+      "currentName": "Yeliseyup • BeyazElma",
+      "internalName": "BeyazElma",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSpor",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BeyazElma/BeyazElma.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "jestyayin",
+      "currentName": "Yeliseyup • JestYayin",
+      "internalName": "JestYayin",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSpor",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/JestYayin/JestYayin.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "mahsunsports",
+      "currentName": "Yeliseyup • MahsunSports",
+      "internalName": "MahsunSports",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSpor",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MahsunSports/MahsunSports.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "papazsports",
+      "currentName": "Yeliseyup • PapazSports",
+      "internalName": "PapazSports",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSpor",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/PapazSports/PapazSports.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "patronhd",
+      "currentName": "Yeliseyup • PatronHD",
+      "internalName": "PatronHD",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSpor",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/PatronHD/PatronHD.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "selcuksports",
+      "currentName": "Yeliseyup • SelcukSports",
+      "internalName": "SelcukSports",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSpor",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SelcukSports/SelcukSports.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "taraftarium24",
+      "currentName": "Yeliseyup • Taraftarium24",
+      "internalName": "Taraftarium24",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSpor",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Taraftarium24/Taraftarium24.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "trgoals",
+      "currentName": "Yeliseyup • TRGoals",
+      "internalName": "TRGoals",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSpor",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TRGoals/TRGoals.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "atomspor",
+      "currentName": "Yeliseyup • AtomSpor",
+      "internalName": "AtomSpor",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSpor",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AtomSpor/AtomSpor.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "stbtv",
+      "currentName": "Yeliseyup • StbTV",
+      "internalName": "StbTV",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSpor",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/StbTV/StbTV.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "aslantv",
+      "currentName": "Yeliseyup • AslanTV",
+      "internalName": "AslanTV",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSpor",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AslanTV/AslanTV.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "koalatv",
+      "currentName": "Yeliseyup • KoalaTV",
+      "internalName": "KoalaTV",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSpor",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KoalaTV/KoalaTV.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "newtvlive",
+      "currentName": "Yeliseyup • NewTVLive",
+      "internalName": "NewTVLive",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSpor",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/NewTVLive/NewTVLive.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "ciftd2m",
+      "currentName": "Yeliseyup • çiftd2m",
+      "internalName": "CiftD2M",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSpor",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CiftD2M/CiftD2M.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "timstreams",
+      "currentName": "Yeliseyup • TimStreams",
+      "internalName": "TimStreams",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSpor",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TimStreams/TimStreams.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "anizium",
+      "currentName": "Yeliseyup • Anizium",
+      "internalName": "Anizium",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioAnime",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Anizium/Anizium.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "turkanime",
+      "currentName": "Yeliseyup • TürkAnime (o7)",
+      "internalName": "TurkAnime",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioAnime",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TurkAnime/TurkAnime.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "diziasya",
+      "currentName": "Yeliseyup • DiziAsya",
+      "internalName": "DiziAsya",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioAsya",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziAsya/DiziAsya.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "dizikorea",
+      "currentName": "Yeliseyup • DiziKorea",
+      "internalName": "DiziKorea",
+      "currentAuthors": [
+        "Wiojelt",
+        "CloudStreamTR",
+        "kraptor"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioAsya",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziKorea/DiziKorea.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "trasyalog",
+      "currentName": "Yeliseyup • TRasyalog",
+      "internalName": "TRasyalog",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioAsya",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TRasyalog/TRasyalog.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "hintfilmizle",
+      "currentName": "Yeliseyup • HintFilmİzle",
+      "internalName": "HintFilmIzle",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioAsya",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HintFilmIzle/HintFilmIzle.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "netshort",
+      "currentName": "Yeliseyup • NetShort",
+      "internalName": "NetShort",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioDrama",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/NetShort/NetShort.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "wioshort",
+      "currentName": "Yeliseyup • Kısa Dizi",
+      "internalName": "WioShort",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioDrama",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WioShort/WioShort.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "trydrama",
+      "currentName": "Yeliseyup • TryDrama",
+      "internalName": "TryDrama",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioDrama",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TryDrama/TryDrama.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "greatdrama",
+      "currentName": "Yeliseyup • greatDRAMA",
+      "internalName": "GreatDrama",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioDrama",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/GreatDrama/greatDRAMA.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "dramabox",
+      "currentName": "Yeliseyup • DramaBox",
+      "internalName": "DramaBox",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioDrama",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DramaBox/DramaBox.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "dmaxdrama",
+      "currentName": "Yeliseyup • dmaxDRAMA",
+      "internalName": "DmaxDrama",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioDrama",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DmaxDrama/dmaxDRAMA.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "hidrama",
+      "currentName": "Yeliseyup • hiDRAMA",
+      "internalName": "HiDrama",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioDrama",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HiDrama/hiDRAMA.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "lovedrama",
+      "currentName": "Yeliseyup • loveDRAMA",
+      "internalName": "LoveDrama",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioDrama",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/LoveDrama/loveDRAMA.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "minutedrama",
+      "currentName": "Yeliseyup • MinuteDrama",
+      "internalName": "MinuteDrama",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioDrama",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MinuteDrama/MinuteDrama.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "freedrama",
+      "currentName": "Yeliseyup • freeDRAMA",
+      "internalName": "FreeDrama",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioDrama",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FreeDrama/freeDRAMA.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "oidrama",
+      "currentName": "Yeliseyup • oiDRAMA",
+      "internalName": "OiDrama",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioDrama",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/OiDrama/oiDRAMA.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "microdrama",
+      "currentName": "Yeliseyup • Micro Drama",
+      "internalName": "MicroDrama",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioDrama",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MicroDrama/MicroDrama.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "musedrama",
+      "currentName": "Yeliseyup • MuseDrama",
+      "internalName": "MuseDrama",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioDrama",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MuseDrama/MuseDrama.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "mydrama",
+      "currentName": "Yeliseyup • My Drama",
+      "internalName": "MyDrama",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioDrama",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MyDrama/MyDrama.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "shotshort",
+      "currentName": "Yeliseyup • Shot Short",
+      "internalName": "ShotShort",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioDrama",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ShotShort/ShotShort.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "shortmax",
+      "currentName": "Yeliseyup • ShortMax",
+      "internalName": "ShortMax",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioDrama",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ShortMax/ShortMax.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "arcanashortizle",
+      "currentName": "Yeliseyup • ArcanaDrama • Shortİzle",
+      "internalName": "ArcanaShortizle",
+      "currentAuthors": [
+        "ArcanaDrama"
+      ],
+      "sourceRepository": "https://github.com/banadabi/arcanadrama-addons",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArcanaShortizle/ArcanaShortizle.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "arcananarto",
+      "currentName": "Yeliseyup • ArcanaDrama • Narto",
+      "internalName": "ArcanaNarto",
+      "currentAuthors": [
+        "ArcanaDrama"
+      ],
+      "sourceRepository": "https://github.com/banadabi/arcanadrama-addons",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArcanaNarto/ArcanaNarto.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "arcanaizlegec",
+      "currentName": "Yeliseyup • ArcanaDrama • İzleGeç",
+      "internalName": "ArcanaIzleGec",
+      "currentAuthors": [
+        "ArcanaDrama"
+      ],
+      "sourceRepository": "https://github.com/banadabi/arcanadrama-addons",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArcanaIzleGec/ArcanaIzleGec.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "arcanafulldrama",
+      "currentName": "Yeliseyup • ArcanaDrama • FullDrama",
+      "internalName": "ArcanaFullDrama",
+      "currentAuthors": [
+        "ArcanaDrama"
+      ],
+      "sourceRepository": "https://github.com/banadabi/arcanadrama-addons",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArcanaFullDrama/ArcanaFullDrama.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "arcanadramatr",
+      "currentName": "Yeliseyup • ArcanaDrama • TR",
+      "internalName": "ArcanaDramaTR",
+      "currentAuthors": [
+        "ArcanaDrama"
+      ],
+      "sourceRepository": "https://github.com/banadabi/arcanadrama-addons",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArcanaDramaTR/ArcanaDramaTR.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "arcanadramadizilerim",
+      "currentName": "Yeliseyup • ArcanaDrama • Dizilerim",
+      "internalName": "ArcanaDramaDizilerim",
+      "currentAuthors": [
+        "ArcanaDrama"
+      ],
+      "sourceRepository": "https://github.com/banadabi/arcanadrama-addons",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArcanaDramaDizilerim/ArcanaDramaDizilerim.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "arcanadramavakti",
+      "currentName": "Yeliseyup • ArcanaDrama • Vakti",
+      "internalName": "ArcanaDramaVakti",
+      "currentAuthors": [
+        "ArcanaDrama"
+      ],
+      "sourceRepository": "https://github.com/banadabi/arcanadrama-addons",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArcanaDramaVakti/ArcanaDramaVakti.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "arcanadramacix",
+      "currentName": "Yeliseyup • ArcanaDrama • Cix",
+      "internalName": "ArcanaDramacix",
+      "currentAuthors": [
+        "ArcanaDrama"
+      ],
+      "sourceRepository": "https://github.com/banadabi/arcanadrama-addons",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArcanaDramacix/ArcanaDramacix.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "arcanalidershort",
+      "currentName": "Yeliseyup • ArcanaDrama • LiderShort",
+      "internalName": "ArcanaLiderShort",
+      "currentAuthors": [
+        "ArcanaDrama"
+      ],
+      "sourceRepository": "https://github.com/banadabi/arcanadrama-addons",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArcanaLiderShort/ArcanaLiderShort.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "arcanadramadunyam",
+      "currentName": "Yeliseyup • ArcanaDrama • DramaDünyam",
+      "internalName": "ArcanaDramaDunyam",
+      "currentAuthors": [
+        "ArcanaDrama"
+      ],
+      "sourceRepository": "https://github.com/banadabi/arcanadrama-addons",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArcanaDramaDunyam/ArcanaDramaDunyam.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "arcanadirectdrama",
+      "currentName": "Yeliseyup • ArcanaDrama • DirectDrama",
+      "internalName": "ArcanaDirectDrama",
+      "currentAuthors": [
+        "ArcanaDrama"
+      ],
+      "sourceRepository": "https://github.com/banadabi/arcanadrama-addons",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArcanaDirectDrama/ArcanaDirectDrama.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "arcanaverticalshorts",
+      "currentName": "Yeliseyup • ArcanaDrama • VerticalShorts",
+      "internalName": "ArcanaVerticalShorts",
+      "currentAuthors": [
+        "ArcanaDrama"
+      ],
+      "sourceRepository": "https://github.com/banadabi/arcanadrama-addons",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArcanaVerticalShorts/ArcanaVerticalShorts.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "arcanaanyshort",
+      "currentName": "Yeliseyup • ArcanaDrama • AnyShort",
+      "internalName": "ArcanaAnyShort",
+      "currentAuthors": [
+        "ArcanaDrama"
+      ],
+      "sourceRepository": "https://github.com/banadabi/arcanadrama-addons",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArcanaAnyShort/ArcanaAnyShort.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "arcanaminidiziizle",
+      "currentName": "Yeliseyup • ArcanaDrama • MiniDiziİzle",
+      "internalName": "ArcanaMiniDiziIzle",
+      "currentAuthors": [
+        "ArcanaDrama"
+      ],
+      "sourceRepository": "https://github.com/banadabi/arcanadrama-addons",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArcanaMiniDiziIzle/ArcanaMiniDiziIzle.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "arcanaliderdrama",
+      "currentName": "Yeliseyup • ArcanaDrama • LiderDrama",
+      "internalName": "ArcanaLiderDrama",
+      "currentAuthors": [
+        "ArcanaDrama"
+      ],
+      "sourceRepository": "https://github.com/banadabi/arcanadrama-addons",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArcanaLiderDrama/ArcanaLiderDrama.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "arcanafreedrama",
+      "currentName": "Yeliseyup • ArcanaDrama • FreeDrama",
+      "internalName": "ArcanaFreeDrama",
+      "currentAuthors": [
+        "ArcanaDrama"
+      ],
+      "sourceRepository": "https://github.com/banadabi/arcanadrama-addons",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArcanaFreeDrama/ArcanaFreeDrama.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "arcanashortmax",
+      "currentName": "Yeliseyup • ArcanaDrama • ShortMax",
+      "internalName": "ArcanaShortMax",
+      "currentAuthors": [
+        "ArcanaDrama"
+      ],
+      "sourceRepository": "https://github.com/banadabi/arcanadrama-addons",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArcanaShortMax/ArcanaShortMax.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "arcanadramabox",
+      "currentName": "Yeliseyup • ArcanaDrama • DramaBox",
+      "internalName": "ArcanaDramaBox",
+      "currentAuthors": [
+        "ArcanaDrama"
+      ],
+      "sourceRepository": "https://github.com/banadabi/arcanadrama-addons",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArcanaDramaBox/ArcanaDramaBox.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "arcanatrydrama",
+      "currentName": "Yeliseyup • ArcanaDrama • TryDrama",
+      "internalName": "ArcanaTryDrama",
+      "currentAuthors": [
+        "ArcanaDrama"
+      ],
+      "sourceRepository": "https://github.com/banadabi/arcanadrama-addons",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArcanaTryDrama/ArcanaTryDrama.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "arcananetshort",
+      "currentName": "Yeliseyup • ArcanaDrama • NetShort",
+      "internalName": "ArcanaNetShort",
+      "currentAuthors": [
+        "ArcanaDrama"
+      ],
+      "sourceRepository": "https://github.com/banadabi/arcanadrama-addons",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArcanaNetShort/ArcanaNetShort.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "arcanabamcle",
+      "currentName": "Yeliseyup • ArcanaDrama • Bamcle",
+      "internalName": "ArcanaBamcle",
+      "currentAuthors": [
+        "ArcanaDrama"
+      ],
+      "sourceRepository": "https://github.com/banadabi/arcanadrama-addons",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArcanaBamcle/ArcanaBamcle.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "arcanadmaxdrama",
+      "currentName": "Yeliseyup • ArcanaDrama • DmaxDrama",
+      "internalName": "ArcanaDmaxDrama",
+      "currentAuthors": [
+        "ArcanaDrama"
+      ],
+      "sourceRepository": "https://github.com/banadabi/arcanadrama-addons",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArcanaDmaxDrama/ArcanaDmaxDrama.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "arcanagreatdrama",
+      "currentName": "Yeliseyup • ArcanaDrama • GreatDrama",
+      "internalName": "ArcanaGreatDrama",
+      "currentAuthors": [
+        "ArcanaDrama"
+      ],
+      "sourceRepository": "https://github.com/banadabi/arcanadrama-addons",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArcanaGreatDrama/ArcanaGreatDrama.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "arcanahidrama",
+      "currentName": "Yeliseyup • ArcanaDrama • HiDrama",
+      "internalName": "ArcanaHiDrama",
+      "currentAuthors": [
+        "ArcanaDrama"
+      ],
+      "sourceRepository": "https://github.com/banadabi/arcanadrama-addons",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArcanaHiDrama/ArcanaHiDrama.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "arcanalovedrama",
+      "currentName": "Yeliseyup • ArcanaDrama • LoveDrama",
+      "internalName": "ArcanaLoveDrama",
+      "currentAuthors": [
+        "ArcanaDrama"
+      ],
+      "sourceRepository": "https://github.com/banadabi/arcanadrama-addons",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArcanaLoveDrama/ArcanaLoveDrama.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "arcanamicrodrama",
+      "currentName": "Yeliseyup • ArcanaDrama • MicroDrama",
+      "internalName": "ArcanaMicroDrama",
+      "currentAuthors": [
+        "ArcanaDrama"
+      ],
+      "sourceRepository": "https://github.com/banadabi/arcanadrama-addons",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArcanaMicroDrama/ArcanaMicroDrama.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "arcanaminutedrama",
+      "currentName": "Yeliseyup • ArcanaDrama • MinuteDrama",
+      "internalName": "ArcanaMinuteDrama",
+      "currentAuthors": [
+        "ArcanaDrama"
+      ],
+      "sourceRepository": "https://github.com/banadabi/arcanadrama-addons",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArcanaMinuteDrama/ArcanaMinuteDrama.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "arcanamusedrama",
+      "currentName": "Yeliseyup • ArcanaDrama • MuseDrama",
+      "internalName": "ArcanaMuseDrama",
+      "currentAuthors": [
+        "ArcanaDrama"
+      ],
+      "sourceRepository": "https://github.com/banadabi/arcanadrama-addons",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArcanaMuseDrama/ArcanaMuseDrama.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "arcanamydrama",
+      "currentName": "Yeliseyup • ArcanaDrama • MyDrama",
+      "internalName": "ArcanaMyDrama",
+      "currentAuthors": [
+        "ArcanaDrama"
+      ],
+      "sourceRepository": "https://github.com/banadabi/arcanadrama-addons",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArcanaMyDrama/ArcanaMyDrama.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "arcanaoidrama",
+      "currentName": "Yeliseyup • ArcanaDrama • OiDrama",
+      "internalName": "ArcanaOiDrama",
+      "currentAuthors": [
+        "ArcanaDrama"
+      ],
+      "sourceRepository": "https://github.com/banadabi/arcanadrama-addons",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArcanaOiDrama/ArcanaOiDrama.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "arcanashotshort",
+      "currentName": "Yeliseyup • ArcanaDrama • ShotShort",
+      "internalName": "ArcanaShotShort",
+      "currentAuthors": [
+        "ArcanaDrama"
+      ],
+      "sourceRepository": "https://github.com/banadabi/arcanadrama-addons",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArcanaShotShort/ArcanaShotShort.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "arcanawioshort",
+      "currentName": "Yeliseyup • ArcanaDrama • Kısa Dizi",
+      "internalName": "ArcanaWioShort",
+      "currentAuthors": [
+        "ArcanaDrama"
+      ],
+      "sourceRepository": "https://github.com/banadabi/arcanadrama-addons",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArcanaWioShort/ArcanaWioShort.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "arcanadramawavetr",
+      "currentName": "Yeliseyup • ArcanaDrama • WaveTR",
+      "internalName": "ArcanaDramaWaveTR",
+      "currentAuthors": [
+        "ArcanaDrama"
+      ],
+      "sourceRepository": "https://github.com/banadabi/arcanadrama-addons",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArcanaDramaWaveTR/ArcanaDramaWaveTR.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "wiocinema",
+      "currentName": "Yeliseyup • Sinema Kataloğu",
+      "internalName": "WioCinema",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioCinema",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WioCinema/WioCinema.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "bingebang",
+      "currentName": "Yeliseyup • BingeBang",
+      "internalName": "BingeBang",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioCinema",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BingeBang/BingeBang.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "cinecat",
+      "currentName": "Yeliseyup • CineCat",
+      "internalName": "CineCat",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioCinema",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CineCat/CineCat.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "cinesimkl",
+      "currentName": "Yeliseyup • CineSimkl",
+      "internalName": "CineSimkl",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioCinema",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CineSimkl/CineSimkl.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "cinestream",
+      "currentName": "Yeliseyup • CineStream",
+      "internalName": "CineStream",
+      "currentAuthors": [
+        "megix"
+      ],
+      "sourceRepository": "https://github.com/SaurabhKaperwan/CSX",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CineStream/CineStream.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "clipbox",
+      "currentName": "Yeliseyup • ClipBox",
+      "internalName": "ClipBox",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioCinema",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ClipBox/ClipBox.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "flixnetwork",
+      "currentName": "Yeliseyup • FlixNetwork",
+      "internalName": "FlixNetwork",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioCinema",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FlixNetwork/FlixNetwork.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "mapple",
+      "currentName": "Yeliseyup • Mapple",
+      "internalName": "Mapple",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioCinema",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Mapple/Mapple.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "movieboxprovider",
+      "currentName": "Yeliseyup • MovieBoxProvider",
+      "internalName": "MovieBoxProvider",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioCinema",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MovieBoxProvider/MovieBoxProvider.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "rarefilmm",
+      "currentName": "Yeliseyup • RareFilmm",
+      "internalName": "RareFilmm",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioCinema",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RareFilmm/RareFilmm.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "velarium",
+      "currentName": "Yeliseyup • Velarium",
+      "internalName": "Velarium",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioCinema",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Velarium/Velarium.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "sevenreels",
+      "currentName": "Yeliseyup • 7Reels",
+      "internalName": "SevenReels",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioCinema",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SevenReels/SevenReels.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "lightflix",
+      "currentName": "Yeliseyup • LightFlix",
+      "internalName": "LightFlix",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioCinema",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/LightFlix/LightFlix.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "cizgimax",
+      "currentName": "Yeliseyup • CizgiMax",
+      "internalName": "CizgiMax",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioKids",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CizgiMax/CizgiMax.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "cizgiportal",
+      "currentName": "Yeliseyup • CizgiPortal",
+      "internalName": "CizgiPortal",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioKids",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CizgiPortal/CizgiPortal.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "cizgifilmizleinfo",
+      "currentName": "Yeliseyup • CizgiFilmIzleInfo",
+      "internalName": "CizgiFilmIzleInfo",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioKids",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CizgiFilmIzleInfo/CizgiFilmIzleInfo.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "izleoyna",
+      "currentName": "Yeliseyup • IzleOyna",
+      "internalName": "IzleOyna",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioKids",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/IzleOyna/IzleOyna.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "cizgifilmtv",
+      "currentName": "Yeliseyup • CizgiFilmTv",
+      "internalName": "CizgiFilmTv",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioKids",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CizgiFilmTv/CizgiFilmTv.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "cizgidizinet",
+      "currentName": "Yeliseyup • CizgiDiziNet",
+      "internalName": "CizgiDiziNet",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioKids",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CizgiDiziNet/CizgiDiziNet.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "livehub",
+      "currentName": "Yeliseyup • Live Hub",
+      "internalName": "LiveHub",
+      "currentAuthors": [
+        "sika200581"
+      ],
+      "sourceRepository": "https://github.com/sika200581/cloudstream-live-hub",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/LiveHub/LiveHub.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "twitchdiscover",
+      "currentName": "Yeliseyup • Twitch Discover",
+      "internalName": "TwitchDiscover",
+      "currentAuthors": [
+        "CranberrySoup",
+        "sika200581"
+      ],
+      "sourceRepository": "https://github.com/sika200581/cloudstream-live-hub",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TwitchDiscover/TwitchDiscover.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "kickdiscover",
+      "currentName": "Yeliseyup • Kick Discover",
+      "internalName": "KickDiscover",
+      "currentAuthors": [
+        "sika200581"
+      ],
+      "sourceRepository": "https://github.com/sika200581/cloudstream-live-hub",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KickDiscover/KickDiscover.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "youtubelivediscover",
+      "currentName": "Yeliseyup • YouTube Live Discover",
+      "internalName": "YouTubeLiveDiscover",
+      "currentAuthors": [
+        "sika200581"
+      ],
+      "sourceRepository": "https://github.com/sika200581/cloudstream-live-hub",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YouTubeLiveDiscover/YouTubeLiveDiscover.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "rumblediscover",
+      "currentName": "Yeliseyup • Rumble Discover",
+      "internalName": "RumbleDiscover",
+      "currentAuthors": [
+        "sika200581"
+      ],
+      "sourceRepository": "https://github.com/sika200581/cloudstream-live-hub",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RumbleDiscover/RumbleDiscover.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "aniarsiv",
+      "currentName": "Yeliseyup • AniArsiv",
+      "internalName": "AniArsiv",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AniArsiv/AniArsiv.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "animecix",
+      "currentName": "Yeliseyup • AnimeciX",
+      "internalName": "AnimeciX",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AnimeciX/AnimeciX.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "anizm",
+      "currentName": "Yeliseyup • Anizm",
+      "internalName": "Anizm",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Anizm/Anizm.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "asyawatch",
+      "currentName": "Yeliseyup • AsyaWatch",
+      "internalName": "AsyaWatch",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AsyaWatch/AsyaWatch.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "openanime",
+      "currentName": "Yeliseyup • OpenAnime",
+      "internalName": "OpenAnime",
+      "currentAuthors": [
+        "F0Rextasy"
+      ],
+      "sourceRepository": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/OpenAnime/OpenAnime.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "bollyflix",
+      "currentName": "Yeliseyup • Bollyflix",
+      "internalName": "Bollyflix",
+      "currentAuthors": [
+        "megix"
+      ],
+      "sourceRepository": "https://github.com/SaurabhKaperwan/CSX",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Bollyflix/Bollyflix.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "moviesdrive",
+      "currentName": "Yeliseyup • MoviesDrive",
+      "internalName": "MoviesDrive",
+      "currentAuthors": [
+        "megix"
+      ],
+      "sourceRepository": "https://github.com/SaurabhKaperwan/CSX",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MoviesDrive/MoviesDrive.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "moviesmod",
+      "currentName": "Yeliseyup • Moviesmod",
+      "internalName": "Moviesmod",
+      "currentAuthors": [
+        "megix"
+      ],
+      "sourceRepository": "https://github.com/SaurabhKaperwan/CSX",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Moviesmod/Moviesmod.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "vegamovies",
+      "currentName": "Yeliseyup • VegaMovies",
+      "internalName": "VegaMovies",
+      "currentAuthors": [
+        "megix"
+      ],
+      "sourceRepository": "https://github.com/SaurabhKaperwan/CSX",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/VegaMovies/VegaMovies.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "birdirbiriptv",
+      "currentName": "Yeliseyup • 1 v10 Spor",
+      "internalName": "BirdirbirIPTV",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSpor",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BirdirbirIPTV/BirdirbirIPTV.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "basketballreplays",
+      "currentName": "Yeliseyup • BasketballReplays",
+      "internalName": "BasketballReplays",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSpor",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BasketballReplays/BasketballReplays.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "domatestv",
+      "currentName": "Yeliseyup • DomatesTV",
+      "internalName": "DomatesTV",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSpor",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DomatesTV/DomatesTV.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "kooltv",
+      "currentName": "Yeliseyup • Kool TV",
+      "internalName": "KoolTV",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSpor",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KoolTV/KoolTV.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "kralsporhd",
+      "currentName": "Yeliseyup • KralSporHD",
+      "internalName": "KralSporHD",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSpor",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KralSporHD/KralSporHD.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "netvgold",
+      "currentName": "Yeliseyup • NetVGold",
+      "internalName": "NetVGold",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSpor",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/NetVGold/NetVGold.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "streamed",
+      "currentName": "Yeliseyup • Streamed",
+      "internalName": "Streamed",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSpor",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Streamed/Streamed.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "viontv",
+      "currentName": "Yeliseyup • Mien TV",
+      "internalName": "VionTV",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSpor",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/VionTV/VionTV.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    },
+    {
+      "id": "leotv",
+      "currentName": "Yeliseyup • LeoTV",
+      "internalName": "LeoTV",
+      "currentAuthors": [
+        "Wiojelt"
+      ],
+      "sourceRepository": "https://github.com/Wiojelt/WioSpor",
+      "currentPackageUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/LeoTV/LeoTV.cs3",
+      "migrationStatus": "not-started",
+      "originalSourceCopied": false,
+      "yeliseyupSourcePath": null,
+      "buildVerified": false,
+      "cloudStreamVerified": false
+    }
+  ]
+}
