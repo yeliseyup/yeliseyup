@@ -19,6 +19,20 @@ def read_json(path, default):
     except Exception:
         return default
 
+IGNORED_HOSTS = {
+    "127.0.0.1", "example.com", "ornekadres.com",
+    "api.invidious.io", "inv.nadeko.net", "invidious.f5.si",
+    "invidious.nerdvpn.de", "raw.githubusercontent.com",
+    "drive.google.com", "youtube.com", "youtu.be",
+    "t.me", "strawpoll.com", "kreosus.com",
+}
+
+def is_ignored_host(host):
+    host = host.lower().strip(".")
+    if host.startswith("www."):
+        host = host[4:]
+    return host in IGNORED_HOSTS or any(host.endswith("." + item) for item in IGNORED_HOSTS)
+
 def scan(plugin):
     name = plugin.get("name", "Bilinmeyen")
     url = plugin.get("url", "")
@@ -35,8 +49,11 @@ def scan(plugin):
 
         found = re.findall(rb'https?://[A-Za-z0-9.-]+', dex)
         domains = sorted(set(
-            item.decode("ascii").split("://", 1)[-1].lower()
-            for item in found
+            host for host in (
+                item.decode("ascii").split("://", 1)[-1].lower().split("/", 1)[0].split(":", 1)[0]
+                for item in found
+            )
+            if host and not is_ignored_host(host)
         ))
         return name, domains, None
 
