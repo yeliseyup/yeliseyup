@@ -382,10 +382,35 @@ def verify_candidate(url, plugin_name, old_domains):
             "finalUrl": final_url,
             "identityMatch": identity_match,
         }
+    except urllib.error.HTTPError as exc:
+        # 401/403 indicates that the host answered but blocks automated requests.
+        # Keep the HTTP code; do not mistake access restrictions for a dead domain.
+        page = ""
+        try:
+            page = exc.read(100000).decode("utf-8", "ignore")
+        except Exception:
+            pass
+        normalized = re.sub(r"[^a-z0-9]", "", html.unescape(page).lower())
+        name_key = re.sub(r"[^a-z0-9]", "", plugin_name.lower())
+        old_keys = [
+            re.sub(r"[^a-z0-9]", "", item.split(".")[0].lower())
+            for item in old_domains
+        ]
+        return {
+            "httpStatus": exc.code,
+            "finalUrl": exc.geturl(),
+            "identityMatch": (
+                (len(name_key) >= 6 and name_key in normalized)
+                or any(len(key) >= 6 and key in normalized for key in old_keys)
+            ),
+            "accessRestricted": exc.code in (401, 403, 429),
+            "verificationError": str(exc)[:120],
+        }
     except Exception as exc:
         return {
             "httpStatus": None,
             "identityMatch": False,
+            "accessRestricted": False,
             "verificationError": str(exc)[:120],
         }
 
@@ -486,19 +511,18 @@ def scan_plugin(plugin, baseline, common):
         item["sourceCount"] = len(item.get("sources", []))
         item["status"] = "UNVERIFIED"
 
+    result = {
+        "plugin": name,
+        "oldDomains": old_domains,
+        "baselineChecks": baseline_checks,
+        "searchEngines": engines,
+        "candidates": ranked,
+    }
     if candidates:
-        result = {
-            "plugin": name,
-            "oldDomains": old_domains,
-            "baselineChecks": baseline_checks,
-            "searchEngines": engines,
-            "candidates": ranked,
-        }
         print("  Aday:", len(candidates))
-        return result, errors
-
-    print("  Aday bulunamadı.")
-    return None, errors
+    else:
+        print("  Aday bulunamadı; mevcut adres sağlık kontrolü rapora yazıldı.")
+    return result, errors
 
 def main():
     parser = argparse.ArgumentParser()
