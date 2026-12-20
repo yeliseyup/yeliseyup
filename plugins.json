@@ -2731,7 +2731,7 @@
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WioSinema/WioSinema.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "tvTypes": [
       "Movie",
       "TvSeries",
@@ -2764,7 +2764,7 @@
       "Anime",
       "AsianDrama"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/providers/turkishcinestream.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-8490832e53db8193c6f1ab039c33c620f7b9946b5ac2d50b782c995f21edcced"
   },
@@ -2787,7 +2787,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/DiziPalHub.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-dbdc3c873c07758118ce656e50a23e43a0d2bad88b2caf66b39f6ed2cfefcb37",
     "hash": "dbdc3c873c07758118ce656e50a23e43a0d2bad88b2caf66b39f6ed2cfefcb37"
@@ -2811,7 +2811,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmizle.ink&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-90520e065def4b52c12328074d1c4c7269865ad9c81bb46588385264a77f9996",
     "hash": "90520e065def4b52c12328074d1c4c7269865ad9c81bb46588385264a77f9996"
@@ -2835,7 +2835,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmizle.vip&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-9f2a0e4a4ca1156025a3c73adb3c9a2dac9ddc1912026d7d38097d1b44ec0ea1",
     "hash": "9f2a0e4a4ca1156025a3c73adb3c9a2dac9ddc1912026d7d38097d1b44ec0ea1"
@@ -2859,7 +2859,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=liderfilmizle.com&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-e4760e93c9c2070783a163d3902d23fc1e48e8fbeac9e0d66d229f0aec5ede1a",
     "hash": "e4760e93c9c2070783a163d3902d23fc1e48e8fbeac9e0d66d229f0aec5ede1a"
@@ -2882,7 +2882,7 @@
       "AnimeMovie",
       "Documentary"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/logo.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-8a946b6541ef9226556df4ae421b0b2449bd97607241a5de7942bd6e2bd2207c",
     "hash": "8a946b6541ef9226556df4ae421b0b2449bd97607241a5de7942bd6e2bd2207c"
@@ -2897,7 +2897,7 @@
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SinemaTV/SinemaTV.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/sinematv.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "tvTypes": [
       "Movie",
       "TvSeries",
@@ -2927,7 +2927,7 @@
     "tvTypes": [
       "Live"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/catcast.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-5a332e04a042d061baf516bc240e945cb3e93953653d95b48e5a557a317c9684",
     "hash": "5a332e04a042d061baf516bc240e945cb3e93953653d95b48e5a557a317c9684"
@@ -2942,7 +2942,7 @@
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioAnime",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Deokwave/Deokwave.cs3",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=deokwave.com&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "tvTypes": [
       "Anime",
       "AnimeMovie",
@@ -2965,7 +2965,7 @@
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioAnime",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TRanimaci/TRanimaci.cs3",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=tranimaci.com&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "tvTypes": [
       "Movie",
       "TvSeries",
@@ -2989,7 +2989,7 @@
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioAsya",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WebDramaTurkey/WebDramaTurkey.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/WebDramaTurkey.svg",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "tvTypes": [
       "AsianDrama",
       "Movie",
@@ -3019,7 +3019,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=wfilmizle.click&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-bd878abbac6dd544a9cf6dd96f7c7dc1826d202cd81bb3c40209cbcf88e94cdc"
   },
@@ -3033,7 +3033,7 @@
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WioSpor/WioSpor.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/assets/wiospor.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "tvTypes": [
       "Live"
     ],
@@ -3060,7 +3060,7 @@
     "tvTypes": [
       "Live"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/ArdaSpor.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-2944961cee6655da0dacfd17feb7dd52a0739e5fcba1367c03766bae0a1843de"
   },
@@ -3074,7 +3074,7 @@
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BasketballVideo/BasketballVideo.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/BasketballVideo.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "tvTypes": [
       "Movie",
       "Others"
@@ -3101,7 +3101,7 @@
     "tvTypes": [
       "Live"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/BetmatikTV.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-ff17447c948bcd73f6935236ff878d83d903d9b2958fba35284dc0997c0ae9ca"
   },
@@ -3121,7 +3121,7 @@
     "tvTypes": [
       "Live"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/BeyazElma.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-4948e352375d04fad0510847b0127aa8226176e7ac1aaf048ae7ff7d058adcd6"
   },
@@ -3141,7 +3141,7 @@
     "tvTypes": [
       "Live"
     ],
-    "iconUrl": "https://www.jestyayin970.com/logo.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-b42b08a9105f61305057fa928f01f7eff94e95fba04fd4dbaba7a37d990aacfa"
   },
@@ -3161,7 +3161,7 @@
     "tvTypes": [
       "Live"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/MahsunSports.jpg",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-25e1f1d1f863015e5c530db2be18148158281e4663e845bc46eea7be0306ded6"
   },
@@ -3181,7 +3181,7 @@
     "tvTypes": [
       "Live"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/PapazSports.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-1c6e2b5b8aca897fbe20b8e39636c1cb6d2cb155a02314a8efb5ab4aa82823d3"
   },
@@ -3195,7 +3195,7 @@
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/PatronHD/PatronHD.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/PatronHD.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "tvTypes": [
       "Live"
     ],
@@ -3221,7 +3221,7 @@
     "tvTypes": [
       "Live"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/SelcukSports.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-2c7813632c35dc645d652c03923124455b8acde7a8454cc922e65670b6ecf4b8"
   },
@@ -3241,7 +3241,7 @@
     "tvTypes": [
       "Live"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/Taraftarium24.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-e56f19bb0defe1e321e964a5b30fc72759c5351c169fdfc8d476ffca858c4d69"
   },
@@ -3261,7 +3261,7 @@
     "tvTypes": [
       "Live"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/TRGoals.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-b6fd54dc05d497e55c6476e00e7a594cdb69df610d2ba5c58e5ab378904c7dbd"
   },
@@ -3275,7 +3275,7 @@
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AtomSpor/AtomSpor.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/AtomSpor.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "tvTypes": [
       "Live"
     ],
@@ -3301,7 +3301,7 @@
     "tvTypes": [
       "Live"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/StbTV.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-64e0adef2cc49216088b7f9df6002528f1af14bb75fe2c6a5a8054076bbd63ca"
   },
@@ -3321,7 +3321,7 @@
     "tvTypes": [
       "Live"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/AslanTV.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-3abc75e13cc76b6867f12ef6afa5ea3fc5f6910088724459163d7bd4a806ed0d"
   },
@@ -3341,7 +3341,7 @@
     "tvTypes": [
       "Live"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/koalatv.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-8cc2717110a762a90b41b3cdeb651d409d208a93e5e14f4f2557caaad787fe70"
   },
@@ -3361,7 +3361,7 @@
     "tvTypes": [
       "Live"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/newtvlive.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-14c87b0a0e4208ad437a63f47661315f31ebe809c2d4f6fcf79519b392758390",
     "filesize": 180632,
@@ -3377,7 +3377,7 @@
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CiftD2M/CiftD2M.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/assets/ciftd2m.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "tvTypes": [
       "Live"
     ],
@@ -3399,7 +3399,7 @@
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TimStreams/TimStreams.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/assets/logo.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "tvTypes": [
       "Live"
     ],
@@ -3429,7 +3429,7 @@
       "AnimeMovie",
       "OVA"
     ],
-    "iconUrl": "https://x.anizium.co/assets/index/img/embed-logo.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-dcf7907863f66a8a8740d9916f633d5acfe2156072792c2b8dc411be0cad893d",
     "hash": "dcf7907863f66a8a8740d9916f633d5acfe2156072792c2b8dc411be0cad893d"
@@ -3453,7 +3453,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=turkanime.to&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-c0414e91cd833440ca05ac243881479e65b549ed5bdd0a64b8b34bd6bb4f3523",
     "hash": "c0414e91cd833440ca05ac243881479e65b549ed5bdd0a64b8b34bd6bb4f3523"
@@ -3476,7 +3476,7 @@
       "TvSeries",
       "Movie"
     ],
-    "iconUrl": "https://diziasya.com/apple-touch-icon.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-26cb586a210ed8b616738d000744203dfbaa14266c8867b2b7df40fbbba91f08",
     "hash": "26cb586a210ed8b616738d000744203dfbaa14266c8867b2b7df40fbbba91f08"
@@ -3500,7 +3500,7 @@
       "AsianDrama",
       "Movie"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=dizikorea3.com&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-e2d6cc1031b5ace39dfa097d9429fe1b529882f71545f7f87018a4e8344d8890",
     "hash": "e2d6cc1031b5ace39dfa097d9429fe1b529882f71545f7f87018a4e8344d8890"
@@ -3524,7 +3524,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=asyalog.co&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-c6c1e83192ae7adfaa390b2360470b289c4bb38243ecb79c81f038871e94ae5c",
     "hash": "c6c1e83192ae7adfaa390b2360470b289c4bb38243ecb79c81f038871e94ae5c"
@@ -3547,7 +3547,7 @@
       "TvSeries",
       "AsianDrama"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioAsya/builds/assets/hintfilmizle.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-3b0d59a0f9bd0f457ccbaf6d2bcf45687a9625135adf13f0b9a207ba4af08741",
     "hash": "3b0d59a0f9bd0f457ccbaf6d2bcf45687a9625135adf13f0b9a207ba4af08741"
@@ -3562,7 +3562,7 @@
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/NetShort/NetShort.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/logo.svg",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "tvTypes": [
       "TvSeries",
       "AsianDrama"
@@ -3585,7 +3585,7 @@
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WioShort/WioShort.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/logo.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "tvTypes": [
       "AsianDrama",
       "TvSeries"
@@ -3608,7 +3608,7 @@
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TryDrama/TryDrama.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/trdrama.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "tvTypes": [
       "AsianDrama",
       "TvSeries"
@@ -3631,7 +3631,7 @@
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/GreatDrama/greatDRAMA.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/greatDRAMA.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "tvTypes": [
       "AsianDrama",
       "TvSeries"
@@ -3654,7 +3654,7 @@
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DramaBox/DramaBox.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/dboxDRAMA.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "tvTypes": [
       "AsianDrama",
       "TvSeries"
@@ -3677,7 +3677,7 @@
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DmaxDrama/dmaxDRAMA.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/dmaxDRAMA.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "tvTypes": [
       "AsianDrama",
       "TvSeries"
@@ -3700,7 +3700,7 @@
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HiDrama/hiDRAMA.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/hiDRAMA.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "tvTypes": [
       "AsianDrama",
       "TvSeries"
@@ -3723,7 +3723,7 @@
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/LoveDrama/loveDRAMA.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/loveDRAMA.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "tvTypes": [
       "AsianDrama",
       "TvSeries"
@@ -3746,7 +3746,7 @@
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MinuteDrama/MinuteDrama.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/mtDRAMA.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "tvTypes": [
       "AsianDrama",
       "TvSeries"
@@ -3769,7 +3769,7 @@
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FreeDrama/freeDRAMA.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/freeDRAMA.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "tvTypes": [
       "AsianDrama",
       "TvSeries"
@@ -3792,7 +3792,7 @@
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/OiDrama/oiDRAMA.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/oiDRAMA.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "tvTypes": [
       "AsianDrama",
       "TvSeries"
@@ -3815,7 +3815,7 @@
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MicroDrama/MicroDrama.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/microdrama.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "tvTypes": [
       "AsianDrama",
       "TvSeries"
@@ -3838,7 +3838,7 @@
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MuseDrama/MuseDrama.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/musedrama.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "tvTypes": [
       "AsianDrama",
       "TvSeries"
@@ -3861,7 +3861,7 @@
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MyDrama/MyDrama.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/logo.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "tvTypes": [
       "AsianDrama",
       "TvSeries"
@@ -3884,7 +3884,7 @@
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ShotShort/ShotShort.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/shotshort.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "tvTypes": [
       "AsianDrama",
       "TvSeries"
@@ -3907,7 +3907,7 @@
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ShortMax/ShortMax.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/ShortMax.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "tvTypes": [
       "AsianDrama",
       "TvSeries"
@@ -3987,7 +3987,7 @@
     "description": "Türkçe dublaj ve Türkçe altyazı.",
     "fileHash": "sha256-bdd5a252e76c17260ed5b41c72437d0ebb4d2166d27ee31881b57847ed82201f",
     "fileSize": 57282,
-    "iconUrl": "https://fulldrama.xyz/assets/uploads/favicon.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "internalName": "ArcanaFullDrama",
     "language": "tr",
     "name": "Yeliseyup • ArcanaDrama • FullDrama",
@@ -4584,7 +4584,7 @@
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/logo.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileSize": 2358068,
     "fileHash": "sha256-6411d6a697ee933a387e98c2773eeaa287488c2c63715b3d98d671e8855ac58f",
@@ -4607,7 +4607,7 @@
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://bingebang.tv/icon-512.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-eaab420873e962c643bca5a79f41ebf2949008aea47f61248527bbdb83c71d80",
     "hash": "eaab420873e962c643bca5a79f41ebf2949008aea47f61248527bbdb83c71d80"
@@ -4630,7 +4630,7 @@
       "TvSeries",
       "Anime"
     ],
-    "iconUrl": "https://cinecat.eu/android-chrome-192x192.png?v=3",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-112463879207b1648cc5db7d094498f3d36fadeadcecae1afdd038dc83273a9b"
   },
@@ -4653,7 +4653,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=simkl.com&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-b371231c4159e6805af7e4f1c29221baf3c2381876de6704f02a73ec73f425a7"
   },
@@ -4677,7 +4677,7 @@
       "Anime",
       "Torrent"
     ],
-    "iconUrl": "https://github.com/SaurabhKaperwan/CSX/raw/refs/heads/master/CineStream/icon.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-30dc643628702d6b2fe139339e59996783c95a0c1d41efe0a31872ae4d10908b"
   },
@@ -4700,7 +4700,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/ClipBox.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-58b02a7562755d3f3949110f1a29545f903d1e29ffa04f164e579c1105b9e313"
   },
@@ -4723,7 +4723,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=flixnetwork.is&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-e9a820f249e100917a1064f9b807fb5737a2d9259b8f5d092dbe4035072b75fe"
   },
@@ -4745,7 +4745,7 @@
       "TvSeries",
       "Anime"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/logos/mapple.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-0c4e17e3039d2f281698d1dd28da151d3a416cf7e8115d51c5aa8ff70629454b"
   },
@@ -4787,7 +4787,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=rarefilmm.com&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-dc32bcfabf8f5c48cfa5b96faedb7ab79c82cd1a4d4f6aa4f967ecb056525a56"
   },
@@ -4801,7 +4801,7 @@
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioCinema",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Velarium/Velarium.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/velarium.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "tvTypes": [
       "Movie",
       "TvSeries"
@@ -4822,7 +4822,7 @@
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioCinema",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SevenReels/SevenReels.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/7reels.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "tvTypes": [
       "Movie",
       "TvSeries"
@@ -4852,7 +4852,7 @@
       "Wiojelt"
     ],
     "description": "LightFlix • 4K Master M3U8 Direct Router with SHA-256 PoW Solver",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/lightflix.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1
   },
   {
@@ -4874,7 +4874,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgimax.online&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-50a1a08fe9e20915bb08d9c8d36b4348f37a8b9e8e682d819e9c7fb5befa1a9f",
     "hash": "50a1a08fe9e20915bb08d9c8d36b4348f37a8b9e8e682d819e9c7fb5befa1a9f"
@@ -4897,7 +4897,7 @@
       "TvSeries",
       "Movie"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgiportal.net&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-5cc9e719367b1126f22e5d0bf3c6202fd75c400e5c15fce89c5776b010ece5cd",
     "hash": "5cc9e719367b1126f22e5d0bf3c6202fd75c400e5c15fce89c5776b010ece5cd"
@@ -4920,7 +4920,7 @@
       "TvSeries",
       "Movie"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgifilmizle.info&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-920e4ba209a722233db05b6b4620deb779afda46964331cd61f987b36de3b11b",
     "hash": "920e4ba209a722233db05b6b4620deb779afda46964331cd61f987b36de3b11b"
@@ -4943,7 +4943,7 @@
       "TvSeries",
       "Movie"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=izleoyna.com&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-bcd8b61b979deae506e570fa9c6678ad35613fbc72b6b75c3d7cf679c3e7786f",
     "hash": "bcd8b61b979deae506e570fa9c6678ad35613fbc72b6b75c3d7cf679c3e7786f"
@@ -4966,7 +4966,7 @@
       "TvSeries",
       "Movie"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgifilm.tv&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-f79fbf79313915f019c93aa99e9cfb982e22a00953965b90ba956d4128d192af",
     "hash": "f79fbf79313915f019c93aa99e9cfb982e22a00953965b90ba956d4128d192af"
@@ -4988,13 +4988,13 @@
       "Cartoon",
       "TvSeries"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgidizi.net&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-c93c277087db9c676d75bed6ff92997166244f12466ca7998b838a76722b443f",
     "hash": "c93c277087db9c676d75bed6ff92997166244f12466ca7998b838a76722b443f"
   },
   {
-    "iconUrl": "https://raw.githubusercontent.com/sika200581/cloudstream-live-hub/main/assets/icon-live-hub.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/sika200581/cloudstream-live-hub",
     "fileSize": 124518,
@@ -5016,7 +5016,7 @@
     "language": "uni"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=twitch.tv&sz=%size%",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/sika200581/cloudstream-live-hub",
     "fileSize": 48413,
@@ -5038,7 +5038,7 @@
     "language": "uni"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=kick.com&sz=%size%",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/sika200581/cloudstream-live-hub",
     "fileSize": 56239,
@@ -5059,7 +5059,7 @@
     "language": "uni"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=youtube.com&sz=%size%",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/sika200581/cloudstream-live-hub",
     "fileSize": 23562,
@@ -5079,7 +5079,7 @@
     "language": "uni"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=rumble.com&sz=%size%",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/sika200581/cloudstream-live-hub",
     "fileSize": 26484,
@@ -5100,7 +5100,7 @@
     "language": "uni"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "fileHash": "sha256-1f56f4ef17ad7b10c54fbddbf91168c861a21f94b0678dfb3a5fca8f84c2a3d3",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
@@ -5120,7 +5120,7 @@
     "name": "Yeliseyup • AniArsiv"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "fileHash": "sha256-358f9c593f687eae81e898f883eafa8715171c913fba6c89d593c4610c0bf90a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
@@ -5140,7 +5140,7 @@
     "name": "Yeliseyup • AnimeciX"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "fileHash": "sha256-2a98aae0ecf5a6c6c449e227fedc4c20a3de15dd0b07349d11e165b02573cf3e",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
@@ -5160,7 +5160,7 @@
     "name": "Yeliseyup • Anizm"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "fileHash": "sha256-3beaa4c0fa292226fa3bc1cd53c5d87f6d244072033b93823ee83c85adb18c48",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
@@ -5180,7 +5180,7 @@
     "name": "Yeliseyup • AsyaWatch"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "fileHash": "sha256-4527bdd0a2565d9437365291e1c432c5404a21a0eef81af61b28d0c4d9e3682c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
@@ -5218,7 +5218,7 @@
       "AsianDrama",
       "Anime"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/refs/heads/master/Bollyflix/icon.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-507b486b195b98903b0cec0fca811c27fdff6cf200f6f94a662c64dd8abe0e59"
   },
@@ -5241,7 +5241,7 @@
       "AsianDrama",
       "Anime"
     ],
-    "iconUrl": "https://github.com/SaurabhKaperwan/CSX/raw/refs/heads/master/MoviesDrive/icon.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-52758210caa1cf0a6dc929d0f73fec5919e0ab66e5eddf6386ed30f7c771980a"
   },
@@ -5263,7 +5263,7 @@
       "AsianDrama",
       "Anime"
     ],
-    "iconUrl": "https://github.com/SaurabhKaperwan/CSX/raw/refs/heads/master/Moviesmod/icon.png",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-9433fd970480a53f52f3ec4b49d3213c7bda5a26b109dc80ef82cd2ec13a37a7"
   },
@@ -5286,7 +5286,7 @@
       "AsianDrama",
       "Anime"
     ],
-    "iconUrl": "https://github.com/SaurabhKaperwan/CSX/raw/refs/heads/master/VegaMovies/icon.jpg",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-b78635ef4f2f66c134184552fe5e4956cc02ec1c5ce6d6811cccfd3747367883"
   }
