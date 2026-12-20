@@ -3,8 +3,12 @@ name: Yeliseyup Mega Plugin Sync
 on:
   push:
     branches: [builds]
-  schedule:
-    - cron: '*/15 * * * *'
+    paths:
+      - 'plugins.json'
+      - 'sources.json'
+      - 'plugins/**'
+      - '.github/scripts/**'
+      - '.github/workflows/mega-sync.yml'
   workflow_dispatch:
 
 permissions:
