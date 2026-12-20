@@ -32,9 +32,28 @@ if MODE == "patch-source":
         if n != 1:
             raise SystemExit(f"Expected exactly one provider occurrence, found {n}: {old}")
         p = p.replace(old, new)
+    old_main = """    override val mainPage = mainPageOf(
+        "${mainUrl}/" to "Son Eklenen Filmler",
+        "${mainUrl}/category/film-izle-2/" to "Filmler",
+        "${mainUrl}/yabancidiziizle-5/" to "Diziler",
+        "${mainUrl}/dil/turkce-dublajli-film-izleyin-6/" to "Türkçe Dublaj",
+        "${mainUrl}/dil/turkce-altyazili-filmleri-izleme-sitesi-3/" to "Türkçe Altyazılı"
+    )"""
+    new_main = """    override val mainPage = mainPageOf(
+        "${mainUrl}/" to "Yeni Eklenenler",
+        "${mainUrl}/category/tavsiye-filmler-izle6/" to "Tavsiye Filmler",
+        "${mainUrl}/category/1080p-hd-film-izle-6/" to "1080p Filmler",
+        "${mainUrl}/yabancidiziizle-17/" to "Son Eklenen Diziler",
+        "${mainUrl}/category/populer-diziler-5/" to "Popüler Diziler"
+    )"""
+    if old_main not in p:
+        raise SystemExit("Could not locate legacy main page routes")
+    p = p.replace(old_main, new_main)
+
     old_home = """    fun parseHomePage(doc: Document): List<SearchResponse> {
         val items = mutableListOf<SearchResponse>()
-        for (el in doc.select("a.poster, a.card, div.poster, div.card")) {
+        // Current homepage and category pages use multiple card layouts.
+        for (el in doc.select("a[href]:has(img), .film-card a, .movie-card a, .poster a, a.poster, a.card")) {
             parseSearchElement(el)?.let { items.add(it) }
         }
         return items.distinctBy { it.url }
@@ -52,30 +71,36 @@ if MODE == "patch-source":
     old_element = """    fun parseSearchElement(element: Element): SearchResponse? {
         val linkEl = if (element.tagName() == "a") element else element.selectFirst("a") ?: return null
         val href = fixUrlNull(linkEl.attr("href")) ?: return null
-        val title = element.selectFirst("h2.title, h3.title, h4.title, div.title, .poster-title")?.text()?.trim()
-            ?: linkEl.attr("title").ifEmpty { null }
-            ?: element.selectFirst("img")?.attr("alt")?.trim()
+        if (!href.startsWith(mainUrl) || href.contains("/category/") || href.contains("/tag/") ||
+            href.contains("/page/") || href.contains("/wp-") || href.contains("/uye/") ||
+            href.contains("/yabancidiziizle-") || href.contains("/hd-film-izle-")) return null
+
+        val card = if (element.tagName() == "a") element.parent() else element
+        val image = element.selectFirst("img") ?: linkEl.selectFirst("img") ?: card?.selectFirst("img")
+        val title = card?.selectFirst("h1, h2, h3, h4, .title, .film-title, .movie-title")?.text()?.trim()
+            ?.takeIf { it.isNotBlank() }
+            ?: element.selectFirst("h1, h2, h3, h4, .title, .film-title, .movie-title")?.text()?.trim()
+                ?.takeIf { it.isNotBlank() }
+            ?: linkEl.attr("title").takeIf { it.isNotBlank() }
+            ?: image?.attr("alt")?.trim()?.takeIf { it.isNotBlank() }
+            ?: linkEl.text().trim().takeIf { it.isNotBlank() }
+            ?: card?.text()?.trim()?.takeIf { it.isNotBlank() }
             ?: return null
 
-        val posterUrl = fixUrlNull(
-            element.selectFirst("img")?.let {
-                it.attr("data-src").ifEmpty { null }
-                    ?: it.attr("srcset").split(",").firstOrNull()?.trim()?.split(" ")?.firstOrNull()
-                    ?: it.attr("src")
-            }
-        )
-
-        val isTv = href.contains("/dizi/")
+        val posterUrl = fixUrlNull(image?.let {
+            it.attr("data-src").ifEmpty { null }
+                ?: it.attr("data-lazy-src").ifEmpty { null }
+                ?: it.attr("data-original").ifEmpty { null }
+                ?: it.attr("srcset").split(",").firstOrNull()?.trim()?.split(" ")?.firstOrNull()
+                ?: it.attr("src")
+        })
+        val isTv = href.contains("/dizi/") || href.contains("/bolum/") ||
+            href.contains("sezon") || href.contains("bolum")
         val type = if (isTv) TvType.TvSeries else TvType.Movie
-
         return if (type == TvType.TvSeries) {
-            newTvSeriesSearchResponse(title, href, type) {
-                this.posterUrl = posterUrl
-            }
+            newTvSeriesSearchResponse(title, href, type) { this.posterUrl = posterUrl }
         } else {
-            newMovieSearchResponse(title, href, type) {
-                this.posterUrl = posterUrl
-            }
+            newMovieSearchResponse(title, href, type) { this.posterUrl = posterUrl }
         }
     }"""
     new_element = """    fun parseSearchElement(element: Element): SearchResponse? {
