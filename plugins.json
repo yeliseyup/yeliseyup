@@ -368,7 +368,7 @@
     ],
     "version": 3,
     "internalName": "CizgiSite",
-    "description": "WioKids · cizgi.site Türkçe çizgi film kaynağı",
+    "description": "cizgi.site Türkçe çizgi film kaynağı",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CizgiSite/CizgiSite.cs3",
     "name": "Yeliseyup • CizgiSite",
     "hash": "84e130b67daec665e58da48e18682caffcc481dbf97e48d133468715336547f1"
@@ -1851,7 +1851,7 @@
     ],
     "version": 3,
     "internalName": "MinikaCocuk",
-    "description": "WioKids · Minika Çocuk resmî program ve video kataloğu",
+    "description": "Minika Çocuk resmî program ve video kataloğu",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MinikaCocuk/MinikaCocuk.cs3",
     "name": "Yeliseyup • MinikaCocuk",
     "hash": "e8e399326fdabf12a93b92e11e3aead40ab4a15f4012d25c85cfb08b39ddd6f1"
@@ -1874,7 +1874,7 @@
     ],
     "version": 3,
     "internalName": "MinikaGO",
-    "description": "WioKids · Minika GO resmî program ve video kataloğu",
+    "description": "Minika GO resmî program ve video kataloğu",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MinikaGO/MinikaGO.cs3",
     "name": "Yeliseyup • MinikaGO",
     "hash": "fa5f07b2a3992222c6182ad0210fc2b5908ddf750e859d78f4c8a75b792d4c04"
@@ -2509,7 +2509,7 @@
     ],
     "version": 1,
     "internalName": "TurkceCizgiFilmArsivi",
-    "description": "WioKids · Turkcecizgifilmarsivi.online çizgi film ve animasyon arşivi",
+    "description": "Turkcecizgifilmarsivi.online çizgi film ve animasyon arşivi",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TurkceCizgiFilmArsivi/TurkceCizgiFilmArsivi.cs3",
     "name": "Yeliseyup • TurkceCizgiFilmArsivi",
     "hash": "243d686ac1c3c47a3385180bdd05e5bfbbe4a5d85cffb9eccebe70227031c80d"
@@ -2787,10 +2787,10 @@
     "name": "Yeliseyup • ZipFilmizle"
   },
   {
-    "name": "Yeliseyup • 0 WioSinema",
+    "name": "Yeliseyup • Sinema Merkezi",
     "internalName": "WioSinema",
     "version": 104,
-    "description": "WioSinema - Türkçe film ve dizi sağlayıcıları tek katalogda. Seçili kaynaklar ve alternatif eşleşmeler taranır.",
+    "description": "Türkçe film ve dizi sağlayıcılarını tek katalogda birleştiren eklenti.",
     "authors": [
       "Wiojelt"
     ],
@@ -3089,10 +3089,10 @@
     "fileHash": "sha256-bd878abbac6dd544a9cf6dd96f7c7dc1826d202cd81bb3c40209cbcf88e94cdc"
   },
   {
-    "name": "Yeliseyup • 0 WioSpor",
+    "name": "Yeliseyup • Spor Merkezi",
     "internalName": "WioSpor",
     "version": 59,
-    "description": "WioSpor · Tek eklenti ile tüm spor sağlayıcıları, canlı skorlar ve kanallar.",
+    "description": "Spor sağlayıcıları, canlı skorlar ve yayın kanallarını tek yerde sunar.",
     "authors": [
       "Wiojelt"
     ],
@@ -3118,7 +3118,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "ğŸŸ¢ Kaynak: ArdaSpor Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â· @wiojelt",
+    "description": "Kaynak: ArdaSpor · Emeği için teşekkürler ♥ · Geliştirici: Wiojelt.",
     "fileSize": 182830,
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "language": "tr",
@@ -3133,7 +3133,7 @@
     "name": "Yeliseyup • BasketballVideo",
     "internalName": "BasketballVideo",
     "version": 3,
-    "description": "BasketballVideo Â· Game replays & highlights (AfiÅŸ destekli)",
+    "description": "BasketballVideo · Maç tekrarları ve özetleri (afiş desteği).",
     "authors": [
       "Wiojelt"
     ],
@@ -3159,7 +3159,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "Betmatik TV canlÄ± spor kanallarÄ± Â· otomatik alan gÃ¼ncelleme",
+    "description": "Betmatik TV · Canlı spor kanalları ve otomatik alan adı güncellemesi.",
     "fileSize": 219083,
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "language": "tr",
@@ -3179,7 +3179,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "ğŸŸ¢ Kaynak: BeyazElma Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â· @wiojelt",
+    "description": "Kaynak: BeyazElma · Emeği için teşekkürler ♥ · Geliştirici: Wiojelt.",
     "fileSize": 219121,
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "language": "tr",
@@ -3199,7 +3199,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "JestYayin canlÄ± maÃ§lar ve spor kanallarÄ±",
+    "description": "JestYayın · Canlı maçlar ve spor kanalları.",
     "fileSize": 235405,
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "language": "tr",
@@ -3219,7 +3219,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "ğŸŸ¢ Kaynak: MahsunSports Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â· @wiojelt",
+    "description": "Kaynak: MahsunSports · Emeği için teşekkürler ♥ · Geliştirici: Wiojelt.",
     "fileSize": 178888,
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "language": "tr",
@@ -3239,7 +3239,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "PapazSports canlÄ± kanal ve maÃ§ listesi, artan alan adÄ± keÅŸfi ve gÃ¼ncelleme ekranÄ±.",
+    "description": "PapazSports · Canlı kanal ve maç listesi, otomatik alan adı keşfi ve güncelleme.",
     "fileSize": 230234,
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "language": "tr",
@@ -3254,7 +3254,7 @@
     "name": "Yeliseyup • PatronHD",
     "internalName": "PatronHD",
     "version": 17,
-    "description": "ğŸ”´ Kaynak: PatronHD / Patronspor Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â· @wiojelt",
+    "description": "Kaynak: PatronHD / Patronspor · Emeği için teşekkürler ♥ · Geliştirici: Wiojelt.",
     "authors": [
       "Wiojelt"
     ],
@@ -3279,7 +3279,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "ğŸŸ¢ Kaynak: SelÃ§ukSports Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â· @wiojelt",
+    "description": "Kaynak: SelçukSports · Emeği için teşekkürler ♥ · Geliştirici: Wiojelt.",
     "fileSize": 174401,
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "language": "tr",
@@ -3299,7 +3299,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "ğŸ”´ Kaynak: Taraftarium24 Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â· @wiojelt",
+    "description": "Kaynak: Taraftarium24 · Emeği için teşekkürler ♥ · Geliştirici: Wiojelt.",
     "fileSize": 175648,
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "language": "tr",
@@ -3319,7 +3319,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "TRGoals dinamik spor kanallarÄ± ve alan gÃ¼ncelleme ekranÄ±",
+    "description": "TRGoals · Dinamik spor kanalları ve otomatik alan adı güncellemesi.",
     "fileSize": 232719,
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "language": "tr",
@@ -3644,7 +3644,7 @@
     "name": "Yeliseyup • WioShort",
     "internalName": "WioShort",
     "version": 6,
-    "description": "WioShort · Dikey kısa dizi ve mini drama Türkçe dublaj/altyazılı akışları.",
+    "description": "Dikey kısa dizi ve mini drama Türkçe dublaj/altyazılı akışları.",
     "authors": [
       "Wiojelt"
     ],
@@ -4636,13 +4636,13 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WioCinema/WioCinema.cs3",
     "status": 3,
     "version": 10,
-    "name": "Yeliseyup • 0 WioCinema",
+    "name": "Yeliseyup • Sinema Kataloğu",
     "internalName": "WioCinema",
     "pluginClassName": "dev.wiojelt.wiocinema.WioCinemaPlugin",
     "authors": [
       "Wiojelt"
     ],
-    "description": "Global movie and series providers with TMDB/IMDb catalog matching.",
+    "description": "Film ve dizi içerikleri için birleşik katalog.",
     "repositoryUrl": "https://github.com/Wiojelt/WioCinema",
     "language": "en",
     "tvTypes": [
@@ -4953,7 +4953,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "WioKids · Çizgi Portal çizgi dizi ve film kaynağı",
+    "description": "Çizgi Portal çizgi dizi ve film kaynağı",
     "fileSize": 107088,
     "repositoryUrl": "https://github.com/Wiojelt/WioKids",
     "language": "tr",
@@ -4976,7 +4976,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "WioKids · Cizgifilmizle.info çizgi film arşivi",
+    "description": "Cizgifilmizle.info çizgi film arşivi",
     "fileSize": 108219,
     "repositoryUrl": "https://github.com/Wiojelt/WioKids",
     "language": "tr",
@@ -4999,7 +4999,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "WioKids · IzleOyna çizgi film kaynağı",
+    "description": "IzleOyna çizgi film kaynağı",
     "fileSize": 103804,
     "repositoryUrl": "https://github.com/Wiojelt/WioKids",
     "language": "tr",
@@ -5022,7 +5022,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "WioKids · Cizgifilm.tv çizgi film kataloğu",
+    "description": "Cizgifilm.tv çizgi film kataloğu",
     "fileSize": 107818,
     "repositoryUrl": "https://github.com/Wiojelt/WioKids",
     "language": "tr",
@@ -5045,7 +5045,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "WioKids · ÇizgiDizi.net çizgi dizi arşivi",
+    "description": "ÇizgiDizi.net çizgi dizi arşivi",
     "fileSize": 140000,
     "repositoryUrl": "https://github.com/Wiojelt/WioKids",
     "language": "tr",
