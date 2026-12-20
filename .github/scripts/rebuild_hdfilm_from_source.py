@@ -52,8 +52,7 @@ if MODE == "patch-source":
 
     old_home = """    fun parseHomePage(doc: Document): List<SearchResponse> {
         val items = mutableListOf<SearchResponse>()
-        // Current homepage and category pages use multiple card layouts.
-        for (el in doc.select("a[href]:has(img), .film-card a, .movie-card a, .poster a, a.poster, a.card")) {
+        for (el in doc.select("a.poster, a.card, div.poster, div.card")) {
             parseSearchElement(el)?.let { items.add(it) }
         }
         return items.distinctBy { it.url }
