@@ -85,6 +85,7 @@ def patch_dex(data: bytes):
         return data, 0
     count = int.from_bytes(data[56:60], "little")
     ids_off = int.from_bytes(data[60:64], "little")
+    print(f"DEX: string_ids={count}, string_ids_off={ids_off}, bytes={len(data)}")
     out = bytearray(data)
     append = bytearray()
     changed = 0
@@ -95,6 +96,8 @@ def patch_dex(data: bytes):
         end = out.index(0, pos)
         raw = bytes(out[pos:end])
         new = NEW if raw == OLD else NEW_HEADER if raw == OLD_HEADER else raw
+        if b"Wio" in raw or b"spor" in raw.lower():
+            print("DEX candidate:", raw[:160])
         if new != raw:
             encoded = write_uleb(len(new)) + new + b"\\x00"
             new_off = len(out) + len(append)
@@ -155,6 +158,9 @@ def main():
             dst.writestr(info, body)
 
     if total < 1:
+        with zipfile.ZipFile(io.BytesIO(original), "r") as inspect_zip:
+            print("Package entries:", inspect_zip.namelist())
+            print("Package manifest:", inspect_zip.read("manifest.json").decode("utf-8", "replace"))
         raise SystemExit("Paket içinde değiştirilecek WioSpor sınıf metni bulunamadı; paket değiştirilmedi.")
     PACKAGE.write_bytes(output.getvalue())
 
