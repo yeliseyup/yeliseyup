@@ -23,3 +23,7 @@ A successful build produces `.cs3` artifacts under each module's `build/` direct
 - `YeliseyupSmokeTest`: build-pipeline smoke test.
 
 CI also runs when migration inventory or repository tests change.
+
+## Inventory distinction
+
+Only `YeliseyupNASA` and `YeliseyupPrelinger` are provider pilots. `YeliseyupSmokeTest` is a build-pipeline utility and is not counted as a content provider.
