@@ -19,6 +19,12 @@ domains = UPSTREAM / "config/domains.json"
 
 if MODE == "patch-source":
     p = provider.read_text()
+    if "import com.lagradost.cloudstream3.utils.*" not in p:
+        p = p.replace("import com.lagradost.cloudstream3.utils.ExtractorLink",
+                      "import com.lagradost.cloudstream3.utils.*")
+    if "import com.lagradost.cloudstream3.utils.AppUtils.tryParseJson" not in p:
+        p = p.replace("import com.lagradost.cloudstream3.utils.AppUtils.parseJson",
+                      "import com.lagradost.cloudstream3.utils.AppUtils.parseJson\nimport com.lagradost.cloudstream3.utils.AppUtils.tryParseJson")
     replacements = [
         ('override var mainUrl = "https://www.hdfilmcehennemi.nl"',
          'override var mainUrl = "https://www.hdfilmcehennemi.is"'),
@@ -136,6 +142,117 @@ if MODE == "patch-source":
     p, search_count = search_pattern.subn(lambda _: search_replacement, p, count=1)
     if search_count != 1:
         raise SystemExit("Could not locate search result loop in pinned upstream source")
+
+    # Match the live site's current poster-card and embedded-player structure.
+    old_home_parser = """    fun parseHomePage(doc: Document): List<SearchResponse> {
+        val items = mutableListOf<SearchResponse>()
+        for (el in doc.select("main a[href]:has(img), article a[href]:has(img), .post a[href]:has(img), .film a[href]:has(img), .movie a[href]:has(img), div.section-content a.poster, div.section-content a.card, a.poster, a.card, a[href]:has(img)")) {
+            parseSearchElement(el)?.let { items.add(it) }
+        }
+        return items.distinctBy { it.url }
+    }"""
+    new_home_parser = """    fun parseHomePage(doc: Document): List<SearchResponse> {
+        return doc.select("div.section-content a.poster")
+            .mapNotNull { parseSearchElement(it) }
+            .distinctBy { it.url }
+    }"""
+    if old_home_parser in p:
+        p = p.replace(old_home_parser, new_home_parser)
+
+    # Current HDFC player exposes alternative-link buttons and a /video/{id}/ endpoint,
+    # not the legacy direct iframe list. Resolve the selected source and unpack its player.
+    new_player = r'''    private data class SubSource(
+        @JsonProperty("file") val file: String? = null,
+        @JsonProperty("label") val label: String? = null,
+        @JsonProperty("kind") val kind: String? = null
+    )
+
+    private suspend fun invokeLocalSource(
+        source: String,
+        url: String,
+        subtitleCallback: (SubtitleFile) -> Unit,
+        callback: (ExtractorLink) -> Unit
+    ) {
+        val script = app.get(url, referer = "$" + "{mainUrl}/").document
+            .select("script")
+            .find { it.data().contains("sources:") }
+            ?.data() ?: return
+        val videoData = getAndUnpack(script)
+            .substringAfter("file_link=\\"")
+            .substringBefore("\\";")
+        if (videoData.isBlank()) return
+
+        callback(
+            ExtractorLink(
+                source = source,
+                name = source,
+                url = base64Decode(videoData),
+                referer = "$" + "{mainUrl}/",
+                quality = Qualities.Unknown.value,
+                type = INFER_TYPE
+            )
+        )
+
+        val subData = script.substringAfter("tracks: [").substringBefore("]")
+        tryParseJson<List<SubSource>>("[" + subData + "]")
+            ?.filter { it.kind == "captions" }
+            ?.forEach {
+                val file = it.file ?: return@forEach
+                subtitleCallback(SubtitleFile(it.label ?: "Subtitle", fixUrl(file)))
+            }
+    }
+
+    override suspend fun loadLinks(
+        data: String,
+        isCasting: Boolean,
+        subtitleCallback: (SubtitleFile) -> Unit,
+        callback: (ExtractorLink) -> Unit
+    ): Boolean {
+        val document = app.get(data).document
+        val alternatives = document.select("div.alternative-links")
+        if (alternatives.isEmpty()) return false
+
+        var found = false
+        for (element in alternatives) {
+            val langCode = element.attr("data-lang").uppercase()
+            for (button in element.select("button.alternative-link")) {
+                val source = button.text().replace("(HDrip Xbet)", "").trim() + " " + langCode
+                val videoId = button.attr("data-video").trim()
+                if (videoId.isEmpty()) continue
+
+                val apiGet = app.get(
+                    "$" + "{mainUrl}/video/$" + "{videoId}/",
+                    headers = mapOf(
+                        "Content-Type" to "application/json",
+                        "X-Requested-With" to "fetch"
+                    ),
+                    referer = data
+                ).text
+
+                var iframe = Regex("""data-src=\\"([^\\"]+)""")
+                    .find(apiGet)?.groupValues?.get(1)
+                    ?.replace("\\", "") ?: continue
+                if (iframe.contains("?rapidrame_id=")) {
+                    iframe = "$" + "{mainUrl}/playerr/" + iframe.substringAfter("?rapidrame_id=")
+                }
+
+                val before = found
+                invokeLocalSource(source, iframe, subtitleCallback) {
+                    found = true
+                    callback(it)
+                }
+                if (!before && found) continue
+            }
+        }
+        return found
+    }'''
+    load_links_pattern = re.compile(
+        r"    override suspend fun loadLinks\(.*?^    \}\n\}",
+        re.S | re.M
+    )
+    p, player_count = load_links_pattern.subn(lambda _: new_player + "\n}", p, count=1)
+    if player_count != 1:
+        raise SystemExit("Could not replace legacy loadLinks with current HDFC alternative-player resolver")
 
     provider.write_text(p)
 
