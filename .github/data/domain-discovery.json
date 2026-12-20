@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-20T17:58:49.048389+00:00",
+  "lastChecked": "2026-12-20T18:18:09.613834+00:00",
   "searchEngines": [
     "Bing",
     "Yandex",
@@ -16,22 +16,35 @@
   "priorityTarget": "HDFilmCehennemi",
   "scanMode": "priority-only",
   "candidatePlugins": 1,
-  "candidateCount": 33,
+  "candidateCount": 34,
+  "promotedVerifiedDomains": [],
   "results": [
     {
       "plugin": "HDFilmCehennemi",
       "oldDomains": [
-        "api.invidious.io",
-        "hdfilmcehennemi.nl",
-        "inv.nadeko.net",
-        "invidious.f5.si",
-        "invidious.nerdvpn.de"
+        "hdfilmcehennemi.is"
       ],
       "searchEngines": [
         "Bing",
         "Tavily API"
       ],
       "candidates": [
+        {
+          "url": "https://www.hdfilmcehennemi.nl/",
+          "domain": "hdfilmcehennemi.nl",
+          "title": "Hdfilmcehennemi  | Film izle | HD Film izle",
+          "source": "Bing",
+          "sources": [
+            "Bing",
+            "Tavily API"
+          ],
+          "score": 135,
+          "httpStatus": null,
+          "identityMatch": false,
+          "verificationError": "HTTP Error 451: Unavailable For Legal Reasons",
+          "sourceCount": 2,
+          "status": "UNVERIFIED"
+        },
         {
           "url": "https://www.hdfilmcehennemi.party/",
           "domain": "hdfilmcehennemi.party",
@@ -45,7 +58,7 @@
           "finalUrl": "https://www.hdfilmcehennemi.party/",
           "identityMatch": true,
           "sourceCount": 1,
-          "status": "UNVERIFIED"
+          "status": "LIKELY"
         },
         {
           "url": "https://hdfilmcehennemini.com",
@@ -60,7 +73,7 @@
           "finalUrl": "https://hdfilmcehennemini.com",
           "identityMatch": true,
           "sourceCount": 1,
-          "status": "UNVERIFIED"
+          "status": "LIKELY"
         },
         {
           "url": "https://hdfilmcehennemi.tech",
@@ -75,7 +88,7 @@
           "finalUrl": "https://hdfilmcehennemini.com/",
           "identityMatch": true,
           "sourceCount": 1,
-          "status": "UNVERIFIED"
+          "status": "LIKELY"
         },
         {
           "url": "https://hdfilmcehennemi27.org",
@@ -90,7 +103,7 @@
           "finalUrl": "https://hdfilmcehennemi27.org",
           "identityMatch": true,
           "sourceCount": 1,
-          "status": "UNVERIFIED"
+          "status": "LIKELY"
         },
         {
           "url": "https://www.hdfilmcehennemi.land",
@@ -105,7 +118,7 @@
           "finalUrl": "https://www.hdfilmcehennemi.land",
           "identityMatch": true,
           "sourceCount": 1,
-          "status": "UNVERIFIED"
+          "status": "LIKELY"
         },
         {
           "url": "http://hdfilmcehennemi.biz",
@@ -116,8 +129,11 @@
             "Tavily API"
           ],
           "score": 135,
+          "httpStatus": 200,
+          "finalUrl": "https://hdfilmcehennemiizle.net/",
+          "identityMatch": true,
           "sourceCount": 1,
-          "status": "UNVERIFIED"
+          "status": "LIKELY"
         },
         {
           "url": "https://hdfilmcehennemi2.film",
@@ -128,6 +144,9 @@
             "Tavily API"
           ],
           "score": 135,
+          "httpStatus": null,
+          "identityMatch": false,
+          "verificationError": "<urlopen error [Errno -2] Name or service not known>",
           "sourceCount": 1,
           "status": "UNVERIFIED"
         },
@@ -140,8 +159,11 @@
             "Tavily API"
           ],
           "score": 135,
+          "httpStatus": 200,
+          "finalUrl": "https://hdfilmcehennemi.my/",
+          "identityMatch": true,
           "sourceCount": 1,
-          "status": "UNVERIFIED"
+          "status": "LIKELY"
         },
         {
           "url": "https://hdfilmcehennemi4.co",
@@ -152,8 +174,11 @@
             "Tavily API"
           ],
           "score": 135,
+          "httpStatus": 200,
+          "finalUrl": "https://hdfilmcehennemi4.co",
+          "identityMatch": true,
           "sourceCount": 1,
-          "status": "UNVERIFIED"
+          "status": "LIKELY"
         },
         {
           "url": "https://hdfilmcehennemi103.vip",
@@ -459,5 +484,5 @@
       ]
     }
   ],
-  "note": "Yedi HTML arama kaynağı ve tanımlıysa Brave, SerpAPI, Google CSE ve Tavily API sonuçları birleştirilir. Sorgular 24 saat önbelleğe alınır; 429 ve geçici 5xx hatalarında kademeli yeniden deneme uygulanır. VERIFIED için iki kaynaktan bulunma, başarılı HTTP yanıtı ve sayfa içeriğinde eklenti kimliği eşleşmesi gerekir. Hiçbir eklenti dosyası otomatik değiştirilmez."
+  "note": "Yedi HTML arama kaynağı ve tanımlıysa Brave, SerpAPI, Google CSE ve Tavily API sonuçları birleştirilir. Sorgular 24 saat önbelleğe alınır; 429 ve geçici 5xx hatalarında kademeli yeniden deneme uygulanır. VERIFIED için iki kaynaktan bulunma, başarılı HTTP yanıtı ve kimlik eşleşmesi gerekir; tek kaynaklı fakat erişilebilir ve kimliği eşleşen adaylar LIKELY olarak raporlanır. Yalnızca VERIFIED adaylar alan adı izleme listesine otomatik eklenir; üçüncü taraf .cs3 dosyaları değiştirilmez."
 }
