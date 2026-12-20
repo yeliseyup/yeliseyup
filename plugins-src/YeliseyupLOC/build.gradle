@@ -1,0 +1,8 @@
+version = 1
+
+cloudstream {
+    description = 'Library of Congress kamu kataloğundaki video kayıtlarını arar ve sunulan akış bağlantılarını listeler. Hak durumu kayda göre değişir.'
+    authors = ['Yeliseyup']
+    status = 1
+    tvTypes = ['Movie']
+}
