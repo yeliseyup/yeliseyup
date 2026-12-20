@@ -70,9 +70,37 @@ if MODE == "patch-source":
     old_element = """    fun parseSearchElement(element: Element): SearchResponse? {
         val linkEl = if (element.tagName() == "a") element else element.selectFirst("a") ?: return null
         val href = fixUrlNull(linkEl.attr("href")) ?: return null
+        val title = element.selectFirst("h2.title, h3.title, h4.title, div.title, .poster-title")?.text()?.trim()
+            ?: linkEl.attr("title").ifEmpty { null }
+            ?: element.selectFirst("img")?.attr("alt")?.trim()
+            ?: return null
+
+        val posterUrl = fixUrlNull(
+            element.selectFirst("img")?.let {
+                it.attr("data-src").ifEmpty { null }
+                    ?: it.attr("srcset").split(",").firstOrNull()?.trim()?.split(" ")?.firstOrNull()
+                    ?: it.attr("src")
+            }
+        )
+
+        val isTv = href.contains("/dizi/")
+        val type = if (isTv) TvType.TvSeries else TvType.Movie
+
+        return if (type == TvType.TvSeries) {
+            newTvSeriesSearchResponse(title, href, type) {
+                this.posterUrl = posterUrl
+            }
+        } else {
+            newMovieSearchResponse(title, href, type) {
+                this.posterUrl = posterUrl
+            }
+        }
+    }"""
+    new_element = """    fun parseSearchElement(element: Element): SearchResponse? {
+        val linkEl = if (element.tagName() == "a") element else element.selectFirst("a") ?: return null
+        val href = fixUrlNull(linkEl.attr("href")) ?: return null
         if (!href.startsWith(mainUrl) || href.contains("/category/") || href.contains("/tag/") ||
-            href.contains("/page/") || href.contains("/wp-") || href.contains("/uye/") ||
-            href.contains("/yabancidiziizle-") || href.contains("/hd-film-izle-")) return null
+            href.contains("/page/") || href.contains("/wp-") || href.contains("/uye/")) return null
 
         val card = if (element.tagName() == "a") element.parent() else element
         val image = element.selectFirst("img") ?: linkEl.selectFirst("img") ?: card?.selectFirst("img")
@@ -95,32 +123,6 @@ if MODE == "patch-source":
         })
         val isTv = href.contains("/dizi/") || href.contains("/bolum/") ||
             href.contains("sezon") || href.contains("bolum")
-        val type = if (isTv) TvType.TvSeries else TvType.Movie
-        return if (type == TvType.TvSeries) {
-            newTvSeriesSearchResponse(title, href, type) { this.posterUrl = posterUrl }
-        } else {
-            newMovieSearchResponse(title, href, type) { this.posterUrl = posterUrl }
-        }
-    }"""
-    new_element = """    fun parseSearchElement(element: Element): SearchResponse? {
-        val linkEl = if (element.tagName() == "a") element else element.selectFirst("a") ?: return null
-        val href = fixUrlNull(linkEl.attr("href")) ?: return null
-        if (!href.startsWith(mainUrl) || href.contains("/category/") || href.contains("/tag/") ||
-            href.contains("/page/") || href.contains("/wp-") || href.contains("/uye/")) return null
-        val image = element.selectFirst("img") ?: linkEl.selectFirst("img")
-        val title = element.selectFirst("h1, h2, h3, h4, .title, .film-title, .movie-title")?.text()?.trim()
-            ?.takeIf { it.isNotBlank() }
-            ?: linkEl.attr("title").takeIf { it.isNotBlank() }
-            ?: image?.attr("alt")?.trim()?.takeIf { it.isNotBlank() }
-            ?: linkEl.text().trim().takeIf { it.isNotBlank() }
-            ?: return null
-        val posterUrl = fixUrlNull(image?.let {
-            it.attr("data-src").ifEmpty { null }
-                ?: it.attr("data-lazy-src").ifEmpty { null }
-                ?: it.attr("srcset").split(",").firstOrNull()?.trim()?.split(" ")?.firstOrNull()
-                ?: it.attr("src")
-        })
-        val isTv = href.contains("/dizi/") || href.contains("/bolum/")
         val type = if (isTv) TvType.TvSeries else TvType.Movie
         return if (type == TvType.TvSeries) {
             newTvSeriesSearchResponse(title, href, type) { this.posterUrl = posterUrl }
