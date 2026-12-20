@@ -1,4 +1,984 @@
 {
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/ATV.cs3": {
+    "name": "ATV",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 200511,
+    "fileHash": "sha256-884a2b87907c86ef95aeb38e0285db7f2fd93217c5b6111749e398a275e6a5d8"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AniArsiv.cs3": {
+    "name": "AniArsiv",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 197982,
+    "fileHash": "sha256-1f56f4ef17ad7b10c54fbddbf91168c861a21f94b0678dfb3a5fca8f84c2a3d3"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AnimeTR.cs3": {
+    "name": "AnimeTR",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 210512,
+    "fileHash": "sha256-c31dc6f5855bd64db7f1e3185672ec06ea35f5d3d36b87e0b6799dc555270f20"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AnimeciX.cs3": {
+    "name": "AnimeciX",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 205019,
+    "fileHash": "sha256-358f9c593f687eae81e898f883eafa8715171c913fba6c89d593c4610c0bf90a"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Animeler.cs3": {
+    "name": "Animeler",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 198511,
+    "fileHash": "sha256-808d69a81d9920a335cd5eb5dc21f877bfcf9bbb85c8a333e06690f98f34ecce"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Animexe.cs3": {
+    "name": "Animexe",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 206862,
+    "fileHash": "sha256-1ad541332665a49219d917f2a7bc1ba2b660c30cc4f999863eae343989bb64e1"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Anizm.cs3": {
+    "name": "Anizm",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 209088,
+    "fileHash": "sha256-2a98aae0ecf5a6c6c449e227fedc4c20a3de15dd0b07349d11e165b02573cf3e"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaAnimeleri.cs3": {
+    "name": "AsyaAnimeleri",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 212390,
+    "fileHash": "sha256-4d76299ce8f421260a1984ee44953ee316582134a18f01945dacc819cebc6dbd"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaDizi.cs3": {
+    "name": "AsyaDizi",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 212350,
+    "fileHash": "sha256-6bea8872311d754b8ceb67fb15ec8ce8c8ef420333db26ef54085344b84a2246"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaFilmIzle.cs3": {
+    "name": "AsyaFilmIzle",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 198016,
+    "fileHash": "sha256-8a1242dc3b5c2de5f7f1b4b16c12fa7c9ee3eff9456ebc224349e4302c6e8070"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaMax.cs3": {
+    "name": "AsyaMax",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 204073,
+    "fileHash": "sha256-24d3ddc354bc6c5316ddf31f69d1298f11ba7a9b519601effb231426168e8c7e"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaWatch.cs3": {
+    "name": "AsyaWatch",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 214520,
+    "fileHash": "sha256-3beaa4c0fa292226fa3bc1cd53c5d87f6d244072033b93823ee83c85adb18c48"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Asyadizileriizle.cs3": {
+    "name": "Asyadizileriizle",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 216215,
+    "fileHash": "sha256-88807e5944941e3e4df65d96678edc53aeb0304e90a9d6b82236308a9a489aab"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BelgeselX.cs3": {
+    "name": "BelgeselX",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 209216,
+    "fileHash": "sha256-03579c161d51389201d99cd1dc17bf83a83bf17723ee6752e2fbfa5c2784dd9b"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BiCaps.cs3": {
+    "name": "BiCaps",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 204370,
+    "fileHash": "sha256-63a17008fe2bf0664b684dc8cc6ea3cddbe58262a35f87442efeadc6938a40e4"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BigBullPremium.cs3": {
+    "name": "BigBullPremium",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 254696,
+    "fileHash": "sha256-8e3530c2c63083d7a498840726c12b377dcb6179bd5bc7806a4546d69ea6b1bf"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BirAsyaDizi.cs3": {
+    "name": "BirAsyaDizi",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 216329,
+    "fileHash": "sha256-03b212fcd73bda0eedff648d89cc64fb7746b309278b14efcf31fad678a81835"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BuzFilmizle3.cs3": {
+    "name": "BuzFilmizle3",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 199911,
+    "fileHash": "sha256-c06210969d4606d2f9f49802dcbd45e0cabaa1d43577e42a76d05ad05d57cb4b"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CanliDizi.cs3": {
+    "name": "CanliDizi",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 204688,
+    "fileHash": "sha256-2ed2abe6aa9d83a35b5908770020df568e9b653db1a36c3da0df70597a7a6784"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CanliTV.cs3": {
+    "name": "CanliTV",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 323829,
+    "fileHash": "sha256-b0c692bba81ecf459147d131b85a550e886c50271d5ede6e68dcf48414568e41"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CizgiSite.cs3": {
+    "name": "CizgiSite",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 202139,
+    "fileHash": "sha256-ab2529acb021719ae9dfc614a6ede3a1b92d088c1425553cea491344497d53d6"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CizgiVeDizi.cs3": {
+    "name": "CizgiVeDizi",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 223059,
+    "fileHash": "sha256-b06c63dbaa994ea3dfee1d2d55bcf4370139fdc41147b3e45863334c132b78dc"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDiziBox.cs3": {
+    "name": "DDiziBox",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 198065,
+    "fileHash": "sha256-4f5565c8bfd74fa73658f927a19d97c3cc2a4258594dc000bb73d2ce24618d33"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDizimag.cs3": {
+    "name": "DDizimag",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 197861,
+    "fileHash": "sha256-b0be8e43dc3907547635f93b7052acbcccbcad3371bdd4ba7d575756444bccab"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DMAX.cs3": {
+    "name": "DMAX",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 199987,
+    "fileHash": "sha256-3d9e4447853309bc5b2d2d7ac7a85149f2c1875ce73c462f7dcdd545741b5780"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Ddizi.cs3": {
+    "name": "Ddizi",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 210105,
+    "fileHash": "sha256-1ca50b6bd41fdf64d0c3585a8eda34f4436ad1cd0aa9022dfb3d2b61a652e04c"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziAbi.cs3": {
+    "name": "DiziAbi",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 207135,
+    "fileHash": "sha256-43350f42b107b0143a70c5bd798c2505ed8b96a9a2715e2a64cb21c5d0012a18"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziBak.cs3": {
+    "name": "DiziBak",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 215095,
+    "fileHash": "sha256-205462ee1a8782aa87b6bff088e07cb1bf9c998753bbbad1e30c550f43a1c737"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziBal.cs3": {
+    "name": "DiziBal",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 205023,
+    "fileHash": "sha256-600e8528e1ae2b388149db5ef76807f0f8eca3ebc2728ca9528ad258bb93610a"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziBol.cs3": {
+    "name": "DiziBol",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 204900,
+    "fileHash": "sha256-77a18e8f477662991526dfdc1f694e981ab1921458e0c67fce4286b9b805bf49"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziCaN.cs3": {
+    "name": "DiziCaN",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 224348,
+    "fileHash": "sha256-7ce29c9cedaccc16e8d7e93f73cb52ac82747832a940e283791666c65bce39c5"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziCehennemi.cs3": {
+    "name": "DiziCehennemi",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 209024,
+    "fileHash": "sha256-62970bd829c0577378fe3c2642480983d5e2db5f3e207ff2573cbf4343aeda71"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziDad.cs3": {
+    "name": "DiziDad",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 200656,
+    "fileHash": "sha256-7754695736adb7fb5c24130d23ccd4bc5a22120e11def7fffc332d5d57333559"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziFilmIzle.cs3": {
+    "name": "DiziFilmIzle",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 210791,
+    "fileHash": "sha256-25d67bd569d3ce58db6584e4544dda16fa02c857cf64adce73b4bfacbe38a579"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziLife.cs3": {
+    "name": "DiziLife",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 204813,
+    "fileHash": "sha256-d7223a77ae2cb6ceb9632bd9c006f2f701e513d2dfeaeaf01629ac5a5f27ac5a"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziMom.cs3": {
+    "name": "DiziMom",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 202144,
+    "fileHash": "sha256-1cd12406512fc1284cb3f94a596cb847bfc9cbdd5fa76b9733ad83ea0b198ddf"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziPal.cs3": {
+    "name": "DiziPal",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 226517,
+    "fileHash": "sha256-3f2ab87625102744264f643ab6165aa567a5af89c49e0ffbd454152f4fba8283"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziPod.cs3": {
+    "name": "DiziPod",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 216116,
+    "fileHash": "sha256-f98ca6724b2abbfb8a8980ad8656ac7cc7df09249537707bb0d82a0b6cba904e"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziRoll.cs3": {
+    "name": "DiziRoll",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 207386,
+    "fileHash": "sha256-d3b743f2a5d2bcaf216307ba47a94d48fa3ebc937623e5e8907e9b8c2e1ca807"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziSol.cs3": {
+    "name": "DiziSol",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 205266,
+    "fileHash": "sha256-d2ce6c185c2ff70130c09227546f3dc2972e07f56e3e9e22596db407b1981481"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziWatch.cs3": {
+    "name": "DiziWatch",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 203445,
+    "fileHash": "sha256-d726cb77cbf1f987e888f4f5a3a3700848a197b959ebfaeff0bde726cb8ce8ca"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziYou.cs3": {
+    "name": "DiziYou",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 198861,
+    "fileHash": "sha256-15914f0fffa9bd00a4236927afe1b0173119fa49f28f754bbe4a1ec1da8a6d38"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Diziasia.cs3": {
+    "name": "Diziasia",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 206394,
+    "fileHash": "sha256-b459e9aa68937cd16fa4372ae39fe9297106627deaf7327f5b44db029f2013ae"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizibaba.cs3": {
+    "name": "Dizibaba",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 194234,
+    "fileHash": "sha256-018daf9fe6d0e986870e0c47a553e9d88a3a12fc847f5b4ffe88935f3ed1502d"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizibox.cs3": {
+    "name": "Dizibox",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 206260,
+    "fileHash": "sha256-b957636d5958819541da4d597bc50391e10e1eb9cc8b1a92857dce41724a1de8"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziboxIzle.cs3": {
+    "name": "DiziboxIzle",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 200892,
+    "fileHash": "sha256-e2f1d810db56b01bc25601582b3567ff8ebd94aef166e38d377fe52a2d94f5c6"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizifon.cs3": {
+    "name": "Dizifon",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 219521,
+    "fileHash": "sha256-70924fb4f2e3c686a504355bd7667611e5a50a86c46b2e5cbe5df39c4d484952"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizigom.cs3": {
+    "name": "Dizigom",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 206114,
+    "fileHash": "sha256-d1f858472a1a9f4cd20248dcf3798a842de08b1041ef292d063664228381126a"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Diziizle.cs3": {
+    "name": "Diziizle",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 198933,
+    "fileHash": "sha256-22bb99b939d423f89104a3dc8a1d8b55b580a93a4d764a1b83add0c65ece55d2"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizikorea3.cs3": {
+    "name": "Dizikorea3",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 207478,
+    "fileHash": "sha256-1453e89bd137afcec78402c62e8b56b0cc330cf22facc4634776a372482dfb48"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizilab.cs3": {
+    "name": "Dizilab",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 199929,
+    "fileHash": "sha256-f9b9fb79393d4d1db51f8657314bbbfd1e1e20551df01bf7657e1746cb068ba0"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizilla.cs3": {
+    "name": "Dizilla",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 213852,
+    "fileHash": "sha256-ba4bffc1d0fc477869ab0da9a0e6ebc15a09db755374632acbe62ffe4eaaa974"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizimanya.cs3": {
+    "name": "Dizimanya",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 202400,
+    "fileHash": "sha256-cec377d5360f55f31f501752384f81cc8dcbadee0ef97de5e8a9994b0afabffe"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizirella.cs3": {
+    "name": "Dizirella",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 209201,
+    "fileHash": "sha256-86777fe8419b638030d8c67fc376171601e89999156c6d3a244e47e2139c566e"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizist.cs3": {
+    "name": "Dizist",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 216498,
+    "fileHash": "sha256-c0ef3d9103755e81edebd610fb8485f611f36e535fe2cecccdece589d5d9fab2"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DramaDizilerim.cs3": {
+    "name": "DramaDizilerim",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 204730,
+    "fileHash": "sha256-5bbe459756b1469774c499ef83574315508bf8cadc8158b7654c794899ef7e16"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DramaDunyam.cs3": {
+    "name": "DramaDunyam",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 194167,
+    "fileHash": "sha256-05e8dfef7da590e4a78a7cb3ed77005bc1a5bc6a0e0d47e74be2434eff87e53c"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DramaVakti.cs3": {
+    "name": "DramaVakti",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 195302,
+    "fileHash": "sha256-4b1388530dd1c23c7269b02c4b47bc3cbfbae43efeb0b55c69aad6b4655dc509"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmBurada.cs3": {
+    "name": "FilmBurada",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 203511,
+    "fileHash": "sha256-a4a24fc04ca29ce67e83fc9c54140e7c65e9326caa76337e205f29824309b95f"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmDozu.cs3": {
+    "name": "FilmDozu",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 193113,
+    "fileHash": "sha256-270408fa02ed05efaffb987b98d09b062fc27ac8770104f882d7ed16eff2e04f"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmEkseni.cs3": {
+    "name": "FilmEkseni",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 206129,
+    "fileHash": "sha256-6fcf3d007c71a691c4d67b0c0018b80dc4e0f2f6c4a74e1cf9907b20284d86ea"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmKovasi.cs3": {
+    "name": "FilmKovasi",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 201276,
+    "fileHash": "sha256-5c04ce293cff8605dff41b329b4df1165c5e397ccb42502c6da064938d004eef"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmMakinesi.cs3": {
+    "name": "FilmMakinesi",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 243166,
+    "fileHash": "sha256-42d8f9ca7fb3bace641c9ee1aa92bc500bf86d4b1baa7ee8751acaa3860a23fc"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmMakinesi2.cs3": {
+    "name": "FilmMakinesi2",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 200206,
+    "fileHash": "sha256-545dab9311cc8536761a02d499f32c3b5bb64852cc9248bc732cc8b1450715de"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmModu.cs3": {
+    "name": "FilmModu",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 194880,
+    "fileHash": "sha256-84ad78c24bdae0853ea62c7135616f74815e1c1943dec7321f462818102cacbe"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmciBaba.cs3": {
+    "name": "FilmciBaba",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 200410,
+    "fileHash": "sha256-a7fc8148e4057755e6d079a60005dc560e5c98f7ce7b447b1be74cf5f6dce178"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmgecesi.cs3": {
+    "name": "Filmgecesi",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 200609,
+    "fileHash": "sha256-8ab77a3328d25f0fbcf7bf149981e8f97ac7e4f6d6b864bf32ad5ecfab127660"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmiFullizle.cs3": {
+    "name": "FilmiFullizle",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 195329,
+    "fileHash": "sha256-944f0e49e816385b861af63ed724a91a703b3fd62bbb8b761107627dda58cfaf"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmizle.cs3": {
+    "name": "Filmizle",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 199078,
+    "fileHash": "sha256-0af83be2dd30ed032cd48f68d32ae1dbbc4e48c8aa5749ffd58a703a32434ff0"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmizleCH.cs3": {
+    "name": "FilmizleCH",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 227698,
+    "fileHash": "sha256-bdb2d52fa1c9ca9d6a18b4520d741361757796674b404a85ee0b29203c0f73dc"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmizleHell.cs3": {
+    "name": "FilmizleHell",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 193736,
+    "fileHash": "sha256-b0747c3cb59291ab1e4d2d0d921d0cd4cee3c635b19a01e2df60a9763aa2f2fc"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmizyon.cs3": {
+    "name": "Filmizyon",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 201311,
+    "fileHash": "sha256-f4f3926ea47cb7cc5273a900823110ebc15a59c5deaa6dc77e68b3011baf5daa"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmmirasim.cs3": {
+    "name": "Filmmirasim",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 191873,
+    "fileHash": "sha256-c7b4f103c06329ce4f370f0b24d6ff2999f85b1657a921ae94a4d8dd8e624da5"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FullHDFilm.cs3": {
+    "name": "FullHDFilm",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 207654,
+    "fileHash": "sha256-a3995dc6724c07029c44b9a19a080cbe45921c15242644367168333e67ba1c9d"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FullHDFilmizlesene.cs3": {
+    "name": "FullHDFilmizlesene",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 199605,
+    "fileHash": "sha256-b47bc78163f70fa0472c3f0cc9a04c1e7d73e37b0bee3a202c331a281af2ef54"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmCehennemi.cs3": {
+    "name": "HDFilmCehennemi",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 263026,
+    "fileHash": "sha256-deabd7b1f3afb556d6736ee11dbc919b02661c189ae8e81d9ea010d66540069e"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmCehennemi2.cs3": {
+    "name": "HDFilmCehennemi2",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 219364,
+    "fileHash": "sha256-6c2199ccdfa8e59f0556454148a7d4b8a5b8f88008f03439d937654f89bc4aef"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmDelisi.cs3": {
+    "name": "HDFilmDelisi",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 207268,
+    "fileHash": "sha256-b32c46c691b7551c1653f5158b8f7374245268007a1388cf8fe2d1f9f40b3581"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmizleBest.cs3": {
+    "name": "HDFilmizleBest",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 207537,
+    "fileHash": "sha256-e196f10e84879900c7c9bb095ff7a76640c3d6dca6eb509318fda7ca591e422f"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/InatTV.cs3": {
+    "name": "InatTV",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 279620,
+    "fileHash": "sha256-8f43a14b3acad54456587f86adfe703a4a3553e741f34215fad43d1bf0597fa2"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Izle7.cs3": {
+    "name": "Izle7",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 195897,
+    "fileHash": "sha256-5927b5a6c7a3f09bca23c90af76558ac080ecd8440c6653fee4d9f49188fff75"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/IzleFilm.cs3": {
+    "name": "IzleFilm",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 192369,
+    "fileHash": "sha256-f631179e7773bade5b8b06e1aec63701f602d0ae7e0805409f059286a3421a5e"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/JetFilmizle.cs3": {
+    "name": "JetFilmizle",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 214091,
+    "fileHash": "sha256-0efc20f8041a68a460c991f5dd62bdd040513ca2a05f9242b5d39c20a0947255"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/KanalD.cs3": {
+    "name": "KanalD",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 198722,
+    "fileHash": "sha256-86ba6f9b5350cc0aecc9607766e181ed0d334546ae76e6028fc904463f845c1b"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/KoreanTurk.cs3": {
+    "name": "KoreanTurk",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 202330,
+    "fileHash": "sha256-1fc47308d16601cfdb2a93b59f5ed64d7ceefc7c76726b842f0f33db3bc8c01a"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/KralFilmizle.cs3": {
+    "name": "KralFilmizle",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 194364,
+    "fileHash": "sha256-ec21795d9d0e0fd8b62b712c1971c02d1c60a832852a1e5cc3702f02538b83b9"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Kultfilmler.cs3": {
+    "name": "Kultfilmler",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 198597,
+    "fileHash": "sha256-44ee9cc67822a2117ebb836097ecae9be95b7d7c17f0cd55a371a972806d5ecc"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/LoveFilm.cs3": {
+    "name": "LoveFilm",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 206646,
+    "fileHash": "sha256-db8c4c93f4b1d074808bb4af60e56b009deddc3a8128691787993b5513c881cb"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/MiniDiziIzle.cs3": {
+    "name": "MiniDiziIzle",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 196773,
+    "fileHash": "sha256-2bf6f65780963e949183837444b84ed37d493ce310d750a34bb8b63fad38e2cb"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/MinikaCocuk.cs3": {
+    "name": "MinikaCocuk",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 195901,
+    "fileHash": "sha256-59c5869fc797239f932e611e80d2113aa72f2b4fb8f0eeda61a4e9f9b1f9d463"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/MinikaGO.cs3": {
+    "name": "MinikaGO",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 191717,
+    "fileHash": "sha256-2b73ff13be85a4b3dc98e0a9fecb655706af5cb746f707796306f0c8d0daf3ec"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/NetFilmizle.cs3": {
+    "name": "NetFilmizle",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 204016,
+    "fileHash": "sha256-539e3aa520f532bdeeb0073305d94b443bc655e5928e30088ab1670f05083052"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/NowTV.cs3": {
+    "name": "NowTV",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 197244,
+    "fileHash": "sha256-1c2ff2aae83e73ff3f363e9fb92a06eca6c329f592f19d03248cf50205726b2a"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Onepacetr.cs3": {
+    "name": "Onepacetr",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 195320,
+    "fileHash": "sha256-3ce1518a5657de14f8983308238cbbcaf08e7c81e06d8642daeb92efc2ab18ee"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/OnlineDizi.cs3": {
+    "name": "OnlineDizi",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 204039,
+    "fileHash": "sha256-371ac225f2a43c18fcd59e3bd839de63de6364601e451da72f8b77af8708c9d1"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/OnlineFilmizle.cs3": {
+    "name": "OnlineFilmizle",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 190408,
+    "fileHash": "sha256-9a8a50833af8bbfb9b5275638928a83ea79fee2aba7da34e4af446929a65db27"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/OpenAnime.cs3": {
+    "name": "OpenAnime",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 207190,
+    "fileHash": "sha256-4527bdd0a2565d9437365291e1c432c5404a21a0eef81af61b28d0c4d9e3682c"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/PuhuTV.cs3": {
+    "name": "PuhuTV",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 199292,
+    "fileHash": "sha256-5fc39eb552ba25974fb4539cfd314f88c4ff65b35cc104e18bd30ca685ebba91"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Rectv.cs3": {
+    "name": "Rectv",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 207422,
+    "fileHash": "sha256-96fe04514d33483a86875161b2a5e57660768038f2d3f6407ad941a9d590dd77"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/RoketDizi.cs3": {
+    "name": "RoketDizi",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 210079,
+    "fileHash": "sha256-49ad5da68cc1007652ebd82df67042460928c6c24524d7663f1d1dff1485374d"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SeiCode.cs3": {
+    "name": "SeiCode",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 196949,
+    "fileHash": "sha256-47b662d10e2bfad195d7154456eddd5541a79a8b8d18e15f49b27bc15e923014"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SelcukFlix.cs3": {
+    "name": "SelcukFlix",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 217999,
+    "fileHash": "sha256-2f809807b326bfa4822dbac52f8fc53d7d4d7e9c96ca79e9bd9a5ae31b97d4fb"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SetFilmIzle.cs3": {
+    "name": "SetFilmIzle",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 202974,
+    "fileHash": "sha256-9a4484e31c9500b72e3789ab71603454ec3351e7a87eb4bd2de5694220f060e0"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Sezonlukdizi.cs3": {
+    "name": "Sezonlukdizi",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 215091,
+    "fileHash": "sha256-e2c52763eac7a2ade0c9ef6a3cd2c0a6dfce578d5ffa4d63f61155c3e8c31948"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Shortizle.cs3": {
+    "name": "Shortizle",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 196695,
+    "fileHash": "sha256-bd960a7cae13fb5162e84e9c241ba9a4ae234df597055f845b64377bd75843c0"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/ShowTV.cs3": {
+    "name": "ShowTV",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 191480,
+    "fileHash": "sha256-5e006d90ae4845c69301fea9d557d50b48d247bf3460820812ed0fb9709a44d0"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SinemaCX.cs3": {
+    "name": "SinemaCX",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 197680,
+    "fileHash": "sha256-d8102b9bd4837c330a7053f899143c147792093e6ac7c2c564356d8d2cdfff83"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SinemaIzle.cs3": {
+    "name": "SinemaIzle",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 206165,
+    "fileHash": "sha256-808a048a26a251f68f62d79a707826348916af4df7a0f26bef468ca74d882bc9"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Sinemakolik.cs3": {
+    "name": "Sinemakolik",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 196506,
+    "fileHash": "sha256-dad60c634e54d0a13e72e70611949af1f547b3e9b9c985a8dbb10b5c873e1dd1"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Sinemetrik.cs3": {
+    "name": "Sinemetrik",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 215732,
+    "fileHash": "sha256-6fe4da7c38dcc11e584de4354a482030c1e63e79bdce726f0a5581e0b3ad4c46"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Sinezy.cs3": {
+    "name": "Sinezy",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 199481,
+    "fileHash": "sha256-341292c66c2629edbe34977b00c52938308f2d96d15c94169f4a63e5858e013f"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SonAnime.cs3": {
+    "name": "SonAnime",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 204865,
+    "fileHash": "sha256-786f3c27fcad45d1e38f099e736fd378a8b88cfac7afe0902c2107cc17f267c2"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/StarTV.cs3": {
+    "name": "StarTV",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 194429,
+    "fileHash": "sha256-f2b1fea80cea467efe7b8ccc0055431115085e829d3d16d9cf96d45b88225f10"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/StreamImdb.cs3": {
+    "name": "StreamImdb",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 224188,
+    "fileHash": "sha256-43e70bd8f1bebc6dabeef5592230d80bae9400fab9ea0b18ac4c4f836c6a8730"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TLCtr.cs3": {
+    "name": "TLCtr",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 199480,
+    "fileHash": "sha256-7f28f5c1b8afb2a77448e7a7c686b6f060ebb6bcb16b4dcec30c3d92260212fe"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TRT1.cs3": {
+    "name": "TRT1",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 204424,
+    "fileHash": "sha256-a50fda7d1e2c7de29f159c68041f885e15fbeb534867cc7bbab34a29f48e61be"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TV2.cs3": {
+    "name": "TV2",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 196689,
+    "fileHash": "sha256-f4fce648233ba0ff9f7dc9a39c686e7b9c4606dfeeaf42ea38d03d801c13ce1d"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TV8.cs3": {
+    "name": "TV8",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 193413,
+    "fileHash": "sha256-a4d0e631621507fef140fb4efdbd02ee7c62a971fe25dcc8874b35306587cd80"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Toruko.cs3": {
+    "name": "Toruko",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 199723,
+    "fileHash": "sha256-93ea80623a2aebf3bf5b73464553d3110f118c4edc38faf3086b2a0f212aebcb"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TrDiziIzle.cs3": {
+    "name": "TrDiziIzle",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 201169,
+    "fileHash": "sha256-ae4b0b8fdf00494c01b9087589223bc5f04efcf08c96d49ce2c0a339985167f9"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TurkAnimeTV.cs3": {
+    "name": "TurkAnimeTV",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 203708,
+    "fileHash": "sha256-fbe68e55d7e9efde5e856b600309b966fc7d9e3685a890d834bdca6f16cd09b2"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TurkceCizgiFilmArsivi.cs3": {
+    "name": "TurkceCizgiFilmArsivi",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 205015,
+    "fileHash": "sha256-e9c3452048560ea3658991fd6026b3a5ccc7402ec47f2c6efb40a2e09e352f23"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TurkceDizi.cs3": {
+    "name": "TurkceDizi",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 211727,
+    "fileHash": "sha256-063917e1003bc6bb2ee54e334fee2cac4e14dc0185a127c646150e70d3f21233"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TvDiziler.cs3": {
+    "name": "TvDiziler",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 200989,
+    "fileHash": "sha256-89aa6c4a2a9562cb3f1fcdbede8ba2d12ad00ac5c2a9031c7212338f67d69ee0"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/UltraFilmizle.cs3": {
+    "name": "UltraFilmizle",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 200286,
+    "fileHash": "sha256-c80bf9bb7deb509453b75ee19fa1b78b523b845516925885c438c6ed35416670"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/VenusFilmizle.cs3": {
+    "name": "VenusFilmizle",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 201677,
+    "fileHash": "sha256-7f35a80972713acbb86d48ad6026b3ad6aa9ee973387fdb2dc0b62f40ab3f162"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/WebFilmizle.cs3": {
+    "name": "WebFilmizle",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 199224,
+    "fileHash": "sha256-9ed15db5dbf9b3115ef6c45384b955d2051b6f4a8a52d9961e4fdd5cfec551ca"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/WebdramaTurkey2.cs3": {
+    "name": "WebdramaTurkey2",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 211566,
+    "fileHash": "sha256-baf0e7951a0e344097d850bb070fdc5ad8fe05a3ca3ea48cda0484f1e3ed13ad"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Weboo.cs3": {
+    "name": "Weboo",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 205170,
+    "fileHash": "sha256-23f14d410370fde2f9566eb8ee32a87f357b9600ef3ede7d65d4242287376eed"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/WebteIzle.cs3": {
+    "name": "WebteIzle",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 204084,
+    "fileHash": "sha256-8b4872e7e33ceb7d6201f0dbb8bbb439332054738892c5301d296e7230b88524"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Yabancidizi.cs3": {
+    "name": "Yabancidizi",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 216841,
+    "fileHash": "sha256-9b4cf11ea5b9915ca29474f1450bb1c1bc4030db38a826b36769a191585a4246"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/YerliDiziler.cs3": {
+    "name": "YerliDiziler",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 205836,
+    "fileHash": "sha256-360af23f72622997bc8fda206a00d6afe4468bcb336f4552b64431b1af4331e3"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/YesilCamTv.cs3": {
+    "name": "YesilCamTv",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 203099,
+    "fileHash": "sha256-611e3a68ab249e0fb06e5a6f7cdffdfb7d4c56d51d7d5d6b8709d3c0af8d1f4b"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/YouTubeDiziFilm.cs3": {
+    "name": "YouTubeDiziFilm",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 210850,
+    "fileHash": "sha256-a1bce81a6141ea7aa0884d0a29782cbe017cc71794c8a87bdd65d87cac4b749e"
+  },
+  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/ZipFilmizle.cs3": {
+    "name": "ZipFilmizle",
+    "source": "BigBull",
+    "available": true,
+    "fileSize": 199860,
+    "fileHash": "sha256-eb61b56aba3a2c2ea087b89087d7fd920eaaea99e8ac8f646a833b82ec60d736"
+  },
+  "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/Bollyflix.cs3": {
+    "name": "Bollyflix",
+    "source": "CSX",
+    "available": true,
+    "fileSize": 38129,
+    "fileHash": "sha256-507b486b195b98903b0cec0fca811c27fdff6cf200f6f94a662c64dd8abe0e59"
+  },
+  "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/CineStream.cs3": {
+    "name": "CineStream",
+    "source": "CSX",
+    "available": true,
+    "fileSize": 695013,
+    "fileHash": "sha256-30dc643628702d6b2fe139339e59996783c95a0c1d41efe0a31872ae4d10908b"
+  },
+  "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/MoviesDrive.cs3": {
+    "name": "MoviesDrive",
+    "source": "CSX",
+    "available": true,
+    "fileSize": 47290,
+    "fileHash": "sha256-52758210caa1cf0a6dc929d0f73fec5919e0ab66e5eddf6386ed30f7c771980a"
+  },
+  "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/Moviesmod.cs3": {
+    "name": "Moviesmod",
+    "source": "CSX",
+    "available": true,
+    "fileSize": 44518,
+    "fileHash": "sha256-9433fd970480a53f52f3ec4b49d3213c7bda5a26b109dc80ef82cd2ec13a37a7"
+  },
+  "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/VegaMovies.cs3": {
+    "name": "VegaMovies",
+    "source": "CSX",
+    "available": true,
+    "fileSize": 41565,
+    "fileHash": "sha256-b78635ef4f2f66c134184552fe5e4956cc02ec1c5ce6d6811cccfd3747367883"
+  },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaAnyShort.cs3?v=3e16234fefbe25ba6d21ad0ec355140dce1b007e9e5d19e5c03dbd7048435471": {
     "name": "(Arcana Drama) AnyShort",
     "source": "ArcanaDrama",

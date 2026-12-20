@@ -16,7 +16,7 @@
     "version": 10,
     "internalName": "ATV",
     "description": "Güncel ve klasik ATV dizileri.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/ATV.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ATV/ATV.cs3",
     "name": "Yeliseyup • ATV"
   },
   {
@@ -36,7 +36,7 @@
     "version": 15,
     "internalName": "AnimeTR",
     "description": "Türkçe altyazılı anime ve donghua arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AnimeTR.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AnimeTR/AnimeTR.cs3",
     "name": "Yeliseyup • AnimeTR"
   },
   {
@@ -56,7 +56,7 @@
     "version": 17,
     "internalName": "Animeler",
     "description": "Türkçe altyazılı anime arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Animeler.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Animeler/Animeler.cs3",
     "name": "Yeliseyup • Animeler"
   },
   {
@@ -76,7 +76,7 @@
     "version": 6,
     "internalName": "Animexe",
     "description": "Türkçe altyazılı ve dublajlı anime arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Animexe.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Animexe/Animexe.cs3",
     "name": "Yeliseyup • Animexe"
   },
   {
@@ -104,22 +104,21 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-e319da56670c523e59fd30615e1db05c9b3b193e0adcd14858148221e09c37bd",
+    "fileHash": "sha256-4d76299ce8f421260a1984ee44953ee316582134a18f01945dacc819cebc6dbd",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioAsya",
-    "fileSize": 118915,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 212390,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "Anime",
-      "AnimeMovie"
+      "Anime"
     ],
-    "version": 10,
+    "version": 25,
     "internalName": "AsyaAnimeleri",
-    "description": "AsyaAnimeleri · Türkçe altyazılı anime sağlayıcısı",
+    "description": "Türkçe altyazılı anime ve donghua arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AsyaAnimeleri/AsyaAnimeleri.cs3",
     "name": "Yeliseyup • AsyaAnimeleri",
     "hash": "e319da56670c523e59fd30615e1db05c9b3b193e0adcd14858148221e09c37bd"
@@ -141,7 +140,7 @@
     "version": 17,
     "internalName": "AsyaDizi",
     "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaDizi.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AsyaDizi/AsyaDizi.cs3",
     "name": "Yeliseyup • AsyaDizi"
   },
   {
@@ -162,7 +161,7 @@
     "version": 10,
     "internalName": "AsyaFilmIzle",
     "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaFilmIzle.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AsyaFilmIzle/AsyaFilmIzle.cs3",
     "name": "Yeliseyup • AsyaFilmIzle"
   },
   {
@@ -182,7 +181,7 @@
     "version": 10,
     "internalName": "AsyaMax",
     "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaMax.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AsyaMax/AsyaMax.cs3",
     "name": "Yeliseyup • AsyaMax"
   },
   {
@@ -202,29 +201,26 @@
     "version": 21,
     "internalName": "Asyadizileriizle",
     "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Asyadizileriizle.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Asyadizileriizle/Asyadizileriizle.cs3",
     "name": "Yeliseyup • Asyadizileriizle"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-5a281f86ddd532e4e352c7e1847ae0efbe5d8d90e27b104b093a6c49317dd3a1",
+    "fileHash": "sha256-03579c161d51389201d99cd1dc17bf83a83bf17723ee6752e2fbfa5c2784dd9b",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "fileSize": 143611,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 209216,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
       "Documentary"
     ],
-    "version": 10,
+    "version": 19,
     "internalName": "BelgeselX",
-    "description": "Belgesel X · TurkSinema ayrı sağlayıcı paketi",
+    "description": "Türkçe belgesel arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BelgeselX/BelgeselX.cs3",
     "name": "Yeliseyup • BelgeselX",
     "hash": "5a281f86ddd532e4e352c7e1847ae0efbe5d8d90e27b104b093a6c49317dd3a1"
@@ -246,7 +242,7 @@
     "version": 8,
     "internalName": "BiCaps",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BiCaps.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BiCaps/BiCaps.cs3",
     "name": "Yeliseyup • BiCaps"
   },
   {
@@ -267,7 +263,7 @@
     "version": 6,
     "internalName": "BigBullPremium",
     "description": "4K, 1080p ve 720p orijinal dil ve Türkçe altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BigBullPremium.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BigBullPremium/BigBullPremium.cs3",
     "name": "Yeliseyup • BigBullPremium"
   },
   {
@@ -287,7 +283,7 @@
     "version": 19,
     "internalName": "BirAsyaDizi",
     "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BirAsyaDizi.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BirAsyaDizi/BirAsyaDizi.cs3",
     "name": "Yeliseyup • BirAsyaDizi"
   },
   {
@@ -307,7 +303,7 @@
     "version": 10,
     "internalName": "BuzFilmizle3",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BuzFilmizle3.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BuzFilmizle3/BuzFilmizle3.cs3",
     "name": "Yeliseyup • BuzFilmizle3"
   },
   {
@@ -327,7 +323,7 @@
     "version": 13,
     "internalName": "CanliDizi",
     "description": "Türkçe altyazılı yabancı dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CanliDizi.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CanliDizi/CanliDizi.cs3",
     "name": "Yeliseyup • CanliDizi"
   },
   {
@@ -347,51 +343,48 @@
     "version": 37,
     "internalName": "CanliTV",
     "description": "Türkiye canlı TV kanalları.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CanliTV.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CanliTV/CanliTV.cs3",
     "name": "Yeliseyup • CanliTV"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-84e130b67daec665e58da48e18682caffcc481dbf97e48d133468715336547f1",
+    "fileHash": "sha256-ab2529acb021719ae9dfc614a6ede3a1b92d088c1425553cea491344497d53d6",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioKids",
-    "fileSize": 106616,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 202139,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "Cartoon",
-      "TvSeries",
-      "Movie"
+      "Cartoon"
     ],
-    "version": 3,
+    "version": 18,
     "internalName": "CizgiSite",
-    "description": "cizgi.site Türkçe çizgi film kaynağı",
+    "description": "Türkçe çizgi film ve çizgi dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CizgiSite/CizgiSite.cs3",
     "name": "Yeliseyup • CizgiSite",
     "hash": "84e130b67daec665e58da48e18682caffcc481dbf97e48d133468715336547f1"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-2c31d7b5669cb19d7604ad0c9c689ad00f7726767425abd42b75d197978079ef",
+    "fileHash": "sha256-b06c63dbaa994ea3dfee1d2d55bcf4370139fdc41147b3e45863334c132b78dc",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioKids",
-    "fileSize": 142328,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 223059,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "Movie",
-      "TvSeries",
+      "Cartoon",
       "Anime"
     ],
-    "version": 27,
+    "version": 13,
     "internalName": "CizgiVeDizi",
-    "description": "Çizgi, anime, dizi ve film kataloğu; güncel merkez player ve bölüm kaynaklarını çözer.",
+    "description": "Türkçe çizgi dizi, anime ve film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CizgiVeDizi/CizgiVeDizi.cs3",
     "name": "Yeliseyup • CizgiVeDizi",
     "hash": "2c31d7b5669cb19d7604ad0c9c689ad00f7726767425abd42b75d197978079ef"
@@ -411,10 +404,10 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 8,
+    "version": 9,
     "internalName": "DDiziBox",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDiziBox.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DDiziBox/DDiziBox.cs3",
     "name": "Yeliseyup • DDiziBox"
   },
   {
@@ -434,53 +427,49 @@
     "version": 14,
     "internalName": "DDizimag",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDizimag.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DDizimag/DDizimag.cs3",
     "name": "Yeliseyup • DDizimag"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-f03c1d5fdb4f7fac476a763e6686cd58e40dc5d6a950f65e05797a43e7b52f13",
+    "fileHash": "sha256-3d9e4447853309bc5b2d2d7ac7a85149f2c1875ce73c462f7dcdd545741b5780",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "fileSize": 113520,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 199987,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
       "Documentary",
-      "TvSeries",
-      "Live"
+      "TvSeries"
     ],
-    "version": 1,
-    "internalName": "Dmax",
-    "description": "DMAX · Belgesel, Macera, Canlı TV & Popüler Programlar (dmax.com.tr)",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dmax/Dmax.cs3",
+    "version": 16,
+    "internalName": "DMAX",
+    "description": "DMAX belgesel ve program arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DMAX/DMAX.cs3",
     "name": "Yeliseyup • Dmax",
     "hash": "f03c1d5fdb4f7fac476a763e6686cd58e40dc5d6a950f65e05797a43e7b52f13"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-3881353583d130d0a9b1346a24361ef46b99e1a9b0b6778089a2bbc1f4585090",
+    "fileHash": "sha256-1ca50b6bd41fdf64d0c3585a8eda34f4436ad1cd0aa9022dfb3d2b61a652e04c",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "fileSize": 113110,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 210105,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
+      "TvSeries"
     ],
-    "version": 8,
-    "internalName": "DDizi",
-    "description": "D Dizi · TurkSinema ayrı sağlayıcı paketi",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DDizi/DDizi.cs3",
+    "version": 17,
+    "internalName": "Ddizi",
+    "description": "Yerli dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Ddizi/Ddizi.cs3",
     "name": "Yeliseyup • DDizi",
     "hash": "3881353583d130d0a9b1346a24361ef46b99e1a9b0b6778089a2bbc1f4585090"
   },
@@ -501,7 +490,7 @@
     "version": 15,
     "internalName": "DiziAbi",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziAbi.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziAbi/DiziAbi.cs3",
     "name": "Yeliseyup • DiziAbi"
   },
   {
@@ -521,7 +510,7 @@
     "version": 6,
     "internalName": "DiziBak",
     "description": "Türkçe altyazılı yabancı dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziBak.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziBak/DiziBak.cs3",
     "name": "Yeliseyup • DiziBak"
   },
   {
@@ -542,27 +531,27 @@
     "version": 14,
     "internalName": "DiziBal",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziBal.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziBal/DiziBal.cs3",
     "name": "Yeliseyup • DiziBal"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-80d33a6d0d4328d257388e82694888c4603b32a03f6cfd90c6a20fadee172654",
+    "fileHash": "sha256-77a18e8f477662991526dfdc1f694e981ab1921458e0c67fce4286b9b805bf49",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "fileSize": 139195,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 204900,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "Movie",
-      "TvSeries"
+      "TvSeries",
+      "Movie"
     ],
-    "version": 8,
+    "version": 9,
     "internalName": "DiziBol",
-    "description": "DiziBol; bazı filmlerde kaynak bulunmayabilir ve bu ayrıntı sayfasında belirtilir.",
+    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziBol/DiziBol.cs3",
     "name": "Yeliseyup • DiziBol",
     "hash": "80d33a6d0d4328d257388e82694888c4603b32a03f6cfd90c6a20fadee172654"
@@ -584,7 +573,7 @@
     "version": 25,
     "internalName": "DiziCaN",
     "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziCaN.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziCaN/DiziCaN.cs3",
     "name": "Yeliseyup • DiziCaN"
   },
   {
@@ -603,10 +592,10 @@
       "Movie",
       "Anime"
     ],
-    "version": 13,
+    "version": 14,
     "internalName": "DiziCehennemi",
     "description": "Türkçe film, dizi ve anime arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziCehennemi.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziCehennemi/DiziCehennemi.cs3",
     "name": "Yeliseyup • DiziCehennemi"
   },
   {
@@ -626,7 +615,7 @@
     "version": 13,
     "internalName": "DiziDad",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziDad.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziDad/DiziDad.cs3",
     "name": "Yeliseyup • DiziDad"
   },
   {
@@ -647,7 +636,7 @@
     "version": 16,
     "internalName": "DiziFilmIzle",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziFilmIzle.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziFilmIzle/DiziFilmIzle.cs3",
     "name": "Yeliseyup • DiziFilmIzle"
   },
   {
@@ -668,26 +657,26 @@
     "version": 28,
     "internalName": "DiziLife",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziLife.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziLife/DiziLife.cs3",
     "name": "Yeliseyup • DiziLife"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-0a9dda18b541163e905dfeab79af438db375df139d1b92659b07de3acfc18786",
+    "fileHash": "sha256-1cd12406512fc1284cb3f94a596cb847bfc9cbdd5fa76b9733ad83ea0b198ddf",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "fileSize": 138629,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 202144,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 11,
+    "version": 19,
     "internalName": "DiziMom",
-    "description": "Dizi Mom · TurkSinema ayrı sağlayıcı paketi",
+    "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziMom/DiziMom.cs3",
     "name": "Yeliseyup • DiziMom",
     "hash": "0a9dda18b541163e905dfeab79af438db375df139d1b92659b07de3acfc18786"
@@ -707,10 +696,10 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 38,
+    "version": 39,
     "internalName": "DiziPal",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziPal.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziPal/DiziPal.cs3",
     "name": "Yeliseyup • DiziPal"
   },
   {
@@ -731,7 +720,7 @@
     "version": 18,
     "internalName": "DiziPod",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziPod.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziPod/DiziPod.cs3",
     "name": "Yeliseyup • DiziPod"
   },
   {
@@ -751,7 +740,7 @@
     "version": 13,
     "internalName": "DiziRoll",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziRoll.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziRoll/DiziRoll.cs3",
     "name": "Yeliseyup • DiziRoll"
   },
   {
@@ -772,51 +761,47 @@
     "version": 7,
     "internalName": "DiziSol",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziSol.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziSol/DiziSol.cs3",
     "name": "Yeliseyup • DiziSol"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-22a24ab5f0d8789a675b0b225bb8138fed61781fd3296cc5c0b7c4069249056e",
+    "fileHash": "sha256-d726cb77cbf1f987e888f4f5a3a3700848a197b959ebfaeff0bde726cb8ce8ca",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "fileSize": 110804,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 203445,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "Anime",
-      "TvSeries"
+      "Anime"
     ],
-    "version": 12,
+    "version": 9,
     "internalName": "DiziWatch",
-    "description": "DiziWatch · Anime ve Dizi sağlayıcısı",
+    "description": "Türkçe altyazılı anime arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziWatch/DiziWatch.cs3",
     "name": "Yeliseyup • DiziWatch",
     "hash": "22a24ab5f0d8789a675b0b225bb8138fed61781fd3296cc5c0b7c4069249056e"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-cae5d8b46f89574196ae2c89f11d557be6cb7c88fe15248a3ae4c06c692c8ba5",
+    "fileHash": "sha256-15914f0fffa9bd00a4236927afe1b0173119fa49f28f754bbe4a1ec1da8a6d38",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "fileSize": 115625,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 198861,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
+      "TvSeries"
     ],
-    "version": 10,
+    "version": 18,
     "internalName": "DiziYou",
-    "description": "Dizi You · TurkSinema ayrı sağlayıcı paketi",
+    "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziYou/DiziYou.cs3",
     "name": "Yeliseyup • DiziYou",
     "hash": "cae5d8b46f89574196ae2c89f11d557be6cb7c88fe15248a3ae4c06c692c8ba5"
@@ -838,7 +823,7 @@
     "version": 19,
     "internalName": "Diziasia",
     "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Diziasia.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Diziasia/Diziasia.cs3",
     "name": "Yeliseyup • Diziasia"
   },
   {
@@ -855,33 +840,30 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 15,
+    "version": 16,
     "internalName": "Dizibaba",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizibaba.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizibaba/Dizibaba.cs3",
     "name": "Yeliseyup • Dizibaba"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-cadb8a6abaa06517b21cd0ded9e7420466090beb42d037fd2566f79289585257",
+    "fileHash": "sha256-b957636d5958819541da4d597bc50391e10e1eb9cc8b1a92857dce41724a1de8",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "fileSize": 122482,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 206260,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
+      "TvSeries"
     ],
-    "version": 11,
-    "internalName": "DiziBox",
-    "description": "Dizi Box · TurkSinema ayrı sağlayıcı paketi",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziBox/DiziBox.cs3",
+    "version": 24,
+    "internalName": "Dizibox",
+    "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizibox/Dizibox.cs3",
     "name": "Yeliseyup • DiziBox",
     "hash": "cadb8a6abaa06517b21cd0ded9e7420466090beb42d037fd2566f79289585257"
   },
@@ -902,7 +884,7 @@
     "version": 20,
     "internalName": "DiziboxIzle",
     "description": "Türkçe altyazılı yabancı dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziboxIzle.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziboxIzle/DiziboxIzle.cs3",
     "name": "Yeliseyup • DiziboxIzle"
   },
   {
@@ -922,7 +904,7 @@
     "version": 21,
     "internalName": "Dizifon",
     "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizifon.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizifon/Dizifon.cs3",
     "name": "Yeliseyup • Dizifon"
   },
   {
@@ -943,7 +925,7 @@
     "version": 15,
     "internalName": "Dizigom",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizigom.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizigom/Dizigom.cs3",
     "name": "Yeliseyup • Dizigom"
   },
   {
@@ -963,7 +945,7 @@
     "version": 13,
     "internalName": "Diziizle",
     "description": "Türkçe altyazılı yabancı dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Diziizle.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Diziizle/Diziizle.cs3",
     "name": "Yeliseyup • Diziizle"
   },
   {
@@ -983,7 +965,7 @@
     "version": 22,
     "internalName": "Dizikorea3",
     "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizikorea3.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizikorea3/Dizikorea3.cs3",
     "name": "Yeliseyup • Dizikorea3"
   },
   {
@@ -1003,29 +985,26 @@
     "version": 15,
     "internalName": "Dizilab",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizilab.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizilab/Dizilab.cs3",
     "name": "Yeliseyup • Dizilab"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-379b7a648abfba824e87810c00dfc53120669ddff3bce5bdc2dd91d37a7ba01c",
+    "fileHash": "sha256-ba4bffc1d0fc477869ab0da9a0e6ebc15a09db755374632acbe62ffe4eaaa974",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "fileSize": 269819,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 213852,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
+      "TvSeries"
     ],
-    "version": 18,
+    "version": 27,
     "internalName": "Dizilla",
-    "description": "Dizilla · TurkSinema ayrı sağlayıcı paketi",
+    "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizilla/Dizilla.cs3",
     "name": "Yeliseyup • Dizilla",
     "hash": "379b7a648abfba824e87810c00dfc53120669ddff3bce5bdc2dd91d37a7ba01c"
@@ -1047,30 +1026,27 @@
     "version": 11,
     "internalName": "Dizimanya",
     "description": "Türkçe altyazılı yabancı dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizimanya.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizimanya/Dizimanya.cs3",
     "name": "Yeliseyup • Dizimanya"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-986928647db780ee7165199dfaf416e265def505c6b681cdf0f31d9cc36e80ae",
+    "fileHash": "sha256-86777fe8419b638030d8c67fc376171601e89999156c6d3a244e47e2139c566e",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "fileSize": 139197,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 209201,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
+      "TvSeries"
     ],
-    "version": 11,
-    "internalName": "DiziRella",
-    "description": "DiziRella · TurkSinema ayrı sağlayıcı paketi",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziRella/DiziRella.cs3",
+    "version": 15,
+    "internalName": "Dizirella",
+    "description": "Türkçe altyazılı yabancı dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizirella/Dizirella.cs3",
     "name": "Yeliseyup • DiziRella",
     "hash": "986928647db780ee7165199dfaf416e265def505c6b681cdf0f31d9cc36e80ae"
   },
@@ -1091,27 +1067,26 @@
     "version": 24,
     "internalName": "Dizist",
     "description": "Türkçe altyazılı yabancı dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizist.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizist/Dizist.cs3",
     "name": "Yeliseyup • Dizist"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-768bc901ccf983d9cba63f2ff45c2dfb16736fb9bf110042a77f1c8fe9f39663",
+    "fileHash": "sha256-5bbe459756b1469774c499ef83574315508bf8cadc8158b7654c794899ef7e16",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
-    "fileSize": 116873,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 204730,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "TvSeries",
       "AsianDrama"
     ],
-    "version": 18,
+    "version": 20,
     "internalName": "DramaDizilerim",
-    "description": "DramaDizilerim kısa dizi, Asya dizileri, GoodShort ve ReelShort Türkçe dublaj/altyazılı akışları.",
+    "description": "Türkçe dublaj ve altyazılı kısa dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DramaDizilerim/DramaDizilerim.cs3",
     "name": "Yeliseyup • DramaDizilerim",
     "filesize": 116873,
@@ -1119,22 +1094,22 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-3eb403e20577cf9311da0add0a860c1e750dc0cc06d0b1bdaf5829a4c8126419",
+    "fileHash": "sha256-05e8dfef7da590e4a78a7cb3ed77005bc1a5bc6a0e0d47e74be2434eff87e53c",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
-    "fileSize": 115963,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 194167,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
       "AsianDrama",
       "TvSeries"
     ],
-    "version": 2,
+    "version": 7,
     "internalName": "DramaDunyam",
-    "description": "Drama Dünyam – Türkçe dublajlı ve altyazılı dikey kısa drama dizileri.",
+    "description": "Türkçe dublaj ve altyazılı kısa dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DramaDunyam/DramaDunyam.cs3",
     "name": "Yeliseyup • Drama Dünyam",
     "filesize": 115963,
@@ -1142,22 +1117,22 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-d0b953cd19588a1e34f479fda4094e7bd444e49d90de89d0c7a620d69304565c",
+    "fileHash": "sha256-4b1388530dd1c23c7269b02c4b47bc3cbfbae43efeb0b55c69aad6b4655dc509",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
-    "fileSize": 107653,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 195302,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
       "AsianDrama",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 10,
     "internalName": "DramaVakti",
-    "description": "DramaVakti · Türkçe dublajlı ve altyazılı dikey kısa dizi ve mini drama akışları.",
+    "description": "Türkçe dublaj ve altyazılı kısa dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DramaVakti/DramaVakti.cs3",
     "name": "Yeliseyup • DramaVakti",
     "filesize": 107653,
@@ -1181,7 +1156,7 @@
     "version": 8,
     "internalName": "FilmBurada",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmBurada.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmBurada/FilmBurada.cs3",
     "name": "Yeliseyup • FilmBurada"
   },
   {
@@ -1201,7 +1176,7 @@
     "version": 12,
     "internalName": "FilmDozu",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmDozu.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmDozu/FilmDozu.cs3",
     "name": "Yeliseyup • FilmDozu"
   },
   {
@@ -1221,7 +1196,7 @@
     "version": 13,
     "internalName": "FilmEkseni",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmEkseni.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmEkseni/FilmEkseni.cs3",
     "name": "Yeliseyup • FilmEkseni"
   },
   {
@@ -1241,29 +1216,27 @@
     "version": 18,
     "internalName": "FilmKovasi",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmKovasi.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmKovasi/FilmKovasi.cs3",
     "name": "Yeliseyup • FilmKovasi"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-2bb02623ee4be04968e27e8b601c955162781e1efa0931ec45a69c4b290c71fb",
+    "fileHash": "sha256-42d8f9ca7fb3bace641c9ee1aa92bc500bf86d4b1baa7ee8751acaa3860a23fc",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "fileSize": 112513,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 243166,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
       "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
+      "TvSeries"
     ],
-    "version": 9,
+    "version": 19,
     "internalName": "FilmMakinesi",
-    "description": "Film Makinesi · TurkSinema ayrı sağlayıcı paketi",
+    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmMakinesi/FilmMakinesi.cs3",
     "name": "Yeliseyup • FilmMakinesi",
     "hash": "2bb02623ee4be04968e27e8b601c955162781e1efa0931ec45a69c4b290c71fb"
@@ -1285,29 +1258,26 @@
     "version": 13,
     "internalName": "FilmMakinesi2",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmMakinesi2.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmMakinesi2/FilmMakinesi2.cs3",
     "name": "Yeliseyup • FilmMakinesi2"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-e8dd82237e3398b260413768f3fab981b4fb582211a945dd14b22f0b98058c8b",
+    "fileHash": "sha256-84ad78c24bdae0853ea62c7135616f74815e1c1943dec7321f462818102cacbe",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "fileSize": 111444,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 194880,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
+      "Movie"
     ],
-    "version": 8,
+    "version": 16,
     "internalName": "FilmModu",
-    "description": "Film Modu · TurkSinema ayrı sağlayıcı paketi",
+    "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmModu/FilmModu.cs3",
     "name": "Yeliseyup • FilmModu",
     "hash": "e8dd82237e3398b260413768f3fab981b4fb582211a945dd14b22f0b98058c8b"
@@ -1330,7 +1300,7 @@
     "version": 11,
     "internalName": "FilmciBaba",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmciBaba.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmciBaba/FilmciBaba.cs3",
     "name": "Yeliseyup • FilmciBaba"
   },
   {
@@ -1351,7 +1321,7 @@
     "version": 10,
     "internalName": "Filmgecesi",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmgecesi.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Filmgecesi/Filmgecesi.cs3",
     "name": "Yeliseyup • Filmgecesi"
   },
   {
@@ -1371,7 +1341,7 @@
     "version": 9,
     "internalName": "FilmiFullizle",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmiFullizle.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmiFullizle/FilmiFullizle.cs3",
     "name": "Yeliseyup • FilmiFullizle"
   },
   {
@@ -1391,7 +1361,7 @@
     "version": 9,
     "internalName": "Filmizle",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmizle.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Filmizle/Filmizle.cs3",
     "name": "Yeliseyup • Filmizle"
   },
   {
@@ -1413,7 +1383,7 @@
     "version": 5,
     "internalName": "FilmizleCH",
     "description": "Türkçe film, dizi ve anime arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmizleCH.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmizleCH/FilmizleCH.cs3",
     "name": "Yeliseyup • FilmizleCH"
   },
   {
@@ -1433,7 +1403,7 @@
     "version": 11,
     "internalName": "FilmizleHell",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmizleHell.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmizleHell/FilmizleHell.cs3",
     "name": "Yeliseyup • FilmizleHell"
   },
   {
@@ -1454,7 +1424,7 @@
     "version": 11,
     "internalName": "Filmizyon",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmizyon.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Filmizyon/Filmizyon.cs3",
     "name": "Yeliseyup • Filmizyon"
   },
   {
@@ -1475,53 +1445,47 @@
     "version": 8,
     "internalName": "Filmmirasim",
     "description": "Tarihî Türk filmleri ve belgesel arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmmirasim.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Filmmirasim/Filmmirasim.cs3",
     "name": "Yeliseyup • Filmmirasim"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-e142363eceb1b479b9901d8d9701cf955a33417f4f277d9986793d7577956a92",
+    "fileHash": "sha256-a3995dc6724c07029c44b9a19a080cbe45921c15242644367168333e67ba1c9d",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "fileSize": 119660,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 207654,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
+      "Movie"
     ],
-    "version": 10,
+    "version": 18,
     "internalName": "FullHDFilm",
-    "description": "Full H D Film · TurkSinema ayrı sağlayıcı paketi",
+    "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FullHDFilm/FullHDFilm.cs3",
     "name": "Yeliseyup • FullHDFilm",
     "hash": "e142363eceb1b479b9901d8d9701cf955a33417f4f277d9986793d7577956a92"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-df8364de8db7194088baa7495b4a28432fc381982d637bb30f322d212907b1ae",
+    "fileHash": "sha256-b47bc78163f70fa0472c3f0cc9a04c1e7d73e37b0bee3a202c331a281af2ef54",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "fileSize": 144387,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 199605,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
+      "Movie"
     ],
-    "version": 12,
+    "version": 16,
     "internalName": "FullHDFilmizlesene",
-    "description": "Full H D Filmizlesene · TurkSinema ayrı sağlayıcı paketi",
+    "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FullHDFilmizlesene/FullHDFilmizlesene.cs3",
     "name": "Yeliseyup • FullHDFilmizlesene",
     "hash": "df8364de8db7194088baa7495b4a28432fc381982d637bb30f322d212907b1ae"
@@ -1544,7 +1508,7 @@
     "version": 37,
     "internalName": "HDFilmCehennemi",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmCehennemi.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmCehennemi/HDFilmCehennemi.cs3",
     "name": "Yeliseyup • HDFilmCehennemi",
     "hash": "deabd7b1f3afb556d6736ee11dbc919b02661c189ae8e81d9ea010d66540069e"
   },
@@ -1566,53 +1530,49 @@
     "version": 13,
     "internalName": "HDFilmCehennemi2",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmCehennemi2.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmCehennemi2/HDFilmCehennemi2.cs3",
     "name": "Yeliseyup • HDFilmCehennemi2"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-87ca54d40dd82417261f8b5f12d230165b35450acce039413858e0f20d3ff065",
+    "fileHash": "sha256-b32c46c691b7551c1653f5158b8f7374245268007a1388cf8fe2d1f9f40b3581",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "fileSize": 155629,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 207268,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
       "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
+      "TvSeries"
     ],
-    "version": 7,
+    "version": 16,
     "internalName": "HDFilmDelisi",
-    "description": "H D Film Delisi · TurkSinema ayrı sağlayıcı paketi",
+    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmDelisi/HDFilmDelisi.cs3",
     "name": "Yeliseyup • HDFilmDelisi",
     "hash": "87ca54d40dd82417261f8b5f12d230165b35450acce039413858e0f20d3ff065"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-a9a142a4715bd92b3440fdfa3207e9532ea0e1c2c5ed367617db23435b8cf72f",
+    "fileHash": "sha256-e196f10e84879900c7c9bb095ff7a76640c3d6dca6eb509318fda7ca591e422f",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "fileSize": 114929,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 207537,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
       "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
+      "TvSeries"
     ],
-    "version": 1,
+    "version": 13,
     "internalName": "HDFilmizleBest",
-    "description": "H D Filmizle Best · TurkSinema ayrı sağlayıcı paketi",
+    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmizleBest/HDFilmizleBest.cs3",
     "name": "Yeliseyup • HDFilmizleBest",
     "hash": "a9a142a4715bd92b3440fdfa3207e9532ea0e1c2c5ed367617db23435b8cf72f"
@@ -1635,7 +1595,7 @@
     "version": 26,
     "internalName": "InatTV",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/InatTV.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/InatTV/InatTV.cs3",
     "name": "Yeliseyup • InatTV"
   },
   {
@@ -1656,7 +1616,7 @@
     "version": 8,
     "internalName": "Izle7",
     "description": "Kanal 7 dizi ve TV filmi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Izle7.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Izle7/Izle7.cs3",
     "name": "Yeliseyup • Izle7"
   },
   {
@@ -1676,29 +1636,26 @@
     "version": 12,
     "internalName": "IzleFilm",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/IzleFilm.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/IzleFilm/IzleFilm.cs3",
     "name": "Yeliseyup • IzleFilm"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-223227635bf0c2cdc7038cba81f6f00edf2e5615a594e596e9336ba7c46c364e",
+    "fileHash": "sha256-0efc20f8041a68a460c991f5dd62bdd040513ca2a05f9242b5d39c20a0947255",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "fileSize": 124488,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 214091,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
+      "Movie"
     ],
-    "version": 9,
+    "version": 19,
     "internalName": "JetFilmizle",
-    "description": "Jet Filmizle · TurkSinema ayrı sağlayıcı paketi",
+    "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/JetFilmizle/JetFilmizle.cs3",
     "name": "Yeliseyup • JetFilmizle",
     "hash": "223227635bf0c2cdc7038cba81f6f00edf2e5615a594e596e9336ba7c46c364e"
@@ -1720,7 +1677,7 @@
     "version": 14,
     "internalName": "KanalD",
     "description": "Kanal D dizi ve program arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/KanalD.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KanalD/KanalD.cs3",
     "name": "Yeliseyup • KanalD"
   },
   {
@@ -1740,7 +1697,7 @@
     "version": 17,
     "internalName": "KoreanTurk",
     "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/KoreanTurk.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KoreanTurk/KoreanTurk.cs3",
     "name": "Yeliseyup • KoreanTurk"
   },
   {
@@ -1761,30 +1718,27 @@
     "version": 10,
     "internalName": "KralFilmizle",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/KralFilmizle.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KralFilmizle/KralFilmizle.cs3",
     "name": "Yeliseyup • KralFilmizle"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-dd311e265a47220e0858f3950a580ffac594d856b41a18948426cf4d2d806e0c",
+    "fileHash": "sha256-44ee9cc67822a2117ebb836097ecae9be95b7d7c17f0cd55a371a972806d5ecc",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "fileSize": 118746,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 198597,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
+      "Movie"
     ],
-    "version": 7,
-    "internalName": "KultFilmler",
-    "description": "Kult Filmler · TurkSinema ayrı sağlayıcı paketi",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KultFilmler/KultFilmler.cs3",
+    "version": 13,
+    "internalName": "Kultfilmler",
+    "description": "Türkçe dublaj ve altyazılı kült film arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Kultfilmler/Kultfilmler.cs3",
     "name": "Yeliseyup • KultFilmler",
     "hash": "dd311e265a47220e0858f3950a580ffac594d856b41a18948426cf4d2d806e0c"
   },
@@ -1805,27 +1759,27 @@
     "version": 14,
     "internalName": "LoveFilm",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/LoveFilm.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/LoveFilm/LoveFilm.cs3",
     "name": "Yeliseyup • LoveFilm"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-8aac6b2adcf4f331ab3b4897bddfe28ebba62d842ca39ff07ccb4d99257f9c4e",
+    "fileHash": "sha256-2bf6f65780963e949183837444b84ed37d493ce310d750a34bb8b63fad38e2cb",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
-    "fileSize": 110753,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 196773,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
       "AsianDrama",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 8,
     "internalName": "MiniDiziIzle",
-    "description": "Mini Dizi İzle – Türkçe dublajlı ve altyazılı mini dizi platformu.",
+    "description": "Türkçe dublaj ve altyazılı kısa dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MiniDiziIzle/MiniDiziIzle.cs3",
     "name": "Yeliseyup • Mini Dizi İzle",
     "filesize": 110753,
@@ -1833,46 +1787,42 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-e8e399326fdabf12a93b92e11e3aead40ab4a15f4012d25c85cfb08b39ddd6f1",
+    "fileHash": "sha256-59c5869fc797239f932e611e80d2113aa72f2b4fb8f0eeda61a4e9f9b1f9d463",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioKids",
-    "fileSize": 113561,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 195901,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "Cartoon",
-      "TvSeries",
-      "Movie"
+      "Cartoon"
     ],
-    "version": 3,
+    "version": 15,
     "internalName": "MinikaCocuk",
-    "description": "Minika Çocuk resmî program ve video kataloğu",
+    "description": "Türkçe çocuk çizgi filmleri.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MinikaCocuk/MinikaCocuk.cs3",
     "name": "Yeliseyup • MinikaCocuk",
     "hash": "e8e399326fdabf12a93b92e11e3aead40ab4a15f4012d25c85cfb08b39ddd6f1"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-fa5f07b2a3992222c6182ad0210fc2b5908ddf750e859d78f4c8a75b792d4c04",
+    "fileHash": "sha256-2b73ff13be85a4b3dc98e0a9fecb655706af5cb746f707796306f0c8d0daf3ec",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioKids",
-    "fileSize": 113547,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 191717,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "Cartoon",
-      "TvSeries",
-      "Movie"
+      "Cartoon"
     ],
-    "version": 3,
+    "version": 14,
     "internalName": "MinikaGO",
-    "description": "Minika GO resmî program ve video kataloğu",
+    "description": "Türkçe çocuk dizileri ve çizgi filmleri.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MinikaGO/MinikaGO.cs3",
     "name": "Yeliseyup • MinikaGO",
     "hash": "fa5f07b2a3992222c6182ad0210fc2b5908ddf750e859d78f4c8a75b792d4c04"
@@ -1894,7 +1844,7 @@
     "version": 15,
     "internalName": "NetFilmizle",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/NetFilmizle.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/NetFilmizle/NetFilmizle.cs3",
     "name": "Yeliseyup • NetFilmizle"
   },
   {
@@ -1915,7 +1865,7 @@
     "version": 7,
     "internalName": "NowTV",
     "description": "NOW dizi, program ve film arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/NowTV.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/NowTV/NowTV.cs3",
     "name": "Yeliseyup • NowTV"
   },
   {
@@ -1935,7 +1885,7 @@
     "version": 13,
     "internalName": "Onepacetr",
     "description": "Türkçe altyazılı One Piece arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Onepacetr.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Onepacetr/Onepacetr.cs3",
     "name": "Yeliseyup • Onepacetr"
   },
   {
@@ -1955,7 +1905,7 @@
     "version": 17,
     "internalName": "OnlineDizi",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/OnlineDizi.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/OnlineDizi/OnlineDizi.cs3",
     "name": "Yeliseyup • OnlineDizi"
   },
   {
@@ -1975,7 +1925,7 @@
     "version": 8,
     "internalName": "OnlineFilmizle",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/OnlineFilmizle.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/OnlineFilmizle/OnlineFilmizle.cs3",
     "name": "Yeliseyup • OnlineFilmizle"
   },
   {
@@ -1996,29 +1946,28 @@
     "version": 10,
     "internalName": "PuhuTV",
     "description": "Yerli dizi, orijinal yapım ve film arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/PuhuTV.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/PuhuTV/PuhuTV.cs3",
     "name": "Yeliseyup • PuhuTV"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-bfbdab89f458c2443f5a471a31a7c9a87b89bf8c7a13e6780f843273f4153441",
+    "fileHash": "sha256-96fe04514d33483a86875161b2a5e57660768038f2d3f6407ad941a9d590dd77",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "fileSize": 145660,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 207422,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "Live",
       "Movie",
       "TvSeries"
     ],
-    "version": 5,
-    "internalName": "RecTV",
-    "description": "RecTV - Canlı TV, Spor, Film ve Dizi sağlayıcısı.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RecTV/RecTV.cs3",
+    "version": 11,
+    "internalName": "Rectv",
+    "description": "Türkçe film ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Rectv/Rectv.cs3",
     "name": "Yeliseyup • RecTV",
     "hash": "bfbdab89f458c2443f5a471a31a7c9a87b89bf8c7a13e6780f843273f4153441",
     "filesize": 145660
@@ -2041,7 +1990,7 @@
     "version": 12,
     "internalName": "RoketDizi",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/RoketDizi.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RoketDizi/RoketDizi.cs3",
     "name": "Yeliseyup • RoketDizi"
   },
   {
@@ -2061,25 +2010,25 @@
     "version": 10,
     "internalName": "SeiCode",
     "description": "Türkçe altyazılı anime arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SeiCode.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SeiCode/SeiCode.cs3",
     "name": "Yeliseyup • SeiCode"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-82301d734fd7108c9de4e1d351804dcf44298c46ffcee63d7ff9cfde5f8100e7",
+    "fileHash": "sha256-2f809807b326bfa4822dbac52f8fc53d7d4d7e9c96ca79e9bd9a5ae31b97d4fb",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "fileSize": 294472,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 217999,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
       "Movie",
       "TvSeries"
     ],
-    "version": 9,
+    "version": 21,
     "internalName": "SelcukFlix",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SelcukFlix/SelcukFlix.cs3",
@@ -2088,49 +2037,44 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-d496ce77c2df948ea754a16a404bcb58a48c29b02bed77b4cadf62df53ca520c",
+    "fileHash": "sha256-9a4484e31c9500b72e3789ab71603454ec3351e7a87eb4bd2de5694220f060e0",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "fileSize": 123249,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 202974,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
       "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
+      "TvSeries"
     ],
-    "version": 11,
+    "version": 17,
     "internalName": "SetFilmIzle",
-    "description": "Set Film Izle · TurkSinema ayrı sağlayıcı paketi",
+    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SetFilmIzle/SetFilmIzle.cs3",
     "name": "Yeliseyup • SetFilmIzle",
     "hash": "d496ce77c2df948ea754a16a404bcb58a48c29b02bed77b4cadf62df53ca520c"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-98d81130e276abdaef899bb4395d7efef182b57606cb265096ec4c27a4b93f6a",
+    "fileHash": "sha256-e2c52763eac7a2ade0c9ef6a3cd2c0a6dfce578d5ffa4d63f61155c3e8c31948",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "fileSize": 124477,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 215091,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
+      "TvSeries"
     ],
-    "version": 10,
-    "internalName": "SezonlukDizi",
-    "description": "Sezonluk Dizi · TurkSinema ayrı sağlayıcı paketi",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SezonlukDizi/SezonlukDizi.cs3",
+    "version": 20,
+    "internalName": "Sezonlukdizi",
+    "description": "Türkçe altyazılı yabancı dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Sezonlukdizi/Sezonlukdizi.cs3",
     "name": "Yeliseyup • SezonlukDizi",
     "hash": "98d81130e276abdaef899bb4395d7efef182b57606cb265096ec4c27a4b93f6a"
   },
@@ -2152,7 +2096,7 @@
     "version": 6,
     "internalName": "Shortizle",
     "description": "Türkçe dublaj ve altyazılı kısa dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Shortizle.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Shortizle/Shortizle.cs3",
     "name": "Yeliseyup • Shortizle"
   },
   {
@@ -2172,7 +2116,7 @@
     "version": 12,
     "internalName": "ShowTV",
     "description": "Show TV dizi ve program arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/ShowTV.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ShowTV/ShowTV.cs3",
     "name": "Yeliseyup • ShowTV"
   },
   {
@@ -2192,7 +2136,7 @@
     "version": 12,
     "internalName": "SinemaCX",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SinemaCX.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SinemaCX/SinemaCX.cs3",
     "name": "Yeliseyup • SinemaCX"
   },
   {
@@ -2213,7 +2157,7 @@
     "version": 9,
     "internalName": "SinemaIzle",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SinemaIzle.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SinemaIzle/SinemaIzle.cs3",
     "name": "Yeliseyup • SinemaIzle"
   },
   {
@@ -2233,7 +2177,7 @@
     "version": 12,
     "internalName": "Sinemakolik",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Sinemakolik.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Sinemakolik/Sinemakolik.cs3",
     "name": "Yeliseyup • Sinemakolik"
   },
   {
@@ -2254,7 +2198,7 @@
     "version": 14,
     "internalName": "Sinemetrik",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Sinemetrik.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Sinemetrik/Sinemetrik.cs3",
     "name": "Yeliseyup • Sinemetrik"
   },
   {
@@ -2274,7 +2218,7 @@
     "version": 16,
     "internalName": "Sinezy",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Sinezy.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Sinezy/Sinezy.cs3",
     "name": "Yeliseyup • Sinezy"
   },
   {
@@ -2295,7 +2239,7 @@
     "version": 12,
     "internalName": "SonAnime",
     "description": "Türkçe altyazılı anime arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SonAnime.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SonAnime/SonAnime.cs3",
     "name": "Yeliseyup • SonAnime"
   },
   {
@@ -2315,7 +2259,7 @@
     "version": 15,
     "internalName": "StarTV",
     "description": "Star TV dizi ve program arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/StarTV.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/StarTV/StarTV.cs3",
     "name": "Yeliseyup • StarTV"
   },
   {
@@ -2336,30 +2280,29 @@
     "version": 10,
     "internalName": "StreamImdb",
     "description": "Yabancı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/StreamImdb.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/StreamImdb/StreamImdb.cs3",
     "name": "Yeliseyup • StreamImdb"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-f81006b91b12dc76737309eece58fc7e1053a95db2c29d87ed42dfee1def7ece",
+    "fileHash": "sha256-7f28f5c1b8afb2a77448e7a7c686b6f060ebb6bcb16b4dcec30c3d92260212fe",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "fileSize": 108169,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 199480,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "Movie",
+      "Documentary",
       "TvSeries",
-      "Anime",
-      "Documentary"
+      "Live"
     ],
-    "version": 7,
-    "internalName": "Tlctr",
-    "description": "Tlctr · TurkSinema ayrı sağlayıcı paketi",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Tlctr/Tlctr.cs3",
+    "version": 18,
+    "internalName": "TLCtr",
+    "description": "TLC belgesel ve program arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TLCtr/TLCtr.cs3",
     "name": "Yeliseyup • Tlctr",
     "hash": "f81006b91b12dc76737309eece58fc7e1053a95db2c29d87ed42dfee1def7ece"
   },
@@ -2380,7 +2323,7 @@
     "version": 12,
     "internalName": "TRT1",
     "description": "TRT 1 dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TRT1.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TRT1/TRT1.cs3",
     "name": "Yeliseyup • TRT1"
   },
   {
@@ -2401,7 +2344,7 @@
     "version": 8,
     "internalName": "TV2",
     "description": "TV2 dizi ve film arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TV2.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TV2/TV2.cs3",
     "name": "Yeliseyup • TV2"
   },
   {
@@ -2421,7 +2364,7 @@
     "version": 16,
     "internalName": "TV8",
     "description": "TV8 program ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TV8.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TV8/TV8.cs3",
     "name": "Yeliseyup • TV8"
   },
   {
@@ -2441,29 +2384,26 @@
     "version": 8,
     "internalName": "Toruko",
     "description": "Türkçe altyazılı anime arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Toruko.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Toruko/Toruko.cs3",
     "name": "Yeliseyup • Toruko"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-43085f24e496bd549e9c16a727f2fe2a5561e8d6aa96fcf4d4a5d41235c816c9",
+    "fileHash": "sha256-ae4b0b8fdf00494c01b9087589223bc5f04efcf08c96d49ce2c0a339985167f9",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "fileSize": 139163,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 201169,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
+      "TvSeries"
     ],
-    "version": 9,
+    "version": 13,
     "internalName": "TrDiziIzle",
-    "description": "TrDiziİzle · TurkSinema ayrı sağlayıcı paketi",
+    "description": "Yerli dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TrDiziIzle/TrDiziIzle.cs3",
     "name": "Yeliseyup • TrDiziIzle",
     "hash": "43085f24e496bd549e9c16a727f2fe2a5561e8d6aa96fcf4d4a5d41235c816c9"
@@ -2486,28 +2426,27 @@
     "version": 7,
     "internalName": "TurkAnimeTV",
     "description": "Türkçe altyazılı anime arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TurkAnimeTV.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TurkAnimeTV/TurkAnimeTV.cs3",
     "name": "Yeliseyup • TurkAnimeTV"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-243d686ac1c3c47a3385180bdd05e5bfbbe4a5d85cffb9eccebe70227031c80d",
+    "fileHash": "sha256-e9c3452048560ea3658991fd6026b3a5ccc7402ec47f2c6efb40a2e09e352f23",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioKids",
-    "fileSize": 109197,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 205015,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "Cartoon",
-      "TvSeries",
-      "Movie"
+      "Movie",
+      "TvSeries"
     ],
-    "version": 1,
+    "version": 9,
     "internalName": "TurkceCizgiFilmArsivi",
-    "description": "Turkcecizgifilmarsivi.online çizgi film ve animasyon arşivi",
+    "description": "Türkçe dublajlı çizgi film ve çizgi dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TurkceCizgiFilmArsivi/TurkceCizgiFilmArsivi.cs3",
     "name": "Yeliseyup • TurkceCizgiFilmArsivi",
     "hash": "243d686ac1c3c47a3385180bdd05e5bfbbe4a5d85cffb9eccebe70227031c80d"
@@ -2530,25 +2469,24 @@
     "version": 20,
     "internalName": "TurkceDizi",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TurkceDizi.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TurkceDizi/TurkceDizi.cs3",
     "name": "Yeliseyup • TurkceDizi"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-09aa49b326aa151d9c73f58d6c4dec50cf40bb13e688cfb0c4da38f578d8f5e8",
+    "fileHash": "sha256-89aa6c4a2a9562cb3f1fcdbede8ba2d12ad00ac5c2a9031c7212338f67d69ee0",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "fileSize": 2028325,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 200989,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "Movie",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 8,
     "internalName": "TvDiziler",
     "description": "Yerli dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TvDiziler/TvDiziler.cs3",
@@ -2572,7 +2510,7 @@
     "version": 19,
     "internalName": "UltraFilmizle",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/UltraFilmizle.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/UltraFilmizle/UltraFilmizle.cs3",
     "name": "Yeliseyup • UltraFilmizle"
   },
   {
@@ -2592,7 +2530,7 @@
     "version": 9,
     "internalName": "VenusFilmizle",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/VenusFilmizle.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/VenusFilmizle/VenusFilmizle.cs3",
     "name": "Yeliseyup • VenusFilmizle"
   },
   {
@@ -2612,7 +2550,7 @@
     "version": 9,
     "internalName": "WebFilmizle",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/WebFilmizle.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WebFilmizle/WebFilmizle.cs3",
     "name": "Yeliseyup • WebFilmizle"
   },
   {
@@ -2633,7 +2571,7 @@
     "version": 19,
     "internalName": "WebdramaTurkey2",
     "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/WebdramaTurkey2.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WebdramaTurkey2/WebdramaTurkey2.cs3",
     "name": "Yeliseyup • WebdramaTurkey2"
   },
   {
@@ -2654,51 +2592,49 @@
     "version": 13,
     "internalName": "Weboo",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Weboo.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Weboo/Weboo.cs3",
     "name": "Yeliseyup • Weboo"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-86a07d90d8c3ce6b6efd34a9dc32d9401aad08f1d1c5983f90ee393015100012",
+    "fileHash": "sha256-8b4872e7e33ceb7d6201f0dbb8bbb439332054738892c5301d296e7230b88524",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "fileSize": 118108,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 204084,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
       "Movie"
     ],
-    "version": 16,
+    "version": 15,
     "internalName": "WebteIzle",
-    "description": "WebteIzle tekil sağlayıcı; katalog ve oynatma isteklerinde Cloudflare çözücü kullanır.",
+    "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WebteIzle/WebteIzle.cs3",
     "name": "Yeliseyup • WebteIzle",
     "hash": "86a07d90d8c3ce6b6efd34a9dc32d9401aad08f1d1c5983f90ee393015100012"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-2a42218e15b76d1da7d74bab1051b36c04b1bb35c2f1fab94e7e74c753f64efe",
+    "fileHash": "sha256-9b4cf11ea5b9915ca29474f1450bb1c1bc4030db38a826b36769a191585a4246",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "fileSize": 137869,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 216841,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "Movie",
       "TvSeries",
-      "Anime",
-      "Documentary"
+      "Movie"
     ],
-    "version": 7,
-    "internalName": "YabanciDizi",
-    "description": "Yabanci Dizi · TurkSinema ayrı sağlayıcı paketi",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YabanciDizi/YabanciDizi.cs3",
+    "version": 25,
+    "internalName": "Yabancidizi",
+    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Yabancidizi/Yabancidizi.cs3",
     "name": "Yeliseyup • YabanciDizi",
     "hash": "2a42218e15b76d1da7d74bab1051b36c04b1bb35c2f1fab94e7e74c753f64efe"
   },
@@ -2719,26 +2655,27 @@
     "version": 12,
     "internalName": "YerliDiziler",
     "description": "Yerli dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/YerliDiziler.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YerliDiziler/YerliDiziler.cs3",
     "name": "Yeliseyup • YerliDiziler"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-55e75de0e2bfb58e0fb3e8b52ef70fddee6d91760cccef21f35fa560dbd32013",
+    "fileHash": "sha256-611e3a68ab249e0fb06e5a6f7cdffdfb7d4c56d51d7d5d6b8709d3c0af8d1f4b",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "fileSize": 111764,
-    "status": 3,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 203099,
+    "status": 1,
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "Movie"
+      "Movie",
+      "TvSeries"
     ],
-    "version": 1,
+    "version": 11,
     "internalName": "YesilCamTv",
-    "description": "Yeşilçam TV · Klasik Türk Sineması, Kemal Sunal, Cüneyt Arkın arşivi",
+    "description": "Klasik Yeşilçam filmleri arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YesilCamTv/YesilCamTv.cs3",
     "name": "Yeliseyup • YesilCamTv",
     "hash": "55e75de0e2bfb58e0fb3e8b52ef70fddee6d91760cccef21f35fa560dbd32013"
@@ -2761,7 +2698,7 @@
     "version": 8,
     "internalName": "YouTubeDiziFilm",
     "description": "Resmî Türkçe dizi ve film oynatma listeleri.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/YouTubeDiziFilm.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YouTubeDiziFilm/YouTubeDiziFilm.cs3",
     "name": "Yeliseyup • YouTubeDiziFilm"
   },
   {
@@ -2781,7 +2718,7 @@
     "version": 10,
     "internalName": "ZipFilmizle",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/ZipFilmizle.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ZipFilmizle/ZipFilmizle.cs3",
     "name": "Yeliseyup • ZipFilmizle"
   },
   {
@@ -4721,7 +4658,7 @@
     "fileHash": "sha256-b371231c4159e6805af7e4f1c29221baf3c2381876de6704f02a73ec73f425a7"
   },
   {
-    "url": "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/CineStream.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CineStream/CineStream.cs3",
     "status": 1,
     "version": 487,
     "name": "Yeliseyup • CineStream",
@@ -5161,5 +5098,196 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RumbleDiscover/RumbleDiscover.cs3",
     "name": "Yeliseyup • Rumble Discover",
     "language": "uni"
+  },
+  {
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-1f56f4ef17ad7b10c54fbddbf91168c861a21f94b0678dfb3a5fca8f84c2a3d3",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 197982,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "Anime"
+    ],
+    "version": 13,
+    "internalName": "AniArsiv",
+    "description": "Türkçe altyazılı anime arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AniArsiv/AniArsiv.cs3",
+    "name": "AniArsiv"
+  },
+  {
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-358f9c593f687eae81e898f883eafa8715171c913fba6c89d593c4610c0bf90a",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 205019,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "Anime"
+    ],
+    "version": 14,
+    "internalName": "AnimeciX",
+    "description": "Türkçe altyazılı anime arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AnimeciX/AnimeciX.cs3",
+    "name": "AnimeciX"
+  },
+  {
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-2a98aae0ecf5a6c6c449e227fedc4c20a3de15dd0b07349d11e165b02573cf3e",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 209088,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "Anime"
+    ],
+    "version": 18,
+    "internalName": "Anizm",
+    "description": "Türkçe altyazılı anime arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Anizm/Anizm.cs3",
+    "name": "Anizm"
+  },
+  {
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-3beaa4c0fa292226fa3bc1cd53c5d87f6d244072033b93823ee83c85adb18c48",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 214520,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "AsianDrama"
+    ],
+    "version": 24,
+    "internalName": "AsyaWatch",
+    "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AsyaWatch/AsyaWatch.cs3",
+    "name": "AsyaWatch"
+  },
+  {
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-4527bdd0a2565d9437365291e1c432c5404a21a0eef81af61b28d0c4d9e3682c",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 207190,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "Anime"
+    ],
+    "version": 2,
+    "internalName": "OpenAnime",
+    "description": "4K dahil Türkçe altyazılı anime arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/OpenAnime/OpenAnime.cs3",
+    "name": "OpenAnime"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Bollyflix/Bollyflix.cs3",
+    "status": 1,
+    "version": 33,
+    "name": "Bollyflix",
+    "internalName": "Bollyflix",
+    "authors": [
+      "megix"
+    ],
+    "description": "Movies and Series upto 4K",
+    "fileSize": 38129,
+    "repositoryUrl": "https://github.com/SaurabhKaperwan/CSX",
+    "language": "hi",
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "AsianDrama",
+      "Anime"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/refs/heads/master/Bollyflix/icon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-507b486b195b98903b0cec0fca811c27fdff6cf200f6f94a662c64dd8abe0e59"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MoviesDrive/MoviesDrive.cs3",
+    "status": 1,
+    "version": 33,
+    "name": "MoviesDrive",
+    "internalName": "MoviesDrive",
+    "authors": [
+      "megix"
+    ],
+    "description": "High Quality Movies and TV Shows",
+    "fileSize": 47290,
+    "repositoryUrl": "https://github.com/SaurabhKaperwan/CSX",
+    "language": "hi",
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "AsianDrama",
+      "Anime"
+    ],
+    "iconUrl": "https://github.com/SaurabhKaperwan/CSX/raw/refs/heads/master/MoviesDrive/icon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-52758210caa1cf0a6dc929d0f73fec5919e0ab66e5eddf6386ed30f7c771980a"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Moviesmod/Moviesmod.cs3",
+    "status": 1,
+    "version": 33,
+    "name": "Moviesmod",
+    "internalName": "Moviesmod",
+    "authors": [
+      "megix"
+    ],
+    "description": "Includes Topmovies",
+    "fileSize": 44518,
+    "repositoryUrl": "https://github.com/SaurabhKaperwan/CSX",
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "AsianDrama",
+      "Anime"
+    ],
+    "iconUrl": "https://github.com/SaurabhKaperwan/CSX/raw/refs/heads/master/Moviesmod/icon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-9433fd970480a53f52f3ec4b49d3213c7bda5a26b109dc80ef82cd2ec13a37a7"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/VegaMovies/VegaMovies.cs3",
+    "status": 1,
+    "version": 82,
+    "name": "VegaMovies",
+    "internalName": "VegaMovies",
+    "authors": [
+      "megix"
+    ],
+    "description": "Includes LuxMovies, Rogmovies",
+    "fileSize": 41565,
+    "repositoryUrl": "https://github.com/SaurabhKaperwan/CSX",
+    "language": "hi",
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "AsianDrama",
+      "Anime"
+    ],
+    "iconUrl": "https://github.com/SaurabhKaperwan/CSX/raw/refs/heads/master/VegaMovies/icon.jpg",
+    "apiVersion": 1,
+    "fileHash": "sha256-b78635ef4f2f66c134184552fe5e4956cc02ec1c5ce6d6811cccfd3747367883"
   }
 ]
