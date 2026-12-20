@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 import json
+import os
+import threading
 import re
 import html
 import time
@@ -16,6 +18,9 @@ ROOT = Path(__file__).resolve().parents[2]
 MANIFEST = ROOT / "plugins.json"
 BASELINE = ROOT / ".github/data/plugin-domains.json"
 REPORT = ROOT / ".github/data/domain-discovery.json"
+CACHE_FILE = ROOT / ".github/data/domain-search-cache.json"
+CACHE_TTL = 24 * 60 * 60
+SEARCH_CACHE = {}
 
 IGNORE = {
     "bing.com", "google.com", "yandex.com", "yandex.com.tr",
@@ -206,9 +211,79 @@ def search_startpage(query, common):
         r'<a[^>]+class="[^"]*result-link[^"]*"[^>]+href="([^"]+)"[^>]*>(.*?)</a>')
 
 
+
+def api_request(url, headers=None):
+    request_headers = dict(HEADERS)
+    request_headers["Accept"] = "application/json"
+    if headers:
+        request_headers.update(headers)
+    for attempt in range(3):
+        try:
+            request = urllib.request.Request(url, headers=request_headers)
+            with urllib.request.urlopen(request, timeout=20) as response:
+                return json.loads(response.read().decode("utf-8", "ignore"))
+        except urllib.error.HTTPError as exc:
+            if exc.code not in (429, 500, 502, 503, 504) or attempt == 2:
+                raise
+            retry_after = exc.headers.get("Retry-After", "")
+            time.sleep(min(20, int(retry_after)) if retry_after.isdigit() else 2 ** (attempt + 1))
+        except Exception:
+            if attempt == 2:
+                raise
+            time.sleep(2 ** attempt)
+
+
+def api_results(items, engine, common):
+    results = []
+    for item in items:
+        url = item.get("url") or item.get("link")
+        title = item.get("title") or item.get("name") or ""
+        if url:
+            add_result(results, url, title, engine, common)
+    return results
+
+
+def search_brave_api(query, common):
+    data = api_request(
+        "https://api.search.brave.com/res/v1/web/search?" +
+        urllib.parse.urlencode({"q": query, "count": 20, "country": "tr"}),
+        {"X-Subscription-Token": os.environ["BRAVE_SEARCH_API_KEY"]},
+    )
+    return api_results(data.get("web", {}).get("results", []), "Brave API", common)
+
+
+def search_serpapi(query, common):
+    data = api_request("https://serpapi.com/search.json?" + urllib.parse.urlencode({
+        "engine": "google", "q": query, "api_key": os.environ["SERPAPI_API_KEY"],
+        "num": 20, "hl": "tr",
+    }))
+    return api_results(data.get("organic_results", []), "SerpAPI", common)
+
+
+def search_google_cse(query, common):
+    data = api_request("https://www.googleapis.com/customsearch/v1?" + urllib.parse.urlencode({
+        "key": os.environ["GOOGLE_CSE_API_KEY"], "cx": os.environ["GOOGLE_CSE_CX"],
+        "q": query, "num": 10,
+    }))
+    return api_results(data.get("items", []), "Google CSE API", common)
+
+
+def search_tavily(query, common):
+    body = json.dumps({
+        "api_key": os.environ["TAVILY_API_KEY"], "query": query,
+        "search_depth": "basic", "max_results": 20,
+    }).encode("utf-8")
+    request = urllib.request.Request(
+        "https://api.tavily.com/search", data=body,
+        headers={**HEADERS, "Content-Type": "application/json", "Accept": "application/json"},
+    )
+    with urllib.request.urlopen(request, timeout=20) as response:
+        data = json.loads(response.read().decode("utf-8", "ignore"))
+    return api_results(data.get("results", []), "Tavily API", common)
+
 def search_all(query, common):
     # Birbirinden bağımsız yedi arama kaynağını dene; çalışanların tüm sonuçlarını birleştir.
-    engines = (
+    engines = [
         ("Bing", search_bing),
         ("Yandex", search_yandex),
         ("DuckDuckGo", search_duckduckgo),
@@ -216,7 +291,15 @@ def search_all(query, common):
         ("Mojeek", search_mojeek),
         ("Yahoo", search_yahoo),
         ("Startpage", search_startpage),
-    )
+    ]
+    if os.environ.get("BRAVE_SEARCH_API_KEY"):
+        engines.append(("Brave API", search_brave_api))
+    if os.environ.get("SERPAPI_API_KEY"):
+        engines.append(("SerpAPI", search_serpapi))
+    if os.environ.get("GOOGLE_CSE_API_KEY") and os.environ.get("GOOGLE_CSE_CX"):
+        engines.append(("Google CSE API", search_google_cse))
+    if os.environ.get("TAVILY_API_KEY"):
+        engines.append(("Tavily API", search_tavily))
     merged = {}
     errors = []
     used = []
@@ -293,7 +376,18 @@ def scan_plugin(plugin, baseline, common):
     query = plugin_query(plugin)
     print("Aranıyor:", name)
 
-    found, engines, errors = search_all(query, common)
+    cached = SEARCH_CACHE.get(query)
+    if cached and time.time() - cached.get("timestamp", 0) < CACHE_TTL:
+        found = cached.get("results", [])
+        engines = cached.get("engines", [])
+        errors = cached.get("errors", [])
+        print("  24 saatlik önbellek kullanıldı.")
+    else:
+        found, engines, errors = search_all(query, common)
+        SEARCH_CACHE[query] = {
+            "timestamp": time.time(), "results": found,
+            "engines": engines, "errors": errors,
+        }
     old_set = set(old_domains)
     candidates = {}
 
@@ -368,6 +462,10 @@ def main():
     if not isinstance(plugins, list) or not isinstance(baseline, dict):
         raise ValueError("Manifest veya alan adı listesi geçersiz.")
 
+    global SEARCH_CACHE
+    cache_data = read_json(CACHE_FILE, {})
+    SEARCH_CACHE = cache_data if isinstance(cache_data, dict) else {}
+
     counts = Counter()
     for item in baseline.values():
         if isinstance(item, dict):
@@ -418,9 +516,21 @@ def main():
 
     results.sort(key=lambda x: x["plugin"].lower())
 
+    configured_apis = [
+        name for name, present in (
+            ("Brave API", bool(os.environ.get("BRAVE_SEARCH_API_KEY"))),
+            ("SerpAPI", bool(os.environ.get("SERPAPI_API_KEY"))),
+            ("Google CSE API", bool(os.environ.get("GOOGLE_CSE_API_KEY") and os.environ.get("GOOGLE_CSE_CX"))),
+            ("Tavily API", bool(os.environ.get("TAVILY_API_KEY"))),
+        ) if present
+    ]
+    CACHE_FILE.parent.mkdir(parents=True, exist_ok=True)
+    CACHE_FILE.write_text(json.dumps(SEARCH_CACHE, ensure_ascii=False, indent=2), encoding="utf-8")
+
     report = {
         "lastChecked": datetime.now(timezone.utc).isoformat(),
         "searchEngines": ["Bing", "Yandex", "DuckDuckGo", "Brave", "Mojeek", "Yahoo", "Startpage"],
+        "configuredSearchApis": configured_apis,
         "searchedPlugins": searched,
         "candidatePlugins": len(results),
         "candidateCount": sum(
@@ -429,7 +539,8 @@ def main():
         "results": results,
         "errors": errors,
         "note": (
-            "Adaylar Bing, Yandex, DuckDuckGo, Brave, Mojeek, Yahoo ve Startpage sonuçları birleştirilerek bulunur. "
+            "Yedi HTML arama kaynağı ve tanımlıysa Brave, SerpAPI, Google CSE ve Tavily API sonuçları birleştirilir. "
+            "Sorgular 24 saat önbelleğe alınır; 429 ve geçici 5xx hatalarında kademeli yeniden deneme uygulanır. "
             "VERIFIED için iki kaynaktan bulunma, başarılı HTTP yanıtı "
             "ve sayfa içeriğinde eklenti kimliği eşleşmesi gerekir. "
             "Hiçbir eklenti dosyası otomatik değiştirilmez."
