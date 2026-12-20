@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-20T18:21:16.108007+00:00",
+  "lastChecked": "2026-12-20T18:24:07.928871+00:00",
   "searchEngines": [
     "Bing",
     "Yandex",
@@ -22,25 +22,40 @@
     {
       "plugin": "HDFilmCehennemi",
       "oldDomains": [
+        "hdfilmcehennemi.is",
         "hdfilmcehennemi.nl",
         "hdfilmcehennemi.ws"
       ],
       "baselineChecks": [
         {
+          "domain": "hdfilmcehennemi.is",
+          "httpStatus": 403,
+          "finalUrl": "https://hdfilmcehennemi.is",
+          "identityMatch": false,
+          "accessRestricted": true,
+          "legalRestricted": false,
+          "reachabilityStatus": "ACCESS_RESTRICTED",
+          "verificationError": "HTTP Error 403: Forbidden"
+        },
+        {
           "domain": "hdfilmcehennemi.nl",
-          "httpStatus": 451,
+          "httpStatus": 403,
           "finalUrl": "https://www.hdfilmcehennemi.is/",
           "identityMatch": false,
-          "accessRestricted": false,
-          "verificationError": "HTTP Error 451: Unavailable For Legal Reasons"
+          "accessRestricted": true,
+          "legalRestricted": false,
+          "reachabilityStatus": "ACCESS_RESTRICTED",
+          "verificationError": "HTTP Error 403: Forbidden"
         },
         {
           "domain": "hdfilmcehennemi.ws",
-          "httpStatus": 451,
-          "finalUrl": "https://www.hdfilmcehennemi.is/",
+          "httpStatus": 403,
+          "finalUrl": "https://hdfilmcehennemi.ws",
           "identityMatch": false,
-          "accessRestricted": false,
-          "verificationError": "HTTP Error 451: Unavailable For Legal Reasons"
+          "accessRestricted": true,
+          "legalRestricted": false,
+          "reachabilityStatus": "ACCESS_RESTRICTED",
+          "verificationError": "HTTP Error 403: Forbidden"
         }
       ],
       "searchEngines": [
@@ -150,6 +165,8 @@
           "httpStatus": null,
           "identityMatch": false,
           "accessRestricted": false,
+          "legalRestricted": false,
+          "reachabilityStatus": "UNREACHABLE",
           "verificationError": "<urlopen error [Errno -2] Name or service not known>",
           "sourceCount": 1,
           "status": "UNVERIFIED"
@@ -194,9 +211,11 @@
           ],
           "score": 135,
           "httpStatus": 403,
-          "finalUrl": "https://hdfilmcehennemi103.vip",
-          "identityMatch": false,
+          "finalUrl": "https://hdfilmcehennemi25.com/",
+          "identityMatch": true,
           "accessRestricted": true,
+          "legalRestricted": false,
+          "reachabilityStatus": "ACCESS_RESTRICTED",
           "verificationError": "HTTP Error 403: Forbidden",
           "sourceCount": 1,
           "status": "UNVERIFIED"
