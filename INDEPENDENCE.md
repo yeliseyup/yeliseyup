@@ -1,34 +1,25 @@
-# Yeliseyup bağımsızlaştırma çalışması
+# Yeliseyup bağımsızlaştırma durumu
 
-## Hedef
-Yeliseyup'un kaynak kodu, eklentileri, derleme sistemi, paket deposu, manifestleri ve güncellemeleri kendi kontrolünde çalışır. Dağıtım ve derleme sırasında başka geliştiricilerin GitHub hesapları veya depoları çalışma zamanı bağımlılığı olmayacaktır.
+## Korunan çalışan depo
+`builds` dalındaki mevcut paketler değiştirilmeden korunur. HDFilmcehennemi ve spor paketleri, Yeliseyup tarafından yazılmış yeni kaynak koduyla derlenip gerçek CloudStream uygulamasında doğrulanana kadar yerlerinde kalır.
 
-## Koruma kuralı
-- `builds` dalındaki çalışan depo bu çalışma tamamlanana kadar korunur.
-- HDFilmcehennemi ve spor yayınları için yeni paketler gerçek CloudStream kurulumunda doğrulanmadan mevcut paketlerin yerini almaz.
-- Her yeni eklenti kendi kaynak kodundan derlenir; yalnızca manifest, dosya adı veya DEX metni değiştirmek bağımsız yeniden geliştirme sayılmaz.
-- Üçüncü taraf kodu, izin veya lisans koşulları olmadan kopyalanmaz ve Yeliseyup'a aitmiş gibi gösterilmez.
-- Yeliseyup'un özgün kodu bu depodaki LICENSE bildirimiyle korunur. Üçüncü taraf bileşenlerin lisansları kendi kapsamlarında kalır.
+## Şu anda Yeliseyup kontrolünde
+- Depo manifesti, katalog ve paket indirme adresleri.
+- Logo ve kullanıcıya görünen depo markası.
+- İç katalog senkronizasyonu: `sources.json` yalnızca Yeliseyup manifestini gösterir.
+- Paket dosyalarının Yeliseyup deposunda barındırılması ve hash/size bütünlük kontrolü.
+- Bu dalda Yeliseyup özgün koduna uygulanacak lisans bildirimi.
 
-## İş paketleri
-1. **Envanter:** plugins.json içindeki her kayıt için gerçek kaynak, yazar, lisans, dış depo bağımlılığı, paket bütünlüğü ve çalışma durumu kaydedilir.
-2. **Bağımsız temel:** CloudStream uyumlu Gradle proje iskeleti, ortak ağ/ayrıştırma yardımcıları, testler ve tekrarlanabilir derleme oluşturulur.
-3. **Eklenti göçü:** Her sağlayıcı bağımsız kaynakla yeniden uygulanır. Kaynağı ve lisans durumu doğrulanamayan paketler yeni bağımsız derlemeye alınmaz.
-4. **Depo ve güncelleme:** Manifest, paket URL'leri, hash/size üretimi ve sürümleme yalnızca Yeliseyup deposundan yapılır.
-5. **Doğrulama:** CI; derleme, test, ZIP/manifest, hash, dış bağımlılık taraması ve katalog tutarlılığını kontrol eder.
-6. **Kademeli yayın:** Her eklenti gerçek CloudStream uygulamasında test edilir; başarılı olanlar tek tek etkinleştirilir.
+## Henüz bağımsız olmayanlar
+Mevcut katalogda 260 paket vardır. Paket dosyalarının tamamı Yeliseyup deposunda olsa da yazar/kaynak depo kayıtları 11 harici projeyi göstermektedir. Şu an katalogdaki eklentiler için Yeliseyup'a ait Kotlin kaynak projeleri bulunmadığından bunlar Yeliseyup tarafından özgün yazılmış kabul edilemez.
 
-## Tamamlanma ölçütleri
-- Yayınlanan her Yeliseyup-özgün paket için Yeliseyup kaynak kodu ve başarılı CI derlemesi vardır.
-- Derleme iş akışları üçüncü taraf depoları klonlamaz veya üçüncü taraf hesaplarından paket indirmez.
-- Manifestteki paketler Yeliseyup deposunda bulunur ve hash/size değerleri birebir doğrulanır.
-- Kullanıcıya görünen eklenti kimliği Yeliseyup standardına uygundur.
-- Test edilmemiş paketler çalışan katalogdaki paketlerin üzerine yazılmaz.
+## Yapılan güvenlik/bağımsızlık düzeltmeleri
+- Harici kataloglardan otomatik senkronizasyon kapalı tutulur.
+- Başka GitHub depolarını klonlayan HDFilm yeniden-derleme iş akışı bu geçiş dalından çıkarılır. Böylece HDFilm'in çalışan .cs3 paketi korunurken, kaynak kodu olmayan bir derleme işi başka hesaba bağlanmaz.
+- Derlenmiş spor paketinin yalnızca manifestini değiştirip gerçek eklenti kimliğini değiştirmeyen yeniden markalama adımı otomatik senkronizasyondan çıkarılır.
+- CI denetimi artık her eklenti için Yeliseyup Kotlin kaynak kodu, yerel paket, hash, boyut ve dış depo/klon bağımlılığını zorunlu tutar. Eksikler varsa başarılı rapor vermez.
 
-## İlk denetimde görülen durum
-Mevcut `builds` kataloğundaki paket URL'leri Yeliseyup deposuna yöneliyor; ancak çok sayıda kayıtta `repositoryUrl` ve `authors` alanları harici projeleri gösteriyor. Bu, dağıtımın Yeliseyup'ta olduğunu; kaynak kodu sahipliği ve bağımsız derlemenin ise henüz sağlanmadığını gösterir.
+## Gerçek tamamlanma şartı
+Her eklenti için `plugins-src/<internalName>/` altında Yeliseyup tarafından yazılmış Kotlin kaynak projesi, yerel Gradle derlemesi, testler ve başarılı CloudStream doğrulaması bulunmalıdır. Üçüncü taraf kodu, lisans ve izin olmadan kopyalanmaz; mevcut yazar bilgileri sahiplik varmış gibi değiştirilmez.
 
-Mevcut `mega-sync.yml` ve HDFilm yeniden derleme iş akışında harici kaynak depolarına erişim adımları bulunuyor. Bu iş akışları bağımsızlık hedefiyle uyumlu hâle getirilmeden tamamlandı sayılmaz.
-
-## Çalışma dalı
-Bu geçiş `independent-yeliseyup` dalında yürütülür. `builds` dalındaki mevcut çalışan paketler, göç ve uygulama testleri tamamlanana kadar korunur.
+Bu geçiş dalı tamamlanmış bir bağımsız depo değil, güvenli geçiş için korumalı çalışma dalıdır. CI'nin FAIL vermesi mevcut eksikleri açıkça gösterir; bu, yanlış bir PASS üretmekten daha doğrudur.
