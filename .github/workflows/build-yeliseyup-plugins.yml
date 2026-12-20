@@ -71,6 +71,6 @@ jobs:
           name: yeliseyup-cs3-packages
           path: |
             source/plugins-src/**/build/*.cs3
-            source/plugins-src/build/plugins.json
+            source/plugins-src/build/plugins.json\n            source/migration/reports/
           if-no-files-found: error
           retention-days: 30
