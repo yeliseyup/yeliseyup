@@ -61,6 +61,10 @@ def scan(plugin):
         return name, None, str(exc)[:200]
 
 def main():
+    parser = argparse.ArgumentParser(description="CloudStream eklentilerinin gömülü alan adlarını kontrol et.")
+    parser.add_argument("--plugin", help="Yalnızca adı/internalName değeri eşleşen eklentiyi tara.")
+    args = parser.parse_args()
+
     all_plugins = read_json(MANIFEST, [])
     plugins = [
         item for item in all_plugins
@@ -68,6 +72,15 @@ def main():
         and str(item.get("url", "")).split("?", 1)[0].lower().endswith(".cs3")
     ]
     skipped = len(all_plugins) - len(plugins)
+    if args.plugin:
+        target = args.plugin.strip().casefold()
+        plugins = [
+            item for item in plugins
+            if str(item.get("name", "")).strip().casefold() == target
+            or str(item.get("internalName", "")).strip().casefold() == target
+        ]
+        if not plugins:
+            parser.error("Manifest içinde bu isimle eşleşen .cs3 eklentisi bulunamadı: " + args.plugin)
     baseline = read_json(BASELINE, {})
     history = read_json(REPORT, {"changes": []})
 
