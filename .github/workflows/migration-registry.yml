@@ -1,0 +1,27 @@
+name: Yeliseyup Migration Registry
+
+on:
+  push:
+    branches: [yeliseyup-original-platform]
+    paths:
+      - 'plugins.json'
+      - 'migration/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  registry:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Yeliseyup
+        uses: actions/checkout@v4
+        with:
+          ref: yeliseyup-original-platform
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate complete migration inventory
+        run: python migration/validate_registry.py
