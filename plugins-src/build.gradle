@@ -51,8 +51,10 @@ subprojects {
         }
     }
 
+    configurations.maybeCreate('cloudstream')
+
     dependencies {
-        apk 'com.lagradost:cloudstream3:pre-release'
+        cloudstream 'com.lagradost:cloudstream3:pre-release'
         implementation 'org.jetbrains.kotlin:kotlin-stdlib:1.7.10'
         implementation 'com.github.Blatzar:NiceHttp:0.3.2'
         implementation 'org.jsoup:jsoup:1.13.1'
