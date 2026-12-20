@@ -377,55 +377,6 @@
     "fileSize": 4437,
     "fileHash": "sha256-8ab2ff00aae46085394ce7cf19a17a4e41ad4b8cdabcce1d938528afea16c7fa"
   },
-  "https://raw.githubusercontent.com/Wiojelt/WioKitap/main/epiknovel.js?v=e316560c0c6d": {
-    "name": "Epik Novel",
-    "source": "WioKitap",
-    "available": true,
-    "fileSize": 3884,
-    "fileHash": "sha256-e316560c0c6d2dd4905705b183e8746616c26a911c4ec1d89e298d3f7d70abac"
-  },
-  "https://raw.githubusercontent.com/Wiojelt/WioKitap/main/penguinsquad.js?v=8b1318864ca3": {
-    "name": "Penguin Squad",
-    "source": "WioKitap",
-    "available": true,
-    "fileSize": 4516,
-    "fileHash": "sha256-8b1318864ca33fd27743a6dd914c4dcddfc6daad49a10c959de07bde1f1361e9"
-  },
-  "https://raw.githubusercontent.com/Wiojelt/WioKitap/main/ragnarscans.js?v=b4819b2eb9ff": {
-    "name": "Ragnar Scans",
-    "source": "WioKitap",
-    "available": true,
-    "fileSize": 4849,
-    "fileHash": "sha256-b4819b2eb9ff045e3790db1be9ed52ec29625b6510be8ca9716bd4ae258c15ee"
-  },
-  "https://raw.githubusercontent.com/Wiojelt/WioKitap/main/tortugaceviri.js?v=0e7bd66d0c12": {
-    "name": "Tortuga Çeviri",
-    "source": "WioKitap",
-    "available": true,
-    "fileSize": 4049,
-    "fileHash": "sha256-0e7bd66d0c122cf812337bd12a41252a5bcfa92bdf6fc478740f83d15d4ce629"
-  },
-  "https://raw.githubusercontent.com/Wiojelt/WioKitap/main/turkcemanga.js?v=47f68ceaa3f2": {
-    "name": "Türkçe Manga",
-    "source": "WioKitap",
-    "available": true,
-    "fileSize": 4620,
-    "fileHash": "sha256-47f68ceaa3f2af879a21d6dd1d0c8b732c89345a1e966d411529cf4ccb8cd40d"
-  },
-  "https://raw.githubusercontent.com/Wiojelt/WioKitap/main/uzaymanga.js?v=aaf950f7e7d5": {
-    "name": "Uzay Manga",
-    "source": "WioKitap",
-    "available": true,
-    "fileSize": 4316,
-    "fileHash": "sha256-aaf950f7e7d5aad0e0d64195d19ba94a8ad726792cd5bc674456dda365bb2842"
-  },
-  "https://raw.githubusercontent.com/Wiojelt/WioKitap/main/webnoveloku.js?v=f09395194f5e": {
-    "name": "WebNovelOku",
-    "source": "WioKitap",
-    "available": true,
-    "fileSize": 13517,
-    "fileHash": "sha256-f09395194f5ec292f1b07c70b573c7b708b624b0f08542f08027862555ec4162"
-  },
   "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/AsyaWatch.cs3?v=dbe277fc70a3": {
     "name": "AsyaWatch",
     "source": "WioSinema",
