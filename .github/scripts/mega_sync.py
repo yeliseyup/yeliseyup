@@ -15,6 +15,8 @@ STATUS_FILE = ROOT / ".github/data/plugin-status.json"
 USER_AGENT = "Yeliseyup-Plugin-Sync/2.0"
 TIMEOUT = 30
 MIN_BYTES = 512
+INTERNAL_MANIFEST = "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins.json"
+INTERNAL_PACKAGE_PREFIX = "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/"
 
 
 def read_json(path):
@@ -77,6 +79,8 @@ def main():
         sources = read_json(SOURCES_FILE)
         if not isinstance(existing, list) or not isinstance(sources, list):
             raise ValueError("Manifest ve kaynak listesi JSON listesi olmalı.")
+        if sources != [{"name": "Yeliseyup Internal Catalog", "manifest": INTERNAL_MANIFEST}]:
+            raise ValueError("Harici kaynaklar kapalı. Yalnızca Yeliseyup iç kataloğu kullanılabilir.")
     except Exception as exc:
         print(f"FATAL: Başlangıç dosyaları okunamadı: {exc}")
         return 1
@@ -107,8 +111,9 @@ def main():
                 continue
 
             url = incoming.get("url")
-            if not isinstance(url, str) or not url.startswith("https://"):
+            if not isinstance(url, str) or not url.startswith(INTERNAL_PACKAGE_PREFIX) or not url.endswith(".cs3"):
                 bad += 1
+                print(f"DIŞ PAKET ENGELLENDİ: {url}")
                 continue
 
             try:
