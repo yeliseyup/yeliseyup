@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-20T18:19:05.802587+00:00",
+  "lastChecked": "2026-12-20T18:20:14.131480+00:00",
   "searchEngines": [
     "Bing",
     "Yandex",
@@ -27,9 +27,11 @@
       "baselineChecks": [
         {
           "domain": "hdfilmcehennemi.is",
-          "httpStatus": null,
+          "httpStatus": 451,
+          "finalUrl": "https://www.hdfilmcehennemi.is/",
           "identityMatch": false,
-          "verificationError": "HTTP Error 403: Forbidden"
+          "accessRestricted": false,
+          "verificationError": "HTTP Error 451: Unavailable For Legal Reasons"
         }
       ],
       "searchEngines": [
@@ -47,9 +49,11 @@
             "Tavily API"
           ],
           "score": 135,
-          "httpStatus": null,
+          "httpStatus": 451,
+          "finalUrl": "https://www.hdfilmcehennemi.is/",
           "identityMatch": false,
-          "verificationError": "HTTP Error 403: Forbidden",
+          "accessRestricted": false,
+          "verificationError": "HTTP Error 451: Unavailable For Legal Reasons",
           "sourceCount": 2,
           "status": "UNVERIFIED"
         },
@@ -154,6 +158,7 @@
           "score": 135,
           "httpStatus": null,
           "identityMatch": false,
+          "accessRestricted": false,
           "verificationError": "<urlopen error [Errno -2] Name or service not known>",
           "sourceCount": 1,
           "status": "UNVERIFIED"
