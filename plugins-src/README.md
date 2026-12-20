@@ -15,3 +15,11 @@ Every direct child directory containing `build.gradle` is automatically included
 The CI workflow builds only modules present here. It does not clone extension repositories, download prebuilt extension packages, or copy third-party `.cs3` files into the build output.
 
 A successful build produces `.cs3` artifacts under each module's `build/` directory and a generated `build/plugins.json`. CloudStream app installation and playback still require device-side verification.
+
+## Current independent modules
+
+- `YeliseyupPrelinger`: Internet Archive Prelinger public-domain archive search.
+- `YeliseyupNASA`: NASA Images and Video Library public media search.
+- `YeliseyupSmokeTest`: build-pipeline smoke test.
+
+CI also runs when migration inventory or repository tests change.
