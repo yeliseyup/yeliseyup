@@ -1,22 +1,6 @@
 [
   {
-    "name": "ArcanaDrama",
-    "manifest": "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/plugins.json"
-  },
-  {
-    "name": "Live Hub",
-    "manifest": "https://raw.githubusercontent.com/sika200581/cloudstream-live-hub/main/plugins.json"
-  },
-  {
-    "name": "BigBull",
-    "manifest": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/plugins.json"
-  },
-  {
-    "name": "CSX",
-    "manifest": "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/plugins.json"
-  },
-  {
-    "name": "WioSpor",
-    "manifest": "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/plugins.json"
+    "name": "Yeliseyup Internal Catalog",
+    "manifest": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins.json"
   }
 ]
