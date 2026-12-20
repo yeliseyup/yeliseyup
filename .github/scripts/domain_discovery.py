@@ -30,6 +30,7 @@ IGNORE = {
     "bing.com", "google.com", "yandex.com", "yandex.com.tr",
     "imdb.com", "kizlarsoruyor.com", "youtube.com", "youtu.be", "github.com",
     "githubusercontent.com", "t.me", "127.0.0.1",
+    "api.invidious.io", "inv.nadeko.net", "invidious.f5.si", "invidious.nerdvpn.de",
     "example.com", "ornekadres.com", "image.tmdb.org",
     "api.themoviedb.org", "raw.githubusercontent.com",
     "facebook.com", "instagram.com", "twitter.com", "x.com",
