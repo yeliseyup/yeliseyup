@@ -119,6 +119,14 @@ def main():
                 digest = "sha256-" + hashlib.sha256(body).hexdigest()
                 item = dict(incoming)
 
+                # Enforce Yeliseyup presentation for newly imported entries too.
+                display_name = item.get("name")
+                if isinstance(display_name, str) and display_name and not display_name.startswith("Yeliseyup • "):
+                    item["name"] = f"Yeliseyup • {display_name}"
+                item["iconUrl"] = (
+                    "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png"
+                )
+
                 # Host every distributable package on Yeliseyup itself.
                 # Keep author and repository metadata intact for attribution.
                 identity = (
