@@ -42,6 +42,15 @@ jobs:
         shell: bash
         run: |
           rm -rf "${GRADLE_USER_HOME:-$HOME/.gradle}/caches"
+      - name: Set up Python for repository validation
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate migration registry and repository tests
+        working-directory: source
+        run: |
+          python migration/validate_registry.py
+          python -m unittest discover -s tests -v
       - name: Build Yeliseyup source modules
         working-directory: source/plugins-src
         run: gradle clean make makePluginsJson --no-daemon --stacktrace
