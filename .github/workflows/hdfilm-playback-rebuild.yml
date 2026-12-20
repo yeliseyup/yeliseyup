@@ -1,4 +1,5 @@
 name: HDFilmCehennemi playback rebuild
+# Re-run after hardening the source patcher.
 
 on:
   push:
