@@ -163,7 +163,10 @@ def search_yandex(query, common):
     return results
 
 def search_all(query, common):
+    # Tek kaynağa güvenme: iki arama motorunun sonuçlarını birleştir.
+    merged = {}
     errors = []
+    used = []
     for engine, function in (
         ("Bing", search_bing),
         ("Yandex", search_yandex),
@@ -171,14 +174,50 @@ def search_all(query, common):
         try:
             results = function(query, common)
             if results:
-                return results, engine, errors
-            errors.append(engine + ": sonuç bulunamadı")
+                used.append(engine)
+            for item in results:
+                host = item["domain"]
+                if host not in merged:
+                    merged[host] = {**item, "sources": [engine]}
+                elif engine not in merged[host]["sources"]:
+                    merged[host]["sources"].append(engine)
         except Exception as exc:
             errors.append(engine + ": " + str(exc)[:120])
             print("  Kaynak atlandı:", engine, str(exc)[:100])
         time.sleep(1)
 
-    return [], "none", errors
+    return list(merged.values()), used, errors
+
+
+def verify_candidate(url, plugin_name, old_domains):
+    # Alan adının yanıt verdiğini ve sayfanın eklenti kimliğiyle eşleştiğini kontrol et.
+    try:
+        request = urllib.request.Request(url, headers=HEADERS)
+        with urllib.request.urlopen(request, timeout=12) as response:
+            status = response.getcode()
+            final_url = response.geturl()
+            page = response.read(250000).decode("utf-8", "ignore")
+        normalized = re.sub(r"[^a-z0-9]", "", html.unescape(page).lower())
+        name_key = re.sub(r"[^a-z0-9]", "", plugin_name.lower())
+        old_keys = [
+            re.sub(r"[^a-z0-9]", "", item.split(".")[0].lower())
+            for item in old_domains
+        ]
+        identity_match = (
+            (len(name_key) >= 6 and name_key in normalized)
+            or any(len(key) >= 6 and key in normalized for key in old_keys)
+        )
+        return {
+            "httpStatus": status,
+            "finalUrl": final_url,
+            "identityMatch": identity_match,
+        }
+    except Exception as exc:
+        return {
+            "httpStatus": None,
+            "identityMatch": False,
+            "verificationError": str(exc)[:120],
+        }
 
 def plugin_query(plugin):
     name = str(plugin.get("name") or "").strip()
@@ -203,7 +242,7 @@ def scan_plugin(plugin, baseline, common):
     query = plugin_query(plugin)
     print("Aranıyor:", name)
 
-    found, engine, errors = search_all(query, common)
+    found, engines, errors = search_all(query, common)
     old_set = set(old_domains)
     candidates = {}
 
@@ -238,19 +277,32 @@ def scan_plugin(plugin, baseline, common):
             candidates[host] = {
                 **item,
                 "score": score,
-                "status": "UNVERIFIED",
+                "sources": item.get("sources", [item.get("source", "unknown")]),
             }
+
+    # Yalnızca en güçlü 5 adayı doğrula; doğrulanamayanlar eklentiye uygulanmaz.
+    ranked = sorted(candidates.values(), key=lambda x: x["score"], reverse=True)
+    for item in ranked[:5]:
+        verification = verify_candidate(item["url"], name, old_domains)
+        item.update(verification)
+        item["sourceCount"] = len(item.get("sources", []))
+        item["status"] = (
+            "VERIFIED"
+            if item.get("httpStatus") in (200, 201, 202, 203, 204)
+            and item.get("identityMatch")
+            and item["sourceCount"] >= 2
+            else "UNVERIFIED"
+        )
+    for item in ranked[5:]:
+        item["sourceCount"] = len(item.get("sources", []))
+        item["status"] = "UNVERIFIED"
 
     if candidates:
         result = {
             "plugin": name,
             "oldDomains": old_domains,
-            "searchEngine": engine,
-            "candidates": sorted(
-                candidates.values(),
-                key=lambda x: x["score"],
-                reverse=True,
-            ),
+            "searchEngines": engines,
+            "candidates": ranked,
         }
         print("  Aday:", len(candidates))
         return result, errors
@@ -326,9 +378,10 @@ def main():
         "results": results,
         "errors": errors,
         "note": (
-            "Aday adresler doğrulanmamıştır. CAPTCHA veya HTTP 429 "
-            "durumunda diğer arama kaynağı denenir. "
-            "Eklenti dosyaları otomatik değiştirilmez."
+            "Adaylar Bing ve Yandex sonuçları birleştirilerek bulunur. "
+            "VERIFIED için iki kaynaktan bulunma, başarılı HTTP yanıtı "
+            "ve sayfa içeriğinde eklenti kimliği eşleşmesi gerekir. "
+            "Hiçbir eklenti dosyası otomatik değiştirilmez."
         ),
     }
 
