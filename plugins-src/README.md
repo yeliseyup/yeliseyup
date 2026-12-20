@@ -1,17 +1,17 @@
-# Yeliseyup özgün eklenti kaynakları
+# Yeliseyup plugin source workspace
 
-Bu klasör yalnızca Yeliseyup tarafından yazılan ve Yeliseyup'un lisansına tabi olan kaynak projeleri içerir.
+This directory is the only source workspace used to compile Yeliseyup CloudStream extensions.
 
-Her eklenti için beklenen yapı:
+## Build
 
-```
-plugins-src/<internalName>/
-  settings.gradle.kts
-  build.gradle.kts
-  src/main/kotlin/...
-  src/test/kotlin/...
+From this directory, with JDK 17 and Android SDK installed:
+
+```bash
+gradle clean make makePluginsJson
 ```
 
-Her proje kendi kaynak kodundan derlenmeli; başka bir geliştiricinin GitHub deposunu klonlamamalı, hazır .cs3 dosyasını yeniden paketleyerek özgün kaynak gibi sunmamalıdır.
+Every direct child directory containing `build.gradle.kts` is automatically included as a plugin module. Each module must contain its own Kotlin source and Android manifest.
 
-Mevcut 260 katalog paketi için henüz doğrulanmış Yeliseyup Kotlin kaynak projesi bulunmuyor. Çalışan paketler geçiş sırasında korunur. Kaynak proje, derleme ve CloudStream testi tamamlanmadan mevcut paketin üzerine yazılmaz.
+The CI workflow builds only modules present here. It does not clone extension repositories, download prebuilt extension packages, or copy third-party `.cs3` files into the build output.
+
+A successful build produces `.cs3` artifacts under each module's `build/` directory and a generated `build/plugins.json`. CloudStream app installation and playback still require device-side verification.
