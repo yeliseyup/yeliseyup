@@ -10,7 +10,7 @@ From this directory, with JDK 17 and Android SDK installed:
 gradle clean make makePluginsJson
 ```
 
-Every direct child directory containing `build.gradle.kts` is automatically included as a plugin module. Each module must contain its own Kotlin source and Android manifest.
+Every direct child directory containing `build.gradle` is automatically included as a plugin module. Each module must contain its own Kotlin source and Android manifest.
 
 The CI workflow builds only modules present here. It does not clone extension repositories, download prebuilt extension packages, or copy third-party `.cs3` files into the build output.
 
