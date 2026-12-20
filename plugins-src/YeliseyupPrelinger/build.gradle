@@ -1,0 +1,8 @@
+version = 1
+
+cloudstream {
+    description = 'Internet Archive Prelinger koleksiyonundaki yeniden kullanıma açık arşiv filmleri.'
+    authors = ['Yeliseyup']
+    status = 1
+    tvTypes = ['Movie']
+}
