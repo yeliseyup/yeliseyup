@@ -36,6 +36,9 @@ jobs:
       - name: Spor eklentisini Yeliseyup olarak yeniden markala
         run: python .github/scripts/rebrand_wiospor_package.py
 
+      - name: Bağımsız depo bütünlüğünü doğrula
+        run: python .github/scripts/independence_check.py
+
       - name: Değişiklikleri kaydet
         run: |
           git config user.name "github-actions[bot]"
