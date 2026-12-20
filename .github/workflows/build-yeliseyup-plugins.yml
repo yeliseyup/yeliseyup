@@ -5,6 +5,11 @@ on:
     branches: [builds]
     paths:
       - '.github/workflows/build-yeliseyup-plugins.yml'
+      - '.github/workflows/build-yeliseyup-plugins.yml'
+  pull_request:
+    paths:
+      - 'plugins-src/**'
+      - '.github/workflows/build-yeliseyup-plugins.yml'
   workflow_dispatch:
 
 permissions:
@@ -19,7 +24,14 @@ jobs:
         with:
           ref: yeliseyup-original-platform
           path: source
-      - name: Set up JDK 11
+      - name: Set up JDK 17 for Android SDK tools
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+      - name: Set up JDK 11 for CloudStream Gradle plugin
         uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -28,8 +40,6 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '7.4'
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
       - name: Build Yeliseyup source modules
         working-directory: source/plugins-src
         run: gradle clean make makePluginsJson --no-daemon
