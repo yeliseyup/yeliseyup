@@ -1,25 +1,26 @@
 # Yeliseyup bağımsızlaştırma durumu
 
-## Korunan çalışan depo
-`builds` dalındaki mevcut paketler değiştirilmeden korunur. HDFilmcehennemi ve spor paketleri, Yeliseyup tarafından yazılmış yeni kaynak koduyla derlenip gerçek CloudStream uygulamasında doğrulanana kadar yerlerinde kalır.
+## Tek merkez
+- Depo manifesti, katalog, dağıtım paketleri ve güncelleme adresleri Yeliseyup deposunda tutulur.
+- `sources.json` yalnızca Yeliseyup iç kataloğunu gösterir.
+- Senkronizasyon betikleri artık HTTP isteği yapmaz, harici manifest indirmez, başka Git deposunu klonlamaz ve üçüncü taraf paket kopyalamaz.
+- `mega_sync.py` ve `independence_check.py` aynı fail-closed bağımsızlık denetimini çalıştırır.
+- CI, her eklenti için Yeliseyup Kotlin kaynak projesi, yerel paket, hash, boyut ve ZIP bütünlüğü ister.
+- CI'nin yazma izni yoktur; katalog veya paketleri otomatik değiştiremez.
 
-## Şu anda Yeliseyup kontrolünde
-- Depo manifesti, katalog ve paket indirme adresleri.
-- Logo ve kullanıcıya görünen depo markası.
-- İç katalog senkronizasyonu: `sources.json` yalnızca Yeliseyup manifestini gösterir.
-- Paket dosyalarının Yeliseyup deposunda barındırılması ve hash/size bütünlük kontrolü.
-- Bu dalda Yeliseyup özgün koduna uygulanacak lisans bildirimi.
+## Korunan çalışan paketler
+HDFilmcehennemi ve spor paketleri mevcut dağıtım dalında korunur. Yeliseyup tarafından yeniden yazılmış kaynak, yerel derleme ve gerçek CloudStream uygulama testi tamamlanmadan bunların üzerine yazılmaz.
 
-## Henüz bağımsız olmayanlar
-Mevcut katalogda 260 paket vardır. Paket dosyalarının tamamı Yeliseyup deposunda olsa da yazar/kaynak depo kayıtları 11 harici projeyi göstermektedir. Şu an katalogdaki eklentiler için Yeliseyup'a ait Kotlin kaynak projeleri bulunmadığından bunlar Yeliseyup tarafından özgün yazılmış kabul edilemez.
+## Gerçek durum
+Katalogda 260 paket bulunuyor. Paket dosyaları Yeliseyup deposunda barındırılsa da 260 kaydın kaynak depo/yazar metaverisi üçüncü taraflara işaret ediyor. Bu kayıtların Yeliseyup'a ait özgün kod olduğu iddia edilmez. Her biri için henüz doğrulanmış Yeliseyup Kotlin kaynak projesi bulunmadığından bağımsızlık denetimi şu anda FAIL vermelidir.
 
-## Yapılan güvenlik/bağımsızlık düzeltmeleri
-- Harici kataloglardan otomatik senkronizasyon kapalı tutulur.
-- Başka GitHub depolarını klonlayan HDFilm yeniden-derleme iş akışı bu geçiş dalından çıkarılır. Böylece HDFilm'in çalışan .cs3 paketi korunurken, kaynak kodu olmayan bir derleme işi başka hesaba bağlanmaz.
-- Derlenmiş spor paketinin yalnızca manifestini değiştirip gerçek eklenti kimliğini değiştirmeyen yeniden markalama adımı otomatik senkronizasyondan çıkarılır.
-- CI denetimi artık her eklenti için Yeliseyup Kotlin kaynak kodu, yerel paket, hash, boyut ve dış depo/klon bağımlılığını zorunlu tutar. Eksikler varsa başarılı rapor vermez.
+## Geçiş şartı
+Her eklenti için:
+1. Sağlayıcının herkese açık sayfaları ve kullanım koşulları incelenir.
+2. Üçüncü taraf kaynak kodu kopyalanmadan Yeliseyup tarafından temiz odada Kotlin uygulaması yazılır.
+3. Kaynak proje Yeliseyup deposunda tutulur.
+4. Yerel Gradle derlemesi, birim testleri ve paket bütünlüğü doğrulanır.
+5. CloudStream uygulamasında listeleme ve oynatma test edilir.
+6. Yalnızca testleri geçen paket katalogda etkinleştirilir.
 
-## Gerçek tamamlanma şartı
-Her eklenti için `plugins-src/<internalName>/` altında Yeliseyup tarafından yazılmış Kotlin kaynak projesi, yerel Gradle derlemesi, testler ve başarılı CloudStream doğrulaması bulunmalıdır. Üçüncü taraf kodu, lisans ve izin olmadan kopyalanmaz; mevcut yazar bilgileri sahiplik varmış gibi değiştirilmez.
-
-Bu geçiş dalı tamamlanmış bir bağımsız depo değil, güvenli geçiş için korumalı çalışma dalıdır. CI'nin FAIL vermesi mevcut eksikleri açıkça gösterir; bu, yanlış bir PASS üretmekten daha doğrudur.
+Kaynak site adresleri içerik sağlayıcıları olarak dış dünyada kalır; bağımsızlaştırılan şey eklenti kodu, kaynak deposu, derleme ve dağıtım zinciridir. CloudStream'in kendi eklenti API'si hedef platform sözleşmesidir; onunla uyumlu olmak, başka eklenti depolarına bağımlı olmak anlamına gelmez.
