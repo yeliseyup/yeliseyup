@@ -1,7 +1,7 @@
 version = 1
 
 cloudstream {
-    description = 'Internet Archive Prelinger koleksiyonundaki yeniden kullanıma açık arşiv filmleri.'
+    description = 'Internet Archive Prelinger arşiv koleksiyonundaki filmler.'
     authors = ['Yeliseyup']
     status = 1
     tvTypes = ['Movie']
