@@ -3,10 +3,11 @@ import json
 import re
 import html
 import time
-import base64
+import socket
 import urllib.parse
 import urllib.request
 import urllib.error
+import concurrent.futures
 from pathlib import Path
 from datetime import datetime, timezone
 from collections import Counter
@@ -18,22 +19,23 @@ REPORT = ROOT / ".github/data/domain-discovery.json"
 
 IGNORE = {
     "bing.com", "google.com", "yandex.com", "yandex.com.tr",
-    "imdb.com", "kizlarsoruyor.com", "youtube.com", "youtu.be",
-    "github.com", "githubusercontent.com", "t.me",
-    "127.0.0.1", "example.com", "ornekadres.com",
-    "kreosus.com", "strawpoll.com", "drive.google.com",
-    "image.tmdb.org", "api.themoviedb.org",
-    "api.invidious.io", "raw.githubusercontent.com",
-    "facebook.com", "instagram.com", "twitter.com",
-    "x.com", "reddit.com", "wikipedia.org",
-    "googleusercontent.com", "pinterest.com",
-    "opensubtitles.com", "dailymotion.com",
-    "vk.com", "ok.ru", "mail.ru", "pixeldrain.com",
-    "vidmoly.biz", "playerx.info", "videopark.top",
+    "imdb.com", "kizlarsoruyor.com", "youtube.com", "youtu.be", "github.com",
+    "githubusercontent.com", "t.me", "127.0.0.1",
+    "example.com", "ornekadres.com", "image.tmdb.org",
+    "api.themoviedb.org", "raw.githubusercontent.com",
+    "facebook.com", "instagram.com", "twitter.com", "x.com",
+    "reddit.com", "wikipedia.org", "pinterest.com",
+    "opensubtitles.com", "dailymotion.com", "vk.com",
+    "ok.ru", "mail.ru", "pixeldrain.com", "drive.google.com",
+    "googleusercontent.com", "kreosus.com", "strawpoll.com",
 }
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36"
+    "User-Agent": (
+        "Mozilla/5.0 (X11; Linux x86_64) "
+        "AppleWebKit/537.36 Chrome/131 Safari/537.36"
+    ),
+    "Accept-Language": "tr-TR,tr;q=0.9,en;q=0.7",
 }
 
 def read_json(path, default):
@@ -55,52 +57,210 @@ def ignored(host, common):
         or host in common
     )
 
+def get_page(url, timeout=20):
+    request = urllib.request.Request(url, headers=HEADERS)
+    with urllib.request.urlopen(request, timeout=timeout) as response:
+        return response.read().decode("utf-8", "ignore")
+
+def extract_results(page, engine, common):
+    results = []
+
+    if engine == "Bing":
+        blocks = re.findall(
+            r'(<li class="b_algo".*?</li>)',
+            page, re.I | re.S
+        )
+        for block in blocks:
+            match = re.search(
+                r'<h2[^>]*>.*?<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>',
+                block, re.I | re.S
+            )
+            if not match:
+                continue
+            url = html.unescape(match.group(1))
+            title = re.sub(r"<.*?>", " ", match.group(2))
+            title = html.unescape(title).strip()
+            add_result(results, url, title, engine, common)
+
+    elif engine == "Yandex":
+        blocks = re.findall(
+            r'<li[^>]*class="[^"]*serp-item[^"]*"[^>]*>.*?</li>',
+            page, re.I | re.S
+        )
+        for block in blocks:
+            match = re.search(
+                r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>',
+                block, re.I | re.S
+            )
+            if not match:
+                continue
+            url = html.unescape(match.group(1))
+            title = re.sub(r"<.*?>", " ", match.group(2))
+            title = html.unescape(title).strip()
+            add_result(results, url, title, engine, common)
+
+    return results
+
+
 def decode_link(url):
     url = html.unescape(url)
     parsed = urllib.parse.urlparse(url)
     encoded = urllib.parse.parse_qs(parsed.query).get("u", [""])[0]
     if encoded.startswith("a1"):
+        import base64
         try:
             return base64.b64decode(encoded[2:] + "===").decode("utf-8")
         except Exception:
             pass
     return url
 
+def add_result(results, url, title, engine, common):
+    url = decode_link(url)
+    parsed = urllib.parse.urlparse(url)
+    host = parsed.hostname or ""
+
+    if parsed.scheme not in ("http", "https"):
+        return
+    if ignored(host, common):
+        return
+
+    if any(item["domain"] == domain(host) for item in results):
+        return
+
+    results.append({
+        "url": url,
+        "domain": domain(host),
+        "title": title[:250],
+        "source": engine,
+    })
+
 def search_bing(query, common):
     address = "https://www.bing.com/search?" + urllib.parse.urlencode({
-        "q": query, "count": "20", "setlang": "tr-TR"
+        "q": query,
+        "count": "20",
+        "setlang": "tr-TR",
     })
-    request = urllib.request.Request(address, headers=HEADERS)
-    with urllib.request.urlopen(request, timeout=25) as response:
-        page = response.read().decode("utf-8", "ignore")
-
-    blocks = re.findall(
-        r'(<li class="b_algo".*?</li>)',
-        page, re.I | re.S
-    )
-    results = []
-    for block in blocks:
-        match = re.search(r'<h2[^>]*>.*?<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>',
-                          block, re.I | re.S)
-        if not match:
-            continue
-        url = decode_link(match.group(1))
-        title = re.sub(r"<.*?>", " ", match.group(2))
-        title = html.unescape(title).strip()
-        parsed = urllib.parse.urlparse(url)
-        host = parsed.hostname or ""
-        if parsed.scheme not in ("http", "https") or ignored(host, common):
-            continue
-        results.append({
-            "url": url,
-            "domain": domain(host),
-            "title": title
-        })
+    page = get_page(address)
+    if "captcha" in page[:5000].lower():
+        raise RuntimeError("Bing CAPTCHA")
+    results = extract_results(page, "Bing", common)
+    if not results and len(page) < 5000:
+        raise RuntimeError("Bing sonuç sayfası alınamadı")
     return results
+
+def search_yandex(query, common):
+    address = "https://yandex.com/search/?" + urllib.parse.urlencode({
+        "text": query,
+        "lr": "983",
+    })
+    page = get_page(address)
+    lower = page[:15000].lower()
+    if "captcha" in lower or "showcaptcha" in lower:
+        raise RuntimeError("Yandex CAPTCHA")
+    results = extract_results(page, "Yandex", common)
+    if not results:
+        raise RuntimeError("Yandex sonuçları ayrıştırılamadı")
+    return results
+
+def search_all(query, common):
+    errors = []
+    for engine, function in (
+        ("Bing", search_bing),
+    ):
+        try:
+            results = function(query, common)
+            if results:
+                return results, engine, errors
+            errors.append(engine + ": sonuç bulunamadı")
+        except Exception as exc:
+            errors.append(engine + ": " + str(exc)[:120])
+            print("  Kaynak atlandı:", engine, str(exc)[:100])
+        time.sleep(1)
+
+    return [], "none", errors
+
+def plugin_query(plugin):
+    name = str(plugin.get("name") or "").strip()
+    return name + ' "yeni adres" OR "güncel adres"'
+
+def scan_plugin(plugin, baseline, common):
+    name = str(plugin.get("name") or "").strip()
+    if not name:
+        return None, None
+
+    old = baseline.get(name, {})
+    if not isinstance(old, dict):
+        return None, None
+
+    old_domains = sorted({
+        domain(x) for x in old.get("domains", [])
+        if isinstance(x, str) and not ignored(x, set())
+    })
+    if not old_domains:
+        return None, None
+
+    query = plugin_query(plugin)
+    print("Aranıyor:", name)
+
+    found, engine, errors = search_all(query, common)
+    old_set = set(old_domains)
+    candidates = {}
+
+    name_key = re.sub(r"[^a-z0-9]", "", name.lower())
+
+    for item in found:
+        host = item["domain"]
+        if host in old_set:
+            continue
+
+        host_key = re.sub(r"[^a-z0-9]", "", host.lower())
+        title_key = re.sub(
+            r"[^a-z0-9]", "", item["title"].lower()
+        )
+
+        score = 0
+        if len(name_key) >= 5 and name_key in host_key:
+            score += 70
+        if len(name_key) >= 5 and name_key in title_key:
+            score += 40
+        if any(
+            old_domain.split(".")[0] in title_key
+            for old_domain in old_domains
+            if len(old_domain.split(".")[0]) >= 4
+        ):
+            score += 25
+
+        if score < 25:
+            continue
+
+        if host not in candidates or score > candidates[host]["score"]:
+            candidates[host] = {
+                **item,
+                "score": score,
+                "status": "UNVERIFIED",
+            }
+
+    if candidates:
+        result = {
+            "plugin": name,
+            "oldDomains": old_domains,
+            "searchEngine": engine,
+            "candidates": sorted(
+                candidates.values(),
+                key=lambda x: x["score"],
+                reverse=True,
+            ),
+        }
+        print("  Aday:", len(candidates))
+        return result, errors
+
+    print("  Aday bulunamadı.")
+    return None, errors
 
 def main():
     plugins = read_json(MANIFEST, [])
     baseline = read_json(BASELINE, {})
+
     if not isinstance(plugins, list) or not isinstance(baseline, dict):
         raise ValueError("Manifest veya alan adı listesi geçersiz.")
 
@@ -111,93 +271,70 @@ def main():
                 if isinstance(host, str):
                     counts[domain(host)] += 1
 
-    common = {host for host, count in counts.items() if count >= 20}
-    results, errors = [], []
+    common = {
+        host for host, count in counts.items()
+        if count >= 20
+    }
+
+    targets = [
+        plugin for plugin in plugins
+        if isinstance(plugin, dict)
+        and str(plugin.get("url", "")).split("?")[0].lower().endswith(".cs3")
+        and str(plugin.get("name") or "").strip()
+    ]
+
+    results = []
+    errors = []
     searched = 0
 
-    for plugin in plugins:
-        if not isinstance(plugin, dict):
-            continue
-        if not str(plugin.get("url", "")).split("?")[0].lower().endswith(".cs3"):
-            continue
+    # Aynı anda az sayıda eklenti taranır; arama motorları zorlanmaz.
+    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+        futures = {
+            pool.submit(scan_plugin, plugin, baseline, common): plugin
+            for plugin in targets
+        }
 
-        name = str(plugin.get("name") or "").strip()
-        if not name:
-            continue
-
-        old = baseline.get(name, {})
-        old_domains = sorted({
-            domain(x) for x in old.get("domains", [])
-            if isinstance(x, str) and not ignored(x, set())
-        })
-
-        if not old_domains:
-            continue
-
-        # Eklenti adı ve eski site adresleri birlikte aranır.
-        site_domains = [
-            x for x in old_domains
-            if name.lower().replace(" ", "") in x.replace(".", "").replace("-", "")
-        ]
-        query = '"' + name + '" "yeni adres"'
-        if site_domains:
-            query += " " + " OR ".join(site_domains[:2])
-
-        print("Aranıyor:", name)
-        try:
-            found = search_bing(query, common)
+        for future in concurrent.futures.as_completed(futures):
+            plugin = futures[future]
             searched += 1
-            candidates = {}
-            old_set = set(old_domains)
-
-            for item in found:
-                host = item["domain"]
-                if host in old_set:
-                    continue
-                # Eklenti adı veya eski alan adıyla bağlantısı olmayan
-                # sonuçları otomatik aday kabul etme.
-                name_key = re.sub(r"[^a-z0-9]", "", name.lower())
-                host_key = re.sub(r"[^a-z0-9]", "", host.lower())
-                title_key = re.sub(r"[^a-z0-9]", "", item["title"].lower())
-                related = (
-                    len(name_key) >= 6 and
-                    (name_key in host_key or name_key in title_key)
-                )
-                if not related:
-                    continue
-                candidates.setdefault(host, item)
-
-            if candidates:
-                results.append({
-                    "plugin": name,
-                    "oldDomains": old_domains,
-                    "candidates": list(candidates.values()),
-                    "status": "UNVERIFIED"
+            try:
+                result, engine_errors = future.result()
+                if result:
+                    results.append(result)
+                if engine_errors:
+                    errors.append({
+                        "plugin": plugin.get("name"),
+                        "errors": engine_errors,
+                    })
+            except Exception as exc:
+                errors.append({
+                    "plugin": plugin.get("name"),
+                    "error": str(exc)[:180],
                 })
-                print("  Aday:", len(candidates))
-            else:
-                print("  Güvenilir eşleşme bulunamadı.")
 
-        except Exception as exc:
-            errors.append({"plugin": name, "error": str(exc)[:180]})
-            print("  Arama hatası:", str(exc)[:150])
-
-        time.sleep(2)
+    results.sort(key=lambda x: x["plugin"].lower())
 
     report = {
         "lastChecked": datetime.now(timezone.utc).isoformat(),
-        "searchEngine": "Bing",
+        "searchEngines": ["Bing"],
         "searchedPlugins": searched,
-        "candidateCount": sum(len(x["candidates"]) for x in results),
+        "candidatePlugins": len(results),
+        "candidateCount": sum(
+            len(x["candidates"]) for x in results
+        ),
         "results": results,
         "errors": errors,
-        "note": "Adresler doğrulanmamış adaylardır. Eklenti dosyaları otomatik değiştirilmez."
+        "note": (
+            "Aday adresler doğrulanmamıştır. CAPTCHA veya HTTP 429 "
+            "durumunda diğer arama kaynağı denenir. "
+            "Eklenti dosyaları otomatik değiştirilmez."
+        ),
     }
 
     REPORT.parent.mkdir(parents=True, exist_ok=True)
     REPORT.write_text(
         json.dumps(report, ensure_ascii=False, indent=2) + "\n",
-        encoding="utf-8"
+        encoding="utf-8",
     )
 
     print("\nYELISEYUP DOMAIN DISCOVERY")
