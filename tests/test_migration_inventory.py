@@ -25,16 +25,17 @@ class MigrationInventoryTests(unittest.TestCase):
         self.assertEqual(summary["catalogEntries"], 260)
         self.assertEqual(summary["existingPackagesPresent"], 260)
         self.assertEqual(summary["independentSourceModulesPresent"], 0)
-        self.assertEqual(summary["independentPilotModuleCount"], 4)
-        self.assertEqual(summary["independentProviderModuleCount"], 3)
+        self.assertEqual(summary["independentPilotModuleCount"], 5)
+        self.assertEqual(summary["independentProviderModuleCount"], 4)
         self.assertEqual(summary["buildUtilityModules"], ["YeliseyupSmokeTest"])
         self.assertEqual(
             summary["independentProviderModules"],
-            ["YeliseyupNASA", "YeliseyupPrelinger", "YeliseyupWikimedia"],
+            ["YeliseyupLOC", "YeliseyupNASA", "YeliseyupPrelinger", "YeliseyupWikimedia"],
         )
         self.assertIn("YeliseyupPrelinger", summary["independentPilotModules"])
         self.assertIn("YeliseyupNASA", summary["independentPilotModules"])
         self.assertIn("YeliseyupWikimedia", summary["independentPilotModules"])
+        self.assertIn("YeliseyupLOC", summary["independentPilotModules"])
         self.assertEqual(summary["buildVerified"], 0)
         self.assertEqual(summary["cloudStreamVerified"], 0)
         self.assertTrue(all(row["existingPackagePresent"] for row in rows))
