@@ -5,10 +5,14 @@ on:
     branches: [yeliseyup-original-platform]
     paths:
       - 'plugins-src/**'
+      - 'migration/**'
+      - 'tests/**'
       - '.github/workflows/build-yeliseyup-plugins.yml'
   pull_request:
     paths:
       - 'plugins-src/**'
+      - 'migration/**'
+      - 'tests/**'
       - '.github/workflows/build-yeliseyup-plugins.yml'
   workflow_dispatch:
 
