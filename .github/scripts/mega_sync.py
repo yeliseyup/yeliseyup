@@ -94,6 +94,16 @@ def main():
         manifest_url = source.get("manifest", "")
         print(f"\n[{name}] Kaynak kontrol ediliyor...")
 
+        if manifest_url == INTERNAL_MANIFEST:
+            print("Yeliseyup iç kataloğu: harici sürüm kaynağı kullanılmıyor; paket bütünlüğü bağımsız denetimde doğrulanacak.")
+            status[manifest_url] = {
+                "name": "Yeliseyup Internal Catalog",
+                "source": "Yeliseyup",
+                "available": True,
+                "managed": True
+            }
+            continue
+
         try:
             raw = fetch(manifest_url)
             records = json.loads(raw.decode("utf-8-sig"))
