@@ -1,6 +1,13 @@
 name: Yeliseyup Domain Monitor
 
 on:
+  push:
+    branches:
+      - builds
+    paths:
+      - ".github/scripts/domain_discovery.py"
+      - ".github/scripts/domain_monitor.py"
+      - ".github/workflows/domain-monitor.yml"
   schedule:
     - cron: "30 3 * * *"
   workflow_dispatch:
