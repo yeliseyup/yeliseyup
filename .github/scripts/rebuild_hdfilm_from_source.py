@@ -33,11 +33,10 @@ if MODE == "patch-source":
             raise SystemExit(f"Expected exactly one provider occurrence, found {n}: {old}")
         p = p.replace(old, new)
     old_main = """    override val mainPage = mainPageOf(
-        "${mainUrl}/" to "Son Eklenen Filmler",
-        "${mainUrl}/category/film-izle-2/" to "Filmler",
-        "${mainUrl}/yabancidiziizle-5/" to "Diziler",
-        "${mainUrl}/dil/turkce-dublajli-film-izleyin-6/" to "Türkçe Dublaj",
-        "${mainUrl}/dil/turkce-altyazili-filmleri-izleme-sitesi-3/" to "Türkçe Altyazılı"
+        "${mainUrl}/" to "Son Eklenenler",
+        "${mainUrl}/category/tavsiye-filmler-izle6/" to "Tavsiye Filmler",
+        "${mainUrl}/category/populer-diziler-5/" to "Popüler Diziler",
+        "${mainUrl}/hd-film-izle-3/" to "Film Arşivi"
     )"""
     new_main = """    override val mainPage = mainPageOf(
         "${mainUrl}/" to "Yeni Eklenenler",
@@ -59,7 +58,7 @@ if MODE == "patch-source":
     }"""
     new_home = """    fun parseHomePage(doc: Document): List<SearchResponse> {
         val items = mutableListOf<SearchResponse>()
-        for (el in doc.select("div.section-content a.poster, div.section-content a.card, a.poster, a.card, a[href]:has(img)")) {
+        for (el in doc.select("main a[href]:has(img), article a[href]:has(img), .post a[href]:has(img), .film a[href]:has(img), .movie a[href]:has(img), div.section-content a.poster, div.section-content a.card, a.poster, a.card, a[href]:has(img)")) {
             parseSearchElement(el)?.let { items.add(it) }
         }
         return items.distinctBy { it.url }
