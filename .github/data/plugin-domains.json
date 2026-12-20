@@ -5203,7 +5203,6 @@
       "raw.githubusercontent.com",
       "strawpoll.com",
       "t.me",
-      "wiojelt.github.io",
       "www.youtube.com"
     ],
     "error": null
@@ -5241,7 +5240,6 @@
       "raw.githubusercontent.com",
       "strawpoll.com",
       "t.me",
-      "wiojelt.github.io",
       "www.goodshort.com",
       "www.youtube.com"
     ],
@@ -5301,7 +5299,6 @@
       "shortserverpro.hishort.tv",
       "strawpoll.com",
       "t.me",
-      "wiojelt.github.io",
       "www.youtube.com"
     ],
     "error": null
@@ -5379,7 +5376,6 @@
       "raw.githubusercontent.com",
       "strawpoll.com",
       "t.me",
-      "wiojelt.github.io",
       "www.youtube.com"
     ],
     "error": null
@@ -5628,7 +5624,6 @@
   },
   "(Arcana Drama) GreatDrama": {
     "domains": [
-      "wiojelt.github.io",
       "www.goodshort.com"
     ],
     "error": null
@@ -5636,8 +5631,7 @@
   "(Arcana Drama) HiDrama": {
     "domains": [
       "m.hishort.tv",
-      "shortserverpro.hishort.tv",
-      "wiojelt.github.io"
+      "shortserverpro.hishort.tv"
     ],
     "error": null
   },
@@ -5681,8 +5675,7 @@
   },
   "(Arcana Drama) OiDrama": {
     "domains": [
-      "drama-api.thinkyeah.com",
-      "wiojelt.github.io"
+      "drama-api.thinkyeah.com"
     ],
     "error": null
   },
@@ -5697,8 +5690,7 @@
     "domains": [
       "api.movim.pro",
       "docs.google.com",
-      "movim.pro",
-      "wiojelt.github.io"
+      "movim.pro"
     ],
     "error": null
   },
