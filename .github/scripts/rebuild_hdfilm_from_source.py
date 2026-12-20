@@ -138,31 +138,6 @@ if MODE == "patch-source":
         raise SystemExit("Could not locate legacy result parser")
     p = p.replace(old_element, new_element)
 
-    old_search = """            for (rawHtml in res.results.orEmpty()) {
-                val doc = Jsoup.parse(rawHtml)
-                doc.selectFirst("a.search-result")?.let { a ->
-                    val url = fixUrlNull(a.attr("href")) ?: return@let
-                    val title = a.selectFirst("h4.title, .title")?.text()?.trim() ?: a.attr("aria-label")
-                    val poster = fixUrlNull(
-                        a.selectFirst("img")?.let { img ->
-                            img.attr("src").ifEmpty { null }
-                                ?: img.attr("srcset").split(",").firstOrNull()?.trim()?.split(" ")?.firstOrNull()
-                        }
-                    )
-                    val isTv = url.contains("/dizi/")
-                    val type = if (isTv) TvType.TvSeries else TvType.Movie
-
-                    if (type == TvType.TvSeries) {
-                        searchResponses.add(newTvSeriesSearchResponse(title, url, type) {
-                            this.posterUrl = poster
-                        })
-                    } else {
-                        searchResponses.add(newMovieSearchResponse(title, url, type) {
-                            this.posterUrl = poster
-                        })
-                    }
-                }
-            }"""
     new_search = """            for (rawHtml in res.results.orEmpty()) {
                 val doc = Jsoup.parse(rawHtml)
                 val a = doc.selectFirst("a.search-result") ?: doc.selectFirst("a[href]") ?: continue
@@ -186,9 +161,15 @@ if MODE == "patch-source":
                     searchResponses.add(newMovieSearchResponse(title, url, type) { this.posterUrl = poster })
                 }
             }"""
-    if old_search not in p:
-        raise SystemExit("Could not locate legacy search result parser")
-    p = p.replace(old_search, new_search)
+    search_pattern = re.compile(
+        r"            for \\(rawHtml in res\\.results\\.orEmpty\\(\\)\\) \\{.*?"
+        r"            \\}\\n            ProviderModels\\.dedupSearchResults\\(searchResponses\\)",
+        re.S
+    )
+    search_replacement = new_search + "\\n            ProviderModels.dedupSearchResults(searchResponses)"
+    p, search_count = search_pattern.subn(lambda _: search_replacement, p, count=1)
+    if search_count != 1:
+        raise SystemExit("Could not locate search result loop in pinned upstream source")
 
     provider.write_text(p)
 
