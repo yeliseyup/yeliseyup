@@ -35,7 +35,9 @@ jobs:
           with zipfile.ZipFile(p) as z:
               bad = z.testzip()
               assert bad is None, f"Corrupt archive entry: {bad}"
-              assert any(n.endswith(".jar") for n in z.namelist()), "classes.jar missing"
+              assert "classes.dex" in z.namelist(), "classes.dex missing"
+              meta = json.loads(z.read("manifest.json"))
+              assert meta.get("name") == "Yeliseyup", "package name not rebranded"
           m = json.loads(Path("plugins.json").read_text())
           item = next(x for x in m if x.get("internalName") == "WioSpor")
           assert item["name"] == "Yeliseyup • Spor Merkezi"
