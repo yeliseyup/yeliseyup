@@ -466,10 +466,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-ab1140ae98c4e3ff4323bd45870d52ac3f2914c3ec2529ad1a4ec9fa00ab29d1",
+    "fileHash": "sha256-4f5565c8bfd74fa73658f927a19d97c3cc2a4258594dc000bb73d2ce24618d33",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 198060,
+    "fileSize": 198065,
     "status": 1,
     "language": "tr",
     "authors": [
