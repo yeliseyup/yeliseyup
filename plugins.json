@@ -1528,10 +1528,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?sz=128&domain=hdfilmcehennemi.is",
-    "fileHash": "sha256-f4a37ef11aeb1625b4c623ca6d45f24685413cf060550c6603f3892f6df8802b",
+    "fileHash": "sha256-83cea57ff82510b17750032a54eb3d96f1004f43ea6eafcd3dd3dc82b44cfd32",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/Emre-Kahveci/CloudStreamHub",
-    "fileSize": 170200,
+    "fileSize": 170483,
     "status": 3,
     "language": "tr",
     "authors": [
@@ -1548,7 +1548,7 @@
     "description": "H D Film Cehennemi · TurkSinema ayrı sağlayıcı paketi",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmCehennemi/HDFilmCehennemi.cs3",
     "name": "Yeliseyup • HDFilmCehennemi",
-    "hash": "f4a37ef11aeb1625b4c623ca6d45f24685413cf060550c6603f3892f6df8802b"
+    "hash": "83cea57ff82510b17750032a54eb3d96f1004f43ea6eafcd3dd3dc82b44cfd32"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
