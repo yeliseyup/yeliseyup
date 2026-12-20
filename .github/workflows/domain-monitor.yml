@@ -37,8 +37,21 @@ jobs:
       - name: Mevcut alan adlarini kontrol et
         run: python .github/scripts/domain_monitor.py
 
-      - name: Internette yeni alan adlarini ara
-        run: python .github/scripts/domain_discovery.py
+      - name: HDFilmCehennemi alan adini once ara
+        run: python .github/scripts/domain_discovery.py --priority-only
+
+      - name: HDFilmCehennemi sonucunu hemen kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .github/data/domain-discovery.json .github/data/domain-search-cache.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: publish priority HDFilmCehennemi domain scan [skip ci]"
+            git push origin HEAD:builds
+          fi
+
+      - name: Diger eklentilerin alan adlarini ara
+        run: python .github/scripts/domain_discovery.py --remaining-only
 
       - name: Raporlari kaydet
         run: |
