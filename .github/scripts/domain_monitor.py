@@ -44,7 +44,13 @@ def scan(plugin):
         return name, None, str(exc)[:200]
 
 def main():
-    plugins = read_json(MANIFEST, [])
+    all_plugins = read_json(MANIFEST, [])
+    plugins = [
+        item for item in all_plugins
+        if isinstance(item, dict)
+        and str(item.get("url", "")).split("?", 1)[0].lower().endswith(".cs3")
+    ]
+    skipped = len(all_plugins) - len(plugins)
     baseline = read_json(BASELINE, {})
     history = read_json(REPORT, {"changes": []})
 
@@ -108,7 +114,8 @@ def main():
     )
 
     print("\n========== YELISEYUP DOMAIN MONITOR ==========")
-    print("Kontrol edilen eklenti:", len(plugins))
+    print("Kontrol edilen .cs3 eklenti:", len(plugins))
+    print("Atlanan .cs3 olmayan kayıt:", skipped)
     print("Alan adı değişikliği:", len(changes))
     print("Kontrol hatası:", len(errors))
     print("Başlangıç raporu:", BASELINE)
