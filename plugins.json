@@ -144,7 +144,7 @@
     "version": 25,
     "internalName": "AnizmProvider",
     "description": "Anizm (anizm.com.tr) · 30 kategori, son bölümler ve HD oynatıcı",
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/anime/AnizmProvider.cs3?v=27ff4d4a9917_1796846048",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AnizmProvider/AnizmProvider.cs3",
     "name": "Anizm",
     "hash": "27ff4d4a99176ca7beabc613566e809b0681d7f6b4b8306efbd3450f9591c55d"
   },
@@ -3096,7 +3096,7 @@
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioAnime",
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/anime/Deokwave.cs3?v=60b7bd94d206_1796845417",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Deokwave/Deokwave.cs3",
     "iconUrl": "https://www.google.com/s2/favicons?domain=deokwave.com&sz=128",
     "tvTypes": [
       "Anime",
@@ -3119,7 +3119,7 @@
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioAnime",
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/anime/TRanimaci.cs3?v=bf0cf14be4b8_1796845417",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TRanimaci/TRanimaci.cs3",
     "iconUrl": "https://www.google.com/s2/favicons?domain=tranimaci.com&sz=128",
     "tvTypes": [
       "Movie",
@@ -3220,7 +3220,7 @@
     "apiVersion": 1
   },
   {
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/ArdaSpor.cs3?v=2944961cee66",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArdaSpor/ArdaSpor.cs3",
     "status": 3,
     "version": 13,
     "name": "ArdaSpor",
@@ -3282,7 +3282,7 @@
     "apiVersion": 1
   },
   {
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/BetmatikTV.cs3?v=ff17447c948b",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BetmatikTV/BetmatikTV.cs3",
     "status": 3,
     "version": 3,
     "name": "BetmatikTV",
@@ -3342,7 +3342,7 @@
     "fileHash": "sha256-a458f3331ff41fd1191a3ba07a5aaeabde10dc4b6aff953a8687abc2e1a0622c"
   },
   {
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/JestYayin.cs3?v=b42b08a9105f",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/JestYayin/JestYayin.cs3",
     "status": 3,
     "version": 4,
     "name": "JestYayin",
@@ -3400,7 +3400,7 @@
     "fileHash": "sha256-62c6cd0bd05570fa39c84f529de619ac61fe2b2d7fab83603311ab4af35ebb29"
   },
   {
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/MahsunSports.cs3?v=25e1f1d1f863",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MahsunSports/MahsunSports.cs3",
     "status": 3,
     "version": 10,
     "name": "MahsunSports",
@@ -3440,7 +3440,7 @@
     "fileHash": "sha256-c9c5ba8d9caedc95e76ac87f121001d2f6b7da9316bedfcd144204945ee9bb24"
   },
   {
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/PapazSports.cs3?v=1c6e2b5b8aca",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/PapazSports/PapazSports.cs3",
     "status": 3,
     "version": 2,
     "name": "PapazSports",
@@ -3468,7 +3468,7 @@
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/PatronHD.cs3?v=ee04166393f2",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/PatronHD/PatronHD.cs3",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/PatronHD.png",
     "tvTypes": [
       "Live"
@@ -3480,7 +3480,7 @@
     "apiVersion": 1
   },
   {
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/SelcukSports.cs3?v=2c7813632c35",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SelcukSports/SelcukSports.cs3",
     "status": 3,
     "version": 12,
     "name": "SelcukSports",
@@ -3520,7 +3520,7 @@
     "fileHash": "sha256-779e29401bfa0617bce8094d3ab5dfff85dfea354e79d88a70e24ed9fa4614b0"
   },
   {
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/Taraftarium24.cs3?v=e56f19bb0def",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Taraftarium24/Taraftarium24.cs3",
     "status": 3,
     "version": 15,
     "name": "Taraftarium24",
@@ -3540,7 +3540,7 @@
     "fileHash": "sha256-e56f19bb0defe1e321e964a5b30fc72759c5351c169fdfc8d476ffca858c4d69"
   },
   {
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/TRGoals.cs3?v=b6fd54dc05d4",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TRGoals/TRGoals.cs3",
     "status": 3,
     "version": 4,
     "name": "TRGoals",
@@ -3611,7 +3611,7 @@
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/AtomSpor.cs3?v=bd733112e552",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AtomSpor/AtomSpor.cs3",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/AtomSpor.png",
     "tvTypes": [
       "Live"
@@ -3818,7 +3818,7 @@
     "fileHash": "sha256-26083e697666be23cb0869e2157a2a2be54817457bc7a54ff0f41f61b338e8d9"
   },
   {
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/asya/DiziAsya.cs3?v=26cb586a210e",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziAsya/DiziAsya.cs3",
     "status": 3,
     "version": 14,
     "name": "DiziAsya",

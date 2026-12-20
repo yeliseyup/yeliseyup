@@ -323,6 +323,24 @@
     "mirrored": true,
     "mirrorUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Anizium/Anizium.cs3"
   },
+  "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AnizmProvider/AnizmProvider.cs3": {
+    "name": "Anizm",
+    "source": "Yeliseyup Anime",
+    "available": true,
+    "fileSize": 122533,
+    "fileHash": "sha256-27ff4d4a99176ca7beabc613566e809b0681d7f6b4b8306efbd3450f9591c55d",
+    "mirrored": true,
+    "mirrorUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AnizmProvider/AnizmProvider.cs3"
+  },
+  "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArdaSpor/ArdaSpor.cs3": {
+    "name": "ArdaSpor",
+    "source": "Yeliseyup Spor",
+    "available": true,
+    "fileSize": 182830,
+    "fileHash": "sha256-2944961cee6655da0dacfd17feb7dd52a0739e5fcba1367c03766bae0a1843de",
+    "mirrored": true,
+    "mirrorUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArdaSpor/ArdaSpor.cs3"
+  },
   "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AslanTV/AslanTV.cs3": {
     "name": "AslanTV",
     "source": "Yeliseyup Spor",
@@ -341,6 +359,15 @@
     "mirrored": true,
     "mirrorUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AsyaAnimeleri/AsyaAnimeleri.cs3"
   },
+  "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AtomSpor/AtomSpor.cs3": {
+    "name": "AtomSpor",
+    "source": "Yeliseyup Spor",
+    "available": true,
+    "fileSize": 158179,
+    "fileHash": "sha256-bd733112e5527ee491ce087b139624711e7e575f504233d91a41f2a6be1a8a26",
+    "mirrored": true,
+    "mirrorUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AtomSpor/AtomSpor.cs3"
+  },
   "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BasketballVideo/BasketballVideo.cs3": {
     "name": "BasketballVideo",
     "source": "Yeliseyup Spor",
@@ -358,6 +385,15 @@
     "fileHash": "sha256-5a281f86ddd532e4e352c7e1847ae0efbe5d8d90e27b104b093a6c49317dd3a1",
     "mirrored": true,
     "mirrorUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BelgeselX/BelgeselX.cs3"
+  },
+  "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BetmatikTV/BetmatikTV.cs3": {
+    "name": "BetmatikTV",
+    "source": "Yeliseyup Spor",
+    "available": true,
+    "fileSize": 219083,
+    "fileHash": "sha256-ff17447c948bcd73f6935236ff878d83d903d9b2958fba35284dc0997c0ae9ca",
+    "mirrored": true,
+    "mirrorUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BetmatikTV/BetmatikTV.cs3"
   },
   "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BeyazElma/BeyazElma.cs3": {
     "name": "BeyazElma",
@@ -493,6 +529,24 @@
     "fileHash": "sha256-3881353583d130d0a9b1346a24361ef46b99e1a9b0b6778089a2bbc1f4585090",
     "mirrored": true,
     "mirrorUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DDizi/DDizi.cs3"
+  },
+  "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Deokwave/Deokwave.cs3": {
+    "name": "Deokwave",
+    "source": "Yeliseyup Anime",
+    "available": true,
+    "fileSize": 137573,
+    "fileHash": "sha256-60b7bd94d2066cabd19e93212854b7e6e6b8c25236051eea0445ee9c35d49402",
+    "mirrored": true,
+    "mirrorUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Deokwave/Deokwave.cs3"
+  },
+  "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziAsya/DiziAsya.cs3": {
+    "name": "DiziAsya",
+    "source": "Yeliseyup Asya",
+    "available": true,
+    "fileSize": 139017,
+    "fileHash": "sha256-26cb586a210ed8b616738d000744203dfbaa14266c8867b2b7df40fbbba91f08",
+    "mirrored": true,
+    "mirrorUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziAsya/DiziAsya.cs3"
   },
   "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziBol/DiziBol.cs3": {
     "name": "DiziBol",
@@ -764,6 +818,15 @@
     "mirrored": true,
     "mirrorUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/IzleOyna/IzleOyna.cs3"
   },
+  "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/JestYayin/JestYayin.cs3": {
+    "name": "JestYayin",
+    "source": "Yeliseyup Spor",
+    "available": true,
+    "fileSize": 235405,
+    "fileHash": "sha256-b42b08a9105f61305057fa928f01f7eff94e95fba04fd4dbaba7a37d990aacfa",
+    "mirrored": true,
+    "mirrorUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/JestYayin/JestYayin.cs3"
+  },
   "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/JetFilmizle/JetFilmizle.cs3": {
     "name": "JetFilmizle",
     "source": "Yeliseyup Sinema",
@@ -817,6 +880,15 @@
     "fileHash": "sha256-95f437e3f257679445282a083f2b1a75f85a8ec6275d28fb41ba499fa463d827",
     "mirrored": true,
     "mirrorUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/LoveDrama/loveDRAMA.cs3"
+  },
+  "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MahsunSports/MahsunSports.cs3": {
+    "name": "MahsunSports",
+    "source": "Yeliseyup Spor",
+    "available": true,
+    "fileSize": 178888,
+    "fileHash": "sha256-25e1f1d1f863015e5c530db2be18148158281e4663e845bc46eea7be0306ded6",
+    "mirrored": true,
+    "mirrorUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MahsunSports/MahsunSports.cs3"
   },
   "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Mapple/Mapple.cs3": {
     "name": "Mapple",
@@ -926,6 +998,24 @@
     "mirrored": true,
     "mirrorUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/OiDrama/oiDRAMA.cs3"
   },
+  "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/PapazSports/PapazSports.cs3": {
+    "name": "PapazSports",
+    "source": "Yeliseyup Spor",
+    "available": true,
+    "fileSize": 230234,
+    "fileHash": "sha256-1c6e2b5b8aca897fbe20b8e39636c1cb6d2cb155a02314a8efb5ab4aa82823d3",
+    "mirrored": true,
+    "mirrorUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/PapazSports/PapazSports.cs3"
+  },
+  "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/PatronHD/PatronHD.cs3": {
+    "name": "PatronHD",
+    "source": "Yeliseyup Spor",
+    "available": true,
+    "fileSize": 219044,
+    "fileHash": "sha256-ee04166393f2320c11ed8722d209ab4b7ba0a2f1a1b32fbc5ed08560824d49b3",
+    "mirrored": true,
+    "mirrorUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/PatronHD/PatronHD.cs3"
+  },
   "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/PowerSinema/PowerSinema.cs3": {
     "name": "PowerSinema",
     "source": "Yeliseyup Sinema",
@@ -961,6 +1051,15 @@
     "fileHash": "sha256-82301d734fd7108c9de4e1d351804dcf44298c46ffcee63d7ff9cfde5f8100e7",
     "mirrored": true,
     "mirrorUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SelcukFlix/SelcukFlix.cs3"
+  },
+  "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SelcukSports/SelcukSports.cs3": {
+    "name": "SelcukSports",
+    "source": "Yeliseyup Spor",
+    "available": true,
+    "fileSize": 174401,
+    "fileHash": "sha256-2c7813632c35dc645d652c03923124455b8acde7a8454cc922e65670b6ecf4b8",
+    "mirrored": true,
+    "mirrorUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SelcukSports/SelcukSports.cs3"
   },
   "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SetFilmIzle/SetFilmIzle.cs3": {
     "name": "SetFilmIzle",
@@ -1025,6 +1124,24 @@
     "mirrored": true,
     "mirrorUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/StbTV/StbTV.cs3"
   },
+  "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TRGoals/TRGoals.cs3": {
+    "name": "TRGoals",
+    "source": "Yeliseyup Spor",
+    "available": true,
+    "fileSize": 232719,
+    "fileHash": "sha256-b6fd54dc05d497e55c6476e00e7a594cdb69df610d2ba5c58e5ab378904c7dbd",
+    "mirrored": true,
+    "mirrorUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TRGoals/TRGoals.cs3"
+  },
+  "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TRanimaci/TRanimaci.cs3": {
+    "name": "TRanimaci",
+    "source": "Yeliseyup Anime",
+    "available": true,
+    "fileSize": 123144,
+    "fileHash": "sha256-bf0cf14be4b83762c2b3226f2ba19fc6ec823d5a4af0fc6c1cfad83b669a1541",
+    "mirrored": true,
+    "mirrorUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TRanimaci/TRanimaci.cs3"
+  },
   "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TRasyalog/TRasyalog.cs3": {
     "name": "TRasyalog",
     "source": "Yeliseyup Asya",
@@ -1033,6 +1150,15 @@
     "fileHash": "sha256-c6c1e83192ae7adfaa390b2360470b289c4bb38243ecb79c81f038871e94ae5c",
     "mirrored": true,
     "mirrorUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TRasyalog/TRasyalog.cs3"
+  },
+  "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Taraftarium24/Taraftarium24.cs3": {
+    "name": "Taraftarium24",
+    "source": "Yeliseyup Spor",
+    "available": true,
+    "fileSize": 175648,
+    "fileHash": "sha256-e56f19bb0defe1e321e964a5b30fc72759c5351c169fdfc8d476ffca858c4d69",
+    "mirrored": true,
+    "mirrorUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Taraftarium24/Taraftarium24.cs3"
   },
   "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TimStreams/TimStreams.cs3": {
     "name": "TimStreams",
@@ -1210,13 +1336,6 @@
     "fileSize": 117919,
     "fileHash": "sha256-7407f129f50e7c67a0e8c14a70be1662f45afb9378ed4dd708965cb506660fc4"
   },
-  "https://wiojelt-auth.hdf-worker.workers.dev/dl/anime/AnizmProvider.cs3?v=27ff4d4a9917_1796846048": {
-    "name": "Anizm",
-    "source": "Yeliseyup Anime",
-    "available": true,
-    "fileSize": 122533,
-    "fileHash": "sha256-27ff4d4a99176ca7beabc613566e809b0681d7f6b4b8306efbd3450f9591c55d"
-  },
   "https://wiojelt-auth.hdf-worker.workers.dev/dl/anime/AsyaAnimeleri.cs3?v=f7801ed2acab": {
     "name": "AsyaAnimeleri",
     "source": "Yeliseyup Anime",
@@ -1224,26 +1343,12 @@
     "fileSize": 79507,
     "fileHash": "sha256-f7801ed2acab1f00d5ab24d3c9fce24c9246f1e24e440ea7a801841ebb8e7b2f"
   },
-  "https://wiojelt-auth.hdf-worker.workers.dev/dl/anime/Deokwave.cs3?v=60b7bd94d206_1796845417": {
-    "name": "Deokwave",
-    "source": "Yeliseyup Anime",
-    "available": true,
-    "fileSize": 137573,
-    "fileHash": "sha256-60b7bd94d2066cabd19e93212854b7e6e6b8c25236051eea0445ee9c35d49402"
-  },
   "https://wiojelt-auth.hdf-worker.workers.dev/dl/anime/OpenAnime.cs3?v=aadca9c73a48": {
     "name": "OpenAnime",
     "source": "Yeliseyup Anime",
     "available": true,
     "fileSize": 44349,
     "fileHash": "sha256-aadca9c73a48bd8020d586daa57d9e3665e0354b6f9af87e70617e1cdf14b4a4"
-  },
-  "https://wiojelt-auth.hdf-worker.workers.dev/dl/anime/TRanimaci.cs3?v=bf0cf14be4b8_1796845417": {
-    "name": "TRanimaci",
-    "source": "Yeliseyup Anime",
-    "available": true,
-    "fileSize": 123144,
-    "fileHash": "sha256-bf0cf14be4b83762c2b3226f2ba19fc6ec823d5a4af0fc6c1cfad83b669a1541"
   },
   "https://wiojelt-auth.hdf-worker.workers.dev/dl/anime/TrAnimeIzle.cs3?v=26083e697666": {
     "name": "TrAnimeİzle",
@@ -1259,40 +1364,12 @@
     "fileSize": 121700,
     "fileHash": "sha256-dbe277fc70a32547012098e0724ab5ca10d770f0d271ecf5e939b85d232ad38e"
   },
-  "https://wiojelt-auth.hdf-worker.workers.dev/dl/asya/DiziAsya.cs3?v=26cb586a210e": {
-    "name": "DiziAsya",
-    "source": "Yeliseyup Asya",
-    "available": true,
-    "fileSize": 139017,
-    "fileHash": "sha256-26cb586a210ed8b616738d000744203dfbaa14266c8867b2b7df40fbbba91f08"
-  },
-  "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/ArdaSpor.cs3?v=2944961cee66": {
-    "name": "ArdaSpor",
-    "source": "Yeliseyup Spor",
-    "available": true,
-    "fileSize": 182830,
-    "fileHash": "sha256-2944961cee6655da0dacfd17feb7dd52a0739e5fcba1367c03766bae0a1843de"
-  },
-  "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/AtomSpor.cs3?v=bd733112e552": {
-    "name": "AtomSpor",
-    "source": "Yeliseyup Spor",
-    "available": true,
-    "fileSize": 158179,
-    "fileHash": "sha256-bd733112e5527ee491ce087b139624711e7e575f504233d91a41f2a6be1a8a26"
-  },
   "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/BasketballReplays.cs3?v=7842f847e93a": {
     "name": "BasketballReplays",
     "source": "Yeliseyup Spor",
     "available": true,
     "fileSize": 190236,
     "fileHash": "sha256-7842f847e93a3c44a18d8150a4fd5eb2ba77bd0739795867f23b041411f17715"
-  },
-  "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/BetmatikTV.cs3?v=ff17447c948b": {
-    "name": "BetmatikTV",
-    "source": "Yeliseyup Spor",
-    "available": true,
-    "fileSize": 219083,
-    "fileHash": "sha256-ff17447c948bcd73f6935236ff878d83d903d9b2958fba35284dc0997c0ae9ca"
   },
   "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/BirdirbirIPTV.cs3?v=a57408a2254d": {
     "name": "1 v10 Spor",
@@ -1307,13 +1384,6 @@
     "available": true,
     "fileSize": 171289,
     "fileHash": "sha256-a458f3331ff41fd1191a3ba07a5aaeabde10dc4b6aff953a8687abc2e1a0622c"
-  },
-  "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/JestYayin.cs3?v=b42b08a9105f": {
-    "name": "JestYayin",
-    "source": "Yeliseyup Spor",
-    "available": true,
-    "fileSize": 235405,
-    "fileHash": "sha256-b42b08a9105f61305057fa928f01f7eff94e95fba04fd4dbaba7a37d990aacfa"
   },
   "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/KoolTV.cs3?v=bf354d6dcbf4": {
     "name": "Kool TV",
@@ -1336,13 +1406,6 @@
     "fileSize": 157849,
     "fileHash": "sha256-dbce2939ae71d3d7e2f3ba69eab4e09a36689050eca6e5a91202280afddb9b3e"
   },
-  "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/MahsunSports.cs3?v=25e1f1d1f863": {
-    "name": "MahsunSports",
-    "source": "Yeliseyup Spor",
-    "available": true,
-    "fileSize": 178888,
-    "fileHash": "sha256-25e1f1d1f863015e5c530db2be18148158281e4663e845bc46eea7be0306ded6"
-  },
   "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/NetVGold.cs3?v=c9c5ba8d9cae": {
     "name": "NetVGold",
     "source": "Yeliseyup Spor",
@@ -1350,47 +1413,12 @@
     "fileSize": 230988,
     "fileHash": "sha256-c9c5ba8d9caedc95e76ac87f121001d2f6b7da9316bedfcd144204945ee9bb24"
   },
-  "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/PapazSports.cs3?v=1c6e2b5b8aca": {
-    "name": "PapazSports",
-    "source": "Yeliseyup Spor",
-    "available": true,
-    "fileSize": 230234,
-    "fileHash": "sha256-1c6e2b5b8aca897fbe20b8e39636c1cb6d2cb155a02314a8efb5ab4aa82823d3"
-  },
-  "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/PatronHD.cs3?v=ee04166393f2": {
-    "name": "PatronHD",
-    "source": "Yeliseyup Spor",
-    "available": true,
-    "fileSize": 219044,
-    "fileHash": "sha256-ee04166393f2320c11ed8722d209ab4b7ba0a2f1a1b32fbc5ed08560824d49b3"
-  },
-  "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/SelcukSports.cs3?v=2c7813632c35": {
-    "name": "SelcukSports",
-    "source": "Yeliseyup Spor",
-    "available": true,
-    "fileSize": 174401,
-    "fileHash": "sha256-2c7813632c35dc645d652c03923124455b8acde7a8454cc922e65670b6ecf4b8"
-  },
   "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/Streamed.cs3?v=779e29401bfa": {
     "name": "Streamed",
     "source": "Yeliseyup Spor",
     "available": true,
     "fileSize": 169440,
     "fileHash": "sha256-779e29401bfa0617bce8094d3ab5dfff85dfea354e79d88a70e24ed9fa4614b0"
-  },
-  "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/TRGoals.cs3?v=b6fd54dc05d4": {
-    "name": "TRGoals",
-    "source": "Yeliseyup Spor",
-    "available": true,
-    "fileSize": 232719,
-    "fileHash": "sha256-b6fd54dc05d497e55c6476e00e7a594cdb69df610d2ba5c58e5ab378904c7dbd"
-  },
-  "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/Taraftarium24.cs3?v=e56f19bb0def": {
-    "name": "Taraftarium24",
-    "source": "Yeliseyup Spor",
-    "available": true,
-    "fileSize": 175648,
-    "fileHash": "sha256-e56f19bb0defe1e321e964a5b30fc72759c5351c169fdfc8d476ffca858c4d69"
   },
   "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/VionTV.cs3?v=0ecdb893ac01": {
     "name": "Mien TV",
