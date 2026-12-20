@@ -3028,7 +3028,7 @@
     "name": "Yeliseyup • Spor Merkezi",
     "internalName": "WioSpor",
     "version": 59,
-    "description": "WioSpor · Tek eklenti ile tüm spor sağlayıcıları, canlı skorlar ve kanallar.",
+    "description": "Yeliseyup Spor · Tek eklenti ile canlı spor ve TV kanalları.",
     "authors": [
       "Wiojelt"
     ],
@@ -3040,8 +3040,8 @@
     ],
     "language": "tr",
     "status": 3,
-    "fileSize": 846426,
-    "fileHash": "sha256-e4302eff29c9dfceca56cfae059d296bfb078c6f71103fc34d5d8e29c15bc59c",
+    "fileSize": 846433,
+    "fileHash": "sha256-869daae83a1c97e045703f7dccbe507192433e9c74e4f13ae4c15fd1c81fa8b4",
     "apiVersion": 1,
     "hash": "fb6a4caa5b38bf5fede57b5a5cf60f8ff9ecf81aeede488d5094024ea8b6534e"
   },
