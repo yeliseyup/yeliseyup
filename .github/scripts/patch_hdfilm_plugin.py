@@ -59,5 +59,5 @@ entry["fileSize"] = len(new_bytes)
 entry["fileHash"] = "sha256-" + digest
 entry["hash"] = digest
 entry["version"] = int(entry.get("version", 0)) + 1
-MANIFEST.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+MANIFEST.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 print("GÜNCELLENDİ:", NEW_DOMAIN.decode("ascii"), "CS3 SHA256:", digest, "boyut:", len(new_bytes))
