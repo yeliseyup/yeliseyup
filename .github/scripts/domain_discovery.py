@@ -21,6 +21,9 @@ REPORT = ROOT / ".github/data/domain-discovery.json"
 CACHE_FILE = ROOT / ".github/data/domain-search-cache.json"
 CACHE_TTL = 24 * 60 * 60
 SEARCH_CACHE = {}
+ENGINE_LOCKS = {}
+ENGINE_LAST_CALL = {}
+ENGINE_GAP = 1.0
 
 IGNORE = {
     "bing.com", "google.com", "yandex.com", "yandex.com.tr",
@@ -303,8 +306,20 @@ def search_all(query, common):
     merged = {}
     errors = []
     used = []
+
+    def paced_call(engine, function):
+        lock = ENGINE_LOCKS.setdefault(engine, threading.Lock())
+        with lock:
+            wait = ENGINE_GAP - (time.monotonic() - ENGINE_LAST_CALL.get(engine, 0))
+            if wait > 0:
+                time.sleep(wait)
+            try:
+                return function(query, common)
+            finally:
+                ENGINE_LAST_CALL[engine] = time.monotonic()
+
     with concurrent.futures.ThreadPoolExecutor(max_workers=len(engines)) as pool:
-        jobs = {pool.submit(function, query, common): engine for engine, function in engines}
+        jobs = {pool.submit(paced_call, engine, function): engine for engine, function in engines}
         for future in concurrent.futures.as_completed(jobs):
             engine = jobs[future]
             try:
