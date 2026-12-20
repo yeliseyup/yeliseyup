@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Playback rebuild script: pinned CloudStreamHub source, adapted to Yeliseyup .is domain.
 import hashlib
 import json
 import re
