@@ -584,7 +584,9 @@ def main():
         "lastChecked": datetime.now(timezone.utc).isoformat(),
         "searchEngines": ["Bing", "Yandex", "DuckDuckGo", "Brave", "Mojeek", "Yahoo", "Startpage"],
         "configuredSearchApis": configured_apis,
-        "searchedPlugins": searched,\n        "priorityTarget": "HDFilmCehennemi",\n        "scanMode": "priority-only" if args.priority_only else ("remaining-only" if args.remaining_only else "priority-then-full"),
+        "searchedPlugins": searched,
+        "priorityTarget": "HDFilmCehennemi",
+        "scanMode": "priority-only" if args.priority_only else ("remaining-only" if args.remaining_only else "priority-then-full"),
         "candidatePlugins": len(results),
         "candidateCount": sum(
             len(x["candidates"]) for x in results
