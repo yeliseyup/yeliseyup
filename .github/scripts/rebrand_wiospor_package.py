@@ -47,10 +47,17 @@ def main():
     item["fileSize"] = PACKAGE.stat().st_size
     item["fileHash"] = "sha256-" + hashlib.sha256(PACKAGE.read_bytes()).hexdigest()
     CATALOG.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print("Sports package metadata is Yeliseyup-branded and idempotent.")
+    print("Yeliseyup container manifest updated; package integrity metadata refreshed.")
     print(f"Package bytes: {item['fileSize']}")
     print(f"Package SHA-256: {item['fileHash']}")
-    print("Note: compiled plugin class identifiers remain unchanged until a full source rebuild is available.")
+    with zipfile.ZipFile(io.BytesIO(PACKAGE.read_bytes()), "r") as check:
+        dex_names = [n for n in check.namelist() if n.endswith(".dex")]
+        legacy_marker = any(b"WioSpor" in check.read(n) for n in dex_names)
+    if legacy_marker:
+        print("IN-APP NAME NOT REBRANDED: compiled DEX still contains WioSpor.")
+        print("A source rebuild with authorized source is required; manifest edits cannot change MainAPI.name.")
+    else:
+        print("No WioSpor marker found in DEX; verify the provider name in CloudStream before release.")
 
 
 if __name__ == "__main__":
