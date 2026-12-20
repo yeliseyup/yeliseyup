@@ -614,7 +614,7 @@ def main():
             )
     if promoted:
         BASELINE.write_text(
-            json.dumps(baseline, ensure_ascii=False, indent=2) + "\\n",
+            json.dumps(baseline, ensure_ascii=False, indent=2) + "\n",
             encoding="utf-8",
         )
         print("Otomatik doğrulanmış alan adı kaydı:", len(promoted))
