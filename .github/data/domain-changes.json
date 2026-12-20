@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-20T18:24:02.330629+00:00",
+  "lastChecked": "2026-12-20T18:24:23.113586+00:00",
   "changes": [
     {
       "checkedAt": "2026-12-20T15:57:16.107915+00:00",
@@ -43,6 +43,15 @@
     },
     {
       "checkedAt": "2026-12-20T18:24:02.330629+00:00",
+      "plugin": "HDFilmCehennemi",
+      "added": [],
+      "removed": [
+        "www.hdfilmcehennemi.is",
+        "www.hdfilmcehennemi.ws"
+      ]
+    },
+    {
+      "checkedAt": "2026-12-20T18:24:23.113586+00:00",
       "plugin": "HDFilmCehennemi",
       "added": [],
       "removed": [

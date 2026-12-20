@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-20T18:24:07.928871+00:00",
+  "lastChecked": "2026-12-20T18:24:28.972252+00:00",
   "searchEngines": [
     "Bing",
     "Yandex",
@@ -30,8 +30,8 @@
         {
           "domain": "hdfilmcehennemi.is",
           "httpStatus": 403,
-          "finalUrl": "https://hdfilmcehennemi.is",
-          "identityMatch": false,
+          "finalUrl": "https://www.hdfilmcehennemi.is/",
+          "identityMatch": true,
           "accessRestricted": true,
           "legalRestricted": false,
           "reachabilityStatus": "ACCESS_RESTRICTED",
@@ -41,7 +41,7 @@
           "domain": "hdfilmcehennemi.nl",
           "httpStatus": 403,
           "finalUrl": "https://www.hdfilmcehennemi.is/",
-          "identityMatch": false,
+          "identityMatch": true,
           "accessRestricted": true,
           "legalRestricted": false,
           "reachabilityStatus": "ACCESS_RESTRICTED",
@@ -50,8 +50,8 @@
         {
           "domain": "hdfilmcehennemi.ws",
           "httpStatus": 403,
-          "finalUrl": "https://hdfilmcehennemi.ws",
-          "identityMatch": false,
+          "finalUrl": "https://www.hdfilmcehennemi.is/",
+          "identityMatch": true,
           "accessRestricted": true,
           "legalRestricted": false,
           "reachabilityStatus": "ACCESS_RESTRICTED",
@@ -211,8 +211,8 @@
           ],
           "score": 135,
           "httpStatus": 403,
-          "finalUrl": "https://hdfilmcehennemi25.com/",
-          "identityMatch": true,
+          "finalUrl": "https://hdfilmcehennemi103.vip",
+          "identityMatch": false,
           "accessRestricted": true,
           "legalRestricted": false,
           "reachabilityStatus": "ACCESS_RESTRICTED",
