@@ -1,0 +1,63 @@
+{
+  "HDFilmCehennemi \"yeni adres\" OR \"güncel adres\"": {
+    "timestamp": 1797788944.2635531,
+    "results": [
+      {
+        "url": "https://www.hdfilmcehennemi.nl/",
+        "domain": "hdfilmcehennemi.nl",
+        "title": "Hdfilmcehennemi  | Film izle | HD Film izle",
+        "source": "Bing",
+        "sources": [
+          "Bing"
+        ]
+      },
+      {
+        "url": "https://www.hdfilmcehennemi.party/",
+        "domain": "hdfilmcehennemi.party",
+        "title": "Hdfilmcehennemi  | Film izle | Full HD Film izle",
+        "source": "Bing",
+        "sources": [
+          "Bing"
+        ]
+      },
+      {
+        "url": "https://www.film.scriptsat.com.tr/",
+        "domain": "film.scriptsat.com.tr",
+        "title": "HDFilmCehennemi  - HD Film İzle, En Yeni Filmler",
+        "source": "Bing",
+        "sources": [
+          "Bing"
+        ]
+      },
+      {
+        "url": "https://hdfilmizle.tr/",
+        "domain": "hdfilmizle.tr",
+        "title": "Hdfilmizle.tr, Güncel Film Yorumları ve İncelemeler",
+        "source": "Bing",
+        "sources": [
+          "Bing"
+        ]
+      },
+      {
+        "url": "https://www.justwatch.com/tr",
+        "domain": "justwatch.com",
+        "title": "Popüler Filmler ve TV Şovları –  JustWatch  Türkiye",
+        "source": "Bing",
+        "sources": [
+          "Bing"
+        ]
+      }
+    ],
+    "engines": [
+      "Bing"
+    ],
+    "errors": [
+      "Brave: HTTP Error 429: Too Many Requests",
+      "Yahoo: HTTP Error 500: Service not available",
+      "DuckDuckGo: DuckDuckGo sonuçları alınamadı veya HTML değişti",
+      "Startpage: Startpage CAPTCHA/robot kontrolü",
+      "Mojeek: HTTP Error 403: Forbidden",
+      "Yandex: Yandex sonuçları ayrıştırılamadı"
+    ]
+  }
+}
