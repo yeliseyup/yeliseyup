@@ -1,0 +1,8 @@
+version = 1
+
+cloudstream {
+    description = 'NASA Image and Video Library içindeki herkese açık video arşivi.'
+    authors = ['Yeliseyup']
+    status = 1
+    tvTypes = ['Movie']
+}
