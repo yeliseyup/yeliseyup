@@ -5117,7 +5117,7 @@
     "internalName": "AniArsiv",
     "description": "Türkçe altyazılı anime arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AniArsiv/AniArsiv.cs3",
-    "name": "AniArsiv"
+    "name": "Yeliseyup • AniArsiv"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
@@ -5137,7 +5137,7 @@
     "internalName": "AnimeciX",
     "description": "Türkçe altyazılı anime arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AnimeciX/AnimeciX.cs3",
-    "name": "AnimeciX"
+    "name": "Yeliseyup • AnimeciX"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
@@ -5157,7 +5157,7 @@
     "internalName": "Anizm",
     "description": "Türkçe altyazılı anime arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Anizm/Anizm.cs3",
-    "name": "Anizm"
+    "name": "Yeliseyup • Anizm"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
@@ -5177,7 +5177,7 @@
     "internalName": "AsyaWatch",
     "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AsyaWatch/AsyaWatch.cs3",
-    "name": "AsyaWatch"
+    "name": "Yeliseyup • AsyaWatch"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
@@ -5197,13 +5197,13 @@
     "internalName": "OpenAnime",
     "description": "4K dahil Türkçe altyazılı anime arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/OpenAnime/OpenAnime.cs3",
-    "name": "OpenAnime"
+    "name": "Yeliseyup • OpenAnime"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Bollyflix/Bollyflix.cs3",
     "status": 1,
     "version": 33,
-    "name": "Bollyflix",
+    "name": "Yeliseyup • Bollyflix",
     "internalName": "Bollyflix",
     "authors": [
       "megix"
@@ -5226,7 +5226,7 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MoviesDrive/MoviesDrive.cs3",
     "status": 1,
     "version": 33,
-    "name": "MoviesDrive",
+    "name": "Yeliseyup • MoviesDrive",
     "internalName": "MoviesDrive",
     "authors": [
       "megix"
@@ -5249,7 +5249,7 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Moviesmod/Moviesmod.cs3",
     "status": 1,
     "version": 33,
-    "name": "Moviesmod",
+    "name": "Yeliseyup • Moviesmod",
     "internalName": "Moviesmod",
     "authors": [
       "megix"
@@ -5271,7 +5271,7 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/VegaMovies/VegaMovies.cs3",
     "status": 1,
     "version": 82,
-    "name": "VegaMovies",
+    "name": "Yeliseyup • VegaMovies",
     "internalName": "VegaMovies",
     "authors": [
       "megix"
