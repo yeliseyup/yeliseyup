@@ -5,9 +5,10 @@ buildscript {
         maven { url 'https://jitpack.io' }
     }
     dependencies {
-        classpath 'com.android.tools.build:gradle:7.0.4'
-        classpath 'com.github.recloudstream:gradle:master-SNAPSHOT'
-        classpath 'org.jetbrains.kotlin:kotlin-gradle-plugin:1.7.10'
+        // Versions aligned with the current CloudStream extension template.
+        classpath 'com.android.tools.build:gradle:8.7.3'
+        classpath 'com.github.recloudstream:gradle:-SNAPSHOT'
+        classpath 'org.jetbrains.kotlin:kotlin-gradle-plugin:2.3.0'
     }
 }
 
@@ -30,10 +31,10 @@ subprojects {
 
     android {
         namespace "com.yeliseyup.plugins.${project.name.toLowerCase().replaceAll('[^a-z0-9]', '')}"
-        compileSdkVersion 30
+        compileSdkVersion 35
         defaultConfig {
             minSdkVersion 21
-            targetSdkVersion 30
+            targetSdkVersion 35
         }
         compileOptions {
             sourceCompatibility JavaVersion.VERSION_1_8
@@ -56,7 +57,7 @@ subprojects {
 
     dependencies {
         cloudstream 'com.lagradost:cloudstream3:pre-release'
-        implementation 'org.jetbrains.kotlin:kotlin-stdlib:1.7.10'
+        implementation 'org.jetbrains.kotlin:kotlin-stdlib:2.3.0'
     }
 }
 
