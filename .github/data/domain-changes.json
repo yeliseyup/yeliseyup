@@ -1,5 +1,36 @@
 {
-  "lastChecked": "2026-12-20T15:26:50.255299+00:00",
-  "changes": [],
+  "lastChecked": "2026-12-20T15:57:16.107915+00:00",
+  "changes": [
+    {
+      "checkedAt": "2026-12-20T15:57:16.107915+00:00",
+      "plugin": "DDiziBox",
+      "added": [
+        "ddizibox.live"
+      ],
+      "removed": [
+        "ddizibox.icu"
+      ]
+    },
+    {
+      "checkedAt": "2026-12-20T15:57:16.107915+00:00",
+      "plugin": "DiziCehennemi",
+      "added": [
+        "dizicehennemi.art"
+      ],
+      "removed": [
+        "dizicehennemi2.live"
+      ]
+    },
+    {
+      "checkedAt": "2026-12-20T15:57:16.107915+00:00",
+      "plugin": "DiziPal",
+      "added": [
+        "dizipal1608.com"
+      ],
+      "removed": [
+        "dizipal1607.com"
+      ]
+    }
+  ],
   "errors": []
 }
