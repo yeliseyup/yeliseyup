@@ -151,6 +151,7 @@ def main():
                 body, n = patch_jar(body)
                 total += n
             elif info.filename.endswith(".dex"):
+                print("DEX header bytes:", body[:8].hex(), "size:", len(body))
                 body, n = patch_dex(body)
                 total += n
             elif info.filename == "manifest.json":
