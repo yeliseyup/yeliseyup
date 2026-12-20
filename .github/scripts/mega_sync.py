@@ -179,6 +179,11 @@ def main():
                     if isinstance(old_name, str) and old_name.startswith("Yeliseyup • "):
                         merged["name"] = old_name
 
+                    # Keep locally curated, clean descriptions in the internal catalog.
+                    old_description = old.get("description", "")
+                    if isinstance(old_description, str) and old_description and not re.search(r"wio|wiojelt", old_description, re.IGNORECASE):
+                        merged["description"] = old_description
+
                     # Yeliseyup logosunu koru.
                     old_icon = old.get("iconUrl", "")
                     if "yeliseyup/yeliseyup" in str(old_icon):
