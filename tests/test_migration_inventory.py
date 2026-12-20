@@ -26,6 +26,12 @@ class MigrationInventoryTests(unittest.TestCase):
         self.assertEqual(summary["existingPackagesPresent"], 260)
         self.assertEqual(summary["independentSourceModulesPresent"], 0)
         self.assertEqual(summary["independentPilotModuleCount"], 3)
+        self.assertEqual(summary["independentProviderModuleCount"], 2)
+        self.assertEqual(summary["buildUtilityModules"], ["YeliseyupSmokeTest"])
+        self.assertEqual(
+            summary["independentProviderModules"],
+            ["YeliseyupNASA", "YeliseyupPrelinger"],
+        )
         self.assertIn("YeliseyupPrelinger", summary["independentPilotModules"])
         self.assertIn("YeliseyupNASA", summary["independentPilotModules"])
         self.assertEqual(summary["buildVerified"], 0)
