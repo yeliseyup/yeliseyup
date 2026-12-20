@@ -29,6 +29,7 @@ subprojects {
     }
 
     android {
+        namespace "com.yeliseyup.plugins.${project.name.toLowerCase().replaceAll('[^a-z0-9]', '')}"
         compileSdkVersion 30
         defaultConfig {
             minSdkVersion 21
