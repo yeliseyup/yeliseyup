@@ -1,0 +1,42 @@
+name: Yeliseyup Domain Monitor
+
+on:
+  schedule:
+    - cron: "30 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: yeliseyup-domain-monitor
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu al
+        uses: actions/checkout@v4
+        with:
+          ref: builds
+
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Alan adlarını tara
+        run: python .github/scripts/domain_monitor.py
+
+      - name: Raporu kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .github/data/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update plugin domain report [skip ci]"
+            git push origin HEAD:builds
+          else
+            echo "Alan adı değişikliği yok."
+          fi
