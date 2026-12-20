@@ -53,6 +53,8 @@ def main():
     catalog_count = len(json.loads(CATALOG.read_text(encoding="utf-8")))
     plugin_root = ROOT / "plugins-src"
     pilot_modules = sorted(p.name for p in plugin_root.iterdir() if p.is_dir() and (p / "build.gradle").is_file())
+    utility_modules = [name for name in pilot_modules if name.endswith("SmokeTest")]
+    provider_modules = [name for name in pilot_modules if name not in utility_modules]
     summary = {
         "registryEntries": len(rows),
         "catalogEntries": catalog_count,
