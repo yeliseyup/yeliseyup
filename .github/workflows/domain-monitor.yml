@@ -37,6 +37,10 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: HDFilmCehennemi derlenmis eklenti alan adlarini kontrol et
+        if: github.event_name == 'push'
+        run: python .github/scripts/domain_monitor.py --plugin HDFilmCehennemi
+
       - name: Mevcut alan adlarini kontrol et
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: python .github/scripts/domain_monitor.py
@@ -48,7 +52,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add .github/data/domain-discovery.json .github/data/domain-search-cache.json .github/data/plugin-domains.json
+          git add .github/data/domain-discovery.json .github/data/domain-search-cache.json .github/data/plugin-domains.json .github/data/domain-changes.json
           if ! git diff --cached --quiet; then
             git commit -m "chore: publish priority HDFilmCehennemi domain scan [skip ci]"
             git push origin HEAD:builds
