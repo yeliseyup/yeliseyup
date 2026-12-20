@@ -104,6 +104,16 @@ def patch_dex(data: bytes):
     if not changed:
         return data, 0
     out.extend(append)
+    map_off = int.from_bytes(out[52:56], "little")
+    map_count = int.from_bytes(out[map_off:map_off+4], "little")
+    for index in range(map_count):
+        entry = map_off + 4 + index * 12
+        if int.from_bytes(out[entry:entry+2], "little") == 0x2002:
+            current = int.from_bytes(out[entry+4:entry+8], "little")
+            out[entry+4:entry+8] = (current + changed).to_bytes(4, "little")
+            break
+    else:
+        raise RuntimeError("DEX map has no string_data_item section")
     out[32:36] = len(out).to_bytes(4, "little")
     data_size = int.from_bytes(out[104:108], "little") + len(append)
     out[104:108] = data_size.to_bytes(4, "little")
