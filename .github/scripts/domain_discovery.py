@@ -273,17 +273,36 @@ def search_google_cse(query, common):
 
 
 def search_tavily(query, common):
-    body = json.dumps({
-        "api_key": os.environ["TAVILY_API_KEY"], "query": query,
-        "search_depth": "basic", "max_results": 20,
-    }).encode("utf-8")
-    request = urllib.request.Request(
-        "https://api.tavily.com/search", data=body,
-        headers={**HEADERS, "Content-Type": "application/json", "Accept": "application/json"},
-    )
-    with urllib.request.urlopen(request, timeout=20) as response:
-        data = json.loads(response.read().decode("utf-8", "ignore"))
-    return api_results(data.get("results", []), "Tavily API", common)
+    # HDFilmCehennemi sorgusu dar kalırsa aynı API ile iki geniş sorgu daha dene.
+    queries = [query]
+    if "hdfilmcehennemi" in query.casefold():
+        queries.extend([
+            "HDFilmCehennemi",
+            "HDFilmCehennemi film izle yeni adres güncel site",
+            '"HDFilmCehennemi" resmi site',
+        ])
+
+    merged = {}
+    for search_query in dict.fromkeys(queries):
+        body = json.dumps({
+            "api_key": os.environ["TAVILY_API_KEY"],
+            "query": search_query,
+            "search_depth": "advanced" if "hdfilmcehennemi" in query.casefold() else "basic",
+            "max_results": 20,
+        }).encode("utf-8")
+        request = urllib.request.Request(
+            "https://api.tavily.com/search", data=body,
+            headers={**HEADERS, "Content-Type": "application/json", "Accept": "application/json"},
+        )
+        with urllib.request.urlopen(request, timeout=25) as response:
+            data = json.loads(response.read().decode("utf-8", "ignore"))
+        found = api_results(data.get("results", []), "Tavily API", common)
+        print("  Tavily sonuçları:", len(found), "| sorgu:", search_query[:90])
+        for item in found:
+            host = item["domain"]
+            if host not in merged:
+                merged[host] = item
+    return list(merged.values())
 
 def search_all(query, common):
     # Birbirinden bağımsız yedi arama kaynağını dene; çalışanların tüm sonuçlarını birleştir.
@@ -392,7 +411,8 @@ def scan_plugin(plugin, baseline, common):
     query = plugin_query(plugin)
     print("Aranıyor:", name)
 
-    cached = SEARCH_CACHE.get(query)
+    cache_key = query + ("::tavily-expanded-v2" if name.casefold() == "hdfilmcehennemi" else "")
+    cached = SEARCH_CACHE.get(cache_key)
     if cached and time.time() - cached.get("timestamp", 0) < CACHE_TTL:
         found = cached.get("results", [])
         engines = cached.get("engines", [])
@@ -400,7 +420,7 @@ def scan_plugin(plugin, baseline, common):
         print("  24 saatlik önbellek kullanıldı.")
     else:
         found, engines, errors = search_all(query, common)
-        SEARCH_CACHE[query] = {
+        SEARCH_CACHE[cache_key] = {
             "timestamp": time.time(), "results": found,
             "engines": engines, "errors": errors,
         }
