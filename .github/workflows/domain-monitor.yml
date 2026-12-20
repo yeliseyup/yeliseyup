@@ -8,6 +8,7 @@ on:
       - ".github/scripts/domain_discovery.py"
       - ".github/scripts/domain_monitor.py"
       - ".github/workflows/domain-monitor.yml"
+      - ".github/data/plugin-domains.json"
   schedule:
     - cron: "30 3 * * *"
   workflow_dispatch:
@@ -37,6 +38,7 @@ jobs:
           python-version: "3.12"
 
       - name: Mevcut alan adlarini kontrol et
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: python .github/scripts/domain_monitor.py
 
       - name: HDFilmCehennemi alan adini once ara
@@ -53,9 +55,11 @@ jobs:
           fi
 
       - name: Diger eklentilerin alan adlarini ara
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: python .github/scripts/domain_discovery.py --remaining-only
 
       - name: Raporlari kaydet
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
