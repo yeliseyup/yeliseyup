@@ -33,6 +33,9 @@ jobs:
       - name: Eklentileri senkronize et
         run: python .github/scripts/mega_sync.py
 
+      - name: Spor eklentisini Yeliseyup olarak yeniden markala
+        run: python .github/scripts/rebrand_wiospor_package.py
+
       - name: Değişiklikleri kaydet
         run: |
           git config user.name "github-actions[bot]"
