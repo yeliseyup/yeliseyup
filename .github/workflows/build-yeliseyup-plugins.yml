@@ -1,4 +1,4 @@
-name: Build Yeliseyup plugin sources
+name: Build Yeliseyup plugin sources (Groovy DSL)
 
 on:
   push:
