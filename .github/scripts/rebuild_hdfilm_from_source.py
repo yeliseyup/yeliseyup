@@ -84,7 +84,7 @@ with zipfile.ZipFile(target, "r") as z:
 digest = hashlib.sha256(target.read_bytes()).hexdigest()
 size = target.stat().st_size
 version_text = gradle.read_text()
-match = re.search(r"(?m)^version\\s*=\\s*(\\d+)\\s*$", version_text)
+match = re.search(r"(?m)^version\s*=\s*(\d+)\s*$", version_text)
 if not match:
     raise SystemExit("Could not read upstream plugin version")
 version = int(match.group(1))
