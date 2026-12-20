@@ -31,11 +31,14 @@ jobs:
       - name: Eklentileri senkronize et
         run: python .github/scripts/mega_sync.py
 
+      - name: Wio paketlerini doğrulayarak Yeliseyup deposuna aynala
+        run: python .github/scripts/mirror_plugins.py
+
       - name: Değişiklikleri kaydet
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add plugins.json sources.json .github/data/
+          git add plugins.json sources.json plugins/ .github/data/
           if ! git diff --cached --quiet; then
             git commit -m "chore: update Yeliseyup plugin catalog [skip ci]"
             git push origin HEAD:builds
