@@ -5459,23 +5459,6 @@
     "language": "uni"
   },
   {
-    "id": "ekitaplar",
-    "name": "E-KİTAPLAR",
-    "version": 2,
-    "lang": "tr",
-    "type": "novel",
-    "site": "https://e-kitaplar.com/",
-    "description": "Türkiye e-kitap ve hafif roman arşivi · @wiojelt",
-    "file": "ekitaplar.js",
-    "fileSize": 4437,
-    "fileHash": "sha256-8ab2ff00aae46085394ce7cf19a17a4e41ad4b8cdabcce1d938528afea16c7fa",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioKitap/main/ekitaplar.js?v=8ab2ff00aae4",
-    "status": 3,
-    "filesize": 4437,
-    "hash": "8ab2ff00aae46085394ce7cf19a17a4e41ad4b8cdabcce1d938528afea16c7fa",
-    "repositoryUrl": "https://github.com/Wiojelt/WioKitap"
-  },
-  {
     "id": "webnoveloku",
     "name": "WebNovelOku",
     "version": 2,
