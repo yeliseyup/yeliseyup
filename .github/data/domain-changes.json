@@ -1,5 +1,38 @@
 {
-  "lastChecked": "2026-12-20T15:20:43.278529+00:00",
+  "lastChecked": "2026-12-20T15:23:56.706208+00:00",
   "changes": [],
-  "errors": []
+  "errors": [
+    {
+      "plugin": "E-KİTAPLAR",
+      "error": "File is not a zip file"
+    },
+    {
+      "plugin": "WebNovelOku",
+      "error": "File is not a zip file"
+    },
+    {
+      "plugin": "Penguin Squad",
+      "error": "File is not a zip file"
+    },
+    {
+      "plugin": "Ragnar Scans",
+      "error": "File is not a zip file"
+    },
+    {
+      "plugin": "Tortuga Çeviri",
+      "error": "File is not a zip file"
+    },
+    {
+      "plugin": "Epik Novel",
+      "error": "File is not a zip file"
+    },
+    {
+      "plugin": "Uzay Manga",
+      "error": "File is not a zip file"
+    },
+    {
+      "plugin": "Türkçe Manga",
+      "error": "File is not a zip file"
+    }
+  ]
 }
