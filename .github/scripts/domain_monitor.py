@@ -96,7 +96,14 @@ def main():
             added = sorted(new - old)
             removed = sorted(old - new)
 
-            updated[name] = {"domains": domains, "error": None}
+            # Keep manually maintained and previously discovered domains.
+            # A compiled plugin may omit a working host (or contain only a subset
+            # of endpoints); never erase the curated baseline during a scan.
+            preserved = old | new
+            updated[name] = {
+                "domains": sorted(preserved),
+                "error": None,
+            }
 
             if added or removed:
                 event = {
