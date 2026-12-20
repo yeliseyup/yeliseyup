@@ -461,20 +461,21 @@ def scan_plugin(plugin, baseline, common):
                 "sources": item.get("sources", [item.get("source", "unknown")]),
             }
 
-    # Yalnızca en güçlü 5 adayı doğrula; doğrulanamayanlar eklentiye uygulanmaz.
+    # En güçlü 10 adayı doğrula; tek kaynaklı ama kimliği eşleşen sonuçları LIKELY olarak ayır.
     ranked = sorted(candidates.values(), key=lambda x: x["score"], reverse=True)
-    for item in ranked[:5]:
+    for item in ranked[:10]:
         verification = verify_candidate(item["url"], name, old_domains)
         item.update(verification)
         item["sourceCount"] = len(item.get("sources", []))
-        item["status"] = (
-            "VERIFIED"
-            if item.get("httpStatus") in (200, 201, 202, 203, 204)
-            and item.get("identityMatch")
-            and item["sourceCount"] >= 2
-            else "UNVERIFIED"
-        )
-    for item in ranked[5:]:
+        reachable = item.get("httpStatus") in (200, 201, 202, 203, 204)
+        identity = item.get("identityMatch")
+        if reachable and identity and item["sourceCount"] >= 2:
+            item["status"] = "VERIFIED"
+        elif reachable and identity:
+            item["status"] = "LIKELY"
+        else:
+            item["status"] = "UNVERIFIED"
+    for item in ranked[10:]:
         item["sourceCount"] = len(item.get("sources", []))
         item["status"] = "UNVERIFIED"
 
@@ -616,8 +617,8 @@ def main():
         "note": (
             "Yedi HTML arama kaynağı ve tanımlıysa Brave, SerpAPI, Google CSE ve Tavily API sonuçları birleştirilir. "
             "Sorgular 24 saat önbelleğe alınır; 429 ve geçici 5xx hatalarında kademeli yeniden deneme uygulanır. "
-            "VERIFIED için iki kaynaktan bulunma, başarılı HTTP yanıtı "
-            "ve sayfa içeriğinde eklenti kimliği eşleşmesi gerekir. "
+            "VERIFIED için iki kaynaktan bulunma, başarılı HTTP yanıtı ve kimlik eşleşmesi gerekir; "
+            "tek kaynaklı fakat erişilebilir ve kimliği eşleşen adaylar LIKELY olarak raporlanır. "
             "Hiçbir eklenti dosyası otomatik değiştirilmez."
         ),
     }
