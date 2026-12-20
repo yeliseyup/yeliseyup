@@ -409,8 +409,14 @@ def scan_plugin(plugin, baseline, common):
     if not old_domains:
         return None, None
 
+    baseline_checks = []
+    for host in old_domains:
+        check = verify_candidate("https://" + host, name, old_domains)
+        baseline_checks.append({"domain": host, **check})
     query = plugin_query(plugin)
     print("Aranıyor:", name)
+    for check in baseline_checks:
+        print("  Mevcut adres:", check["domain"], "HTTP:", check.get("httpStatus"), "kimlik:", check.get("identityMatch"))
 
     cache_key = query + ("::tavily-expanded-v2" if name.casefold() == "hdfilmcehennemi" else "")
     cached = SEARCH_CACHE.get(cache_key)
@@ -484,6 +490,7 @@ def scan_plugin(plugin, baseline, common):
         result = {
             "plugin": name,
             "oldDomains": old_domains,
+            "baselineChecks": baseline_checks,
             "searchEngines": engines,
             "candidates": ranked,
         }
