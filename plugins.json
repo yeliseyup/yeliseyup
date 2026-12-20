@@ -436,7 +436,7 @@
     ],
     "version": 3,
     "internalName": "CizgiSite",
-    "description": "WioKids · cizgi.site Türkçe çizgi film kaynağı",
+    "description": "cizgi.site Türkçe çizgi film kaynağı",
     "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/CizgiSite.cs3?v=84e130b67dae",
     "name": "CizgiSite",
     "hash": "84e130b67daec665e58da48e18682caffcc481dbf97e48d133468715336547f1"
@@ -1919,7 +1919,7 @@
     ],
     "version": 3,
     "internalName": "MinikaCocuk",
-    "description": "WioKids · Minika Çocuk resmî program ve video kataloğu",
+    "description": "Minika Çocuk resmî program ve video kataloğu",
     "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/MinikaCocuk.cs3?v=e8e399326fda",
     "name": "MinikaCocuk",
     "hash": "e8e399326fdabf12a93b92e11e3aead40ab4a15f4012d25c85cfb08b39ddd6f1"
@@ -1942,7 +1942,7 @@
     ],
     "version": 3,
     "internalName": "MinikaGO",
-    "description": "WioKids · Minika GO resmî program ve video kataloğu",
+    "description": "Minika GO resmî program ve video kataloğu",
     "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/MinikaGO.cs3?v=fa5f07b2a399",
     "name": "MinikaGO",
     "hash": "fa5f07b2a3992222c6182ad0210fc2b5908ddf750e859d78f4c8a75b792d4c04"
@@ -2599,7 +2599,7 @@
     ],
     "version": 1,
     "internalName": "TurkceCizgiFilmArsivi",
-    "description": "WioKids · Turkcecizgifilmarsivi.online çizgi film ve animasyon arşivi",
+    "description": "Turkcecizgifilmarsivi.online çizgi film ve animasyon arşivi",
     "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/TurkceCizgiFilmArsivi.cs3?v=243d686ac1c3",
     "name": "TurkceCizgiFilmArsivi",
     "hash": "243d686ac1c3c47a3385180bdd05e5bfbbe4a5d85cffb9eccebe70227031c80d"
@@ -2877,10 +2877,10 @@
     "name": "ZipFilmizle"
   },
   {
-    "name": "0 WioSinema",
+    "name": "Yeliseyup Sinema",
     "internalName": "WioSinema",
     "version": 104,
-    "description": "WioSinema - Türkçe film ve dizi sağlayıcıları tek katalogda. Seçili kaynaklar ve alternatif eşleşmeler taranır.",
+    "description": "Türkçe film ve dizi sağlayıcıları tek katalogda. Seçili kaynaklar ve alternatif eşleşmeler taranır.",
     "authors": [
       "Wiojelt"
     ],
@@ -3179,10 +3179,10 @@
     "fileHash": "sha256-bd878abbac6dd544a9cf6dd96f7c7dc1826d202cd81bb3c40209cbcf88e94cdc"
   },
   {
-    "name": "0 WioSpor",
+    "name": "Yeliseyup Spor",
     "internalName": "WioSpor",
     "version": 59,
-    "description": "WioSpor · Tek eklenti ile tüm spor sağlayıcıları, canlı skorlar ve kanallar.",
+    "description": "Tek eklenti ile tüm spor sağlayıcıları, canlı skorlar ve kanallar.",
     "authors": [
       "Wiojelt"
     ],
@@ -3228,7 +3228,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "ğŸŸ¢ Kaynak: ArdaSpor Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â· @wiojelt",
+    "description": "ğŸŸ¢ Kaynak: ArdaSpor Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â·",
     "fileSize": 182830,
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "language": "tr",
@@ -3310,7 +3310,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "ğŸŸ¢ Kaynak: BeyazElma Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â· @wiojelt",
+    "description": "ğŸŸ¢ Kaynak: BeyazElma Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â·",
     "fileSize": 219121,
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "language": "tr",
@@ -3388,7 +3388,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "ğŸ‘‘ Kaynak: KralSporHD Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â· @wiojelt",
+    "description": "ğŸ‘‘ Kaynak: KralSporHD Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â·",
     "fileSize": 176010,
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "language": "tr",
@@ -3408,7 +3408,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "ğŸŸ¢ Kaynak: MahsunSports Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â· @wiojelt",
+    "description": "ğŸŸ¢ Kaynak: MahsunSports Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â·",
     "fileSize": 178888,
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "language": "tr",
@@ -3463,7 +3463,7 @@
     "name": "PatronHD",
     "internalName": "PatronHD",
     "version": 17,
-    "description": "ğŸ”´ Kaynak: PatronHD / Patronspor Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â· @wiojelt",
+    "description": "ğŸ”´ Kaynak: PatronHD / Patronspor Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â·",
     "authors": [
       "Wiojelt"
     ],
@@ -3488,7 +3488,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "ğŸŸ¢ Kaynak: SelÃ§ukSports Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â· @wiojelt",
+    "description": "ğŸŸ¢ Kaynak: SelÃ§ukSports Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â·",
     "fileSize": 174401,
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "language": "tr",
@@ -3528,7 +3528,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "ğŸ”´ Kaynak: Taraftarium24 Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â· @wiojelt",
+    "description": "ğŸ”´ Kaynak: Taraftarium24 Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â·",
     "fileSize": 175648,
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "language": "tr",
@@ -3651,7 +3651,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "🟢 Kaynak: Aslan TV · Derleme izni ve emeği için yapımcısına teşekkürler ♥ · @wiojelt · WARP gerekebilir.",
+    "description": "🟢 Kaynak: Aslan TV · Derleme izni ve emeği için yapımcısına teşekkürler ♥ · · WARP gerekebilir.",
     "fileSize": 266087,
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "language": "tr",
@@ -3935,10 +3935,10 @@
     "hash": "19c979b74aaf13528df524f8e379503304a221fd2053e12b3eda22b77ad68e94"
   },
   {
-    "name": "WioShort",
+    "name": "Yeliseyup Kısa Drama",
     "internalName": "WioShort",
     "version": 6,
-    "description": "WioShort · Dikey kısa dizi ve mini drama Türkçe dublaj/altyazılı akışları.",
+    "description": "Kısa Drama · Dikey kısa dizi ve mini drama Türkçe dublaj/altyazılı akışları.",
     "authors": [
       "Wiojelt"
     ],
@@ -4897,7 +4897,7 @@
     "fileSize": 17160,
     "internalName": "ArcanaWioShort",
     "language": "tr",
-    "name": "(Arcana Drama) WioShort",
+    "name": "Arcana Drama",
     "repositoryUrl": "https://github.com/banadabi/arcanadrama-addons",
     "status": 1,
     "tvTypes": [
@@ -4930,7 +4930,7 @@
     "url": "https://raw.githubusercontent.com/Wiojelt/WioCinema/builds/WioCinema.cs3?v=e591da5c3453_1795816295",
     "status": 3,
     "version": 10,
-    "name": "0 WioCinema",
+    "name": "Yeliseyup Cinema",
     "internalName": "WioCinema",
     "pluginClassName": "dev.wiojelt.wiocinema.WioCinemaPlugin",
     "authors": [
@@ -5247,7 +5247,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "WioKids · Çizgi Portal çizgi dizi ve film kaynağı",
+    "description": "Çizgi Portal çizgi dizi ve film kaynağı",
     "fileSize": 107088,
     "repositoryUrl": "https://github.com/Wiojelt/WioKids",
     "language": "tr",
@@ -5270,7 +5270,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "WioKids · Cizgifilmizle.info çizgi film arşivi",
+    "description": "Cizgifilmizle.info çizgi film arşivi",
     "fileSize": 108219,
     "repositoryUrl": "https://github.com/Wiojelt/WioKids",
     "language": "tr",
@@ -5293,7 +5293,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "WioKids · IzleOyna çizgi film kaynağı",
+    "description": "IzleOyna çizgi film kaynağı",
     "fileSize": 103804,
     "repositoryUrl": "https://github.com/Wiojelt/WioKids",
     "language": "tr",
@@ -5316,7 +5316,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "WioKids · Cizgifilm.tv çizgi film kataloğu",
+    "description": "Cizgifilm.tv çizgi film kataloğu",
     "fileSize": 107818,
     "repositoryUrl": "https://github.com/Wiojelt/WioKids",
     "language": "tr",
@@ -5339,7 +5339,7 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "WioKids · ÇizgiDizi.net çizgi dizi arşivi",
+    "description": "ÇizgiDizi.net çizgi dizi arşivi",
     "fileSize": 140000,
     "repositoryUrl": "https://github.com/Wiojelt/WioKids",
     "language": "tr",
@@ -5465,7 +5465,7 @@
     "lang": "tr",
     "type": "novel",
     "site": "https://www.webnoveloku.com/",
-    "description": "Türkçe çeviri web romanları, wuxia ve xianxia kataloğu · @wiojelt",
+    "description": "Türkçe çeviri web romanları, wuxia ve xianxia kataloğu ·",
     "file": "webnoveloku.js",
     "fileSize": 13517,
     "fileHash": "sha256-f09395194f5ec292f1b07c70b573c7b708b624b0f08542f08027862555ec4162",
@@ -5482,7 +5482,7 @@
     "lang": "tr",
     "type": "manga",
     "site": "https://penguin-squad.com",
-    "description": "Türkçe webtoon ve manga serileri (Supabase Hızlı API) · @wiojelt",
+    "description": "Türkçe webtoon ve manga serileri (Supabase Hızlı API) ·",
     "file": "penguinsquad.js",
     "fileSize": 4516,
     "fileHash": "sha256-8b1318864ca33fd27743a6dd914c4dcddfc6daad49a10c959de07bde1f1361e9",
@@ -5499,7 +5499,7 @@
     "lang": "tr",
     "type": "manga",
     "site": "https://ragnarscans.net/",
-    "description": "Güncel Türkçe manhwa ve manga serileri · @wiojelt",
+    "description": "Güncel Türkçe manhwa ve manga serileri ·",
     "file": "ragnarscans.js",
     "fileSize": 4849,
     "fileHash": "sha256-b4819b2eb9ff045e3790db1be9ed52ec29625b6510be8ca9716bd4ae258c15ee",
@@ -5516,7 +5516,7 @@
     "lang": "tr",
     "type": "manga",
     "site": "https://tortugaceviri.com/",
-    "description": "En popüler Türkçe manga, manhwa ve webtoon arşivi (One Piece, Berserk, Kingdom) · @wiojelt",
+    "description": "En popüler Türkçe manga, manhwa ve webtoon arşivi (One Piece, Berserk, Kingdom) ·",
     "file": "tortugaceviri.js",
     "fileSize": 4049,
     "fileHash": "sha256-0e7bd66d0c122cf812337bd12a41252a5bcfa92bdf6fc478740f83d15d4ce629",
@@ -5533,7 +5533,7 @@
     "lang": "tr",
     "type": "novel",
     "site": "https://www.epiknovel.com/",
-    "description": "Türkiye'nin en geniş web novel ve light novel arşivi (Solo Leveling, Against The God) · @wiojelt",
+    "description": "Türkiye'nin en geniş web novel ve light novel arşivi (Solo Leveling, Against The God) ·",
     "file": "epiknovel.js",
     "fileSize": 3884,
     "fileHash": "sha256-e316560c0c6d2dd4905705b183e8746616c26a911c4ec1d89e298d3f7d70abac",
@@ -5550,7 +5550,7 @@
     "lang": "tr",
     "type": "manga",
     "site": "https://uzaymanga.com/",
-    "description": "Güncel Türkçe webtoon, manhua ve manga arşivi (Solo Leveling, İskeletleri Canlandırabilirim) · @wiojelt",
+    "description": "Güncel Türkçe webtoon, manhua ve manga arşivi (Solo Leveling, İskeletleri Canlandırabilirim) ·",
     "file": "uzaymanga.js",
     "fileSize": 4316,
     "fileHash": "sha256-aaf950f7e7d5aad0e0d64195d19ba94a8ad726792cd5bc674456dda365bb2842",
@@ -5567,7 +5567,7 @@
     "lang": "tr",
     "type": "manga",
     "site": "https://turkcemanga.com/",
-    "description": "Klasik ve güncel Türkçe webtoon, manhwa ve manga okuma platformu · @wiojelt",
+    "description": "Klasik ve güncel Türkçe webtoon, manhwa ve manga okuma platformu ·",
     "file": "turkcemanga.js",
     "fileSize": 4620,
     "fileHash": "sha256-47f68ceaa3f2af879a21d6dd1d0c8b732c89345a1e966d411529cf4ccb8cd40d",
