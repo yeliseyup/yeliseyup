@@ -19,9 +19,19 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout Yeliseyup
+      - name: Checkout Yeliseyup source branch
         uses: actions/checkout@v4
-      - name: Set up JDK 11
+        with:
+          ref: yeliseyup-original-platform
+          path: source
+      - name: Set up JDK 17 for Android SDK tools
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+      - name: Set up JDK 11 for CloudStream Gradle plugin
         uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -30,28 +40,26 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '7.4'
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
-      - name: Build source modules
-        working-directory: plugins-src
+      - name: Build Yeliseyup source modules
+        working-directory: source/plugins-src
         run: gradle clean make makePluginsJson --no-daemon
       - name: Verify generated packages
         shell: bash
         run: |
           set -euo pipefail
-          mapfile -t packages < <(find plugins-src -type f -name '*.cs3' -path '*/build/*' | sort)
+          mapfile -t packages < <(find source/plugins-src -type f -name '*.cs3' -path '*/build/*' | sort)
           test "${#packages[@]}" -gt 0
           for package in "${packages[@]}"; do
             unzip -t "$package" >/dev/null
           done
-          test -s plugins-src/build/plugins.json
+          test -s source/plugins-src/build/plugins.json
           echo "Verified ${#packages[@]} generated package(s)."
-      - name: Upload generated packages
+      - name: Publish generated CS3 packages
         uses: actions/upload-artifact@v4
         with:
           name: yeliseyup-cs3-packages
           path: |
-            plugins-src/**/build/*.cs3
-            plugins-src/build/plugins.json
+            source/plugins-src/**/build/*.cs3
+            source/plugins-src/build/plugins.json
           if-no-files-found: error
           retention-days: 30
