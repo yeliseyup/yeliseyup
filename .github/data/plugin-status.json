@@ -1,7 +1,1303 @@
 {
+  "https://cs.eclipsia.dpdns.org/eclipsia.cs3": {
+    "name": "Eclipsia",
+    "source": "Discovered: AaronStoneA113/my-cloudstream-repo",
+    "available": true,
+    "fileSize": 1158881,
+    "fileHash": "sha256-3b179a7e420fc5a566b84af57c1a66ce83b9b2aea16105cb42f15db7a7f54a69"
+  },
+  "https://cs.eclipsia.dpdns.org/netmirror.cs3": {
+    "name": "NetMirror",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 790862,
+    "fileHash": "sha256-2399e13aed34eeb172609ed5c911994c6d6759b563d398746566015f6080d7b4"
+  },
+  "https://cs3.hopham.info/dl/StreamBoost.cs3?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ": {
+    "name": "StreamBoost",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 310396,
+    "fileHash": "sha256-c1a88a829e4aafa5d10f4a02da3d3bd70d4944df148043c1620790b362a840d6"
+  },
+  "https://cs3.hopham.info/dl/Ultima.cs3?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ": {
+    "name": "Ultima",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 657818,
+    "fileHash": "sha256-bf17aeb8c8f268a256ad46e67ed929dc6d9a75a9c02aad0111455e07bab066f1"
+  },
+  "https://cs3.hopham.info/dl/YoutubeProvider.cs3?k=eyJtIjoiUFFBM0NQMzYiLCJwIjoibGlmZSIsImUiOjQxMDI0NDQ4MDAsInYiOjEsIm4iOiJDUy0yMDI2LTAwMDAxMSJ9.MEQCIGOu6j5hD5pr1JEr1PVNn6-1fXsCrzsGpS3j-_EgUdfFAiBJ_2D4BjDTj1vnItYgrdVDoFmT2AEvCc6PWaGU75_CCQ": {
+    "name": "Youtube",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 36746,
+    "fileHash": "sha256-791b4d740ca52025f17af6bb3bff717c9f3a303467d023838397843eab28a76e"
+  },
+  "https://github.com/ExtremeBoyGG/nonton-indo/raw/main/build/Anichin.cs3": {
+    "name": "Anichin",
+    "source": "Discovered: rigaz29/cloudstream-sub-indo",
+    "available": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://github.com/ExtremeBoyGG/nonton-indo/raw/main/build/Animasu.cs3": {
+    "name": "Animasu",
+    "source": "Discovered: rigaz29/cloudstream-sub-indo",
+    "available": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://github.com/ExtremeBoyGG/nonton-indo/raw/main/build/AnimeIndo.cs3": {
+    "name": "AnimeIndo",
+    "source": "Discovered: rigaz29/cloudstream-sub-indo",
+    "available": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://github.com/ExtremeBoyGG/nonton-indo/raw/main/build/CA3D.cs3": {
+    "name": "CA3D",
+    "source": "Discovered: rigaz29/cloudstream-sub-indo",
+    "available": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://github.com/ExtremeBoyGG/nonton-indo/raw/main/build/Donghub.cs3": {
+    "name": "Donghub",
+    "source": "Discovered: rigaz29/cloudstream-sub-indo",
+    "available": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://github.com/ExtremeBoyGG/nonton-indo/raw/main/build/Hanime.cs3": {
+    "name": "Hanime",
+    "source": "Discovered: rigaz29/cloudstream-sub-indo",
+    "available": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://github.com/ExtremeBoyGG/nonton-indo/raw/main/build/Idlix.cs3": {
+    "name": "Idlix",
+    "source": "Discovered: rigaz29/cloudstream-sub-indo",
+    "available": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://github.com/ExtremeBoyGG/nonton-indo/raw/main/build/Kuramanime.cs3": {
+    "name": "Kuramanime",
+    "source": "Discovered: rigaz29/cloudstream-sub-indo",
+    "available": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://github.com/ExtremeBoyGG/nonton-indo/raw/main/build/Kuronime.cs3": {
+    "name": "Kuronime",
+    "source": "Discovered: rigaz29/cloudstream-sub-indo",
+    "available": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://github.com/ExtremeBoyGG/nonton-indo/raw/main/build/LK21.cs3": {
+    "name": "LK21",
+    "source": "Discovered: rigaz29/cloudstream-sub-indo",
+    "available": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://github.com/ExtremeBoyGG/nonton-indo/raw/main/build/MovieBox.cs3": {
+    "name": "MovieBox",
+    "source": "Discovered: rigaz29/cloudstream-sub-indo",
+    "available": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://github.com/ExtremeBoyGG/nonton-indo/raw/main/build/Nekopoi.cs3": {
+    "name": "Nekopoi",
+    "source": "Discovered: rigaz29/cloudstream-sub-indo",
+    "available": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://github.com/ExtremeBoyGG/nonton-indo/raw/main/build/Nimegami.cs3": {
+    "name": "Nimegami",
+    "source": "Discovered: rigaz29/cloudstream-sub-indo",
+    "available": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://github.com/ExtremeBoyGG/nonton-indo/raw/main/build/Oploverz.cs3": {
+    "name": "Oploverz",
+    "source": "Discovered: rigaz29/cloudstream-sub-indo",
+    "available": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://github.com/ExtremeBoyGG/nonton-indo/raw/main/build/Otakudesu.cs3": {
+    "name": "Otakudesu",
+    "source": "Discovered: rigaz29/cloudstream-sub-indo",
+    "available": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://github.com/ExtremeBoyGG/nonton-indo/raw/main/build/Pahe.cs3": {
+    "name": "Pahe",
+    "source": "Discovered: rigaz29/cloudstream-sub-indo",
+    "available": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://github.com/ExtremeBoyGG/nonton-indo/raw/main/build/Rebahin.cs3": {
+    "name": "Rebahin",
+    "source": "Discovered: rigaz29/cloudstream-sub-indo",
+    "available": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://github.com/ExtremeBoyGG/nonton-indo/raw/main/build/SemiRebahin.cs3": {
+    "name": "SemiRebahin",
+    "source": "Discovered: rigaz29/cloudstream-sub-indo",
+    "available": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://github.com/ExtremeBoyGG/nonton-indo/raw/main/build/Sokuja.cs3": {
+    "name": "Sokuja",
+    "source": "Discovered: rigaz29/cloudstream-sub-indo",
+    "available": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://github.com/ExtremeBoyGG/nonton-indo/raw/main/build/YunshanID.cs3": {
+    "name": "YunshanID",
+    "source": "Discovered: rigaz29/cloudstream-sub-indo",
+    "available": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://github.com/mehdigm4life/mehdigm-stream/raw/refs/heads/main/build/Anime3rb.cs3": {
+    "name": "أنمي عرب (Anime3rb)",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 65249,
+    "fileHash": "sha256-d1fe2d3faa262bb3ff48a3ac5ef896b20a3e5b52ed2bc952225b658da0a06fbf"
+  },
+  "https://github.com/mehdigm4life/mehdigm-stream/raw/refs/heads/main/build/AnimeBlkom.cs3": {
+    "name": "أنمي بالكوم (AnimeBlkom)",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 114959,
+    "fileHash": "sha256-eb4e37084c904cfe9a215869fe6df0a937f2e64ea67adf15998197b62561828f"
+  },
+  "https://github.com/mehdigm4life/mehdigm-stream/raw/refs/heads/main/build/Animezid.cs3": {
+    "name": "انمي زد (Animezid)",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 168768,
+    "fileHash": "sha256-0f4b95f5e4d4a4f9c2fc5d42924fe1e105c0a281ced9a79d7d2cdf6ed27b0c7e"
+  },
+  "https://github.com/mehdigm4life/mehdigm-stream/raw/refs/heads/main/build/CartoonAnime.cs3": {
+    "name": "مسلسلات كرتون وأنمي (CartoonAnime)",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 99668,
+    "fileHash": "sha256-9603e995152cdad54e369f31df799d189e0271f24dc4a4892eb583089da4e402"
+  },
+  "https://github.com/mehdigm4life/mehdigm-stream/raw/refs/heads/main/build/CimaNow.cs3": {
+    "name": "سيما ناو (CimaNow)",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 272732,
+    "fileHash": "sha256-0da59eebdee7cc49174e1bf0b2f180a85373a4364c849bfc18c06d975b963f41"
+  },
+  "https://github.com/mehdigm4life/mehdigm-stream/raw/refs/heads/main/build/Cimawbas.cs3": {
+    "name": "سيما وبس (Cimawbas)",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 78825,
+    "fileHash": "sha256-9f699b9239ded77a2e94cbd90d57457a889106a3d0bc475dba3e39b7334b7441"
+  },
+  "https://github.com/mehdigm4life/mehdigm-stream/raw/refs/heads/main/build/MySeed.cs3": {
+    "name": "ماي سيد (MySeed)",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 90808,
+    "fileHash": "sha256-1636f1907be77338622bea64bcdbc2c7480ea3913e4ff6db82dc9b7b82138b64"
+  },
+  "https://github.com/mehdigm4life/mehdigm-stream/raw/refs/heads/main/build/ShahiidAnime.cs3": {
+    "name": "شاهد أنمي (ShahiidAnime)",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 91865,
+    "fileHash": "sha256-fcff0b31f2303d7db3fa01ab34b40d5ad27c339ba981485fbb153c3c338c2076"
+  },
+  "https://github.com/mehdigm4life/mehdigm-stream/raw/refs/heads/main/build/ShoofLive.cs3": {
+    "name": "شوف لايف (ShoofLive)",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 44893,
+    "fileHash": "sha256-ab7dd257e9bbe8442dff231523ee6178d1d758f615a180ab9c32460378a6a737"
+  },
+  "https://github.com/mehdigm4life/mehdigm-stream/raw/refs/heads/main/build/TimeMovies.cs3": {
+    "name": "تايم موفيز (TimeMovies)",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 332526,
+    "fileHash": "sha256-d052d831738351e4fb74e40efcc61d2c01f944b713aebdd1ac344538c525aaab"
+  },
+  "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/FshareProvider.cs3": {
+    "name": "FshareProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 176879,
+    "fileHash": "sha256-2d30c914d5d105040890193a8c44f2e980b6a8ae184c76e493d507804af43f9f"
+  },
+  "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/IPTVProvider.cs3": {
+    "name": "IPTVProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 32311,
+    "fileHash": "sha256-8760295a88dd29011add8fa04e542209412100631dee948c18559e9e1acc565a"
+  },
+  "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/MonPlayerProvider.cs3": {
+    "name": "MonPlayerProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 55806,
+    "fileHash": "sha256-699544b1db14f2eb5e2bec9612a9c0ec9edde55c63ca140472bd27f9c55a60b5"
+  },
+  "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/StremioProvider.cs3": {
+    "name": "StremioProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 131077,
+    "fileHash": "sha256-5d7c4d6f65b974f82d2edf454b3343d309b1dc04b627cb9e519beff66799d7a7"
+  },
+  "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/SyncProvider.cs3": {
+    "name": "Cross-Device Sync",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 42324,
+    "fileHash": "sha256-ef3e1f23ddb890018e6164c2bd42310c2ab9f6712ec5fd2a116212212ca8a01c"
+  },
+  "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/ViStreamProvider.cs3": {
+    "name": "ViStreamProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 312346,
+    "fileHash": "sha256-2f83a4ffacc087efe993e2719d9e6e2f187bc6289b1ffd3e3e35f6928ed8337a"
+  },
+  "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/XtreamIPTVProvider.cs3": {
+    "name": "XtreamIPTVProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 29257,
+    "fileHash": "sha256-3d30e8f45432043394c399339556fe206c7a563d6cc2caf07160a606dec24782"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/1Home.cs3": {
+    "name": "1Home",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 138881,
+    "fileHash": "sha256-f487da45b4797260fd4dba6f859c1a79c7e389a938cc5d2e41ef69fd4c041a91"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/1Sync+.cs3": {
+    "name": "1Sync+",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 175026,
+    "fileHash": "sha256-3bd19cb60c46ca58f43e64b17e0c7317d42c46a4ae5e705a7a91456c42df057b"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/3DSieuNet.cs3": {
+    "name": "3DSieuNet",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 69458,
+    "fileHash": "sha256-bdbce6a7ded0b06382b53355dfcc4a0c83aa51c749796c8b2fedee983c90a5c2"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/Animevietsub.cs3": {
+    "name": "Animevietsub",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 125146,
+    "fileHash": "sha256-9865327d8ceb1a781a35a12a2894421b06c4927ac6def55e0efcf24eb6de4705"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/CLBPhimXua.cs3": {
+    "name": "CLBPhimXua",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 61925,
+    "fileHash": "sha256-782c9feed0dc53e6f172c17b4bf86b3e4deeea367cef56fb2a6d804b7093df5c"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/CoigiDay.cs3": {
+    "name": "CoigiDay",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 82173,
+    "fileHash": "sha256-3668cf9ba163c71f4ce1cbb06f5d2d2342e69b6fa06207823a97bae6bfbb75c9"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/Onflix.cs3": {
+    "name": "Onflix",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 89990,
+    "fileHash": "sha256-a8b05f6a381671b33a3ba6a145f6e908e0dcb5fd2baa8d53b30826929d794ad8"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/Phim500.cs3": {
+    "name": "Phim500",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 79158,
+    "fileHash": "sha256-8e7077e2b0227e478fbabcd68f9622baa09cdba00b1aaaef8ffe06635012ce2f"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/PhimAI.cs3": {
+    "name": "PhimAI",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 105152,
+    "fileHash": "sha256-14b4f29974ad521ddc636a1c5e8fe129f67343e64c9a4e430be7e9194e4087f0"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/PhimBom.cs3": {
+    "name": "PhimBom",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 62419,
+    "fileHash": "sha256-088143f22d00890ac4f3979214bec4e090a2b46cf9c2d65df3d1c77513b380ff"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/PhimDinhCao.cs3": {
+    "name": "PhimDinhCao",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 83335,
+    "fileHash": "sha256-88e05e58c6527d7af57bc360fb21416517b7e0478cac2827c75a198c09cb17bf"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/PhimHDC.cs3": {
+    "name": "PhimHDC",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 161799,
+    "fileHash": "sha256-950b92a25f21ada3302b74abf129ce2649ad11a1ad1be1d2f07a89859fdfb99d"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/PhimNgan.cs3": {
+    "name": "PhimNgan",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 79075,
+    "fileHash": "sha256-f4c821493f447b3650e6a7f3914eb92eaedc7f41cc4f81c673e8d250e46c191e"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/PhimSea.cs3": {
+    "name": "PhimSea",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 71266,
+    "fileHash": "sha256-553f20d8137b516f14b6841de568aa641687b9226b2dc53a4b90b3ff64e2ce87"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/RoPhim.cs3": {
+    "name": "RoPhim",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 71934,
+    "fileHash": "sha256-25df90e3f9a1ddd4275bc1f6a9c8b5d1a3b0c77cb2397c130934a4c704350e00"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/Sieutamphim.cs3": {
+    "name": "Sieutamphim",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 75933,
+    "fileHash": "sha256-819b8f964fb5ab89e6bb1de8b5294c341f47257a230bc70c1b8d416c33f48d07"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/VSMOV.cs3": {
+    "name": "VSMOV",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 80809,
+    "fileHash": "sha256-7db98acfc00aca9731b128af0dc4343242b3338aa63616d355e432b25dc77540"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/Xem20.cs3": {
+    "name": "Xem20",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 110306,
+    "fileHash": "sha256-fce5db010979bafdb971d52564a22db1af8efc54001187a3b48f3e0fff4d7c58"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/Yanhh3d.cs3": {
+    "name": "Yanhh3d",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 83365,
+    "fileHash": "sha256-fbe4a1f9b067d40abc28b7155ba38837a199d5b8b01f418bdeb671103fe99194"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/nsfw/BokepIndo.cs3": {
+    "name": "BokepIndo",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 28006,
+    "fileHash": "sha256-a6d5530f0a3cf1552c2ae54d4f0ffc0c7dcf3d5a36a07bb1d428ef3b12ad8eb3"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/nsfw/Eporner.cs3": {
+    "name": "Eporner",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 13278,
+    "fileHash": "sha256-41f90600750788b0e2ffb0ab79e5db1d80d9dd9624653e846760e374a32e4f71"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/nsfw/Fullxcinema.cs3": {
+    "name": "Fullxcinema",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 10319,
+    "fileHash": "sha256-36a20b73361fa58b75a029f8f259ea1e850f6a9e539bbf53a5adcac8ab9cb2a6"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/nsfw/HentaiCity.cs3": {
+    "name": "HentaiCity",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 14955,
+    "fileHash": "sha256-293d91d59b2b663742718e4fe8c67faed631861823e71d70da7e5e4197e29be4"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/nsfw/HentaiHaven.cs3": {
+    "name": "HentaiHaven",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 28796,
+    "fileHash": "sha256-4f9439b7b52efc310f01c43ffc076ead056df35e6e2fd567e57283c8cfba3b34"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/nsfw/HentaiZ.cs3": {
+    "name": "HentaiZ",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 23019,
+    "fileHash": "sha256-d0d3a6fc505df945e525e51ea9f14a23958ec7c2731bac01cebdf3cdef5d31b0"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/nsfw/Heovl.cs3": {
+    "name": "Heovl",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 26030,
+    "fileHash": "sha256-052e6f2462685736b6d9d95fbb25eb55a1151ff2bf3dbcbd302c061121b28c76"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/nsfw/JavHDz.cs3": {
+    "name": "JavHDz",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 15211,
+    "fileHash": "sha256-27f5c0a0042036336ba6d71aff3000bcc90de880184e98e3d81017e83e31b840"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/nsfw/JavSubIdn.cs3": {
+    "name": "JavSubIdn",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 19175,
+    "fileHash": "sha256-39ac5290d23d44c5f2b2392a060f46e2484063bc5438bf41d0f7a10f08e6c292"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/nsfw/KingBokep.cs3": {
+    "name": "KingBokep",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 13092,
+    "fileHash": "sha256-9108cf270ad3602af90af99d6b8de6de06ac991f3d8f4d7799624bd0486b2fe7"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/nsfw/MissAV.cs3": {
+    "name": "MissAV",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 14383,
+    "fileHash": "sha256-4ae9828c55626f6d94325d3d1d5149c51cd5383521a42c1506c278009fe3ddcc"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/nsfw/PerfectGirls.cs3": {
+    "name": "PerfectGirls",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 17877,
+    "fileHash": "sha256-f4480e20788a79df9f4d3fa9859a6d26019e9055c597676afb37d7a228d36272"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/nsfw/PornDos.cs3": {
+    "name": "PornDos",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 15381,
+    "fileHash": "sha256-7274ed360e09fe6f92e59c923539d2258c174ceb8b81ebcdcd3a55a9164d86f3"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/nsfw/Pornhub.cs3": {
+    "name": "Pornhub",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 11666,
+    "fileHash": "sha256-02284da208a68d1b27c32be431def1bf04ccc7f67e6e8a1bfe16b37c444b1f8b"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/nsfw/R34Video.cs3": {
+    "name": "R34Video",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 13931,
+    "fileHash": "sha256-f06638e3ae27b2a61cf019899bdbcadf16ded59765a0beb5509e395e9ebca9f1"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/nsfw/Redtube.cs3": {
+    "name": "Redtube",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 16383,
+    "fileHash": "sha256-2b375d5776ca68d66bb57968335d973f52a998178253f8082afe6ec27354e88c"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/nsfw/Sextb.cs3": {
+    "name": "Sextb",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 16165,
+    "fileHash": "sha256-7c37228898448f57191f7be9ed146b32fe6cf94c9ae9519e3384fee2907593e4"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/nsfw/Sextop1.cs3": {
+    "name": "Sextop1",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 13163,
+    "fileHash": "sha256-da2447d8c7b8e5a03290d3c7ab44ccb8d9b150acec6732a42fa6ce694a9d5ee0"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/nsfw/SexxTrungQuoc.cs3": {
+    "name": "SexxTrungQuoc",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 10201,
+    "fileHash": "sha256-14936b8466e3b2a6a75cd204bca0323312d8f2f41a19c27da09dea0c25e5dd2e"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/nsfw/Spankbang.cs3": {
+    "name": "Spankbang",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 12437,
+    "fileHash": "sha256-01a0755416f88708c58b7ff20769ce2bd627c095e7b5364665dadc398bccc5fe"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/nsfw/SupJav.cs3": {
+    "name": "SupJav",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 11337,
+    "fileHash": "sha256-63a7d38a6e6e25a0f75c529ebebc43f3bd0755e394ab0396587976fc02888248"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/nsfw/VeoHentai.cs3": {
+    "name": "VeoHentai",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 13600,
+    "fileHash": "sha256-04916a8862daaf84a62682556f01e0965e40bc326a08aef4029fe4826e3fee3d"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/nsfw/Vlxx.cs3": {
+    "name": "Vlxx",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 20063,
+    "fileHash": "sha256-654e91ce150c22f05edfd17580ea23c7db940d61b0a317271e5dc08dcc79af1d"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/nsfw/WatchHentai.cs3": {
+    "name": "WatchHentai",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 15701,
+    "fileHash": "sha256-982c0e4a17eb64a5428c48064567af8c0630947e455eca2a89f3f0589741c046"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/nsfw/WowXXX.cs3": {
+    "name": "WowXXX",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 12273,
+    "fileHash": "sha256-9da03fc5b08b8b31426df8f1bf73a5ad470e22315fcd3497336ec39e8b6face1"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/nsfw/Xhamster.cs3": {
+    "name": "Xhamster",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 30824,
+    "fileHash": "sha256-ab5ea9be481f143828ddc308edd20c09f7f7f21343add43b4dc77cf0391703bb"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/nsfw/Xnhau.cs3": {
+    "name": "Xnhau",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 22535,
+    "fileHash": "sha256-4dc2612449a5a24d9232b0f0d8864cd444a6f6cf8cf36ea4f38ec307e761cb8e"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/nsfw/Xnxx.cs3": {
+    "name": "Xnxx",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 26252,
+    "fileHash": "sha256-f117041715d37023f871f26c0641413ea49b13c6b41039f010829bbe5394fa3f"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/nsfw/XpornTo.cs3": {
+    "name": "XpornTo",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 10297,
+    "fileHash": "sha256-e64d8f65e097244a8f608a9944bd9cb856ffa354fd7bb75aef6107d29b1e5111"
+  },
+  "https://gitlab.iplusus.com/sodium/lunos/raw/branch/nsfw/Xvideos.cs3": {
+    "name": "Xvideos",
+    "source": "Discovered: qnhouu/qnhouu.github.io",
+    "available": true,
+    "fileSize": 15618,
+    "fileHash": "sha256-b9c31f89cec16ec2c42fb44eecd8c8b3691f6d4a3c0a283dc5be21a449eaab4e"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/3isk.cs3": {
+    "name": "3isk",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 31166,
+    "fileHash": "sha256-c94b00a5faf005851769037c2f2158117fdcf0faa015a52ba42beab05aa2f8aa"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/5TV.cs3": {
+    "name": "5TV",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 37304,
+    "fileHash": "sha256-f995405fd4dbdaac21b9d0eb0059dc3af2d9f1064b35d502ee330182126eae7d"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Aflaam.cs3": {
+    "name": "Aflaam",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 15484,
+    "fileHash": "sha256-e20404da8384e7f5873f682a1908181751db574df035b607966dfb4acbd849b0"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Aia2tv%202.cs3": {
+    "name": "Asia2tv 2",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 25322,
+    "fileHash": "sha256-ad0a5830db004c19eaa71775c25eba00eeb743564121ff19d677017c8051c499"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Akwam.cs3": {
+    "name": "Akwam",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 30590,
+    "fileHash": "sha256-50f9777349cb0a40cd1cb60bca18efd1b3d82191f375810d4670ed79ba728843"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Alooytv.cs3": {
+    "name": "Alooytv",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 17951,
+    "fileHash": "sha256-25391a3382ff5c9e3b19612795ee15d825991b027ff175e3b45362409e4d8497"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Anim3rb.cs3": {
+    "name": "Anime3rb",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 29742,
+    "fileHash": "sha256-60549f8a6def2dc2455c6d2aba476104ca676e7c935d09e6f8e41ca6a3d51d67"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Anime-Phoenix.cs3": {
+    "name": "Anime-Phoenix",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 43522,
+    "fileHash": "sha256-d3f0c1e3ad811774615c40c7bb88cadd34bc56118020090b3605e7b5c57ac6a6"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Anime4up.cs3": {
+    "name": "Anime4up",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 193556,
+    "fileHash": "sha256-c4eed860f38597823cb2feb4da00f1c18b0551623efbc23311435b09d27b6ec5"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Animerco.cs3": {
+    "name": "Animerco",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 91390,
+    "fileHash": "sha256-970322f4969467c943711c3a257657684dac3a191743d3efde76687a0257e07b"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Animewitcher.cs3": {
+    "name": "AnimeWitcher",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 41331,
+    "fileHash": "sha256-760a015a4bcaba38eb6394c5908798a832ef26f4b28e1472468d5b7bb602b87a"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Bristege.cs3": {
+    "name": "Brstej",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 30187,
+    "fileHash": "sha256-8812f5dbe5fe5dd926a90dab1fe47c298d79ab5641b25e48cb3cb27204e5881c"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Carateen.cs3": {
+    "name": "Carateen",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 24316,
+    "fileHash": "sha256-2c790fea78a85cfe39aa99016f638b98669d97e657c2cb27c527663622e54dfc"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Cee.cs3": {
+    "name": "Cee (🇮🇶)",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 47031,
+    "fileHash": "sha256-ba0b10a5996a1de5cbf2a072efff564dad504ad10eebc503309e64b1a0af3176"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Cimalight.cs3": {
+    "name": "Cimalight",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 159133,
+    "fileHash": "sha256-702532c7e59618ce7aabfd35a3b69b41a79525b57b1b365a08303e2ee9aa0226"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Cimatn.cs3": {
+    "name": "Cimatn",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 38289,
+    "fileHash": "sha256-01d07587d4762b13f124ca7b4350f8c79c7ad4ef5b919f3d9ad4557b7d053ea9"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Egy.cs3": {
+    "name": "EgyWatch",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 53097,
+    "fileHash": "sha256-5b904ae7bb6d4665df5452c2772d98aa0cbb06981e911f39b16872eee9f573a2"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Egydead.cs3": {
+    "name": "Egydead",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 194375,
+    "fileHash": "sha256-1c1c31fc1338d3439a90aacb6198326831a3e7af4d52e7aef5b14f30d0397b05"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Elif.cs3": {
+    "name": "Elif",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 31058,
+    "fileHash": "sha256-9bd1f22bd17cc965822d7632a06ce1bd05abfb0912f4197a6f8bd26f35bee06b"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Krmzy.cs3": {
+    "name": "Krmzy",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 29631,
+    "fileHash": "sha256-2cf8fd4fdd8840bd3e785c07fb43e00f2cfb45f3a6201304549c9a07efacddac"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/LarozaTv.cs3": {
+    "name": "LarozaTv",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 157957,
+    "fileHash": "sha256-4962ce93dc999ca22383227a1a8f98938892fcaada11f1292b4929f6a8ea2878"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Lodynet.cs3": {
+    "name": "LodyNet",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 44495,
+    "fileHash": "sha256-79a853a9b5a84ead13bc7ee474d2acf58c734758c4ab0741d98300b6539fdf2e"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/MyCimaProvider.cs3": {
+    "name": "Mycima",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 171325,
+    "fileHash": "sha256-9f60e9c323d36a8cc86db3a5d588991b562d6af20117a617ec60d19c1da8b446"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Rate.cs3": {
+    "name": ".Extension Rating تقييم الاضافات",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 37121,
+    "fileHash": "sha256-f6a5142e72c662cdc1b113081106c346bf3242126631f85975c018d23e25c44c"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Replaymatch.cs3": {
+    "name": "FullMatchShows",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 29843,
+    "fileHash": "sha256-61427b517db172d63aef953b3c3a6e4389404724d682fabe32cece0d60047407"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Shahidwbas.cs3": {
+    "name": "Shahidwbas",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 18361,
+    "fileHash": "sha256-07da67cd795d17b5b8189cfdfb544b429563260c6182397ccdb2244f193a622d"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Syria-live.cs3": {
+    "name": "Syrialive",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 41562,
+    "fileHash": "sha256-8fac8b28666c1bdfd69338b78c7c9fe4c0759042b65cb9ba99103b3f4a1c20e8"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/TVgarden.cs3": {
+    "name": "TVgarden(Famelack)",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 15574,
+    "fileHash": "sha256-38414688be7f033ced09e830028b4f488d4432b1831b4b5bc6bc62dc0b91ebb9"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Topcinema.cs3": {
+    "name": "TopCinema",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 30280,
+    "fileHash": "sha256-df67b3c8f47a04bcf892d54bc794507ee0998a46d710d0c4046a2c2bf7e456a2"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/TukTukcima.cs3": {
+    "name": "Tuktukcima",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 42931,
+    "fileHash": "sha256-c3269d7f149e53773adb026be70248cb9f88581f1eb9a7df8d670057e7bd1a31"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/TuniflexBlog.cs3": {
+    "name": "TuniflexBlog",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 32888,
+    "fileHash": "sha256-ef58a260d9e8e4f3871aaa19b746f8f4c62e314b5a6d498905137e39d03ccdde"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Tuniflix.cs3": {
+    "name": "Tuniflix",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 26298,
+    "fileHash": "sha256-3e662928ff7f2dbd2c50f8050fc59caad288bad8112921b9a20639a59d9a4c6a"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Wecima.cs3": {
+    "name": "WeCima",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 163420,
+    "fileHash": "sha256-89a52544b366ba42e53cd85ce5e8ecff604e9775dcb6531c160558b1c6178ad7"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Witanime.cs3": {
+    "name": "Witanime",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 96200,
+    "fileHash": "sha256-eff5c5c9b9fabbbd3935ef4238393ec4619ae1b21d206dd6350cb3faefe43be0"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Yacintv.cs3": {
+    "name": "Yacintv",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 34864,
+    "fileHash": "sha256-f25c1ba468fb7b8889a6df4bfef817ebb229653dc18739b47fcbff3f0baa1aec"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/cinemana.cs3": {
+    "name": "Shabakaty Cinemana (🇮🇶)",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 54241,
+    "fileHash": "sha256-c3b37258990e4e349bb7d7bb1883d3ff4b0fafca29c66f45a7fb272ab41c29ed"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/dima-toon.cs3": {
+    "name": "Dima toon",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 19812,
+    "fileHash": "sha256-cc92b98d7eb1eac19ef9c450363ec88fc881ad2deb36aa51a93ae48d3ab45b85"
+  },
+  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/eseek.cs3": {
+    "name": "Eshek",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 37973,
+    "fileHash": "sha256-bc8d81c7d4c3ee8aa2420fddabf756664b60242fbc10aa508f90e4c0c7d4a216"
+  },
+  "https://raw.githubusercontent.com/FlummoxGamer/FLUMMOX-Repo/builds/BingeCloud.cs3": {
+    "name": "BingeCloud",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 371315,
+    "fileHash": "sha256-c84564962d2a77ef6896fc54584469eadcf7105ef30a5b1bbfd1d3eb7856df48"
+  },
+  "https://raw.githubusercontent.com/FlummoxGamer/FLUMMOX-Repo/builds/Otakutsu.cs3": {
+    "name": "Otakutsu",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 93568,
+    "fileHash": "sha256-e05583b02423bd3168d472724eca636c3fd14846b2e31440b61b87735b80be4e"
+  },
+  "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/AnimeWorld.cs3": {
+    "name": "AnimeWorld",
+    "source": "Discovered: GD2021/CDEScript",
+    "available": true,
+    "fileSize": 14772,
+    "fileHash": "sha256-8fb4095e7b24f449d1bdb6425cd17241003b59f295b0f93ade6fccc801410a06"
+  },
+  "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Movix.cs3": {
+    "name": "Movix",
+    "source": "Discovered: GD2021/CDEScript",
+    "available": true,
+    "fileSize": 214751,
+    "fileHash": "sha256-ab5fa7ec74f997a736d4b54712ff33f10b65ae60db171a583110dbff75ef47ad"
+  },
+  "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Wcoflix.cs3": {
+    "name": "Wcoflix",
+    "source": "Discovered: GD2021/CDEScript",
+    "available": true,
+    "fileSize": 23834,
+    "fileHash": "sha256-8f2556de6d18188f43070de47bd4fd5177282e9f58642530083d66d1ca06e4a4"
+  },
+  "https://raw.githubusercontent.com/Kraptor123/cs-kraptor/builds/AsyaAnimeleri.cs3": {
+    "name": "AsyaAnimeleri",
+    "source": "Discovered: GD2021/CDEScript",
+    "available": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://raw.githubusercontent.com/Kraptor123/cs-kraptor/builds/DiziAsya.cs3": {
+    "name": "DiziAsya",
+    "source": "Discovered: GD2021/CDEScript",
+    "available": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://raw.githubusercontent.com/Kraptor123/cs-kraptor/builds/DiziKorea.cs3": {
+    "name": "DiziKorea",
+    "source": "Discovered: GD2021/CDEScript",
+    "available": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://raw.githubusercontent.com/Kraptor123/cs-kraptor/builds/FilmEkseni.cs3": {
+    "name": "FilmEkseni",
+    "source": "Discovered: GD2021/CDEScript",
+    "available": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://raw.githubusercontent.com/Kraptor123/cs-kraptor/builds/KraptorPlus.cs3": {
+    "name": "KraptorPlus",
+    "source": "Discovered: GD2021/CDEScript",
+    "available": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://raw.githubusercontent.com/Kraptor123/cs-kraptor/builds/SetFilmIzle.cs3": {
+    "name": "SetFilmIzle",
+    "source": "Discovered: GD2021/CDEScript",
+    "available": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://raw.githubusercontent.com/Kraptor123/cs-kraptor/builds/SineWix.cs3": {
+    "name": "SineWix",
+    "source": "Discovered: GD2021/CDEScript",
+    "available": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://raw.githubusercontent.com/Mochizhouuu/MochiExt/builds/Anichin.cs3": {
+    "name": "Anichin",
+    "source": "Discovered: Mochizhouuu/MochiExt",
+    "available": true,
+    "fileSize": 37143,
+    "fileHash": "sha256-8c718c42c9a9ef10b2b4e7216477b5950211093d2571d61ecfc611e1f76804e4"
+  },
+  "https://raw.githubusercontent.com/Mochizhouuu/MochiExt/builds/Animexin.cs3": {
+    "name": "AnimeXin",
+    "source": "Discovered: Mochizhouuu/MochiExt",
+    "available": true,
+    "fileSize": 39558,
+    "fileHash": "sha256-84b162bf6ec802340799cd07b1ba2f37e9711f8fe43e26e479f1ee4239895386"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/AniKoto.cs3": {
+    "name": "AniKoto",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 66384,
+    "fileHash": "sha256-5ce4df1afde0bff6ebb41926c9ef1b70293117d1b50e9045315ef23d2cfebc03"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/AnimeSuge.cs3": {
+    "name": "AnimeSuge",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 61602,
+    "fileHash": "sha256-acfe5a662986414530adf3f4c03e69f5a83598a1bbfde7370c2821f4bf785ba9"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CNC%20Verse%20Mobile.cs3": {
+    "name": "CNC Verse Mobile",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 100194,
+    "fileHash": "sha256-7a68bbe1c984cd73b2c52867a8dba5ca2d67f87861c399e8f67a7908c85cbad0"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CNC%20Verse.cs3": {
+    "name": "CNC Verse",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 95033,
+    "fileHash": "sha256-7163e5cf6c0653b796af364045e86fcb075ec2d532dca502aeba1d9040aae7e6"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CastleTvProvider.cs3": {
+    "name": "CastleTvProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 88396,
+    "fileHash": "sha256-c73c67b7443f3264cf9ee4bce79091e25e222362bbe15fe42ec6aed9f388fdf7"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CineDozeProvider.cs3": {
+    "name": "CineDozeProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 109753,
+    "fileHash": "sha256-968fc75bc82fb094e5d1dca9861f1c7675486fe3966b90ee0dd150b8cb860ad0"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CineTvProvider.cs3": {
+    "name": "CineTvProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 60105,
+    "fileHash": "sha256-13780c3526a4805a7e28eb8aa219f0baf3d12fca47ddb0d5c2d5e94a5b36e741"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CineVoodProvider.cs3": {
+    "name": "CineVoodProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 120482,
+    "fileHash": "sha256-55c38e454ddd436726245f731ba78b0846778002813f2d6a97bdbd40d5bd8462"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/ClownIPTVProvider.cs3": {
+    "name": "ClownIPTVProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 42754,
+    "fileHash": "sha256-3fb6c407392733b6294355ad2483bc4320535243df71c1b4c4bd12f66c150329"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CricifyProvider.cs3": {
+    "name": "CricifyProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 117801,
+    "fileHash": "sha256-422c6458a196043b6816496b7bb30da90ffc3f7f3b7ed1d8d087cc91d48b336d"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/DaddyLiveProvider.cs3": {
+    "name": "DaddyLiveProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 73704,
+    "fileHash": "sha256-65e96c1260fcf23db35155f5c8934a5eaeefb9732a3a8adcfca57800bf4eb1f1"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/DesiSerialsProvider.cs3": {
+    "name": "DesiSerialsProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 59458,
+    "fileHash": "sha256-c4fac416454e861ede1c55ff0900b2bbaf56b8e3e9f0f351fa7986d8e6cc23cc"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/DoFlixProvider.cs3": {
+    "name": "DoFlixProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 98984,
+    "fileHash": "sha256-9861bea92fb9545549955e2d6cb92888c72d0bb606cc0f1f509f9b09344fec54"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/EasyPlayProvider.cs3": {
+    "name": "EasyPlayProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 74459,
+    "fileHash": "sha256-de00e35b8508a1fc4907a2ac9afa9de4866949838a136d66d64e913f17097553"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/EinthusanProvider.cs3": {
+    "name": "EinthusanProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 40185,
+    "fileHash": "sha256-39a69881966cbb1fdd2e0a9cbc2bde9769f299a1bf911216fc5cfd8f0e8e2add"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/GoldenAudiobook.cs3": {
+    "name": "GoldenAudiobook",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 38105,
+    "fileHash": "sha256-c50fb21075caec65763ace2fd6f1c03865d233d369449ad944c0253a10b3b2c2"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/HDrezkaProvider.cs3": {
+    "name": "HDrezkaProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 67029,
+    "fileHash": "sha256-be713d0cee8feac0332d430c615ef6c73d113e076f9fb08ee8c44cb74df8ac57"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/JioTVPlusProvider.cs3": {
+    "name": "JioTVPlusProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 60612,
+    "fileHash": "sha256-1bd6a043a951bf5988bbbee6f18ffc10805ddc66a90a51eb5c04955ba262d8a8"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/LibriVoxAudiobook.cs3": {
+    "name": "LibriVoxAudiobook",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 36251,
+    "fileHash": "sha256-3e249f8af9a558b80549295bceabc4c7e7494414a520702bd1949b81d18c6031"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/LivXowProvider.cs3": {
+    "name": "LivXowProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 127885,
+    "fileHash": "sha256-f2055853524260c5a8679b7091486a2ab435beefb9cf0cfbaa5405e2d82cdc53"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/M3UPlaylistPlayerProvider.cs3": {
+    "name": "M3UPlaylistPlayerProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 65759,
+    "fileHash": "sha256-514ebc2e96c3ef7ba22db1088f19e70a42b0eb65313096ecd38427256fc6c74e"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MLSBDProvider.cs3": {
+    "name": "MLSBDProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 118796,
+    "fileHash": "sha256-7a0fe52dedd546eb0b2df5c16c2e0cd08dd8bcd791ec083df6c62b26236de5a4"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MovieBoxProviderIN.cs3": {
+    "name": "MovieBoxProviderIN",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 93561,
+    "fileHash": "sha256-33e5375e2ab72bbac7d8cad431157c829155a417aab79439bbd6d926d24aaf6d"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MovieLinkBDProvider.cs3": {
+    "name": "MovieLinkBDProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 64686,
+    "fileHash": "sha256-0aed7f8078304190bf60d0b41870188230131e1bcce9b4ecb8dfe3983d4fcb64"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MoviePlusProvider.cs3": {
+    "name": "MoviePlusProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 88733,
+    "fileHash": "sha256-32bd76961660cbfbfe806b4ad19945ec283381c0127ed6bd0e5e236efa147704"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MoviezwapProvider.cs3": {
+    "name": "MoviezwapProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 40232,
+    "fileHash": "sha256-5d8fae1c94925bff9dadc1bc7a060f41f6b20d44373bf073dfb70beb4680f4f3"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/NTVProvider.cs3": {
+    "name": "NTVProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 80920,
+    "fileHash": "sha256-262b0619dfe6a19300301973e3d50f2e34446389dd7c5cb4cbd793e7e1540ee8"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/PPVProvider.cs3": {
+    "name": "PPVProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 61578,
+    "fileHash": "sha256-3c09ce84cac4cfc589ad983ef05b57090edebb6f2aaeecaf1b65607c09953c70"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/PikashowProvider.cs3": {
+    "name": "PikashowProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 82155,
+    "fileHash": "sha256-d66b55f33700d2ca203e81a216b8af2652f69f8ce1925afb1656ec63d5173806"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/PlayFyProvider.cs3": {
+    "name": "PlayFyProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 107980,
+    "fileHash": "sha256-3035053ba05a11b65e2a6473adff668513f26f12daacceb28e283eb708564d1d"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/PlayZTVProvider.cs3": {
+    "name": "PlayZTVProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 118938,
+    "fileHash": "sha256-d86ed58c984a19128a5d4e138b039b870ac4e1b760b3aa1b8499f1a0fe1eb10b"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/RadioIndiaProvider.cs3": {
+    "name": "RadioIndiaProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 36367,
+    "fileHash": "sha256-682268c0e0864c2dda9d8660e1265f3d794cb244b5ca4c930d634aaebef55f03"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/Rtally.cs3": {
+    "name": "Rtally",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 111339,
+    "fileHash": "sha256-8615e9594354d9d68bfd7fe588279552f50f78ce2974f565091aee4fea0c3f73"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/SKTechProvider.cs3": {
+    "name": "SKTechProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 125972,
+    "fileHash": "sha256-28cbd8c39151920fff25c745d3dfde13a214e431872ce53b39a36defb048563a"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/SonyLIVProvider.cs3": {
+    "name": "SonyLIVProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 55704,
+    "fileHash": "sha256-210cac2137bb3fb5baab7996a764714253db342e956e6ccdd1898f0fc305b4ad"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/SportzxProvider.cs3": {
+    "name": "SportzxProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 123794,
+    "fileHash": "sha256-814950e65834e929d8d3eb66fa4c50223bbd9c3c786188a3ba934d4e185d6ab4"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/StreamFlixProvider.cs3": {
+    "name": "StreamFlixProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 65097,
+    "fileHash": "sha256-db03d09c0ad9035dd2ff0a174e15afde88eeca3f0984854fbcb13537d170ec44"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/SubscriptionManager.cs3": {
+    "name": "SubscriptionManager",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 38834,
+    "fileHash": "sha256-8704088ea468c56d8c9b3211fd12c7b3d8bf4b20db0423be07d7bacf49572ade"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/TamilDhoolProvider.cs3": {
+    "name": "TamilDhoolProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 53393,
+    "fileHash": "sha256-c7208632f75868e5adc5b0dc1bcf2357e9fe5826dc22eb1e35a9073d75ccd435"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/TamilUltraProvider.cs3": {
+    "name": "TamilUltraProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 35499,
+    "fileHash": "sha256-9a5d959417b1877695b8507a662f074c9cac501ce1efe98a3cc5545bccad1c8a"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/Tamilian.cs3": {
+    "name": "Tamilian",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 38316,
+    "fileHash": "sha256-693426348095c8b59ab1b52717f6407961989972b432ad8e4706405f7ee87897"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/VegaMoviesProvider.cs3": {
+    "name": "VegaMoviesProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 63242,
+    "fileHash": "sha256-9c948bed9c142bdcd2f14bf5586c17159e92179738590bbaa2490bd13dcfa43b"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/Watch32.cs3": {
+    "name": "Watch32",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 48276,
+    "fileHash": "sha256-370ff58df1d1b1aad25d50d748a59eb1b54e399d8b12b28289925e0049d7b76f"
+  },
+  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/XonProvider.cs3": {
+    "name": "XonProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 63369,
+    "fileHash": "sha256-4a1474b52b790646d88626856feb1f34aa7f549b0f3e7ded19887b338cf12c20"
+  },
+  "https://raw.githubusercontent.com/Reflex755/ReflexRepo/builds/DiviCast.cs3": {
+    "name": "DiviCast",
+    "source": "Discovered: GD2021/CDEScript",
+    "available": true,
+    "fileSize": 36866,
+    "fileHash": "sha256-260918fb7e4353e0f323ec0b92cec5436a80d136a12d055ad04b07e8db5540e7"
+  },
+  "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/Bollyflix.cs3": {
+    "name": "Bollyflix",
+    "source": "Discovered: AaronStoneA113/my-cloudstream-repo",
+    "available": true,
+    "fileSize": 38129,
+    "fileHash": "sha256-507b486b195b98903b0cec0fca811c27fdff6cf200f6f94a662c64dd8abe0e59"
+  },
   "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/CineStream.cs3": {
     "name": "CineStream",
-    "source": "WioCinema",
+    "source": "Discovered: AaronStoneA113/my-cloudstream-repo",
     "available": true,
     "fileSize": 695013,
     "fileHash": "sha256-30dc643628702d6b2fe139339e59996783c95a0c1d41efe0a31872ae4d10908b"
@@ -790,6 +2086,55 @@
     "fileSize": 181013,
     "fileHash": "sha256-0512185930a054789a25b0daad7cefa8814a756f060595eb01700751baa38dd5"
   },
+  "https://raw.githubusercontent.com/alozfudi/tes1/5ec6676458fa1d93d25b8d528fb4ea2fd079197a/tes3-v4.cs3": {
+    "name": "tes3",
+    "source": "Discovered: alozfudi/tes1",
+    "available": true,
+    "fileSize": 33939,
+    "fileHash": "sha256-bd9e19c1c2bc312a627cf38b1633aa5d7286e29ff40ab2a2b5946f5800c1f4d8"
+  },
+  "https://raw.githubusercontent.com/alozfudi/tes1/main/tes1-v9.cs3": {
+    "name": "tes1",
+    "source": "Discovered: alozfudi/tes1",
+    "available": true,
+    "fileSize": 35641,
+    "fileHash": "sha256-ad8b6180bc63d5016ab2b3eb3be392d5c07e855ff3520fb2eafebc2d2de5c822"
+  },
+  "https://raw.githubusercontent.com/alozfudi/tes1/main/tes2-v3.cs3": {
+    "name": "tes2",
+    "source": "Discovered: alozfudi/tes1",
+    "available": true,
+    "fileSize": 23819,
+    "fileHash": "sha256-1b9adcb40744c792bc6d3b627f6661fe6fe9808d68d2f893345eda2fe48891f1"
+  },
+  "https://raw.githubusercontent.com/arasif10/cloudstream-extensions/builds/DesiDubAnime.cs3": {
+    "name": "DesiDubAnime",
+    "source": "Discovered: arasif10/cloudstream-extensions",
+    "available": true,
+    "fileSize": 46933,
+    "fileHash": "sha256-639e82f3ae56aa55a7f69983f0996c18ec862d7b61240edcb45b47fe9a5101db"
+  },
+  "https://raw.githubusercontent.com/arasif10/cloudstream-extensions/builds/MovieBox.cs3": {
+    "name": "MovieBox",
+    "source": "Discovered: arasif10/cloudstream-extensions",
+    "available": true,
+    "fileSize": 97574,
+    "fileHash": "sha256-0efc3e88dded63eda011e53f52db2f56ecadb3b2bbef80d274231ff416ec7f94"
+  },
+  "https://raw.githubusercontent.com/arasif10/cloudstream-extensions/builds/MyAnimes.cs3": {
+    "name": "MyAnimes",
+    "source": "Discovered: arasif10/cloudstream-extensions",
+    "available": true,
+    "fileSize": 28207,
+    "fileHash": "sha256-49c425641c96ba386c47f6290506fa55ea6e2069d6cdbc58dcb545fa4206e593"
+  },
+  "https://raw.githubusercontent.com/arasif10/cloudstream-extensions/builds/ReAnime.cs3": {
+    "name": "ReAnime",
+    "source": "Discovered: arasif10/cloudstream-extensions",
+    "available": true,
+    "fileSize": 50389,
+    "fileHash": "sha256-9328afbd8e74ee32bc44aad97fb5d1274774c532e29e22b670197aa9b01d7478"
+  },
   "https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/ArcanaAnyShort.cs3?v=3e16234fefbe25ba6d21ad0ec355140dce1b007e9e5d19e5c03dbd7048435471": {
     "name": "(Arcana Drama) AnyShort",
     "source": "ArcanaDrama",
@@ -1020,6 +2365,2103 @@
     "available": true,
     "fileSize": 17160,
     "fileHash": "sha256-0c01871e93e56bf3866c877f2626e9e62a1e3c88e0c0441794670b085f624a31"
+  },
+  "https://raw.githubusercontent.com/dipender98/Indflix/builds/IndStream.cs3": {
+    "name": "IndStream",
+    "source": "Discovered: AaronStoneA113/my-cloudstream-repo",
+    "available": true,
+    "fileSize": 557364,
+    "fileHash": "sha256-d5c0a65994ab8f49df4ac52904c4b19ccffe82657d218fb022cd8e15b65c239d"
+  },
+  "https://raw.githubusercontent.com/dipender98/Indflix/builds/Vegamovies.cs3": {
+    "name": "Vegamovies",
+    "source": "Discovered: AaronStoneA113/my-cloudstream-repo",
+    "available": true,
+    "fileSize": 51724,
+    "fileHash": "sha256-b2c74cb6e4d3e34f8de843adab3e2367543d62d623955d124eb01ddd7a2b1874"
+  },
+  "https://raw.githubusercontent.com/dreaming144/cruisr-builds/main/BareBackTube.cs3": {
+    "name": "BareBackTube",
+    "source": "Discovered: dreaming144/cruisr-builds",
+    "available": true,
+    "fileSize": 241784,
+    "fileHash": "sha256-5d1810be2d096038429e566466aa33b12b0b0a9311858b5d0a2bd474a6e882ef"
+  },
+  "https://raw.githubusercontent.com/dreaming144/cruisr-builds/main/BoyfriendTV.cs3": {
+    "name": "BoyfriendTV",
+    "source": "Discovered: dreaming144/cruisr-builds",
+    "available": true,
+    "fileSize": 237791,
+    "fileHash": "sha256-0c5edd292e00f911719e96feaa2dea8d653ba2e5e55a83a9ef0f122bcd4c8499"
+  },
+  "https://raw.githubusercontent.com/dreaming144/cruisr-builds/main/EPornerGay.cs3": {
+    "name": "EPornerGay",
+    "source": "Discovered: dreaming144/cruisr-builds",
+    "available": true,
+    "fileSize": 241548,
+    "fileHash": "sha256-7143ef54aa144a948d98706f3fc9863a52267411675acbf87b1b0769cd2a2b69"
+  },
+  "https://raw.githubusercontent.com/dreaming144/cruisr-builds/main/Gay0Day.cs3": {
+    "name": "Gay0Day",
+    "source": "Discovered: dreaming144/cruisr-builds",
+    "available": true,
+    "fileSize": 237138,
+    "fileHash": "sha256-ce499184d88216e61c66305b211abdf333a936baf5b17f749b8a239d25c31b9a"
+  },
+  "https://raw.githubusercontent.com/dreaming144/cruisr-builds/main/GayMaleTube.cs3": {
+    "name": "GayMaleTube",
+    "source": "Discovered: dreaming144/cruisr-builds",
+    "available": true,
+    "fileSize": 238252,
+    "fileHash": "sha256-d54d9ac8e641f5395126c67a3939f36af5aee4430b8b25a83f3d07a8c7ab5eb9"
+  },
+  "https://raw.githubusercontent.com/dreaming144/cruisr-builds/main/GayStream.cs3": {
+    "name": "GayStream",
+    "source": "Discovered: dreaming144/cruisr-builds",
+    "available": true,
+    "fileSize": 235485,
+    "fileHash": "sha256-5a709f3fd1c96da4c5589b82ce6b37523846b748de403db678a8f7ce6ee9c307"
+  },
+  "https://raw.githubusercontent.com/dreaming144/cruisr-builds/main/HStream.cs3": {
+    "name": "HStream",
+    "source": "Discovered: dreaming144/cruisr-builds",
+    "available": true,
+    "fileSize": 246337,
+    "fileHash": "sha256-9be24c8db635dfdfc6d9740392d583589487a464982f094dfbc24912d705d965"
+  },
+  "https://raw.githubusercontent.com/dreaming144/cruisr-builds/main/Hanime.cs3": {
+    "name": "Hanime",
+    "source": "Discovered: dreaming144/cruisr-builds",
+    "available": true,
+    "fileSize": 253564,
+    "fileHash": "sha256-088827183fa7575da0dc8d9ce6d740601632500c0a353900ae240bf9cacf8d1d"
+  },
+  "https://raw.githubusercontent.com/dreaming144/cruisr-builds/main/HentaiMama.cs3": {
+    "name": "HentaiMama",
+    "source": "Discovered: dreaming144/cruisr-builds",
+    "available": true,
+    "fileSize": 244397,
+    "fileHash": "sha256-26e95734b11664a02c9c12452583cd35c4c0bf3ab0783d3dbc91080c36f573b0"
+  },
+  "https://raw.githubusercontent.com/dreaming144/cruisr-builds/main/Homo.cs3": {
+    "name": "Homo",
+    "source": "Discovered: dreaming144/cruisr-builds",
+    "available": true,
+    "fileSize": 240651,
+    "fileHash": "sha256-890d4dae0e17fa149d4d6def27fe2a0fc60351bb6654f834b4ffbfb947a6adbe"
+  },
+  "https://raw.githubusercontent.com/dreaming144/cruisr-builds/main/IceGayTube.cs3": {
+    "name": "IceGayTube",
+    "source": "Discovered: dreaming144/cruisr-builds",
+    "available": true,
+    "fileSize": 237789,
+    "fileHash": "sha256-8ab1a83373ae7cb8c820ac2a13e3487ad979bb424f26ed7df6e4948f67450fd8"
+  },
+  "https://raw.githubusercontent.com/dreaming144/cruisr-builds/main/JustTheGays.cs3": {
+    "name": "JustTheGays",
+    "source": "Discovered: dreaming144/cruisr-builds",
+    "available": true,
+    "fileSize": 237961,
+    "fileHash": "sha256-cb39d9a18a1d9be9874ba27a320bf684ada09d144f98d8937eed3606ea2d0341"
+  },
+  "https://raw.githubusercontent.com/dreaming144/cruisr-builds/main/MachoTube.cs3": {
+    "name": "MachoTube",
+    "source": "Discovered: dreaming144/cruisr-builds",
+    "available": true,
+    "fileSize": 236510,
+    "fileHash": "sha256-a6f53d55a4cf19af0e7133d27a7dc0aa220fc17e271055dbd4ecb2bc32a7a1eb"
+  },
+  "https://raw.githubusercontent.com/dreaming144/cruisr-builds/main/ManSurfer.cs3": {
+    "name": "ManSurfer",
+    "source": "Discovered: dreaming144/cruisr-builds",
+    "available": true,
+    "fileSize": 236701,
+    "fileHash": "sha256-420dd3a3e50e2e3d344b466b1957d63f941dfdcc301ce119a0d109de2a7dde96"
+  },
+  "https://raw.githubusercontent.com/dreaming144/cruisr-builds/main/SpankBangGay.cs3": {
+    "name": "SpankBang Gay",
+    "source": "Discovered: dreaming144/cruisr-builds",
+    "available": true,
+    "fileSize": 235675,
+    "fileHash": "sha256-1da31b206bea0332505f9f4fe01ae056e13c5089057ea571d91ebd85279c14d2"
+  },
+  "https://raw.githubusercontent.com/dreaming144/cruisr-builds/main/TNAFlix.cs3": {
+    "name": "TNAFlix",
+    "source": "Discovered: dreaming144/cruisr-builds",
+    "available": true,
+    "fileSize": 234818,
+    "fileHash": "sha256-27c055e8b5fdefbb926976a0e9b73cb256262c28e33ece775503d82dc74fc311"
+  },
+  "https://raw.githubusercontent.com/dreaming144/cruisr-builds/main/ThisVid.cs3": {
+    "name": "ThisVid",
+    "source": "Discovered: dreaming144/cruisr-builds",
+    "available": true,
+    "fileSize": 243710,
+    "fileHash": "sha256-d6b3868f2212809aa4468cb1e1032a0fd6de6cdd772495a95ce884d8d97a71e6"
+  },
+  "https://raw.githubusercontent.com/dreaming144/cruisr-builds/main/ThisVidster.cs3": {
+    "name": "ThisVidster",
+    "source": "Discovered: dreaming144/cruisr-builds",
+    "available": true,
+    "fileSize": 237924,
+    "fileHash": "sha256-16fb09e97654d9dd73540be516944b4e3b01f2d700460483e238d5e49beff897"
+  },
+  "https://raw.githubusercontent.com/dreaming144/cruisr-builds/main/XnxxGay.cs3": {
+    "name": "XNXX Gay",
+    "source": "Discovered: dreaming144/cruisr-builds",
+    "available": true,
+    "fileSize": 237460,
+    "fileHash": "sha256-d31ba182abeb83ebd03f7bd76809c6f3332b3b2a5da3436a594f6b53457a799c"
+  },
+  "https://raw.githubusercontent.com/dreaming144/cruisr-builds/main/XvideosGay.cs3": {
+    "name": "XvideosGay",
+    "source": "Discovered: dreaming144/cruisr-builds",
+    "available": true,
+    "fileSize": 240883,
+    "fileHash": "sha256-8307dcf98750824b037a8d3089ec42309d740439037e57f7c403f5c9ab0d572d"
+  },
+  "https://raw.githubusercontent.com/dreaming144/cruisr-builds/main/ZhenTube.cs3": {
+    "name": "ZhenTube",
+    "source": "Discovered: dreaming144/cruisr-builds",
+    "available": true,
+    "fileSize": 263934,
+    "fileHash": "sha256-6af256277836ce968e7b0a1425e578aa01d66e8a6503abd5dc2a6252be744a81"
+  },
+  "https://raw.githubusercontent.com/elhaoy8474-png/TestPlugins/builds/AhwakTV.cs3": {
+    "name": "AhwakTV",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 20992,
+    "fileHash": "sha256-5c7d686f844fe733bfb03b89813d967a6400eba55f356807310072add437219f"
+  },
+  "https://raw.githubusercontent.com/elhaoy8474-png/TestPlugins/builds/Asia2TV.cs3": {
+    "name": "Asia2TV",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 19277,
+    "fileHash": "sha256-4607ed2868e3bb61203d62d2cc78dda486141b5309bbff55fa59bdd010d4f565"
+  },
+  "https://raw.githubusercontent.com/elhaoy8474-png/TestPlugins/builds/CimaClub.cs3": {
+    "name": "CimaClub",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 21942,
+    "fileHash": "sha256-92f583a5ca55ad576554054ed020acaa415d85de7376f56ba3eaf5a3f8852a7b"
+  },
+  "https://raw.githubusercontent.com/elhaoy8474-png/TestPlugins/builds/FaselHD.cs3": {
+    "name": "FaselHD",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 66098,
+    "fileHash": "sha256-fc5ab4581fc616cb19cdc87f10720e0ddab3ee937ead80312348a21e89d88873"
+  },
+  "https://raw.githubusercontent.com/elhaoy8474-png/TestPlugins/builds/Viu.cs3": {
+    "name": "Viu",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 27386,
+    "fileHash": "sha256-baa1636c976ce4f32c1ad6d151901ca1c36462e00df5be02ae574365b8025dda"
+  },
+  "https://raw.githubusercontent.com/elhaoy8474-png/TestPlugins/builds/WeTV.cs3": {
+    "name": "WeTV",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 23305,
+    "fileHash": "sha256-e1df8da37067873b83e0a2f83c79f8c2ec5bafa36a73272b83c1f01508cc8a26"
+  },
+  "https://raw.githubusercontent.com/elhaoy8474-png/TestPlugins/builds/YouTube.cs3": {
+    "name": "YouTube",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 26048,
+    "fileHash": "sha256-151ae003b01991a8503fd3bcdafc226936e6c8567687972abf334f4a56563e1b"
+  },
+  "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/AriaOfSorrow.cs3": {
+    "name": "AriaOfSorrow",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 4511456,
+    "fileHash": "sha256-2f9d8387212d17fa06e674e0774acbd8b7e64e648e636e3314cae604e019513b"
+  },
+  "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/AvatarAirbender.cs3": {
+    "name": "AvatarAirbender",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 3111325,
+    "fileHash": "sha256-73b8179fb0a896e49ccb95905290967d7b1d912e854880974b01235a66c31e0c"
+  },
+  "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/Castlevania.cs3": {
+    "name": "Castlevania",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 159336,
+    "fileHash": "sha256-273209e7723415b84c0f95e59e1e15975647af2e9128310a71bb5fc1d63ec2ea"
+  },
+  "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/Contra.cs3": {
+    "name": "Contra",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 182275,
+    "fileHash": "sha256-256823f14a7568ce0cbec382cb15e5b503b763c17d3bbeb038a19f1cc7c5a924"
+  },
+  "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/DesertStrike.cs3": {
+    "name": "DesertStrike",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 2396453,
+    "fileHash": "sha256-0ae15aecc7261848a0a3e736f462ae9fd8a3bb98ee20f2e1afeba626649d0e59"
+  },
+  "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/Doom.cs3": {
+    "name": "Doom",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 3276326,
+    "fileHash": "sha256-ad8bae0a0cd60e936ae28d120f018d25e3fe24871b0aadae467b6604081df13a"
+  },
+  "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/FlappyBird.cs3": {
+    "name": "FlappyBird",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 139482,
+    "fileHash": "sha256-998f291e5e05bd192a7a409285fccdc9cc98ecaa546d80315d19c15193cb9bec"
+  },
+  "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/Game2048.cs3": {
+    "name": "Game2048",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 24226,
+    "fileHash": "sha256-f98d1d59ef05dbbd1f17e59e7749c5a408adc2bb900119cb287e107edd119352"
+  },
+  "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/JackieChan.cs3": {
+    "name": "JackieChan",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 2384148,
+    "fileHash": "sha256-d260c85265288dc0cd8dc241cf0828fd0e90312c6615dc44c187d5e2851d7c8c"
+  },
+  "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/LittleMermaid.cs3": {
+    "name": "LittleMermaid",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 4475388,
+    "fileHash": "sha256-52f627a6859ca068a75cf37a2cc6922634c88f71c8c1c8e79446f0dd7ebee8a7"
+  },
+  "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/MedalOfHonor.cs3": {
+    "name": "MedalOfHonor",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 8336733,
+    "fileHash": "sha256-faaac5ba8d0d670d0bbb9113d0769a233a0857dc8d1f97028f692896575508ee"
+  },
+  "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/MetalSlugAdvance.cs3": {
+    "name": "MetalSlugAdvance",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 3975971,
+    "fileHash": "sha256-7c0295cde52acdf4eb96352f3cbc9ac23fe85fd5b622fc9a15cd99acd947acf6"
+  },
+  "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/MinishCap.cs3": {
+    "name": "MinishCap",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 7732050,
+    "fileHash": "sha256-a69fbcd2aae6c491518b43c396c01a86f04e025684fb8cc40c634cb078423505"
+  },
+  "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/OnePiece.cs3": {
+    "name": "OnePiece",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 2639369,
+    "fileHash": "sha256-fed9d427a4573195b519a48b241ddec5e3bdcd980078eb1d02e90bab5d86b966"
+  },
+  "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/Pokemon.cs3": {
+    "name": "Pokemon",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 5460456,
+    "fileHash": "sha256-03dd8e08e55814dcb3b97433d7a27e380b41cadb71940d73d89ea8ef4bba55e0"
+  },
+  "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/PrinceOfPersia.cs3": {
+    "name": "PrinceOfPersia",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 5276231,
+    "fileHash": "sha256-280820c825da13857181a31d2d15b197e4c58bd733c4872d37c95cc6d64f61ae"
+  },
+  "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/SeriousSam.cs3": {
+    "name": "SeriousSam",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 4521782,
+    "fileHash": "sha256-ab4a4d88916095c2c7fba1f64753fad99e5f8f21725c7994e740e6b72a508a24"
+  },
+  "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/SuperMario.cs3": {
+    "name": "SuperMario",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 528621,
+    "fileHash": "sha256-38069cae7afba85a23159f91730683e66f2f70e70e67789a607733f9dbf5f23e"
+  },
+  "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/TekkenAdvance.cs3": {
+    "name": "TekkenAdvance",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 6381028,
+    "fileHash": "sha256-883b92e9270805cb8370d3846e54c9f63451ef65961e6acb815b1e99f8db6a24"
+  },
+  "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/TombRaider.cs3": {
+    "name": "TombRaider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 6711363,
+    "fileHash": "sha256-f307bbc357cb585ed7a072e3027711ba086b61e66b6fdd4aca5b107adf4c8d9b"
+  },
+  "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/Zelda.cs3": {
+    "name": "Zelda",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 151849,
+    "fileHash": "sha256-65f7f2d7797f97340af57e82098649e08c2776d896653e45d1527b2d8c090972"
+  },
+  "https://raw.githubusercontent.com/himadarski/c3-plugins/main/AniChan.cs3": {
+    "name": "AniChan",
+    "source": "Discovered: himadarski/c3-plugins",
+    "available": true,
+    "fileSize": 21247,
+    "fileHash": "sha256-85677eb7a9e1fe47b5eb1e12c2b3f935f76a0b5d5c2a0f0d87f8f146f084f5f9"
+  },
+  "https://raw.githubusercontent.com/himadarski/c3-plugins/main/AniKage.cs3": {
+    "name": "AniKage",
+    "source": "Discovered: himadarski/c3-plugins",
+    "available": true,
+    "fileSize": 24639,
+    "fileHash": "sha256-7eff828cc8c875229f71baa4de0607c3c296d3b3cac8bc97e5fd266a59ab502c"
+  },
+  "https://raw.githubusercontent.com/himadarski/c3-plugins/main/AnimeKai.cs3": {
+    "name": "AnimeKai",
+    "source": "Discovered: himadarski/c3-plugins",
+    "available": true,
+    "fileSize": 21234,
+    "fileHash": "sha256-1c7ff68dd8265c58009ad75371d019cd46afef7e6a92db4243e1dd8317fbfbf0"
+  },
+  "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Anistream.cs3": {
+    "name": "Anistream",
+    "source": "Discovered: himadarski/c3-plugins",
+    "available": true,
+    "fileSize": 35102,
+    "fileHash": "sha256-67ed50491429500ef6a352db2e89aedcd92cb8400f8bb9fea895bc0d7f6d4be5"
+  },
+  "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Atlantic.cs3": {
+    "name": "Atlantic",
+    "source": "Discovered: himadarski/c3-plugins",
+    "available": true,
+    "fileSize": 21760,
+    "fileHash": "sha256-b8fce3d1f2a593c3ff4869317c07100806386680ca1708a06d79a95b477e284f"
+  },
+  "https://raw.githubusercontent.com/himadarski/c3-plugins/main/CineJoy.cs3": {
+    "name": "CineJoy",
+    "source": "Discovered: himadarski/c3-plugins",
+    "available": true,
+    "fileSize": 26726,
+    "fileHash": "sha256-ebc770f87db637c117f1c0d083212bb71e42040217030097443b15d838545d35"
+  },
+  "https://raw.githubusercontent.com/himadarski/c3-plugins/main/DramaHQ.cs3": {
+    "name": "DramaHQ",
+    "source": "Discovered: himadarski/c3-plugins",
+    "available": true,
+    "fileSize": 24722,
+    "fileHash": "sha256-21884c087098f3f52454c2b6ef3c5331ddf6a2e061c678eae3682b4afd4052be"
+  },
+  "https://raw.githubusercontent.com/himadarski/c3-plugins/main/JustAnime.cs3": {
+    "name": "JustAnime",
+    "source": "Discovered: himadarski/c3-plugins",
+    "available": true,
+    "fileSize": 27709,
+    "fileHash": "sha256-e1827d60a49707a190643de2d7a314b8600363652ff4221ab20bc548bd7412d1"
+  },
+  "https://raw.githubusercontent.com/himadarski/c3-plugins/main/KissKH.cs3": {
+    "name": "KissKH",
+    "source": "Discovered: himadarski/c3-plugins",
+    "available": true,
+    "fileSize": 28700,
+    "fileHash": "sha256-c71155f2e585a84440ed3544441c9a1325e898242cd61a75ff3c1beea516bce8"
+  },
+  "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Miruro.cs3": {
+    "name": "Miruro",
+    "source": "Discovered: himadarski/c3-plugins",
+    "available": true,
+    "fileSize": 32253,
+    "fileHash": "sha256-1a7c263d754aca90f0981dc92b5a628a368b35609e217a675ecfb7f3e75d09fb"
+  },
+  "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Movy.cs3": {
+    "name": "Movy",
+    "source": "Discovered: himadarski/c3-plugins",
+    "available": true,
+    "fileSize": 28995,
+    "fileHash": "sha256-77fcf47ad0f44d82524f44329b793a9c42238584b5c2efd96ad0c0a11d1c6152"
+  },
+  "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Nunflix.cs3": {
+    "name": "Nunflix",
+    "source": "Discovered: himadarski/c3-plugins",
+    "available": true,
+    "fileSize": 31610,
+    "fileHash": "sha256-6a50e93417d775bf4c7557cd7e0062137a6dd1334e3d50390aae9989d58ba7f1"
+  },
+  "https://raw.githubusercontent.com/himadarski/c3-plugins/main/PitaTv.cs3": {
+    "name": "PitaTV",
+    "source": "Discovered: himadarski/c3-plugins",
+    "available": true,
+    "fileSize": 34439,
+    "fileHash": "sha256-b319ec0d5c96133094b98dc944d1182942b566afa0caf3570f01939951ff3b89"
+  },
+  "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Reelix.cs3": {
+    "name": "Reelix",
+    "source": "Discovered: himadarski/c3-plugins",
+    "available": true,
+    "fileSize": 35462,
+    "fileHash": "sha256-0d706df5634659fed0cf0a4d1d16fbd526064fbbcdc005b54d707bc72687e7fe"
+  },
+  "https://raw.githubusercontent.com/himadarski/c3-plugins/main/SevenMovies.cs3": {
+    "name": "7Movies",
+    "source": "Discovered: himadarski/c3-plugins",
+    "available": true,
+    "fileSize": 35501,
+    "fileHash": "sha256-83ce18be730e978684618ed274e9c5a8d331c7608a6225a2134cad52838720f7"
+  },
+  "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Shuttle.cs3": {
+    "name": "ShuttleTV",
+    "source": "Discovered: himadarski/c3-plugins",
+    "available": true,
+    "fileSize": 20268,
+    "fileHash": "sha256-bfd89faa4c5b8d413d5cc07669addc0ec2575b64165ce5a00308edd3cc7807d4"
+  },
+  "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Vumeto.cs3": {
+    "name": "Vumeto",
+    "source": "Discovered: himadarski/c3-plugins",
+    "available": true,
+    "fileSize": 33255,
+    "fileHash": "sha256-fc88b9f34c11e94c31bbaf9f665bb1c7ce522a3ac7afdd8f46586e8ffa99aa70"
+  },
+  "https://raw.githubusercontent.com/kingpoky/cloudstream-repo/builds/Animasu.cs3": {
+    "name": "Animasu",
+    "source": "Discovered: kingpoky/cloudstream-repo",
+    "available": true,
+    "fileSize": 11805,
+    "fileHash": "sha256-212a1fe7c85d6a29849df441b9167abd5ca2032638a31737e521ec67a8f8dc67"
+  },
+  "https://raw.githubusercontent.com/kingpoky/cloudstream-repo/builds/Dubbindo.cs3": {
+    "name": "Dubbindo",
+    "source": "Discovered: kingpoky/cloudstream-repo",
+    "available": true,
+    "fileSize": 11384,
+    "fileHash": "sha256-c00953d40895f4219b64f9f73eabb960aaa8d44c9c3f668973125a10ec15fc53"
+  },
+  "https://raw.githubusercontent.com/kingpoky/cloudstream-repo/builds/Enxapi.cs3": {
+    "name": "Enxapi",
+    "source": "Discovered: kingpoky/cloudstream-repo",
+    "available": true,
+    "fileSize": 39433,
+    "fileHash": "sha256-ceda0b32aae510a98157f7af4b2410662d542871433bbecb04f35ff0006d3aaa"
+  },
+  "https://raw.githubusercontent.com/kingpoky/cloudstream-repo/builds/FreeReels.cs3": {
+    "name": "FreeReels",
+    "source": "Discovered: kingpoky/cloudstream-repo",
+    "available": true,
+    "fileSize": 37720,
+    "fileHash": "sha256-6b08c8a115d4038c63d919008c87cf3a3c458872ac9a4d24e295478429d33ea2"
+  },
+  "https://raw.githubusercontent.com/kingpoky/cloudstream-repo/builds/IndoStream.cs3": {
+    "name": "IndoStream",
+    "source": "Discovered: kingpoky/cloudstream-repo",
+    "available": true,
+    "fileSize": 32739,
+    "fileHash": "sha256-92c4062b38cb47a4a92cd9f5230bba6884904ac5fe2212820eceba032f05438f"
+  },
+  "https://raw.githubusercontent.com/kingpoky/cloudstream-repo/builds/Kazefuri.cs3": {
+    "name": "Kazefuri",
+    "source": "Discovered: kingpoky/cloudstream-repo",
+    "available": true,
+    "fileSize": 19458,
+    "fileHash": "sha256-89f48ef79d6dea7d599524acccb47d97e706b4218238038c3ed323ce51bcc387"
+  },
+  "https://raw.githubusercontent.com/kingpoky/cloudstream-repo/builds/KisskhProvider.cs3": {
+    "name": "KisskhProvider",
+    "source": "Discovered: kingpoky/cloudstream-repo",
+    "available": true,
+    "fileSize": 39827,
+    "fileHash": "sha256-7af5af1cee2877c6e4bd8e053852ba01720b84e37100b87aa322f08c2ad35556"
+  },
+  "https://raw.githubusercontent.com/kingpoky/cloudstream-repo/builds/KlikxxiEngine.cs3": {
+    "name": "KlikxxiEngine",
+    "source": "Discovered: kingpoky/cloudstream-repo",
+    "available": true,
+    "fileSize": 19025,
+    "fileHash": "sha256-c4868229c5ba82b8d8628ee62145cca7a78c47e180a1cba06a938fe826b91a5c"
+  },
+  "https://raw.githubusercontent.com/kingpoky/cloudstream-repo/builds/LayarKacaProvider.cs3": {
+    "name": "LayarKacaProvider",
+    "source": "Discovered: kingpoky/cloudstream-repo",
+    "available": true,
+    "fileSize": 112547,
+    "fileHash": "sha256-dcf987f411e4a989e5327a99ad7d2147aa44df51169029ae96164cfbe02ef6db"
+  },
+  "https://raw.githubusercontent.com/kingpoky/cloudstream-repo/builds/Moviebox.cs3": {
+    "name": "Moviebox",
+    "source": "Discovered: kingpoky/cloudstream-repo",
+    "available": true,
+    "fileSize": 147229,
+    "fileHash": "sha256-6384759c0f96b59a4102bd70b6668774ba0e10238981014821e775ef08bd0550"
+  },
+  "https://raw.githubusercontent.com/kingpoky/cloudstream-repo/builds/NgeFilm.cs3": {
+    "name": "NgeFilm",
+    "source": "Discovered: kingpoky/cloudstream-repo",
+    "available": true,
+    "fileSize": 26566,
+    "fileHash": "sha256-8982753be9e066e8b453ecc64205ede4f0a4997dba874c311aa52ed68f10e62c"
+  },
+  "https://raw.githubusercontent.com/kingpoky/cloudstream-repo/builds/OppaDrama.cs3": {
+    "name": "OppaDrama",
+    "source": "Discovered: kingpoky/cloudstream-repo",
+    "available": true,
+    "fileSize": 92241,
+    "fileHash": "sha256-9d56a2b36572e0af8744412dd51a4b1e29717b506774d1213e2d27dc2fa4d8dd"
+  },
+  "https://raw.githubusercontent.com/kingpoky/cloudstream-repo/builds/OtakudesuProvider.cs3": {
+    "name": "OtakudesuProvider",
+    "source": "Discovered: kingpoky/cloudstream-repo",
+    "available": true,
+    "fileSize": 27885,
+    "fileHash": "sha256-15fd2b6a132edf0122c18283b3d1fc5991581c01f3a5282203269bbfa0f42518"
+  },
+  "https://raw.githubusercontent.com/kingpoky/cloudstream-repo/builds/Pencuri.cs3": {
+    "name": "Pencuri",
+    "source": "Discovered: kingpoky/cloudstream-repo",
+    "available": true,
+    "fileSize": 13401,
+    "fileHash": "sha256-9f98dee95c3f33fab4c0e3771ed41d1c97d6e7a9c55bb4d6619a00d7cc60ddf9"
+  },
+  "https://raw.githubusercontent.com/kingpoky/cloudstream-repo/builds/Sflix.cs3": {
+    "name": "Sflix",
+    "source": "Discovered: kingpoky/cloudstream-repo",
+    "available": true,
+    "fileSize": 35720,
+    "fileHash": "sha256-e43429071f393c931421cf34a5c20663927e8b4a37828cb5d20dbf1467880d04"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/AnimeAV.cs3": {
+    "name": "AnimeAV",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 27763,
+    "fileHash": "sha256-ce013f239e9fb9e12b420824e277fc3a7970618cabc54ad1f0122b11dd156320"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/AnimeWorld.cs3": {
+    "name": "AnimeWorld",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 14967,
+    "fileHash": "sha256-c2af9995912010c30b57f436dee9a753afb13ba7e17c734d8a93655481e17f50"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/AnimeYTX.cs3": {
+    "name": "AnimeYTX",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 57191,
+    "fileHash": "sha256-a93ce1411a36fe821dd73c1b534ce6d9ac078dd2a845eb0a7e42571ad868d648"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/AnimeciX.cs3": {
+    "name": "AnimeciX",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 27403,
+    "fileHash": "sha256-47049e00722f8943e130987aa6c6b97e8aad07a6c2c71be0718d9bb8038cb6bc"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/Anizium.cs3": {
+    "name": "Anizium",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 45943,
+    "fileHash": "sha256-520e3a53ec22734382660c5c9eb3361955014ff144b23f632e6b573c4b7c8135"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/Anizm.cs3": {
+    "name": "Anizm",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 70244,
+    "fileHash": "sha256-6a82647e6ca643c811c7ed61accd8e098fbcd171b59e268a8f3f21a8bcd6fb16"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/AsyaAnimeleri.cs3": {
+    "name": "AsyaAnimeleri",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 31969,
+    "fileHash": "sha256-bec3f4f31ab9daf127edc70d06cec57bd89e804304bdcb48679ff43c6e1a4946"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/AsyaWatch.cs3": {
+    "name": "AsyaWatch",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 52388,
+    "fileHash": "sha256-c9559ff0dd76dad76acaf14353baaacbc8f3a196005fcf129c3beaae1bc21718"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/Atv.cs3": {
+    "name": "Atv",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 30542,
+    "fileHash": "sha256-0ccc679138a9b84a1b4e89df692b9bd5c312c15c30d65eb47138eb8324ada397"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/BelgeselX.cs3": {
+    "name": "BelgeselX",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 34458,
+    "fileHash": "sha256-0aec6301980ca17e24849c18fc24fdc3570e19df8832b0160b0292a83a279847"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/BirAsyaDizi.cs3": {
+    "name": "BirAsyaDizi",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 26011,
+    "fileHash": "sha256-aa39efad65c980ce9e22373e71843419f7c1f3be74ed4537c8367e55458d3850"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/CizgiDizi.cs3": {
+    "name": "CizgiDizi",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 75919,
+    "fileHash": "sha256-5e3cc8d4d2b383dffc8574ac9dccfcb337a56f68580abb5ccc6844177f2b36d6"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/CizgiMax.cs3": {
+    "name": "CizgiMax",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 88373,
+    "fileHash": "sha256-a2e94d93612000caa0b0bff332bbe276abc27da6979b1fb36c037c99e509ff3f"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/CizgiVeDizi.cs3": {
+    "name": "CizgiVeDizi",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 45886,
+    "fileHash": "sha256-58da1ec14b0403a4a3314decd80418ef4ce8f052fc7188796546bd62c9d04520"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DDizi.cs3": {
+    "name": "DDizi",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 25842,
+    "fileHash": "sha256-dd2f251490270b5a333b5d55a5004cddd01a6d6d9002916a8f9dc87417ece90c"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DMax.cs3": {
+    "name": "DMax",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 21446,
+    "fileHash": "sha256-164cc7cb7777404f2f416fac912aa0189f40494848044bddf653ba4f6b2f1f84"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziBal.cs3": {
+    "name": "DiziBal",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 22933,
+    "fileHash": "sha256-b0b129cb2b3f503435bc0500a504bc3e234dec9fb36ac54f8e33805686b8f986"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziBol.cs3": {
+    "name": "DiziBol",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 22924,
+    "fileHash": "sha256-a82cafede9a753e21e541cc3eb4de581e23be4eadd68fd8fd695698624629468"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziBox.cs3": {
+    "name": "DiziBox",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 45648,
+    "fileHash": "sha256-1fa16b50d36f8c986c860d8be9ce2f782a421229a15bc9d5afbc8b0c1520fe15"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziGom.cs3": {
+    "name": "DiziGom",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 46357,
+    "fileHash": "sha256-fa6b3cab3c95ff75fcbc23309f51e9b78bd47b7f4d2749bbf86ea27e817125ee"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziKorea.cs3": {
+    "name": "DiziKorea",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 42027,
+    "fileHash": "sha256-66667efd764b6857f0842d51a1e499108460718cd3e90c3c6d0a3fcd721029a6"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziLife.cs3": {
+    "name": "DiziLife",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 17419,
+    "fileHash": "sha256-785db4c81185fd7857970205ee7bccac1cfb5e0062927c0484c1c165861f8a5c"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziMag.cs3": {
+    "name": "DiziMag",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 31889,
+    "fileHash": "sha256-b5ab494f34515ca182521d4b6215e542661734e2dfaa5e9df0bdff56f24b542c"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziMom.cs3": {
+    "name": "DiziMom",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 31712,
+    "fileHash": "sha256-8cd0e8a4f0cb88e83c915909766d59a1f27ebecb4a757a2348d56942ae7e78f1"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziPal.cs3": {
+    "name": "DiziPal",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 39626,
+    "fileHash": "sha256-b03238d4d35f29cb1fa97bb624d60c526457405c3fdc24a6ecf72d841115fb31"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziPal2.cs3": {
+    "name": "DiziPal2",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 40969,
+    "fileHash": "sha256-93c42668080b27a0c6b4d03d92022fd1a3aad0c2a1411b8c1ab4e7f6a7a6b19c"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziPalOrijinal.cs3": {
+    "name": "DiziPalOrijinal",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 61600,
+    "fileHash": "sha256-aca5e7619390e022eba61aab59de28fa848e3975814522c900c84ef94af28c8f"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziPod.cs3": {
+    "name": "DiziPod",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 29373,
+    "fileHash": "sha256-7842c5a6f7506a031d5bc464e70b95e4c9bcdcf71b4f1f29d08e9f78fad80ebf"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziYou.cs3": {
+    "name": "DiziYou",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 20415,
+    "fileHash": "sha256-5a534dcbc68874666283093c0ccf028921eb5946edf55ddb6a64de5d60ac57a5"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/Dizilla.cs3": {
+    "name": "Dizilla",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 48683,
+    "fileHash": "sha256-1abaca4ae989d918c3272037c532011a5db30e79e26c1a74242a827710990f42"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DocumentaryArea.cs3": {
+    "name": "DocumentaryArea",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 16015,
+    "fileHash": "sha256-3e3a4f67f77c613ca8157409254b0595efe07953a265f8b5875af6ed6e11c156"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DramaDizilerim.cs3": {
+    "name": "DramaDizilerim",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 45041,
+    "fileHash": "sha256-74e7bb2bee9264146229188bb5e8f89f68d32be9acd8e9fb0e51ab123a7b9bbd"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/FilmEkseni.cs3": {
+    "name": "FilmEkseni",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 44073,
+    "fileHash": "sha256-7b77f7461a894e368fc95e04c3f9f9688678b11f447faaac96f77f0f84891fae"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/FilmIzyon.cs3": {
+    "name": "FilmIzyon",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 36022,
+    "fileHash": "sha256-6b9ecd621c0891a0d8830ade3aa4d85dcbba83f137bfd3a7b4906373acd0c2ec"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/FilmMakinesi.cs3": {
+    "name": "FilmMakinesi",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 57500,
+    "fileHash": "sha256-f46ed5557b7bea1d6e8841f94b615d144f47892276323ef3f6ce6d34d12a2235"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/FilmModu.cs3": {
+    "name": "FilmModu",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 26928,
+    "fileHash": "sha256-5543ec9621a45c277463acfd0b808d7d9a2b686a5e50ff02e468982ec3851d7b"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/FullHDFilmizlesene.cs3": {
+    "name": "FullHDFilmizlesene",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 29293,
+    "fileHash": "sha256-12a0896baa2decb332a0e66f3b011005708fdc2606263a6aeedb4f0b929cd47c"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/HDFilmCehennemi.cs3": {
+    "name": "HDFilmCehennemi",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 64030,
+    "fileHash": "sha256-2085640724a594024e6edc0bd325a464c47c8123db48d7c59a642cd89ccdd3d5"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/HDFilmDelisi.cs3": {
+    "name": "HDFilmDelisi",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 41319,
+    "fileHash": "sha256-c7126ad1b82bc37f863072535904fcaed63c419510575c1299546164d78cffdb"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/HdFilmCehennemi2.cs3": {
+    "name": "HdFilmCehennemi2",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 32043,
+    "fileHash": "sha256-7ff77750b27ea0706bd5ac3d8f193cb07ac3c0ee7736482b241ebc7eace77d51"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/InatBoxBC.cs3": {
+    "name": "InatBoxBC",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 62382,
+    "fileHash": "sha256-dc317cfc6d2035b0674e6ce0ed4602a398ad8a43d27f938a2939e9f6cd10bac7"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/JetFilmizle.cs3": {
+    "name": "JetFilmizle",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 18468,
+    "fileHash": "sha256-c2984def237aeb1c1243a3b0dc3427dbf21a46fec685f626917f2cd2b5830615"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/KanalD.cs3": {
+    "name": "KanalD",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 18937,
+    "fileHash": "sha256-eb9a6c0209c9d4cafb6aec8f6167ee0ba547e03de5f22de5736034525960b8f1"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/KultFilmler.cs3": {
+    "name": "KultFilmler",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 51765,
+    "fileHash": "sha256-a727fb98ec4c6d3ba90cac1ed94d1face5fc1a65c81dd4c12071ad4386fc96c4"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/LoveFilm.cs3": {
+    "name": "LoveFilm",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 52350,
+    "fileHash": "sha256-9b71369be8847f919efbd77b4d8cb6981a0d8db4c76be48655e06dea627c8a52"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/MRC-Live.cs3": {
+    "name": "MRC-Live",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 71551,
+    "fileHash": "sha256-764071d3aa827f4dc03d6495453ea51c29abaf8ec77a9a831b64dad281720079"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/MRC-Naughty.cs3": {
+    "name": "MRC-Naughty",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 43092,
+    "fileHash": "sha256-91e48fbb806d8b647552d36da7d03c1faccd30915b8cc2c713a7680f3ff5f2c2"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/MRC-Plus.cs3": {
+    "name": "MRC-Plus",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 217604,
+    "fileHash": "sha256-ecdbee2cbcc53519fb390e7b6120d43712accd0a8b0ea5388110ae2b0301a6af"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/OpenAnime.cs3": {
+    "name": "OpenAnime",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 35174,
+    "fileHash": "sha256-3e171b47b658691d87d4fb36f0f18ab4011f01124f6edb2aa323e5d505ef0bd0"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/RareFilmm.cs3": {
+    "name": "RareFilmm",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 20230,
+    "fileHash": "sha256-e0656a7481d9777158b155f4078e34e5c24766545e55ad790ebb33bbe833bba7"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/RecTVBC.cs3": {
+    "name": "RecTVBC",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 45786,
+    "fileHash": "sha256-44a7bf5726e9b48768060319e43183fcc3fbd33670efb7d56e00a8e149755eff"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/SelcukFlix.cs3": {
+    "name": "SelcukFlix",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 85721,
+    "fileHash": "sha256-8f4ad8a199dc7e7d09c2e1ad56a346f768723a619aad3f00b965006a59d533da"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/SetFilmIzle.cs3": {
+    "name": "SetFilmIzle",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 41425,
+    "fileHash": "sha256-66f99a80e06463dd87f7575ea3e4338aca8540ebb45ab9f416756ff56c267e20"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/SezonlukDizi.cs3": {
+    "name": "SezonlukDizi",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 53596,
+    "fileHash": "sha256-c8d7c37001525ccb7e87178f1f95aea69f0f1aba5522110e7fee2849acecfce7"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/Showtv.cs3": {
+    "name": "Showtv",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 26028,
+    "fileHash": "sha256-2d6d2c3b91cc9a12e43decf459d91632269041f955ebc07d002269896402ffb6"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/SineWix.cs3": {
+    "name": "SineWix",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 30741,
+    "fileHash": "sha256-f5d5888170077bbf6cc11a92086ac59a2b20cdf5e94aec391a8379e388213546"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/Sinefy.cs3": {
+    "name": "Sinefy",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 62563,
+    "fileHash": "sha256-86b71e60d2e529167f05d891cf7131b3b900fa8437c43e829e07e62f22b049e1"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/SinemaCX.cs3": {
+    "name": "SinemaCX",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 18566,
+    "fileHash": "sha256-87eef17ad1e68293cb8f837480d2c00bec314a2e1a16257458e7bf0a18e6b98b"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/Sinezy.cs3": {
+    "name": "Sinezy",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 42111,
+    "fileHash": "sha256-ef69e24a337216f6df78536c6b2dcebb13ea3c24cf867b43b70dba4b194658bc"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/Startv.cs3": {
+    "name": "Startv",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 37329,
+    "fileHash": "sha256-b35db70e53115665f037a6b69eac7bffaf8a174a9bd04edc7bc8530b2354acfe"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/Streamed.cs3": {
+    "name": "Streamed",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 33686,
+    "fileHash": "sha256-2d3a4762b939ddd7929a4a40139d4be455d182ee989121d55966c3250da7eb98"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/Supercartoons.cs3": {
+    "name": "Supercartoons",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 11630,
+    "fileHash": "sha256-c9dd191f906348c31473e3addeaba7d2141c7fbf34f46d105d26e43afa540428"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/TLC.cs3": {
+    "name": "TLC",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 14440,
+    "fileHash": "sha256-ba22fe351be0a4d475c9268b36e506c602023ef5db973c1d2dcca9442c6c99c0"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/TRasyalog.cs3": {
+    "name": "TRasyalog",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 24785,
+    "fileHash": "sha256-ed259676824fcd248fb0e4afeaaeb09cd2d05b12a84698c2e7bfbb26a53e4987"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/Taraftarium24.cs3": {
+    "name": "Taraftarium24",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 15600,
+    "fileHash": "sha256-f8b814047e65d3f64662488bf6adb1200b480c4d05a3292a7a5eb98d2a89026e"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/Tv8.cs3": {
+    "name": "Tv8",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 22687,
+    "fileHash": "sha256-b4dec70bd5efd61480b76d2bbce6141bf7a780e735cd79a445d1e33f16df40a8"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/TvDiziler.cs3": {
+    "name": "TvDiziler",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 39911,
+    "fileHash": "sha256-478bac108720bf51aa4c976023973c72b2518f3433f073059fff05065f30f6fb"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/UltraFilmizle.cs3": {
+    "name": "UltraFilmizle",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 31117,
+    "fileHash": "sha256-d54232ff4ec08f5692641b13d8ab958f41d62200ca20466b8ea1421e4a0928b3"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/Watch2Movies.cs3": {
+    "name": "Watch2Movies",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 32850,
+    "fileHash": "sha256-bd481faa1512cc17919e217b338f656d85e9fd63251dce3e8bfeefd8e31449a1"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/WebdramaTurkey2.cs3": {
+    "name": "WebdramaTurkey2",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 51636,
+    "fileHash": "sha256-11ec85f4fe81e6ebc66ee9f5d82eeab70c5e94c695e388f33ad30f6806afea6f"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/YabanciDizi.cs3": {
+    "name": "YabanciDizi",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 63799,
+    "fileHash": "sha256-68c8126424954f199fc6697d3af5fa66dde52dd26fedbe7e2120dbe3809dda43"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/YesilCamTv.cs3": {
+    "name": "YesilCamTv",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 19214,
+    "fileHash": "sha256-98b4b1d62c53e005a03b0834900262db0f2fb0c497d088305b185dd5cc69eeb9"
+  },
+  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/YoTurkish.cs3": {
+    "name": "YoTurkish",
+    "source": "Discovered: lepotane/MRC-builds",
+    "available": true,
+    "fileSize": 21200,
+    "fileHash": "sha256-bbe3a1ee80caad59fc6db9d3198be60431e98b0606df9675980c8da923c52b24"
+  },
+  "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/ArabicToons-v1.cs3": {
+    "name": "ArabicToons",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 24437,
+    "fileHash": "sha256-ccf1d16c43000530d44d2af138586732cc48ca76561111e984c3d9f1d6cec7d8"
+  },
+  "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/Cartoony-v14.cs3": {
+    "name": "Cartoony",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 42389,
+    "fileHash": "sha256-f9687941a3c7e23c29af3c7a9ba485efb3edda82b018a60c57650bdc3353aaa9"
+  },
+  "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/ConanAraby-v1.cs3": {
+    "name": "ConanAraby",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 20412,
+    "fileHash": "sha256-0bf25651be65729d9a86cd169d35c3f914d37d9469bad69442b1aba8aabf66a1"
+  },
+  "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/DriveM3UProvider-v1.cs3": {
+    "name": "DriveM3UProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 17193,
+    "fileHash": "sha256-9edc3c6d55971a6c40d544feedbf3fea45d14e8e5c18d6c8acfbc0a69bbd56ad"
+  },
+  "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/Egibest-v5.cs3": {
+    "name": "Egibest",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 18391,
+    "fileHash": "sha256-625a2f65afad54b1d1a97b701af2d1ddea759a4747a4825cbead1e881b4f3325"
+  },
+  "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/FaselHDX-v38.cs3": {
+    "name": "FaselHDX",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 34661,
+    "fileHash": "sha256-55474ec6269b5c16ef47edb34d417efe21b2688d6e829d6f8bbeec0f05be0433"
+  },
+  "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/PGMED-v11.cs3": {
+    "name": "PGMED",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 27885,
+    "fileHash": "sha256-67ff83df92d08fbf0621452f08caade18d7ade7c3b91dfefde519a5aac73ae56"
+  },
+  "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/QFilm-v16.cs3": {
+    "name": "QFilm",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 17727,
+    "fileHash": "sha256-237845db8deaa7fffc6e6f6e3998de76169387df8b2f658f672fffb9a3a386a6"
+  },
+  "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/Shahid4u-v11.cs3": {
+    "name": "Shahid4u",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 52186,
+    "fileHash": "sha256-6c2598adb04380298265fa011eeb0d8183099bf2b091ddadd78669ef875d127b"
+  },
+  "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/Topcima-v3.cs3": {
+    "name": "Topcima",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 45928,
+    "fileHash": "sha256-bcddeff5f8ac6c25e79c143bc0d56702206d6e7a4db25a7b672b65aaa179afd6"
+  },
+  "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/AnimeDay.cs3": {
+    "name": "أنمي داي",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 3291884,
+    "fileHash": "sha256-8bbfa335ab367b40b73b851a23da4bdbf5cf039937a4be77bfd88fc5f6bde289"
+  },
+  "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/AnimeRift.cs3": {
+    "name": "أنمي رِفت (AnimeRift)",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 56335,
+    "fileHash": "sha256-9bc13edb2e470f0e7c510933722fccdfca55aaf66e90a25cd16645039ec3af62"
+  },
+  "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/AnimeSlayer.cs3": {
+    "name": "أنمي سلاير",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 29381,
+    "fileHash": "sha256-4efd4de6cd082e4ee8eac9317effd7ba6548e5404b171b5afd6ac7c454d54587"
+  },
+  "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/ArabSeed.cs3": {
+    "name": "عرب سيد",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 18068,
+    "fileHash": "sha256-44543ff0ad91211eec3386df5f2928bda8b2b19e7a60c8fefd788b5484a11877"
+  },
+  "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/CartoonDub.cs3": {
+    "name": "كرتون مدبلج",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 27725,
+    "fileHash": "sha256-772cf7fcb3872f71b0bf22c7e3d0aa2abbadef91049073a3562518e28fe3087a"
+  },
+  "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/CimaCloud.cs3": {
+    "name": "Cima Cloud",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 45258,
+    "fileHash": "sha256-fa9513048cbbbd571659efc8477fd06a5533fd4d9aea6a8cb5a1ce87f2fe01de"
+  },
+  "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/CinemaBox.cs3": {
+    "name": "Cinema Box",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 28643,
+    "fileHash": "sha256-3818a2aa9dfae683d3e1b201b9ec9c0608f1803dc198cb507b44308b162510f0"
+  },
+  "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/CinemaPlus.cs3": {
+    "name": "Cinema Plus",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 36313,
+    "fileHash": "sha256-a5de552c58efb456122f1706e65fb0600603a78277bd93b0dc4f0b92f9a391db"
+  },
+  "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/DramaWorld.cs3": {
+    "name": "DramaWorld",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 45586,
+    "fileHash": "sha256-d04d3969e1c4fbfff089c0e815aaec0cedff2847826b106de9dd523763b84efd"
+  },
+  "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/Egywatch.cs3": {
+    "name": "إيجي واتش",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 45648,
+    "fileHash": "sha256-ca6c4a5cf4440eb62a0402f5aa821f6bffc535309ae2ce391a3739de0acd2462"
+  },
+  "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/MeowTv.cs3": {
+    "name": "MeowTV",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 25396,
+    "fileHash": "sha256-144213b2c737c51282ce84586ce90557eab6f6705efb769687cb5c8bc32405e4"
+  },
+  "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/MovieBoxProvider.cs3": {
+    "name": "MovieBox",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 92416,
+    "fileHash": "sha256-7c517a8c4f92358b62278d8c3b0111b703da8334ef03d6e201ffbdf11de2e6be"
+  },
+  "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/OhLive.cs3": {
+    "name": "OhLIVE",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 27805,
+    "fileHash": "sha256-15d29c15229461c659d9e87bf0fcd67c846a06e8e373b6a787f147ebe56a9df6"
+  },
+  "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/OscarTv.cs3": {
+    "name": "Oscar TV",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 112745,
+    "fileHash": "sha256-c21cc96fb22f09ae77e53756bc615a0f8cffc5089150228c47fb82289d2b4407"
+  },
+  "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/ShabakatyCinemana.cs3": {
+    "name": "Shabakaty Cinemana",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 53774,
+    "fileHash": "sha256-82b89a040835fe02aabfb7e6deefc8ad194ef5f110bfad066f2d4170cdf9dc9d"
+  },
+  "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/StarDima.cs3": {
+    "name": "ستارديما",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 56581,
+    "fileHash": "sha256-27c76c5b41c05c538e4995fe5b69bc75a41ca4c7c165277d57221ac087cc02d1"
+  },
+  "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/StreamPlay.cs3": {
+    "name": "StreamPlay",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 1934385,
+    "fileHash": "sha256-ff6b6a670319c01dabfeec78d61d209cc4311f50884d38bb0c7b5037ba5f7242"
+  },
+  "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/VioLa.cs3": {
+    "name": "Vio-La",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 32236,
+    "fileHash": "sha256-a4985d77af37520e5063070cb4c16f0b1398a90088fff842e8a0fcf898576ef8"
+  },
+  "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/Vodu.cs3": {
+    "name": "VODU",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 27007,
+    "fileHash": "sha256-456334c45709b26f5ab91914ddd055b3d22238c44a20f03df2e7bf50619ca2d7"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AllMovieLandProvider.cs3": {
+    "name": "AllMovieLandProvider",
+    "source": "Discovered: GD2021/CDEScript",
+    "available": true,
+    "fileSize": 218580,
+    "fileHash": "sha256-ab983c557a20aeda047e1e9321e35ecdbdc0aa9b6af2ed778d526830d8fa1e6e"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniPm.cs3": {
+    "name": "AniPm",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 240302,
+    "fileHash": "sha256-a5f3c31a0ddba97f216d0bca143eaaf78647dbf56f85669e954639d973745f12"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniSnatch.cs3": {
+    "name": "AniSnatch",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 255142,
+    "fileHash": "sha256-7b40de1079f3b4428ef95cd4d70d0319a988578c8db3714f16d4e2906798d049"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniVortex.cs3": {
+    "name": "AniVortex",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 336732,
+    "fileHash": "sha256-f77f27f0836237cf710e3d133e9560047f4bcf3945dcaafb7436d3019d3b406a"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anichi.cs3": {
+    "name": "Anichi",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 361342,
+    "fileHash": "sha256-5fff8ad2357d3cb187bbdbd5af083db23b644f685034077f84653d8f96dbb1b8"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anikage.cs3": {
+    "name": "Anikage",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 193495,
+    "fileHash": "sha256-db9b0c21a5bea9c6e3aaa4898007287e4b1994be0ba52ee9c6e615981f1701c2"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anilight.cs3": {
+    "name": "Anilight",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 227095,
+    "fileHash": "sha256-79d5adf8214eb44baf8d4c1567956e11758d05969cec6a2d1b95eccca4207645"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeCloud.cs3": {
+    "name": "AnimeCloud",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 198447,
+    "fileHash": "sha256-ab018b439cc9f9a518b0cbaf44464f36e1ec9d155b4f3bfbcee8bb0a8598ef5c"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeDekhoProvider.cs3": {
+    "name": "AnimeDekhoProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 333984,
+    "fileHash": "sha256-14a857771f92012c45d25c555a5f69b52d9520e8f180ff44fec8c805214148a1"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimePahe.cs3": {
+    "name": "AnimePahe",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 355014,
+    "fileHash": "sha256-faa536a685c2dbf54dbb1e0934c6348aba45bffcbcd15f5b5b410e55a4e313ee"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeSubs.cs3": {
+    "name": "AnimeSubs",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 363376,
+    "fileHash": "sha256-c74c03b3fac306e08c4a37d591aabf9ef16b86d04b885a764a3097fd310f157f"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animeav1.cs3": {
+    "name": "Animeav1",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 247004,
+    "fileHash": "sha256-e3067668e2d39801444be8655a5536f60c1bc050eda66e29e5627104d3780b49"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animedubhindi.cs3": {
+    "name": "Animedubhindi",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 239154,
+    "fileHash": "sha256-6fa1c199f9de1d280b5dc975af51460dff6e9c6c37e54eac329963c0f9b4afc1"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animekhor.cs3": {
+    "name": "Animekhor",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 184067,
+    "fileHash": "sha256-59596452eaa46b50aab89ce370ac0392925306047682e325535c94e34a79cf80"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animenosub.cs3": {
+    "name": "Animenosub",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 221638,
+    "fileHash": "sha256-d37d241b9ab0589ab3fe3924499abee0c37dfa507f0c1ae12a2ab24ce1f86e41"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animesalt.cs3": {
+    "name": "Animesalt",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 209149,
+    "fileHash": "sha256-ced65a7e1a30ea1ec14208e2688da8d4b41ef1cc4a6f229abab49c669f3506f9"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animexin.cs3": {
+    "name": "Animexin",
+    "source": "Discovered: GD2021/CDEScript",
+    "available": true,
+    "fileSize": 251110,
+    "fileHash": "sha256-bc34cdbe2ef1bbfd6e369581a785279e5abd1e719e2c48eb563a565c337b830d"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Aniworld.cs3": {
+    "name": "Aniworld",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 332365,
+    "fileHash": "sha256-bfaba9065e06cbec8af9c0b7dc3bdf4e1c07fb241303a8b10cbbf0f5393909f2"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anizone.cs3": {
+    "name": "Anizone",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 244835,
+    "fileHash": "sha256-079ef2c7e5eaaa0cbe16e38d631a024e9ea6f94e40047f86e7c930c5f00f1c52"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/BanglaPlex.cs3": {
+    "name": "BanglaPlex",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 188622,
+    "fileHash": "sha256-3a25080370b9fdbb9146600e1a9646362ce64c203677c9b9560358253e4e61db"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ByeDPI.cs3": {
+    "name": "ByeDPI",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 249268,
+    "fileHash": "sha256-808025163941403924662fe8b65b1e9b6c3ca1802e51193a1451e4ce9c202dfb"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Chikianimation.cs3": {
+    "name": "Chikianimation",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 217299,
+    "fileHash": "sha256-27c6cdabda62caa8d4ca1dde9bfa10fa999d0a85c257d712981fd62340814735"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Cinefreak.cs3": {
+    "name": "Cinefreak",
+    "source": "Discovered: GD2021/CDEScript",
+    "available": true,
+    "fileSize": 421486,
+    "fileHash": "sha256-ebc19788317e4d8a2b103f6727fb2235b9bff0d098485c8541d59f23eeafc132"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Cinemacity.cs3": {
+    "name": "Cinemacity",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 302050,
+    "fileHash": "sha256-7b2fa85972f79587bc414fe3b2967c97dfbae71e3220fe715f2e608da6fbd423"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Coflix.cs3": {
+    "name": "Coflix",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 207534,
+    "fileHash": "sha256-ed490f0e9e1b4a04fffeb566a7ba1d3b7a1db439a0840d432e64fe6693ca3789"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Desicinemas.cs3": {
+    "name": "Desicinemas",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 204633,
+    "fileHash": "sha256-5dabd3d3c0f8a4898d03c2df8bee84a2a16ff4376ace9f202c49e03ecba6881a"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Donghuastream.cs3": {
+    "name": "Donghuastream",
+    "source": "Discovered: GD2021/CDEScript",
+    "available": true,
+    "fileSize": 196880,
+    "fileHash": "sha256-f554b6c8979b52d68ce6e3c69a9502515603007195215e8c02afcd5c60d5c214"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/DoraBash.cs3": {
+    "name": "DoraBash",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 297139,
+    "fileHash": "sha256-954b3931532af7bae24982987295b3796cdbc7f2e97430b8a2d078f57e0ea4df"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/DudeFilms.cs3": {
+    "name": "DudeFilms",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 257995,
+    "fileHash": "sha256-36973c75a442955c7d399608d23a556de212f04e678c044b49a4f780f1f6079e"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Fibwatch.cs3": {
+    "name": "Fibwatch",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 215638,
+    "fileHash": "sha256-c2bcfc4089ca1081964807f6acb8ac4a1f85bff2423b40d007e9a621e1598ebd"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Film4K.cs3": {
+    "name": "Film4K",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 340180,
+    "fileHash": "sha256-caff98700da8b58476331b64e6cfd391543efcf037258255c00006c9e03a0974"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Fivemovierulz.cs3": {
+    "name": "Fivemovierulz",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 199348,
+    "fileHash": "sha256-a51ad440a6082898d1451f66b0bbc9209dbcb541a0b80e11be0209608f74ed61"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/FourKHDHub.cs3": {
+    "name": "FourKHDHub",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 254561,
+    "fileHash": "sha256-bd612e813961efbac61549deaa2432624104bb23a5468a890d1df326bc5282dc"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/GoldenAudiobooks.cs3": {
+    "name": "GoldenAudiobooks",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 177482,
+    "fileHash": "sha256-53905a718c49f922bbcc701e36e4f0c90b5ef2153dd98b93a8cd84c1847b52eb"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Goojara.cs3": {
+    "name": "Goojara",
+    "source": "Discovered: GD2021/CDEScript",
+    "available": true,
+    "fileSize": 203546,
+    "fileHash": "sha256-b06f30cbacfa59105a138c62dddec74e56a1609c5f3b8fbbc8ae197a351e3367"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Gotaku.cs3": {
+    "name": "Gotaku",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 262792,
+    "fileHash": "sha256-7592153e088592447f4bf9dc1f90e5465eabfc9819a30a010bbbd07a7fd7a075"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/HDhub4u.cs3": {
+    "name": "HDhub4u",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 270951,
+    "fileHash": "sha256-f6bed0f9cae24b919b437015294c87bd6c61fb2804e7339d0179f95f9f6ef7b8"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Hdmovie2.cs3": {
+    "name": "Hdmovie2",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 260161,
+    "fileHash": "sha256-4b6672ae156e8c8b30e6fcf44acf1b8ee4cdfdb2263725de73e731b5c13c7248"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/HiAnime.cs3": {
+    "name": "HiAnime",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 218779,
+    "fileHash": "sha256-a641dc87a4c30b9edc99e949c4b3d5163fee2644f65469c9f38362d37ba356ae"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Hindmoviez.cs3": {
+    "name": "Hindmoviez",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 225169,
+    "fileHash": "sha256-d80f187ad76ec4fd57c1894431a1b9050a4dd3d89585d7ddf0171407673db97b"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/IPTVPlayer.cs3": {
+    "name": "IPTVPlayer",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 181153,
+    "fileHash": "sha256-81d99c3f196521886c14048f46e2cb08747af4f02a197ed32b781347b2e60d45"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/IStreamFlare.cs3": {
+    "name": "IStreamFlare",
+    "source": "Discovered: GD2021/CDEScript",
+    "available": true,
+    "fileSize": 338210,
+    "fileHash": "sha256-0114bd5549346e3252beafc4dfcdfd2eb2986fa886860e9b8e6b156163ce584f"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/IdlixProvider.cs3": {
+    "name": "IdlixProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 321195,
+    "fileHash": "sha256-34963b22f6a5e36b2cbb008f7ad0ce465ba5052d15df8760cee3a6a80c0a2d97"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Jellyfin.cs3": {
+    "name": "Jellyfin",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 288600,
+    "fileHash": "sha256-e1947c7ee8f39aeb4cb07d9f1bd10882e20edfccc773549fef9bd4b5454d4419"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Kartoons.cs3": {
+    "name": "Kartoons",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 296405,
+    "fileHash": "sha256-04a98e0f013aef56f840af7746ac6f97ddfa8418db85269d3a8fcc86113c3b12"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Kickassanime.cs3": {
+    "name": "Kickassanime",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 221266,
+    "fileHash": "sha256-8dcb0f00fcad8e25676ee1b8868814e977304a8d01370282dd2b3c5fcee63100"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Kimera.cs3": {
+    "name": "Kimera",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 234352,
+    "fileHash": "sha256-52edc7371db029b8233199b368d0f109a92bf58a49d1d3dfc5d13b7bd1c0c5ae"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/KisskhProvider.cs3": {
+    "name": "KisskhProvider",
+    "source": "Discovered: GD2021/CDEScript",
+    "available": true,
+    "fileSize": 203095,
+    "fileHash": "sha256-bd3c4ee0bd0b186048fda733e0341f8ac7f56c118d0f3a0fd28f6244510d84ac"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Latanime.cs3": {
+    "name": "Latanime",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 177225,
+    "fileHash": "sha256-2a5dad4a804937f4752bc1d2584e7e893984f1b6867c09ad71e8cbfbf379aad4"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/LayarKacaProvider.cs3": {
+    "name": "LayarKacaProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 212277,
+    "fileHash": "sha256-6577aab1273f6086e7d555333a2345b2c42319e062d07cb8e3e2aa67d61c1dc0"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MassTamilanProvider.cs3": {
+    "name": "MassTamilanProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 178982,
+    "fileHash": "sha256-69d976329cb5fce6512c0e1e0a4555b099b1c452e04cee8b254eb6d0ec52a9f0"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Megakino.cs3": {
+    "name": "Megakino",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 181747,
+    "fileHash": "sha256-2039ea27e9f63197108dd77c6b2a4ad2e3964c1c3efebdd19c95f2c18aaf0263"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Microtv.cs3": {
+    "name": "Microtv",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 190931,
+    "fileHash": "sha256-d23c8365b83e0d9cad8655566a65a78ae78d7a10a410ce9fc1de73fe29cba34d"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieNestBD.cs3": {
+    "name": "MovieNestBD",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 279747,
+    "fileHash": "sha256-1c3670396551bfb47133a0d77df3e39b8887f8918c8d701f0f6ee966ad42070e"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Movies4u.cs3": {
+    "name": "Movies4u",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 281288,
+    "fileHash": "sha256-2cf66c160a3a60b626761470133b6cc2b23a0e6288151e00dd51da397affe87e"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MoviesDrive.cs3": {
+    "name": "MoviesDrive",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 284861,
+    "fileHash": "sha256-83c0d3b617fc2845955521f7e9149cbe584ea15ea3ebeede4485b28ae27548ba"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Moviesmod.cs3": {
+    "name": "Moviesmod",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 296728,
+    "fileHash": "sha256-c32d578854c2878b97a220b1a2a05c8ee76a241ac9349e5354c54bf0d9148889"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MultiMoviesProvider.cs3": {
+    "name": "MultiMoviesProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 273835,
+    "fileHash": "sha256-35f79a16c58bbc16d160a5667a46d2926e1ef3e8f312dee6ccf5965ceccd3354"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Netcinez.cs3": {
+    "name": "Netcinez",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 178996,
+    "fileHash": "sha256-a1e570eda112d74eabee8072a6b286066a724f60b4439392812c690206916d29"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/OHLI24.cs3": {
+    "name": "OHLI24",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 181314,
+    "fileHash": "sha256-c497de1f5e328b5ad64a23689131f15d0487480d7d4f6974a417f49dbaef8825"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ObejrzyjTo.cs3": {
+    "name": "ObejrzyjTo",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 272281,
+    "fileHash": "sha256-793f68dc9edb1573a7586c3fc85d70d5bc1d69cbcdb63b900683edc7569151f5"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/OnePace.cs3": {
+    "name": "OnePace",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 213334,
+    "fileHash": "sha256-7d791d3a3d8cfa8f3f836c254e2a8cbaa4e770b7147a7a9beb5a99f945c67ad6"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/OneTouchTV.cs3": {
+    "name": "OneTouchTV",
+    "source": "Discovered: GD2021/CDEScript",
+    "available": true,
+    "fileSize": 222998,
+    "fileHash": "sha256-67d19c3eeaae5cf427cf2ae5646d8fdac660d3c26070edef242ee39b2c1c003e"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Pencurimovie.cs3": {
+    "name": "Pencurimovie",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 177783,
+    "fileHash": "sha256-6372ca62a01277f66833a3fab0a103b699d5bacb867e4ceb5a38acda61310235"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Pinoymoviepedia.cs3": {
+    "name": "Pinoymoviepedia",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 183144,
+    "fileHash": "sha256-241da891d04a10ad0b9ccacc40a7caec74b510e311498f3b7324fd73227d3934"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Piratexplay.cs3": {
+    "name": "Piratexplay",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 223582,
+    "fileHash": "sha256-5e5dd84255ea5c33f91bd507071ef7afdf94b31a22c0e1b8e2239a69783e99ef"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Pmsm.cs3": {
+    "name": "Pmsm",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 197800,
+    "fileHash": "sha256-78f00f1cf2692d53a554030902b26a2e6e7ea198ddf065071d50a75597cc293d"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/PublicSportsIPTV.cs3": {
+    "name": "PublicSportsIPTV",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 186000,
+    "fileHash": "sha256-0af30cd3ec73921722f4d7910ab139daf2c72463f005cb4ec64ec639c859c578"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/QuickIPTV.cs3": {
+    "name": "QuickIPTV",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 185172,
+    "fileHash": "sha256-bd4a383c0b23ee1bd64aa963a8a1116ee7407f2a27b374c45d3e68caa7a84aa2"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Reanime.cs3": {
+    "name": "Reanime",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 239265,
+    "fileHash": "sha256-5be0bf1b82af05e4722febb6717a6bd9e4b187bc84ee0aeb1b5760086bef5b1a"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/RingZ.cs3": {
+    "name": "RingZ",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 189994,
+    "fileHash": "sha256-9e4e31be10ae35bc65245382653460f89cc2766a9fa6d2b13e867eb4d33772be"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ShowBox.cs3": {
+    "name": "ShowBox",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 328187,
+    "fileHash": "sha256-285a951b6cf19e4076075c0affac8e073480634d236865d3eccf030a9efed5c8"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamBoost.cs3": {
+    "name": "StreamBoost",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 351299,
+    "fileHash": "sha256-d182eeed210ef7cb5d101a53f4ed1ff1b60077b5225b78fc5f48d34c701326f7"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3": {
+    "name": "StreamPlay",
+    "source": "Discovered: AaronStoneA113/my-cloudstream-repo",
+    "available": true,
+    "fileSize": 2453677,
+    "fileHash": "sha256-a4f96b6cdcc88e47885477ddf6a2020f8af97ba96fc7c0120c1f5b4f2b2dc7ad"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StremioAddon.cs3": {
+    "name": "StremioAddon",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 290260,
+    "fileHash": "sha256-9b00eb7e51aab8b817deb2a27c6166616ee2f173c742059455137f6b3b7b5361"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StremioX.cs3": {
+    "name": "StremioX",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 385405,
+    "fileHash": "sha256-a7f7b7f13fae1b77abb89743ef6abdda9a732e65acbfb07d6ea2feb4c39b8d9f"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/SuperStream.cs3": {
+    "name": "SuperStream",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 352300,
+    "fileHash": "sha256-9a2f8ad06982ce6b7be10336e48b79322667fb34b8b9e329e1ebb1d06e3eb090"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/TamilMV.cs3": {
+    "name": "TamilMV",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 291117,
+    "fileHash": "sha256-8c4b9a53cc31d1f93f6e4d77ee3a84b2d59f3d4bc0a0b0c261a0279c217e4e0c"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ToonHub.cs3": {
+    "name": "ToonHub",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 187304,
+    "fileHash": "sha256-0151d28e72d6b49c09f19e83c75dcbed9f02fdba46327d88bee0ac9d2e828259"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ToonTales.cs3": {
+    "name": "ToonTales",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 173851,
+    "fileHash": "sha256-bd855390221b319a8852d7a1bcf5af46ffe9c4ad2e56d2af615bdae6ebd10c75"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Toonstream.cs3": {
+    "name": "Toonstream",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 222852,
+    "fileHash": "sha256-97afc0e946ea0d5099020bcc244c65b3932b42a5d18e48126064e4cccb51a256"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Topcartoons.cs3": {
+    "name": "Topcartoons",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 173936,
+    "fileHash": "sha256-9f999004b843871f162c5baa82e120979594d05fba9dcf63002dafe1ee944466"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Topstreamfilm.cs3": {
+    "name": "Topstreamfilm",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 180140,
+    "fileHash": "sha256-7e348623db82e48096b3c1b71024fedfaf6f4ad52523e7f842d490cf0a0d4226"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/TorraStream.cs3": {
+    "name": "TorraStream",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 429220,
+    "fileHash": "sha256-c1e1f66923fbc21d789052785cf5f60a1a5a24393b4c86fec91086db22b926df"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/UHDmoviesProvider.cs3": {
+    "name": "UHDmoviesProvider",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 279634,
+    "fileHash": "sha256-325612d9665596faf1d6b48b93d0ceb627e336e9a34874c9744eeff87ea9bbf0"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/VegaMovies.cs3": {
+    "name": "VegaMovies",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 302755,
+    "fileHash": "sha256-3d813a577a0c0cfadc55e9fce51dbbcd448ebd974a02594f600073cf15cda0d4"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Vistaar.cs3": {
+    "name": "Vistaar",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 240114,
+    "fileHash": "sha256-fe7f2da65567bbdfc5d8efb63f86a2f2f644d0639ad1f320d21efb063c038662"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/WatchParty.cs3": {
+    "name": "WatchParty",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 335557,
+    "fileHash": "sha256-309fe22a80dbedebb6061154fb20831a8419a1cea6e52b6b3bedd83245d7b121"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/XDMovies.cs3": {
+    "name": "XDMovies",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 352930,
+    "fileHash": "sha256-48f5c375267abb0be69bd2c0479e63c27787ecd463e051fa7de30f33a68e97df"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/YTS.cs3": {
+    "name": "YTS",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 179277,
+    "fileHash": "sha256-b8373f6e482b0a87de2fd234803829a690084c9e96379e9060b9a6df62fe2235"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ZDKSerials.cs3": {
+    "name": "ZDKSerials",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 183957,
+    "fileHash": "sha256-1030453d97d1a90607a1c85c7ad1da2ec28472722527a89820cf44bf0eaa0911"
+  },
+  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Zinkmovies.cs3": {
+    "name": "Zinkmovies",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 330601,
+    "fileHash": "sha256-b02fb6141dab4c8b45501cae85e53fe0fe04f3683589d202b126118416fedaec"
+  },
+  "https://raw.githubusercontent.com/recloudstream/extensions/fcb6101ce646951f5055a6aff67ee2e9f3e1fd54/DailymotionProvider.cs3": {
+    "name": "DailymotionProvider",
+    "source": "Discovered: TheGreatNicoco/NicoStream",
+    "available": true,
+    "fileSize": 11472,
+    "fileHash": "sha256-9036525a64e8b3c8fe04f94e9fe89a744c13d69af684ed0d2ad2a7eb0f332cd9"
+  },
+  "https://raw.githubusercontent.com/recloudstream/extensions/fcb6101ce646951f5055a6aff67ee2e9f3e1fd54/InternetArchiveProvider.cs3": {
+    "name": "InternetArchiveProvider",
+    "source": "Discovered: TheGreatNicoco/NicoStream",
+    "available": true,
+    "fileSize": 28037,
+    "fileHash": "sha256-54f3de560bebeff2e4a10d1163f6146313c59061d21c3a230125611f01b531eb"
+  },
+  "https://raw.githubusercontent.com/recloudstream/extensions/fcb6101ce646951f5055a6aff67ee2e9f3e1fd54/TwitchProvider.cs3": {
+    "name": "TwitchProvider",
+    "source": "Discovered: TheGreatNicoco/NicoStream",
+    "available": true,
+    "fileSize": 15239,
+    "fileHash": "sha256-a7cc95f77bbd00a311d122201c63babe70b63fb398641fa28bf2b2c77346150a"
+  },
+  "https://raw.githubusercontent.com/recloudstream/extensions/fcb6101ce646951f5055a6aff67ee2e9f3e1fd54/YoutubeProvider.cs3": {
+    "name": "YoutubeProvider",
+    "source": "Discovered: TheGreatNicoco/NicoStream",
+    "available": true,
+    "fileSize": 13152,
+    "fileHash": "sha256-a246eb1584cec9e69ba8c50136b9e8dc11a2fc0ab225710c31ad66c2ec4f4efe"
+  },
+  "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/CinecalidadProvider.cs3": {
+    "name": "CinecalidadProvider",
+    "source": "Discovered: GD2021/CDEScript",
+    "available": true,
+    "fileSize": 17259,
+    "fileHash": "sha256-a1cd918cd7387b89eb4657617e505ffedc61f7059303caae04cd87c50632f286"
+  },
+  "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/DoramasFlixProvider.cs3": {
+    "name": "DoramasFlixProvider",
+    "source": "Discovered: GD2021/CDEScript",
+    "available": true,
+    "fileSize": 40433,
+    "fileHash": "sha256-32fa90051611770ab71e9e84ae51fb99df2123cefcf0c791ac9505207a87a80b"
+  },
+  "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/JKAnimeProvider.cs3": {
+    "name": "JKAnimeProvider",
+    "source": "Discovered: GD2021/CDEScript",
+    "available": true,
+    "fileSize": 35872,
+    "fileHash": "sha256-d144cfec5c1b59ef006e25c08cad4df0d2226262ef2e675241406e2fe8e0f86c"
+  },
+  "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/Pelisplus4KProvider.cs3": {
+    "name": "Pelisplus4KProvider",
+    "source": "Discovered: GD2021/CDEScript",
+    "available": true,
+    "fileSize": 43482,
+    "fileHash": "sha256-265d435328d26d83fef3c374ea1e4c08b216586a170f2356084a3909c149852e"
+  },
+  "https://raw.githubusercontent.com/sagemoon1996/cloudstream-repo/builds/Arabdrama.cs3": {
+    "name": "Arabdrama",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 30003,
+    "fileHash": "sha256-3c689f93a05d2a345c7a8a8fa745fe2d39f5a9733a84625f7a976aa934462474"
+  },
+  "https://raw.githubusercontent.com/sagemoon1996/cloudstream-repo/builds/Aradrama.cs3": {
+    "name": "Aradrama",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 19012,
+    "fileHash": "sha256-ff51d26a0e5eeb750b68c417141397222860ce11fb04d495386fe41068cc1267"
+  },
+  "https://raw.githubusercontent.com/sagemoon1996/cloudstream-repo/builds/AsiaShow.cs3": {
+    "name": "AsiaShow",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 47739,
+    "fileHash": "sha256-112fdf87632ff91aaa370fdd17fee9a8a827c19699b6d4e6479c99b0d805ff4d"
+  },
+  "https://raw.githubusercontent.com/sagemoon1996/cloudstream-repo/builds/FiveTV.cs3": {
+    "name": "FiveTV",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 35781,
+    "fileHash": "sha256-d8c5bb4eff9a960b34c5658189d94e3bee00bf0eb7d7354d3ee282f409ca83fb"
+  },
+  "https://raw.githubusercontent.com/sagemoon1996/cloudstream-repo/builds/HayyaShoot.cs3": {
+    "name": "HayyaShoot",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 141069,
+    "fileHash": "sha256-d07ac0e33e6c5addcd9ba39075b0b53e8c827be8404d527de5cbc873147e08b3"
+  },
+  "https://raw.githubusercontent.com/sagemoon1996/cloudstream-repo/builds/OurDrama.cs3": {
+    "name": "OurDrama",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 35552,
+    "fileHash": "sha256-c0648886d5569ca8cee828208f6234e90fac200549e88a0b31b771b2fc5f482e"
+  },
+  "https://raw.githubusercontent.com/sagemoon1996/cloudstream-repo/builds/Takkiadrama.cs3": {
+    "name": "Takkiadrama",
+    "source": "Discovered: elhaoy8474-png/arabic-extensions",
+    "available": true,
+    "fileSize": 23800,
+    "fileHash": "sha256-07e8c8ae8642dff6d3859fbc0db429746703f0a2279490c5dd9a6843e565fc0f"
+  },
+  "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/AniKoto.cs3": {
+    "name": "AniKoto",
+    "source": "Discovered: sevouz/My-CloudStream-Plugins",
+    "available": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/CNC Verse Mobile.cs3": {
+    "name": "Mirror Verse Mobile",
+    "source": "Discovered: sevouz/My-CloudStream-Plugins",
+    "available": false,
+    "error": "URL can't contain control characters. '/sevouz/My-CloudStream-Plugins/builds/CNC Verse Mobile.cs3' (found at least ' ')"
+  },
+  "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/CNC Verse.cs3": {
+    "name": "Mirror Verse",
+    "source": "Discovered: sevouz/My-CloudStream-Plugins",
+    "available": false,
+    "error": "URL can't contain control characters. '/sevouz/My-CloudStream-Plugins/builds/CNC Verse.cs3' (found at least ' ')"
+  },
+  "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/CastleTvProvider.cs3": {
+    "name": "CastleTvProvider",
+    "source": "Discovered: sevouz/My-CloudStream-Plugins",
+    "available": true,
+    "fileSize": 79153,
+    "fileHash": "sha256-f2847dd8462ea06198a88ca8989e374366cb58cd486726d5d5cb3872212e32dc"
+  },
+  "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/HiAnime.cs3": {
+    "name": "HiAnime",
+    "source": "Discovered: sevouz/My-CloudStream-Plugins",
+    "available": true,
+    "fileSize": 200239,
+    "fileHash": "sha256-0080d13f3a608264f969fdd16359885da8834d6a97d7f8459a7cd1dfec28cb46"
+  },
+  "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/MovieBoxProvider.cs3": {
+    "name": "MovieBoxProvider",
+    "source": "Discovered: sevouz/My-CloudStream-Plugins",
+    "available": true,
+    "fileSize": 87819,
+    "fileHash": "sha256-d30e506d3f53e7adca130b91cc7203dcf7de3f71b1800d66531e02809cd0bdc3"
+  },
+  "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/MovieBoxProviderIN.cs3": {
+    "name": "MovieBoxProviderIN",
+    "source": "Discovered: sevouz/My-CloudStream-Plugins",
+    "available": true,
+    "fileSize": 85577,
+    "fileHash": "sha256-5fb23eedbfd0a3525d0211ba2f7ce4e81df7c4302f110e2335edbd9d1433665a"
+  },
+  "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/StreamPlay.cs3": {
+    "name": "StreamPlay",
+    "source": "Discovered: sevouz/My-CloudStream-Plugins",
+    "available": true,
+    "fileSize": 2451999,
+    "fileHash": "sha256-3661cf62f45ba40b0e78cddb578688839bd6abe3f61bbe4c738fd8f8d7cd77ee"
   },
   "https://raw.githubusercontent.com/sika200581/cloudstream-live-hub/main/KickDiscover.cs3": {
     "name": "Kick Discover",
