@@ -1,0 +1,12 @@
+[
+  {"name":"WioSinema","manifest":"https://raw.githubusercontent.com/Wiojelt/WioSinema/main/plugins.json"},
+  {"name":"WioSpor","manifest":"https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/plugins.json"},
+  {"name":"WioAnime","manifest":"https://raw.githubusercontent.com/Wiojelt/WioAnime/main/catalogs/plugins.json"},
+  {"name":"WioAsya","manifest":"https://raw.githubusercontent.com/Wiojelt/WioAsya/builds/plugins.json"},
+  {"name":"WioDrama","manifest":"https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/plugins.json"},
+  {"name":"ArcanaDrama","manifest":"https://raw.githubusercontent.com/banadabi/arcanadrama-addons/builds/plugins.json"},
+  {"name":"WioCinema","manifest":"https://raw.githubusercontent.com/Wiojelt/WioCinema/builds/plugins.json"},
+  {"name":"WioKids","manifest":"https://raw.githubusercontent.com/Wiojelt/WioKids/builds/plugins.json"},
+  {"name":"Live Hub","manifest":"https://raw.githubusercontent.com/sika200581/cloudstream-live-hub/main/plugins.json"},
+  {"name":"WioKitap","manifest":"https://raw.githubusercontent.com/Wiojelt/WioKitap/main/plugins.json"}
+]
