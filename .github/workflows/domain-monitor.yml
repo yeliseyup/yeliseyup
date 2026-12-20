@@ -23,6 +23,8 @@ jobs:
   monitor:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    env:
+      TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
     steps:
       - name: Depoyu al
         uses: actions/checkout@v4
