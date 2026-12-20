@@ -4,6 +4,7 @@ import hashlib
 import io
 import json
 import zipfile
+import zlib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -59,6 +60,59 @@ def patch_class(data: bytes):
     return bytes(out), changed
 
 
+def read_uleb(data, pos):
+    value = shift = 0
+    while True:
+        byte = data[pos]
+        pos += 1
+        value |= (byte & 0x7f) << shift
+        if byte < 0x80:
+            return value, pos
+        shift += 7
+
+
+def write_uleb(value):
+    out = bytearray()
+    while value >= 0x80:
+        out.append((value & 0x7f) | 0x80)
+        value >>= 7
+    out.append(value)
+    return bytes(out)
+
+
+def patch_dex(data: bytes):
+    if data[:4] != b"dex\\n" or len(data) < 112:
+        return data, 0
+    count = int.from_bytes(data[56:60], "little")
+    ids_off = int.from_bytes(data[60:64], "little")
+    out = bytearray(data)
+    append = bytearray()
+    changed = 0
+    for i in range(count):
+        item = ids_off + i * 4
+        old_off = int.from_bytes(out[item:item+4], "little")
+        _, pos = read_uleb(out, old_off)
+        end = out.index(0, pos)
+        raw = bytes(out[pos:end])
+        new = NEW if raw == OLD else NEW_HEADER if raw == OLD_HEADER else raw
+        if new != raw:
+            encoded = write_uleb(len(new)) + new + b"\\x00"
+            new_off = len(out) + len(append)
+            out[item:item+4] = new_off.to_bytes(4, "little")
+            append.extend(encoded)
+            changed += 1
+    if not changed:
+        return data, 0
+    out.extend(append)
+    out[32:36] = len(out).to_bytes(4, "little")
+    data_size = int.from_bytes(out[104:108], "little") + len(append)
+    out[104:108] = data_size.to_bytes(4, "little")
+    import hashlib
+    out[12:32] = hashlib.sha1(out[32:]).digest()
+    out[8:12] = (zlib.adler32(out[12:]) & 0xffffffff).to_bytes(4, "little")
+    return bytes(out), changed
+
+
 def patch_jar(blob: bytes):
     source = zipfile.ZipFile(io.BytesIO(blob), "r")
     target = io.BytesIO()
@@ -82,6 +136,9 @@ def main():
             body = src.read(info.filename)
             if info.filename.endswith(".jar"):
                 body, n = patch_jar(body)
+                total += n
+            elif info.filename.endswith(".dex"):
+                body, n = patch_dex(body)
                 total += n
             elif info.filename.endswith((".json", ".txt", ".xml", ".properties")):
                 body = body.replace(OLD, NEW).replace(OLD_HEADER, NEW_HEADER)
