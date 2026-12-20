@@ -162,11 +162,10 @@ if MODE == "patch-source":
                 }
             }"""
     search_pattern = re.compile(
-        r"            for \\(rawHtml in res\\.results\\.orEmpty\\(\\)\\) \\{.*?"
-        r"            \\}\\n            ProviderModels\\.dedupSearchResults\\(searchResponses\\)",
+        r"            for \(rawHtml in res\.results\.orEmpty\(\)\) \{.*?            \}\n            ProviderModels\.dedupSearchResults\(searchResponses\)",
         re.S
     )
-    search_replacement = new_search + "\\n            ProviderModels.dedupSearchResults(searchResponses)"
+    search_replacement = new_search + "\n            ProviderModels.dedupSearchResults(searchResponses)"
     p, search_count = search_pattern.subn(lambda _: search_replacement, p, count=1)
     if search_count != 1:
         raise SystemExit("Could not locate search result loop in pinned upstream source")
