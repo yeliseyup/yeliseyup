@@ -166,6 +166,7 @@ def search_all(query, common):
     errors = []
     for engine, function in (
         ("Bing", search_bing),
+        ("Yandex", search_yandex),
     ):
         try:
             results = function(query, common)
@@ -316,7 +317,7 @@ def main():
 
     report = {
         "lastChecked": datetime.now(timezone.utc).isoformat(),
-        "searchEngines": ["Bing"],
+        "searchEngines": ["Bing", "Yandex"],
         "searchedPlugins": searched,
         "candidatePlugins": len(results),
         "candidateCount": sum(
