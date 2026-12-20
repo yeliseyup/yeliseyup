@@ -13,7 +13,7 @@ main{max-width:1100px;margin:auto;padding:26px 18px 60px}.top{display:flex;align
 h1{font-size:23px;margin:0} .sub{color:var(--muted);margin-top:3px;font-size:13px}
 a{color:#9cc7ff;text-decoration:none}a:hover{text-decoration:underline}
 button,.search{border:1px solid var(--line);border-radius:12px;background:#17253b;color:var(--text);padding:11px 14px;font:inherit}
-button{cursor:pointer}button:hover{border-color:var(--accent)}
+button{cursor:pointer}button:hover{border-color:var(--accent)}.action{display:inline-block;border:1px solid #315d91;border-radius:12px;background:#17385d;color:#eaf4ff;padding:11px 14px;font:inherit;text-decoration:none}.action:hover{background:#204b78;text-decoration:none}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:25px 0}
 .card{background:linear-gradient(180deg,#152238,#111b2d);border:1px solid var(--line);border-radius:17px;padding:18px}
 .kicker{color:var(--muted);font-size:13px}.number{font-size:30px;font-weight:750;margin-top:8px}.status{display:flex;align-items:center;gap:8px;margin-top:8px}.dot{width:9px;height:9px;border-radius:50%;background:var(--green);display:inline-block}
@@ -27,7 +27,7 @@ h2{font-size:18px;margin:0}.search{width:min(100%,360px);background:#0e1828}
 <body><main>
 <header class="top">
  <div class="brand"><div class="logo">Y</div><div><h1>Yeliseyup Kontrol Paneli</h1><div class="sub">CloudStream eklenti deposu · Yönetim görünümü</div></div></div>
- <button id="refresh">↻ Yenile</button>
+ <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="action" href="https://github.com/yeliseyup/yeliseyup/actions/workflows/mega-sync.yml" target="_blank" rel="noopener">▶ Şimdi Tara</a><button id="refresh">↻ Yenile</button></div>
 </header>
 <section class="grid">
  <div class="card"><div class="kicker">Toplam eklenti</div><div class="number" id="count">—</div><div class="sub">plugins.json üzerinden okunur</div></div>
