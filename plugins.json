@@ -2746,30 +2746,6 @@
     "hash": "27ef4c08d95b0e809c4ee51a69ec789153d457d0f4bdfa4b0f0f3de23af787c1"
   },
   {
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TurkishCineStream/TurkishCineStream.cs3",
-    "status": 1,
-    "version": 26,
-    "name": "Yeliseyup • TurkishCineStream",
-    "internalName": "TurkishCineStream",
-    "authors": [
-      "Wiojelt",
-      "megix"
-    ],
-    "description": "CineStream video motoru + Türkçe çoklu altyazı motoru + upstream CineStream ayar paneli",
-    "fileSize": 391583,
-    "repositoryUrl": "https://github.com/Wiojelt/WioCinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "AsianDrama"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-8490832e53db8193c6f1ab039c33c620f7b9946b5ac2d50b782c995f21edcced"
-  },
-  {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziPalHub/DiziPalHub.cs3",
     "status": 3,
     "version": 29,
@@ -2913,27 +2889,6 @@
     "hash": "d1460d24bf2543ac1c399f7cddcb8bbd07e21fef15c0fa0b053b840e12aa87d9"
   },
   {
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Catcast/Catcast.cs3",
-    "status": 3,
-    "version": 3,
-    "name": "Yeliseyup • Catcast TV",
-    "internalName": "Catcast",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "Catcast TV · Sadece Türkçe Canlı Kanallar (Ulusal, Haber, Sinema, Dizi, Spor, Müzik, Çocuk, Belgesel)",
-    "fileSize": 123479,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-5a332e04a042d061baf516bc240e945cb3e93953653d95b48e5a557a317c9684",
-    "hash": "5a332e04a042d061baf516bc240e945cb3e93953653d95b48e5a557a317c9684"
-  },
-  {
     "name": "Yeliseyup • Deokwave",
     "internalName": "Deokwave",
     "version": 14,
@@ -3066,87 +3021,6 @@
     "fileHash": "sha256-2944961cee6655da0dacfd17feb7dd52a0739e5fcba1367c03766bae0a1843de"
   },
   {
-    "name": "Yeliseyup • BasketballVideo",
-    "internalName": "BasketballVideo",
-    "version": 3,
-    "description": "BasketballVideo Â· Game replays & highlights (AfiÅŸ destekli)",
-    "authors": [
-      "Wiojelt"
-    ],
-    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BasketballVideo/BasketballVideo.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "tvTypes": [
-      "Movie",
-      "Others"
-    ],
-    "language": "en",
-    "status": 3,
-    "fileSize": 170982,
-    "fileHash": "sha256-1114aa4a1ffda6b58c2dda5bbf7db27b6b12d1bec86d6de0881930d8e413d2d6",
-    "apiVersion": 1
-  },
-  {
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BetmatikTV/BetmatikTV.cs3",
-    "status": 3,
-    "version": 3,
-    "name": "Yeliseyup • BetmatikTV",
-    "internalName": "BetmatikTV",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "Betmatik TV canlÄ± spor kanallarÄ± Â· otomatik alan gÃ¼ncelleme",
-    "fileSize": 219083,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "language": "tr",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-ff17447c948bcd73f6935236ff878d83d903d9b2958fba35284dc0997c0ae9ca"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BeyazElma/BeyazElma.cs3",
-    "status": 3,
-    "version": 12,
-    "name": "Yeliseyup • BeyazElma",
-    "internalName": "BeyazElma",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "BeyazElma canlı yayın sağlayıcısı.",
-    "fileSize": 219121,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "language": "tr",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-4948e352375d04fad0510847b0127aa8226176e7ac1aaf048ae7ff7d058adcd6"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/JestYayin/JestYayin.cs3",
-    "status": 3,
-    "version": 4,
-    "name": "Yeliseyup • JestYayin",
-    "internalName": "JestYayin",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "JestYayin canlÄ± maÃ§lar ve spor kanallarÄ±",
-    "fileSize": 235405,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "language": "tr",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-b42b08a9105f61305057fa928f01f7eff94e95fba04fd4dbaba7a37d990aacfa"
-  },
-  {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MahsunSports/MahsunSports.cs3",
     "status": 3,
     "version": 10,
@@ -3187,66 +3061,6 @@
     "fileHash": "sha256-1c6e2b5b8aca897fbe20b8e39636c1cb6d2cb155a02314a8efb5ab4aa82823d3"
   },
   {
-    "name": "Yeliseyup • PatronHD",
-    "internalName": "PatronHD",
-    "version": 17,
-    "description": "PatronHD canlı spor yayın sağlayıcısı.",
-    "authors": [
-      "Wiojelt"
-    ],
-    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/PatronHD/PatronHD.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "tvTypes": [
-      "Live"
-    ],
-    "language": "tr",
-    "status": 3,
-    "fileSize": 219044,
-    "fileHash": "sha256-ee04166393f2320c11ed8722d209ab4b7ba0a2f1a1b32fbc5ed08560824d49b3",
-    "apiVersion": 1
-  },
-  {
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SelcukSports/SelcukSports.cs3",
-    "status": 3,
-    "version": 12,
-    "name": "Yeliseyup • SelcukSports",
-    "internalName": "SelcukSports",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "SelçukSports canlı spor yayın sağlayıcısı.",
-    "fileSize": 174401,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "language": "tr",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-2c7813632c35dc645d652c03923124455b8acde7a8454cc922e65670b6ecf4b8"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Taraftarium24/Taraftarium24.cs3",
-    "status": 3,
-    "version": 15,
-    "name": "Yeliseyup • Taraftarium24",
-    "internalName": "Taraftarium24",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "Canlı maç ve spor yayınları sağlayıcısı.",
-    "fileSize": 175648,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "language": "tr",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-e56f19bb0defe1e321e964a5b30fc72759c5351c169fdfc8d476ffca858c4d69"
-  },
-  {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TRGoals/TRGoals.cs3",
     "status": 3,
     "version": 4,
@@ -3285,132 +3099,6 @@
     "fileSize": 158179,
     "fileHash": "sha256-bd733112e5527ee491ce087b139624711e7e575f504233d91a41f2a6be1a8a26",
     "apiVersion": 1
-  },
-  {
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/StbTV/StbTV.cs3",
-    "status": 3,
-    "version": 7,
-    "name": "Yeliseyup • StbTV",
-    "internalName": "StbTV",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "Stalker STB Canlı TV & Spor. Linkler en az 2, en fazla 6 kişiliktir. Kesintisiz canlı yayın akışı ve logo desteği.",
-    "fileSize": 284811,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "language": "tr",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-64e0adef2cc49216088b7f9df6002528f1af14bb75fe2c6a5a8054076bbd63ca"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AslanTV/AslanTV.cs3",
-    "status": 3,
-    "version": 11,
-    "name": "Yeliseyup • AslanTV",
-    "internalName": "AslanTV",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "Canlı TV ve spor kanalları sağlayıcısı.",
-    "fileSize": 266087,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "language": "tr",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-3abc75e13cc76b6867f12ef6afa5ea3fc5f6910088724459163d7bd4a806ed0d"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KoalaTV/KoalaTV.cs3",
-    "status": 3,
-    "version": 6,
-    "name": "Yeliseyup • KoalaTV",
-    "internalName": "KoalaTV",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "KoalaTV · Canlı TV kanalları, spor, ulusal ve dünya yayınları.",
-    "fileSize": 547246,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "language": "tr",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-8cc2717110a762a90b41b3cdeb651d409d208a93e5e14f4f2557caaad787fe70"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/NewTVLive/NewTVLive.cs3",
-    "status": 3,
-    "version": 4,
-    "name": "Yeliseyup • NewTVLive",
-    "internalName": "NewTVLive",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "NewTV Live · Canlı TV, Türk kanalları, spor, sinema & ulusal yayınlar. PIN korumalı yetişkin bölümü.",
-    "fileSize": 180687,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "language": "tr",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-14c87b0a0e4208ad437a63f47661315f31ebe809c2d4f6fcf79519b392758390",
-    "filesize": 180632,
-    "hash": "8c6a381eb8c02bb98feab240f9fa40df467443a656d8537728ee061219112b82"
-  },
-  {
-    "name": "Yeliseyup • çiftd2m",
-    "internalName": "CiftD2M",
-    "version": 2,
-    "description": "çiftd2m · py.md/json canlı yayınları ve dinamik kategori yönetimi.",
-    "authors": [
-      "Wiojelt"
-    ],
-    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CiftD2M/CiftD2M.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "tvTypes": [
-      "Live"
-    ],
-    "language": "tr",
-    "status": 3,
-    "fileSize": 181360,
-    "fileHash": "sha256-b6896901f518629155cb285e3e4d2f5a48364439b433b537e9e13ea607a14ab8",
-    "apiVersion": 1,
-    "hash": "b6896901f518629155cb285e3e4d2f5a48364439b433b537e9e13ea607a14ab8",
-    "filesize": 181360
-  },
-  {
-    "name": "Yeliseyup • TimStreams",
-    "internalName": "TimStreams",
-    "version": 4,
-    "description": "TimStreams - Spor ve Canlı Yayınlar",
-    "authors": [
-      "Wiojelt"
-    ],
-    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TimStreams/TimStreams.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "tvTypes": [
-      "Live"
-    ],
-    "language": "tr",
-    "status": 3,
-    "fileSize": 181013,
-    "fileHash": "sha256-0512185930a054789a25b0daad7cefa8814a756f060595eb01700751baa38dd5",
-    "apiVersion": 1,
-    "filesize": 181013,
-    "hash": "0512185930a054789a25b0daad7cefa8814a756f060595eb01700751baa38dd5"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Anizium/Anizium.cs3",
@@ -4601,29 +4289,6 @@
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png"
   },
   {
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WioCinema/WioCinema.cs3",
-    "status": 3,
-    "version": 10,
-    "name": "Yeliseyup • Sinema Kataloğu",
-    "internalName": "WioCinema",
-    "pluginClassName": "dev.wiojelt.wiocinema.WioCinemaPlugin",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "Film ve dizi içerikleri için birleşik katalog.",
-    "repositoryUrl": "https://github.com/Wiojelt/WioCinema",
-    "language": "en",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "apiVersion": 1,
-    "fileSize": 2358068,
-    "fileHash": "sha256-6411d6a697ee933a387e98c2773eeaa287488c2c63715b3d98d671e8855ac58f",
-    "hash": "6411d6a697ee933a387e98c2773eeaa287488c2c63715b3d98d671e8855ac58f"
-  },
-  {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BingeBang/BingeBang.cs3",
     "status": 3,
     "version": 1,
@@ -4644,98 +4309,6 @@
     "apiVersion": 1,
     "fileHash": "sha256-eaab420873e962c643bca5a79f41ebf2949008aea47f61248527bbdb83c71d80",
     "hash": "eaab420873e962c643bca5a79f41ebf2949008aea47f61248527bbdb83c71d80"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CineCat/CineCat.cs3",
-    "status": 3,
-    "version": 2,
-    "name": "Yeliseyup • CineCat",
-    "internalName": "CineCat",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "Cinecat · Dizi & Film Portalı (cinecat.eu)",
-    "fileSize": 795072,
-    "repositoryUrl": "https://github.com/Wiojelt/WioCinema",
-    "language": "all",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-112463879207b1648cc5db7d094498f3d36fadeadcecae1afdd038dc83273a9b"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CineSimkl/CineSimkl.cs3",
-    "status": 3,
-    "version": 7,
-    "name": "Yeliseyup • CineSimkl",
-    "internalName": "CineSimkl",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "CineSimkl · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 794476,
-    "repositoryUrl": "https://github.com/Wiojelt/WioCinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-b371231c4159e6805af7e4f1c29221baf3c2381876de6704f02a73ec73f425a7"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CineStream/CineStream.cs3",
-    "status": 1,
-    "version": 487,
-    "name": "Yeliseyup • CineStream",
-    "internalName": "CineStream",
-    "authors": [
-      "megix"
-    ],
-    "description": "One stop solution for Movies, Series, Anime, AsianDrama and Torrents",
-    "fileSize": 695013,
-    "repositoryUrl": "https://github.com/SaurabhKaperwan/CSX",
-    "language": "en",
-    "tvTypes": [
-      "TvSeries",
-      "Movie",
-      "AsianDrama",
-      "Anime",
-      "Torrent"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-30dc643628702d6b2fe139339e59996783c95a0c1d41efe0a31872ae4d10908b"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ClipBox/ClipBox.cs3",
-    "status": 3,
-    "version": 7,
-    "name": "Yeliseyup • ClipBox",
-    "internalName": "ClipBox",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "Clip Box · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 753383,
-    "repositoryUrl": "https://github.com/Wiojelt/WioCinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-58b02a7562755d3f3949110f1a29545f903d1e29ffa04f164e579c1105b9e313"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FlixNetwork/FlixNetwork.cs3",
@@ -5051,90 +4624,6 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/sika200581/cloudstream-live-hub",
-    "fileSize": 48413,
-    "fileHash": "sha256-69f300f6d1748e879f066166090ee9134929707ef811493a4d517294cfc7a5b4",
-    "status": 1,
-    "authors": [
-      "CranberrySoup",
-      "sika200581"
-    ],
-    "tvTypes": [
-      "Live",
-      "TvSeries"
-    ],
-    "version": 9,
-    "internalName": "TwitchDiscover",
-    "description": "Twitch live discover — top streams, categories, channel pages",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TwitchDiscover/TwitchDiscover.cs3",
-    "name": "Yeliseyup • Twitch Discover",
-    "language": "uni"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/sika200581/cloudstream-live-hub",
-    "fileSize": 56239,
-    "fileHash": "sha256-da5e511983c2e57fe6468aec66addea05d645b60b8c0f3d830ae42be8be12efc",
-    "status": 1,
-    "authors": [
-      "sika200581"
-    ],
-    "tvTypes": [
-      "Live",
-      "TvSeries"
-    ],
-    "version": 1,
-    "internalName": "KickDiscover",
-    "description": "Kick live discover — top streams, categories, channel pages",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KickDiscover/KickDiscover.cs3",
-    "name": "Yeliseyup • Kick Discover",
-    "language": "uni"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/sika200581/cloudstream-live-hub",
-    "fileSize": 23562,
-    "fileHash": "sha256-8e9b41982506eed58707dce20f3da133e4d671a6eb160b9da450182054776790",
-    "status": 1,
-    "authors": [
-      "sika200581"
-    ],
-    "tvTypes": [
-      "Live"
-    ],
-    "version": 1,
-    "internalName": "YouTubeLiveDiscover",
-    "description": "YouTube Live discover — live streams only",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YouTubeLiveDiscover/YouTubeLiveDiscover.cs3",
-    "name": "Yeliseyup • YouTube Live Discover",
-    "language": "uni"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/sika200581/cloudstream-live-hub",
-    "fileSize": 26484,
-    "fileHash": "sha256-23739964011e2eba2b6420e5fd83e777d1ea4538081b91f3d000eeb3adadd265",
-    "status": 1,
-    "authors": [
-      "sika200581"
-    ],
-    "tvTypes": [
-      "Live",
-      "Movie"
-    ],
-    "version": 6,
-    "internalName": "RumbleDiscover",
-    "description": "Rumble live discover — Live now via fast JSON feed",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RumbleDiscover/RumbleDiscover.cs3",
-    "name": "Yeliseyup • Rumble Discover",
-    "language": "uni"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "fileHash": "sha256-1f56f4ef17ad7b10c54fbddbf91168c861a21f94b0678dfb3a5fca8f84c2a3d3",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
@@ -5325,47 +4814,6 @@
     "fileHash": "sha256-b78635ef4f2f66c134184552fe5e4956cc02ec1c5ce6d6811cccfd3747367883"
   },
   {
-    "name": "Yeliseyup • 1 v10 Spor",
-    "internalName": "BirdirbirIPTV",
-    "version": 28,
-    "description": "v10 Spor / IPTV - 17 seÃ§ili canlÄ± liste, beIN, S Sport, Tivibu, tabii, Exxen, ulusal ve dÃ¼nya kanallarÄ±",
-    "authors": [
-      "Wiojelt"
-    ],
-    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BirdirbirIPTV/BirdirbirIPTV.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "tvTypes": [
-      "Live"
-    ],
-    "language": "tr",
-    "status": 3,
-    "fileSize": 238394,
-    "fileHash": "sha256-a57408a2254d21cabdfa52c8c08b051d7b2745e1cc54397a3f936741addf1a58",
-    "apiVersion": 1
-  },
-  {
-    "name": "Yeliseyup • BasketballReplays",
-    "internalName": "BasketballReplays",
-    "version": 3,
-    "description": "BasketballReplays Â· Full game replays (NBA, EuroLeague)",
-    "authors": [
-      "Wiojelt"
-    ],
-    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BasketballReplays/BasketballReplays.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "tvTypes": [
-      "Movie",
-      "Others"
-    ],
-    "language": "en",
-    "status": 3,
-    "fileSize": 190236,
-    "fileHash": "sha256-7842f847e93a3c44a18d8150a4fd5eb2ba77bd0739795867f23b041411f17715",
-    "apiVersion": 1
-  },
-  {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DomatesTV/DomatesTV.cs3",
     "status": 3,
     "version": 6,
@@ -5386,45 +4834,6 @@
     "fileHash": "sha256-a458f3331ff41fd1191a3ba07a5aaeabde10dc4b6aff953a8687abc2e1a0622c"
   },
   {
-    "internalName": "KoolTV",
-    "name": "Yeliseyup • Kool TV",
-    "version": 1,
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KoolTV/KoolTV.cs3",
-    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "fileHash": "sha256-bf354d6dcbf40c47e473f8987ac62503ec63fbc71fb0dda686fa4dc38fc766f7",
-    "fileSize": 26410,
-    "status": 1,
-    "apiVersion": 1,
-    "language": "tr",
-    "tvTypes": [
-      "Live"
-    ],
-    "authors": [
-      "Wiojelt"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KralSporHD/KralSporHD.cs3",
-    "status": 3,
-    "version": 5,
-    "name": "Yeliseyup • KralSporHD",
-    "internalName": "KralSporHD",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "Canlı spor yayın sağlayıcısı.",
-    "fileSize": 176010,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "language": "tr",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-62c6cd0bd05570fa39c84f529de619ac61fe2b2d7fab83603311ab4af35ebb29"
-  },
-  {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/NetVGold/NetVGold.cs3",
     "status": 3,
     "version": 3,
@@ -5443,26 +4852,6 @@
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-c9c5ba8d9caedc95e76ac87f121001d2f6b7da9316bedfcd144204945ee9bb24"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Streamed/Streamed.cs3",
-    "status": 3,
-    "version": 3,
-    "name": "Yeliseyup • Streamed",
-    "internalName": "Streamed",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "ğŸŸ¢ Kaynak: Streamed â€¢ @Kraptor123 | @kekikanime Â· Futbol, Basketbol, Tenis, Kriket, DÃ¶vÃ¼ÅŸ ve daha fazlasÄ±.",
-    "fileSize": 169440,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "language": "tr",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-779e29401bfa0617bce8094d3ab5dfff85dfea354e79d88a70e24ed9fa4614b0"
   },
   {
     "name": "Yeliseyup • Mien TV",
@@ -5486,26 +4875,6 @@
     "apiVersion": 1,
     "filesize": 161887,
     "hash": "08946613d2f850489fa4a18be253ab46fe98eba4658f10ab5b7b9fef876ddd42"
-  },
-  {
-    "name": "Yeliseyup • LeoTV",
-    "internalName": "LeoTV",
-    "version": 2,
-    "description": "LeoTV / LeoGrand canlı spor ve TV yayınları (Dinamik AES-CBC akış çözücü)",
-    "authors": [
-      "Wiojelt"
-    ],
-    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/LeoTV/LeoTV.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "tvTypes": [
-      "Live"
-    ],
-    "language": "tr",
-    "status": 3,
-    "fileSize": 157849,
-    "fileHash": "sha256-dbce2939ae71d3d7e2f3ba69eab4e09a36689050eca6e5a91202280afddb9b3e",
-    "apiVersion": 1
   },
   {
     "fileHash": "sha256-092ada52007f2a8ebc77f02f760c51b762be28d91b894c8aa133f21aaf167d30",
