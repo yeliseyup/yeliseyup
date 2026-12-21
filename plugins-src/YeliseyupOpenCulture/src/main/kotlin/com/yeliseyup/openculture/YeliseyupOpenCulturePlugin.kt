@@ -2,6 +2,7 @@ package com.yeliseyup.openculture
 
 import android.content.Context
 import com.yeliseyup.shared.YeliseyupDomainPanel
+import com.yeliseyup.shared.YeliseyupDomainResolver
 import com.lagradost.cloudstream3.MainAPI
 import com.lagradost.cloudstream3.TvType
 import com.lagradost.cloudstream3.SearchResponse
