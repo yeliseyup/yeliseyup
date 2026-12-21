@@ -45,10 +45,8 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
-          cache-disabled: true
-      - name: Clear Gradle caches
-        shell: bash
-        run: rm -rf "${GRADLE_USER_HOME:-$HOME/.gradle}/caches"
+          # Reuse Gradle dependency state; PR runs read caches but cannot write to them.
+          cache-read-only: ${{ github.event_name == 'pull_request' }}
       - name: Set up Python for repository validation
         uses: actions/setup-python@v5
         with:
@@ -66,13 +64,40 @@ jobs:
         run: |
           set -euo pipefail
           core='YeliseyupLOC,YeliseyupNASA,YeliseyupOpenCulture,YeliseyupPrelinger,YeliseyupWikimedia'
-          for attempt in 1 2 3; do
-            echo "Protected core build attempt ${attempt}/3"
-            if gradle "-Pyeliseyup.modules=${core}" clean make makePluginsJson --no-daemon --stacktrace --refresh-dependencies; then
+
+          run_gradle() {
+            local label="$1"
+            local refresh="$2"
+            shift 2
+            local log="/tmp/yeliseyup-${label}.log"
+            local args=("$@")
+            if [ "$refresh" = "yes" ]; then args+=(--refresh-dependencies); fi
+            set +e
+            gradle "${args[@]}" --no-daemon --stacktrace 2>&1 | tee "$log"
+            local status=${PIPESTATUS[0]}
+            set -e
+            return "$status"
+          }
+
+          # First two attempts use the existing Gradle cache and normal metadata policy.
+          if run_gradle core-attempt-1 no "-Pyeliseyup.modules=${core}" clean make makePluginsJson; then
+            exit 0
+          fi
+          sleep 15
+          if run_gradle core-attempt-2 no "-Pyeliseyup.modules=${core}" clean make makePluginsJson; then
+            exit 0
+          fi
+
+          # Refresh only when logs indicate a repository/metadata/transport resolution failure.
+          if grep -Eiq 'Could not find|maven-metadata\.xml|Could not (GET|HEAD)|Received status code 5[0-9][0-9]|timed out|timeout|UnknownHost|Temporary failure|Connection reset|Connection refused|SocketException|No route to host|PKIX path building failed' /tmp/yeliseyup-core-attempt-1.log /tmp/yeliseyup-core-attempt-2.log; then
+            echo "Dependency resolution failure detected; final retry will refresh dependency metadata."
+            if run_gradle core-attempt-3 yes "-Pyeliseyup.modules=${core}" clean make makePluginsJson; then
               exit 0
             fi
-            if [ "${attempt}" -lt 3 ]; then sleep 20; fi
-          done
+          else
+            echo "Build failed without a recognized repository/metadata/transport error; skipping dependency refresh."
+          fi
+
           echo "Protected five-module build failed."
           exit 1
 
@@ -173,7 +198,7 @@ jobs:
           while IFS= read -r module; do
             [ -n "$module" ] || continue
             echo "Optional module: $module"
-            if ! (cd source/plugins-src && gradle "-Pyeliseyup.modules=$module" clean make makePluginsJson --no-daemon --stacktrace --refresh-dependencies); then
+            if ! (cd source/plugins-src && gradle "-Pyeliseyup.modules=$module" clean make makePluginsJson --no-daemon --stacktrace); then
               echo "::warning::Optional module $module failed to build; protected core remains publishable."
               continue
             fi
