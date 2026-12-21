@@ -6,7 +6,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-PILOTS = ("YeliseyupNASA", "YeliseyupPrelinger", "YeliseyupWikimedia", "YeliseyupLOC")
+PILOTS = ("YeliseyupNASA", "YeliseyupPrelinger", "YeliseyupWikimedia", "YeliseyupLOC", "YeliseyupOpenCulture")
 UTILITY = "YeliseyupSmokeTest"
 
 
@@ -33,7 +33,7 @@ def main():
     print("Build utility modules: 1")
     print(f"Legacy catalog entries: {len(rows)}")
     print(f"Legacy entries not yet released as verified clean-room replacements: {len(unfinished)}")
-    print("This audit validates only the five pilot modules; it does not mark legacy catalog entries migrated.")
+    print("This audit validates only the independent provider pilot modules; it does not mark legacy catalog entries migrated.")
     if errors:
         for error in errors:
             print("ERROR:", error)
