@@ -2,7 +2,7 @@ name: Build Yeliseyup plugin sources (CloudStream toolchain aligned)
 
 on:
   push:
-    branches: [yeliseyup-original-platform]
+    branches: [yeliseyup-original-platform, 'feat/**']
     paths:
       - 'plugins-src/**'
       - 'migration/**'
@@ -27,10 +27,10 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout Yeliseyup source branch
+      - name: Checkout tested source revision
         uses: actions/checkout@v4
         with:
-          ref: yeliseyup-original-platform
+          ref: ${{ github.sha }}
           path: source
       - name: Set up JDK 17
         uses: actions/setup-java@v4
@@ -48,8 +48,7 @@ jobs:
           cache-disabled: true
       - name: Clear Gradle caches
         shell: bash
-        run: |
-          rm -rf "${GRADLE_USER_HOME:-$HOME/.gradle}/caches"
+        run: rm -rf "${GRADLE_USER_HOME:-$HOME/.gradle}/caches"
       - name: Set up Python for repository validation
         uses: actions/setup-python@v5
         with:
@@ -59,48 +58,145 @@ jobs:
         run: |
           python migration/validate_registry.py
           python -m unittest discover -s tests -v
-      - name: Build Yeliseyup source modules
+
+      # Protected core: all five known-good modules build and validate as one required gate.
+      - name: Build protected five first-party modules
         working-directory: source/plugins-src
         shell: bash
         run: |
           set -euo pipefail
+          core='YeliseyupLOC,YeliseyupNASA,YeliseyupOpenCulture,YeliseyupPrelinger,YeliseyupWikimedia'
           for attempt in 1 2 3; do
-            echo "CloudStream Gradle build attempt ${attempt}/3"
-            if gradle clean make makePluginsJson --no-daemon --stacktrace --refresh-dependencies; then
+            echo "Protected core build attempt ${attempt}/3"
+            if gradle "-Pyeliseyup.modules=${core}" clean make makePluginsJson --no-daemon --stacktrace --refresh-dependencies; then
               exit 0
             fi
-            if [ "${attempt}" -lt 3 ]; then
-              echo "Build failed; retrying after a short delay in case JitPack or Maven metadata is temporarily unavailable."
-              sleep 20
-            fi
+            if [ "${attempt}" -lt 3 ]; then sleep 20; fi
           done
-          echo "CloudStream Gradle build failed after 3 attempts."
+          echo "Protected five-module build failed."
           exit 1
-      - name: Verify generated packages
+
+      - name: Verify and stage protected five packages
+        working-directory: source
         shell: bash
         run: |
           set -euo pipefail
-          mapfile -t packages < <(find source/plugins-src -type f -name '*.cs3' -path '*/build/*' | sort)
-          test "${#packages[@]}" -gt 0
-          for package in "${packages[@]}"; do
-            unzip -t "$package" >/dev/null
-          done
-          test -s source/plugins-src/build/plugins.json
-          echo "Verified ${#packages[@]} generated package(s)."
-      - name: Stage verified release files
+          python - <<'PY'
+          import json, shutil, subprocess, zipfile
+          from pathlib import Path
+
+          root = Path("plugins-src")
+          out = Path("/tmp/yeliseyup-release")
+          core = ["YeliseyupLOC", "YeliseyupNASA", "YeliseyupOpenCulture",
+                  "YeliseyupPrelinger", "YeliseyupWikimedia"]
+          generated_path = root / "build/plugins.json"
+          generated = json.loads(generated_path.read_text(encoding="utf-8"))
+          if isinstance(generated, dict):
+              generated = generated.get("plugins", [])
+          if not isinstance(generated, list):
+              raise SystemExit("Core plugins.json has unsupported structure")
+          metadata = []
+          for name in core:
+              matches = list(root.glob(f"**/build/{name}.cs3"))
+              if len(matches) != 1:
+                  raise SystemExit(f"Expected exactly one protected package for {name}; found {len(matches)}")
+              package = matches[0]
+              with zipfile.ZipFile(package) as archive:
+                  bad = archive.testzip()
+                  if bad:
+                      raise SystemExit(f"{name}: corrupt ZIP member {bad}")
+                  names = archive.namelist()
+                  manifest = next((n for n in names if n.lower().endswith("manifest.json")), None)
+                  if not manifest:
+                      raise SystemExit(f"{name}: manifest.json missing")
+                  json.loads(archive.read(manifest).decode("utf-8"))
+                  if not any(n.lower().endswith(".jar") for n in names):
+                      raise SystemExit(f"{name}: plugin JAR missing")
+              item = next((x for x in generated if isinstance(x, dict) and x.get("internalName") == name), None)
+              if item is None:
+                  raise SystemExit(f"{name}: generated feed metadata missing")
+              dest = out / "plugins" / name / f"{name}.cs3"
+              dest.parent.mkdir(parents=True, exist_ok=True)
+              shutil.copy2(package, dest)
+              metadata.append(item)
+          (out / "plugins.json").write_text(json.dumps(metadata, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          print("Protected core verified:", ", ".join(core))
+          PY
+
+      # Optional modules are isolated. A failure is recorded and skipped, never fatal to core.
+      - name: Discover, build, and verify optional modules independently
+        working-directory: source
         shell: bash
         run: |
-          set -euo pipefail
-          mkdir -p /tmp/yeliseyup-release
-          find source/plugins-src -type f -name '*.cs3' -path '*/build/*' -print0 | while IFS= read -r -d '' package; do
-            relative="${package#source/plugins-src/}"
-            mkdir -p "/tmp/yeliseyup-release/$(dirname "$relative")"
-            cp "$package" "/tmp/yeliseyup-release/$relative"
-          done
-          test -s source/plugins-src/build/plugins.json
-          cp source/plugins-src/build/plugins.json /tmp/yeliseyup-release/plugins.json
+          set -uo pipefail
+          python - <<'PY' > /tmp/yeliseyup-optional-modules.txt
+          from pathlib import Path
+          core = {"YeliseyupLOC", "YeliseyupNASA", "YeliseyupOpenCulture",
+                  "YeliseyupPrelinger", "YeliseyupWikimedia"}
+          excluded = {"shared", "build", ".gradle", "gradle"}
+          for path in sorted(Path("plugins-src").iterdir()):
+              if path.is_dir() and path.name not in core | excluded and (path / "build.gradle").is_file():
+                  print(path.name)
+          PY
+          while IFS= read -r module; do
+            [ -n "$module" ] || continue
+            echo "Optional module: $module"
+            if ! (cd source/plugins-src && gradle "-Pyeliseyup.modules=$module" clean make makePluginsJson --no-daemon --stacktrace --refresh-dependencies); then
+              echo "::warning::Optional module $module failed to build; protected core remains publishable."
+              continue
+            fi
+            if ! MODULE="$module" python - <<'PY'
+          import json, os, shutil, zipfile
+          from pathlib import Path
+          name = os.environ["MODULE"]
+          root = Path("source/plugins-src")
+          matches = list(root.glob(f"**/build/{name}.cs3"))
+          if len(matches) != 1:
+              raise SystemExit(f"{name}: expected one CS3 package, found {len(matches)}")
+          package = matches[0]
+          with zipfile.ZipFile(package) as archive:
+              bad = archive.testzip()
+              if bad: raise SystemExit(f"{name}: corrupt ZIP member {bad}")
+              members = archive.namelist()
+              manifest = next((n for n in members if n.lower().endswith("manifest.json")), None)
+              if not manifest: raise SystemExit(f"{name}: manifest.json missing")
+              json.loads(archive.read(manifest).decode("utf-8"))
+              if not any(n.lower().endswith(".jar") for n in members):
+                  raise SystemExit(f"{name}: plugin JAR missing")
+          generated_path = root / "build/plugins.json"
+          generated = json.loads(generated_path.read_text(encoding="utf-8"))
+          if isinstance(generated, dict): generated = generated.get("plugins", [])
+          item = next((x for x in generated if isinstance(x, dict) and x.get("internalName") == name), None)
+          if item is None: raise SystemExit(f"{name}: metadata missing or internalName mismatch")
+          out = Path("/tmp/yeliseyup-release")
+          dest = out / "plugins" / name / f"{name}.cs3"
+          dest.parent.mkdir(parents=True, exist_ok=True)
+          shutil.copy2(package, dest)
+          feed_path = out / "plugins.json"
+          feed = json.loads(feed_path.read_text(encoding="utf-8"))
+          if any(x.get("internalName") == name for x in feed if isinstance(x, dict)):
+              raise SystemExit(f"{name}: duplicate internalName")
+          feed.append(item)
+          feed_path.write_text(json.dumps(feed, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          print(f"Verified optional module: {name}")
+          PY
+            then
+              echo "::warning::Optional module $module failed package/manifest verification; skipped."
+              rm -rf "/tmp/yeliseyup-release/plugins/$module"
+            fi
+          done < /tmp/yeliseyup-optional-modules.txt
           test -s /tmp/yeliseyup-release/plugins.json
-      - name: Publish generated CS3 packages
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          feed=json.loads(Path("/tmp/yeliseyup-release/plugins.json").read_text(encoding="utf-8"))
+          core={"YeliseyupLOC","YeliseyupNASA","YeliseyupOpenCulture","YeliseyupPrelinger","YeliseyupWikimedia"}
+          names={x.get("internalName") for x in feed if isinstance(x,dict)}
+          if not core.issubset(names): raise SystemExit("One or more protected core entries missing from staged feed")
+          print(f"Staged {len(feed)} verified modules.")
+          PY
+
+      - name: Upload verified CS3 packages and merged feed
         uses: actions/upload-artifact@v4
         with:
           name: yeliseyup-cs3-packages
@@ -110,7 +206,7 @@ jobs:
 
   publish:
     needs: build
-    if: github.event_name != 'pull_request'
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/yeliseyup-original-platform'
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -122,80 +218,58 @@ jobs:
           ref: builds
           path: feed
           token: ${{ secrets.GITHUB_TOKEN }}
-      - name: Download verified CS3 packages
+      - name: Download verified packages
         uses: actions/download-artifact@v4
         with:
           name: yeliseyup-cs3-packages
           path: /tmp/yeliseyup-cs3
-      - name: Publish first-party providers without replacing existing plugins
+      - name: Publish only verified modules without replacing unrelated plugins
         working-directory: feed
         shell: bash
         run: |
           set -euo pipefail
           python - <<'PY'
-          import json
-          import shutil
+          import json, shutil, zipfile
           from pathlib import Path
-
           artifact = Path("/tmp/yeliseyup-cs3")
-          generated_path = next(artifact.rglob("plugins.json"), None)
-          if generated_path is None:
-              raise SystemExit("Generated plugins.json missing from verified build artifact")
-          generated = json.loads(generated_path.read_text(encoding="utf-8"))
-          if isinstance(generated, dict):
-              generated = generated.get("plugins", [])
-          if not isinstance(generated, list):
-              raise SystemExit("Generated plugins.json has an unsupported structure")
-
-          providers = {
-              "YeliseyupLOC",
-              "YeliseyupNASA",
-              "YeliseyupOpenCulture",
-              "YeliseyupPrelinger",
-              "YeliseyupWikimedia",
-          }
+          metadata = json.loads((artifact / "plugins.json").read_text(encoding="utf-8"))
+          if not isinstance(metadata, list): raise SystemExit("Verified feed must be a list")
           existing_path = Path("plugins.json")
           existing = json.loads(existing_path.read_text(encoding="utf-8"))
-          if not isinstance(existing, list):
-              raise SystemExit("Existing feed plugins.json is not a list")
-
+          if not isinstance(existing, list): raise SystemExit("Existing builds/plugins.json is not a list")
           raw_base = "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds"
-          replacements = {}
-          for name in sorted(providers):
-              package = next(artifact.rglob(f"{name}.cs3"), None)
-              metadata = next(
-                  (item for item in generated if isinstance(item, dict)
-                   and item.get("internalName") == name),
-                  None,
-              )
-              if package is None or metadata is None:
-                  raise SystemExit(f"Missing verified package or metadata for {name}")
+          verified = {}
+          for item in metadata:
+              name = item.get("internalName") if isinstance(item, dict) else None
+              if not name or name in verified: raise SystemExit(f"Invalid or duplicate metadata: {name}")
+              package = artifact / "plugins" / name / f"{name}.cs3"
+              if not package.is_file(): raise SystemExit(f"Verified package missing: {name}")
+              with zipfile.ZipFile(package) as archive:
+                  if archive.testzip(): raise SystemExit(f"Corrupt package at publish time: {name}")
+                  members = archive.namelist()
+                  manifest = next((n for n in members if n.lower().endswith("manifest.json")), None)
+                  if not manifest: raise SystemExit(f"Manifest missing at publish time: {name}")
+                  json.loads(archive.read(manifest).decode("utf-8"))
+              verified[name] = (item, package)
+          core = {"YeliseyupLOC","YeliseyupNASA","YeliseyupOpenCulture","YeliseyupPrelinger","YeliseyupWikimedia"}
+          if not core.issubset(verified): raise SystemExit("Protected five missing; refusing publish")
+          for name, (item, package) in verified.items():
               destination = Path("plugins") / name / f"{name}.cs3"
               destination.parent.mkdir(parents=True, exist_ok=True)
               shutil.copy2(package, destination)
-              item = dict(metadata)
               item["url"] = f"{raw_base}/plugins/{name}/{name}.cs3"
               item["iconUrl"] = f"{raw_base}/logo.png"
-              replacements[name] = item
-
-          merged = [
-              item for item in existing
-              if not isinstance(item, dict)
-              or item.get("internalName") not in providers
-          ]
-          merged.extend(replacements[name] for name in sorted(replacements))
-          existing_path.write_text(
-              json.dumps(merged, ensure_ascii=False, indent=2) + "\n",
-              encoding="utf-8",
-          )
-          print(f"Prepared {len(replacements)} first-party providers; preserved {len(existing) - len(providers.intersection({item.get('internalName') for item in existing if isinstance(item, dict)}))} existing entries.")
+          merged = [x for x in existing if not isinstance(x, dict) or x.get("internalName") not in verified]
+          merged.extend(verified[name][0] for name in sorted(verified))
+          existing_path.write_text(json.dumps(merged, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          print(f"Publishing {len(verified)} verified modules; preserved unrelated feed entries.")
           PY
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add plugins.json plugins/YeliseyupLOC plugins/YeliseyupNASA plugins/YeliseyupOpenCulture plugins/YeliseyupPrelinger plugins/YeliseyupWikimedia
+          git add plugins.json plugins
           if git diff --cached --quiet; then
             echo "No feed changes to publish."
           else
-            git commit -m "Publish verified Yeliseyup first-party providers"
+            git commit -m "Publish verified Yeliseyup plugin modules"
             git push origin builds
           fi
