@@ -191,7 +191,7 @@ jobs:
           from pathlib import Path
           core = {"YeliseyupLOC", "YeliseyupNASA", "YeliseyupOpenCulture",
                   "YeliseyupPrelinger", "YeliseyupWikimedia"}
-          excluded = {"shared", "build", ".gradle", "gradle"}
+          excluded = {"shared", "build", ".gradle", "gradle", "YeliseyupSmokeTest"}
           for path in sorted(Path("plugins-src").iterdir()):
               if path.is_dir() and path.name not in core | excluded and (path / "build.gradle").is_file():
                   print(path.name)
