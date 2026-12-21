@@ -21,6 +21,13 @@ class YeliseyupPrelingerPlugin : Plugin() {
     override fun load(context: Context) {
         val provider = YeliseyupPrelingerProvider()
         provider.mainUrl = YeliseyupDomainResolver.resolve(context, "prelinger", provider.mainUrl)
+        YeliseyupDomainResolver.refresh(
+            context = context.applicationContext,
+            providerKey = "prelinger",
+            mainUrl = provider.mainUrl
+        ) { refreshedUrl ->
+            provider.mainUrl = refreshedUrl
+        }
         registerMainAPI(provider)
         openSettings = { settingsContext ->
             YeliseyupDomainPanel.show(settingsContext, "prelinger", "Prelinger Arşivi", provider.mainUrl) { selected ->
