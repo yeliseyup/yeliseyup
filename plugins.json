@@ -1555,7 +1555,7 @@
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "fileSize": 145660,
-    "status": 3,
+    "status": 1,
     "language": "tr",
     "authors": [
       "Wiojelt"
@@ -2215,7 +2215,7 @@
       "Anime"
     ],
     "language": "tr",
-    "status": 3,
+    "status": 1,
     "fileSize": 2444919,
     "fileHash": "sha256-27ef4c08d95b0e809c4ee51a69ec789153d457d0f4bdfa4b0f0f3de23af787c1",
     "apiVersion": 1,
@@ -2223,7 +2223,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmIzleInk/HDFilmIzleInk.cs3",
-    "status": 3,
+    "status": 1,
     "version": 11,
     "name": "Yeliseyup • HDFilmIzleInk",
     "internalName": "HDFilmIzleInk",
@@ -2247,7 +2247,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmIzleVip/HDFilmIzleVip.cs3",
-    "status": 3,
+    "status": 1,
     "version": 11,
     "name": "Yeliseyup • HDFilmIzleVip",
     "internalName": "HDFilmIzleVip",
@@ -2271,7 +2271,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/LiderFilmIzle/LiderFilmIzle.cs3",
-    "status": 3,
+    "status": 1,
     "version": 10,
     "name": "Yeliseyup • LiderFilmIzle",
     "internalName": "LiderFilmIzle",
@@ -2295,7 +2295,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/PowerSinema/PowerSinema.cs3",
-    "status": 3,
+    "status": 1,
     "version": 1,
     "name": "Yeliseyup • PowerSinema",
     "internalName": "PowerSinema",
@@ -2334,7 +2334,7 @@
       "Documentary"
     ],
     "language": "tr",
-    "status": 3,
+    "status": 1,
     "fileSize": 123144,
     "fileHash": "sha256-bf0cf14be4b83762c2b3226f2ba19fc6ec823d5a4af0fc6c1cfad83b669a1541",
     "apiVersion": 1,
@@ -2342,7 +2342,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Wfilmizle/Wfilmizle.cs3",
-    "status": 3,
+    "status": 1,
     "version": 1,
     "name": "Yeliseyup • Wfilmizle",
     "internalName": "Wfilmizle",
@@ -2375,7 +2375,7 @@
       "Live"
     ],
     "language": "tr",
-    "status": 3,
+    "status": 1,
     "fileSize": 846433,
     "fileHash": "sha256-869daae83a1c97e045703f7dccbe507192433e9c74e4f13ae4c15fd1c81fa8b4",
     "apiVersion": 1,
@@ -2383,7 +2383,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArdaSpor/ArdaSpor.cs3",
-    "status": 3,
+    "status": 1,
     "version": 13,
     "name": "Yeliseyup • ArdaSpor",
     "internalName": "ArdaSpor",
@@ -2403,7 +2403,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MahsunSports/MahsunSports.cs3",
-    "status": 3,
+    "status": 1,
     "version": 10,
     "name": "Yeliseyup • MahsunSports",
     "internalName": "MahsunSports",
@@ -2423,7 +2423,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/PapazSports/PapazSports.cs3",
-    "status": 3,
+    "status": 1,
     "version": 2,
     "name": "Yeliseyup • PapazSports",
     "internalName": "PapazSports",
@@ -2443,7 +2443,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TRGoals/TRGoals.cs3",
-    "status": 3,
+    "status": 1,
     "version": 4,
     "name": "Yeliseyup • TRGoals",
     "internalName": "TRGoals",
@@ -2476,14 +2476,14 @@
       "Live"
     ],
     "language": "tr",
-    "status": 3,
+    "status": 1,
     "fileSize": 158179,
     "fileHash": "sha256-bd733112e5527ee491ce087b139624711e7e575f504233d91a41f2a6be1a8a26",
     "apiVersion": 1
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TRasyalog/TRasyalog.cs3",
-    "status": 3,
+    "status": 1,
     "version": 9,
     "name": "Yeliseyup • TRasyalog",
     "internalName": "TRasyalog",
@@ -2507,7 +2507,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HintFilmIzle/HintFilmIzle.cs3",
-    "status": 3,
+    "status": 1,
     "version": 2,
     "name": "Yeliseyup • HintFilmİzle",
     "internalName": "HintFilmIzle",
@@ -2530,7 +2530,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BingeBang/BingeBang.cs3",
-    "status": 3,
+    "status": 1,
     "version": 1,
     "name": "Yeliseyup • BingeBang",
     "internalName": "BingeBang",
@@ -2552,7 +2552,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FlixNetwork/FlixNetwork.cs3",
-    "status": 3,
+    "status": 1,
     "version": 7,
     "name": "Yeliseyup • FlixNetwork",
     "internalName": "FlixNetwork",
@@ -2595,7 +2595,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RareFilmm/RareFilmm.cs3",
-    "status": 3,
+    "status": 1,
     "version": 7,
     "name": "Yeliseyup • RareFilmm",
     "internalName": "RareFilmm",
@@ -2682,7 +2682,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CizgiFilmIzleInfo/CizgiFilmIzleInfo.cs3",
-    "status": 3,
+    "status": 1,
     "version": 3,
     "name": "Yeliseyup • CizgiFilmIzleInfo",
     "internalName": "CizgiFilmIzleInfo",
@@ -2705,7 +2705,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/IzleOyna/IzleOyna.cs3",
-    "status": 3,
+    "status": 1,
     "version": 3,
     "name": "Yeliseyup • IzleOyna",
     "internalName": "IzleOyna",
@@ -2750,7 +2750,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DomatesTV/DomatesTV.cs3",
-    "status": 3,
+    "status": 1,
     "version": 6,
     "name": "Yeliseyup • DomatesTV",
     "internalName": "DomatesTV",
@@ -2770,7 +2770,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/NetVGold/NetVGold.cs3",
-    "status": 3,
+    "status": 1,
     "version": 3,
     "name": "Yeliseyup • NetVGold",
     "internalName": "NetVGold",
@@ -2804,7 +2804,7 @@
       "Live"
     ],
     "language": "tr",
-    "status": 3,
+    "status": 1,
     "fileSize": 161916,
     "fileHash": "sha256-0ecdb893ac016c5083bba8be4487afac722132f6b7d3c5d9fde4e65cd57bf034",
     "apiVersion": 1,
@@ -2813,7 +2813,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/SeyirTURK.cs3?v=d67d136d887a",
-    "status": 3,
+    "status": 1,
     "version": 13,
     "name": "Yeliseyup • SeyirTURK",
     "internalName": "SeyirTURK",
