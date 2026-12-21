@@ -2,6 +2,7 @@ package com.yeliseyup.prelinger
 
 import android.content.Context
 import com.yeliseyup.shared.YeliseyupDomainPanel
+import com.yeliseyup.shared.YeliseyupDomainResolver
 import com.lagradost.cloudstream3.MainAPI
 import com.lagradost.cloudstream3.TvType
 import com.lagradost.cloudstream3.SearchResponse
@@ -19,11 +20,11 @@ import java.net.URLEncoder
 class YeliseyupPrelingerPlugin : Plugin() {
     override fun load(context: Context) {
         val provider = YeliseyupPrelingerProvider()
-        val prefs = context.getSharedPreferences("yeliseyup_domain_panel", Context.MODE_PRIVATE)
-        provider.mainUrl = prefs.getString("active_prelinger", provider.mainUrl) ?: provider.mainUrl
+        provider.mainUrl = YeliseyupDomainResolver.resolve(context, "prelinger", provider.mainUrl)
         registerMainAPI(provider)
         openSettings = { settingsContext ->
             YeliseyupDomainPanel.show(settingsContext, "prelinger", "Prelinger Arşivi", provider.mainUrl) { selected ->
+                YeliseyupDomainResolver.saveUserOverride(settingsContext, "prelinger", selected)
                 provider.mainUrl = selected
             }
         }

@@ -2,6 +2,7 @@ package com.yeliseyup.nasa
 
 import android.content.Context
 import com.yeliseyup.shared.YeliseyupDomainPanel
+import com.yeliseyup.shared.YeliseyupDomainResolver
 import com.lagradost.cloudstream3.MainAPI
 import com.lagradost.cloudstream3.TvType
 import com.lagradost.cloudstream3.SearchResponse
@@ -19,11 +20,11 @@ import java.net.URLEncoder
 class YeliseyupNASAPlugin : Plugin() {
     override fun load(context: Context) {
         val provider = YeliseyupNASAProvider()
-        val prefs = context.getSharedPreferences("yeliseyup_domain_panel", Context.MODE_PRIVATE)
-        provider.mainUrl = prefs.getString("active_nasa", provider.mainUrl) ?: provider.mainUrl
+        provider.mainUrl = YeliseyupDomainResolver.resolve(context, "nasa", provider.mainUrl)
         registerMainAPI(provider)
         openSettings = { settingsContext ->
             YeliseyupDomainPanel.show(settingsContext, "nasa", "NASA Arşivi", provider.mainUrl) { selected ->
+                YeliseyupDomainResolver.saveUserOverride(settingsContext, "nasa", selected)
                 provider.mainUrl = selected
             }
         }

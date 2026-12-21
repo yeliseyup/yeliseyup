@@ -1,7 +1,19 @@
 rootProject.name = 'YeliseyupPlugins'
 
 def excluded = ['build', '.gradle', 'gradle'] as Set
-rootDir.listFiles()
+def discovered = rootDir.listFiles()
     ?.findAll { it.isDirectory() && !(it.name in excluded) && new File(it, 'build.gradle').isFile() }
-    ?.sort { it.name }
-    ?.each { include it.name }
+    ?.collect { it.name }
+    ?.sort() ?: []
+
+// CI can isolate builds so an optional module failure never blocks the protected core set.
+def requested = gradle.startParameter.projectProperties['yeliseyup.modules']
+def selected = requested
+    ? requested.split(',').collect { it.trim() }.findAll { it }
+    : discovered
+
+def unknown = selected - discovered
+if (!unknown.isEmpty()) {
+    throw new GradleException("Unknown Yeliseyup module(s): ${unknown.join(', ')}")
+}
+selected.each { include it }

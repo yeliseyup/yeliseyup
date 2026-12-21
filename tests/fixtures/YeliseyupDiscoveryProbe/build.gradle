@@ -1,0 +1,14 @@
+version = 1
+
+cloudstream {
+    description = 'CI-only probe for automatic module discovery; never published.'
+    authors = ['Yeliseyup']
+    status = 1
+    tvTypes = ['Movie']
+}
+
+android {
+    sourceSets {
+        main.java.srcDir rootProject.file('shared/src/main/kotlin')
+    }
+}
