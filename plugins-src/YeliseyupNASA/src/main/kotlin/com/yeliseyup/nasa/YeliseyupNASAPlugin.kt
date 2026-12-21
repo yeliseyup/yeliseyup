@@ -43,7 +43,6 @@ class YeliseyupNASAPlugin : Plugin() {
     companion object {
         private const val PROVIDER_KEY = "nasa"
     }
-    }
 }
 
 /**
