@@ -87,14 +87,24 @@ jobs:
           done
           test -s source/plugins-src/build/plugins.json
           echo "Verified ${#packages[@]} generated package(s)."
+      - name: Stage verified release files
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/yeliseyup-release
+          find source/plugins-src -type f -name '*.cs3' -path '*/build/*' -print0 | while IFS= read -r -d '' package; do
+            relative="${package#source/plugins-src/}"
+            mkdir -p "/tmp/yeliseyup-release/$(dirname "$relative")"
+            cp "$package" "/tmp/yeliseyup-release/$relative"
+          done
+          test -s source/plugins-src/build/plugins.json
+          cp source/plugins-src/build/plugins.json /tmp/yeliseyup-release/plugins.json
+          test -s /tmp/yeliseyup-release/plugins.json
       - name: Publish generated CS3 packages
         uses: actions/upload-artifact@v4
         with:
           name: yeliseyup-cs3-packages
-          path: |
-            source/plugins-src/**/build/*.cs3
-            source/plugins-src/build/plugins.json
-            source/migration/reports/**
+          path: /tmp/yeliseyup-release/
           if-no-files-found: error
           retention-days: 30
 
