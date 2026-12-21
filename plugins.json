@@ -5546,10 +5546,10 @@
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png"
   },
   {
-    "fileHash": "sha256-af12521e6d2d67c84b48ba61c44ab4c1ddfedd898ce6ee29ad5dc84f78eab6f8",
+    "fileHash": "sha256-6584709d83fcec06b93983f7f15b82869a1f0c130fecdb24c3992046d95f1224",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 27001,
+    "fileSize": 27460,
     "status": 1,
     "authors": [
       "Yeliseyup"
