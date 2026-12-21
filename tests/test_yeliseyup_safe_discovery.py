@@ -29,6 +29,8 @@ class SafeModuleDiscoveryTests(unittest.TestCase):
         self.assertIn("continue", workflow)
         self.assertIn("manifest.json", workflow)
         self.assertIn("testzip()", workflow)
+        self.assertIn("Prove automatic discovery with a temporary sample module", workflow)
+        self.assertIn("YeliseyupDiscoveryProbe.cs3", workflow)
         self.assertIn("github.ref == 'refs/heads/yeliseyup-original-platform'", workflow)
 
     def test_shared_resolver_preserves_override_and_main_url_fallback(self):
