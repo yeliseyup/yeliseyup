@@ -5506,5 +5506,100 @@
     "fileSize": 157849,
     "fileHash": "sha256-dbce2939ae71d3d7e2f3ba69eab4e09a36689050eca6e5a91202280afddb9b3e",
     "apiVersion": 1
+  },
+  {
+    "fileHash": "sha256-02c0f9728004ef6a5bb29633103d790a8d750baedf698ef1953160862abe58aa",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 19886,
+    "status": 1,
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 1,
+    "internalName": "YeliseyupLOC",
+    "description": "Library of Congress kamu kataloğundaki video kayıtlarını arar ve sunulan akış bağlantılarını listeler. Hak durumu kayda göre değişir.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YeliseyupLOC/YeliseyupLOC.cs3",
+    "name": "YeliseyupLOC",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png"
+  },
+  {
+    "fileHash": "sha256-b34405dc0aac03bf23668589c7ed5aa7a7cde276a2726ef13fa714289dadda26",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 19789,
+    "status": 1,
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 1,
+    "internalName": "YeliseyupNASA",
+    "description": "NASA Image and Video Library içindeki herkese açık video arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YeliseyupNASA/YeliseyupNASA.cs3",
+    "name": "YeliseyupNASA",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png"
+  },
+  {
+    "fileHash": "sha256-45c44d223eaafb65391e8b81ef25c8c692f88eef17a84564f2b81f3dcf1e929f",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 20312,
+    "status": 1,
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 1,
+    "internalName": "YeliseyupOpenCulture",
+    "description": "Internet Archive içindeki açık lisanslı ve kamu malı video kayıtları.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YeliseyupOpenCulture/YeliseyupOpenCulture.cs3",
+    "name": "YeliseyupOpenCulture",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png"
+  },
+  {
+    "fileHash": "sha256-ff9c7790597f6771f8e07fc27a1e335f9e3f9ea472ee1be4a5bcad3196b7d23a",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 19579,
+    "status": 1,
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 1,
+    "internalName": "YeliseyupPrelinger",
+    "description": "Internet Archive Prelinger arşiv koleksiyonundaki filmler.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YeliseyupPrelinger/YeliseyupPrelinger.cs3",
+    "name": "YeliseyupPrelinger",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png"
+  },
+  {
+    "fileHash": "sha256-87f1855e047703985b4c2240833a671cbe5d5cf1fe4c0947cb7fa52a53b5c96e",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 18719,
+    "status": 1,
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 1,
+    "internalName": "YeliseyupWikimedia",
+    "description": "Wikimedia Commons üzerindeki açık lisanslı ve kamu malı video dosyalarını arar.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YeliseyupWikimedia/YeliseyupWikimedia.cs3",
+    "name": "YeliseyupWikimedia",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png"
   }
 ]
