@@ -22,6 +22,7 @@ A successful build produces `.cs3` artifacts under each module's `build/` direct
 - `YeliseyupNASA`: NASA Images and Video Library public media search.
 - `YeliseyupWikimedia`: Wikimedia Commons public video file search and playback.
 - `YeliseyupLOC`: Library of Congress public video catalog search and available stream links (rights vary by item).
+- `YeliseyupOpenCulture`: Internet Archive video search; playback is limited to records whose metadata declares a Creative Commons or public-domain license.
 - `YeliseyupSmokeTest`: build-pipeline smoke test.
 
 CI also runs when migration inventory or repository tests change.
