@@ -27,7 +27,7 @@ class MigrationInventoryTests(unittest.TestCase):
         self.assertEqual(summary["independentSourceModulesPresent"], 0)
         self.assertEqual(summary["independentPilotModuleCount"], 7)
         self.assertEqual(summary["independentProviderModuleCount"], 5)
-        self.assertEqual(summary["buildUtilityModules"], ["YeliseyupSmokeTest"])
+        self.assertEqual(summary["buildUtilityModules"], ["YeliseyupHub", "YeliseyupSmokeTest"])
         self.assertEqual(
             summary["independentProviderModules"],
             ["YeliseyupLOC", "YeliseyupNASA", "YeliseyupOpenCulture", "YeliseyupPrelinger", "YeliseyupWikimedia"],
