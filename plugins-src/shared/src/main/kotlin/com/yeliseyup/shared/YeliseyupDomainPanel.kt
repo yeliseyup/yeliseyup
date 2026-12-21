@@ -90,7 +90,7 @@ object YeliseyupDomainPanel {
             setHintTextColor(0xFF888888.toInt())
             setTextColor(TEXT)
             inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_VARIATION_URI
-            singleLine = true
+            setSingleLine(true)
             setPadding(14, 10, 14, 10)
             background = background(SURFACE, 10f)
         }
