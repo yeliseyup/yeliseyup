@@ -320,22 +320,13 @@ jobs:
           # Remove the legacy public smoke-test package and record. It is a build
           # utility, not a user-facing CloudStream plugin.
           stale_utility_modules = {"YeliseyupSmokeTest"}
-          blocked_external_modules = {
-              "BigBullPremium", "WioSinema", "WioSpor",
-              "SeyirTURK", "TLC", "MRC-Plus", "RecTVBC", "Sinefy",
-          }
-          blocked_url_hosts = (
-              "wiojelt/turkspor", "baristomruk-max/btvault", "lepotane/mrc-builds",
-          )
           for name in stale_utility_modules:
               shutil.rmtree(Path("plugins") / name, ignore_errors=True)
           merged = [
               x for x in existing
-              if isinstance(x, dict)
-              and x.get("internalName") not in verified
-              and x.get("internalName") not in stale_utility_modules
-              and x.get("internalName") not in blocked_external_modules
-              and not any(h in str(x.get("url") or "").lower() for h in blocked_url_hosts)
+              if not isinstance(x, dict)
+              or (x.get("internalName") not in verified
+                  and x.get("internalName") not in stale_utility_modules)
           ]
           merged.extend(verified[name][0] for name in sorted(verified))
           if any(isinstance(x, dict) and x.get("internalName") in stale_utility_modules for x in merged):
