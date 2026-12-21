@@ -81,6 +81,51 @@ object YeliseyupDomainResolver {
         }
     }
 
+    private val blockedHosts = setOf(
+        "127.0.0.1",
+        "localhost",
+        "example.com",
+        "ornekadres.com",
+        "t.me",
+        "raw.githubusercontent.com",
+        "about",
+        "api.wecollege.net",
+        "api.invidious.io",
+        "firestore.googleapis.com"
+    )
+
+    private val mediaHints = listOf(
+        "cdn", "img", "image", "sub", "player", "video",
+        "stream", "tmdb", "invidious", "drive.google", "googleapis", "youtube"
+    )
+
+    private fun isBlockedHost(host: String): Boolean {
+        val h = host.lowercase().trim()
+        if (h.isBlank() || h in blockedHosts) return true
+        return !h.matches(Regex("^[a-z0-9.-]+\\.[a-z]{2,}$"))
+    }
+
+    private fun rankCandidates(providerKey: String, candidates: Collection<String>): List<String> {
+        val key = providerKey.lowercase().filter { it.isLetterOrDigit() }
+        val allowMediaPrimary = key == "youtubelivediscover"
+        return candidates
+            .filter { url ->
+                val host = runCatching { Uri.parse(url).host.orEmpty() }.getOrDefault("")
+                !isBlockedHost(host)
+            }
+            .sortedBy { url ->
+                val host = runCatching { Uri.parse(url).host.orEmpty() }.getOrDefault("").lowercase()
+                val isMedia = mediaHints.any { hint -> host.contains(hint) }
+                val matchesKey = key.isNotBlank() && host.replace(".", "").contains(key)
+                when {
+                    allowMediaPrimary && host.contains("youtube.com") -> 0
+                    matchesKey && !isMedia -> 1
+                    !isMedia -> 2
+                    else -> 3
+                }
+            }
+    }
+
     private fun findVerifiedCandidate(context: Context, providerKey: String, mainUrl: String): String? {
         val key = providerKey.lowercase().filter { it.isLetterOrDigit() }
         if (key.isBlank()) return null
@@ -115,7 +160,7 @@ object YeliseyupDomainResolver {
         }
 
         val currentHost = runCatching { Uri.parse(mainUrl).host.orEmpty() }.getOrDefault("")
-        return candidates.firstOrNull { candidate ->
+        return rankCandidates(providerKey, candidates).firstOrNull { candidate ->
             val host = Uri.parse(candidate).host.orEmpty()
             if (host.equals(currentHost, true)) return@firstOrNull false
             isReachable(candidate, key)
