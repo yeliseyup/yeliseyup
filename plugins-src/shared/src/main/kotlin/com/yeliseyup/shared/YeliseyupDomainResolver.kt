@@ -27,6 +27,7 @@ object YeliseyupDomainResolver {
 
     private val executor = Executors.newSingleThreadExecutor()
     private val memory = ConcurrentHashMap<String, Pair<Long, String>>()
+    private val jsonMemory = ConcurrentHashMap<String, Pair<Long, String>>()
 
     fun readUserOverride(context: Context, providerKey: String): String? =
         context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
@@ -66,7 +67,7 @@ object YeliseyupDomainResolver {
             return
         }
         executor.execute {
-            val resolved = runCatching { findVerifiedCandidate(providerKey, mainUrl) }
+            val resolved = runCatching { findVerifiedCandidate(context, providerKey, mainUrl) }
                 .getOrNull() ?: mainUrl.trimEnd('/')
             if (readUserOverride(context, providerKey) == null && resolved != mainUrl.trimEnd('/')) {
                 val now = System.currentTimeMillis()
@@ -80,12 +81,12 @@ object YeliseyupDomainResolver {
         }
     }
 
-    private fun findVerifiedCandidate(providerKey: String, mainUrl: String): String? {
+    private fun findVerifiedCandidate(context: Context, providerKey: String, mainUrl: String): String? {
         val key = providerKey.lowercase().filter { it.isLetterOrDigit() }
         if (key.isBlank()) return null
         val candidates = linkedSetOf<String>()
 
-        val changes = readJson(CHANGES_URL)
+        val changes = readJson(context, "changes", CHANGES_URL)
         val changeRows = changes?.optJSONArray("changes") ?: JSONArray()
         for (i in 0 until changeRows.length()) {
             val row = changeRows.optJSONObject(i) ?: continue
@@ -94,12 +95,12 @@ object YeliseyupDomainResolver {
             addHosts(row.optJSONArray("added"), candidates, key)
         }
 
-        val domains = readJson(DOMAINS_URL)
+        val domains = readJson(context, "domains", DOMAINS_URL)
         val domainRows = domains?.optJSONObject(providerKey)
             ?: domains?.let { findObjectIgnoreCase(it, providerKey) }
         addHosts(domainRows?.optJSONArray("domains"), candidates, key)
 
-        val discovery = readJson(DISCOVERY_URL)
+        val discovery = readJson(context, "discovery", DISCOVERY_URL)
         val results = discovery?.optJSONArray("results") ?: JSONArray()
         for (i in 0 until results.length()) {
             val result = results.optJSONObject(i) ?: continue
@@ -158,15 +159,36 @@ object YeliseyupDomainResolver {
         status in 200..399 && finalHost.contains(key)
     }.getOrDefault(false)
 
-    private fun readJson(address: String): JSONObject? = runCatching {
-        val connection = URL(address).openConnection() as HttpURLConnection
-        connection.connectTimeout = 4000
-        connection.readTimeout = 4000
-        connection.setRequestProperty("User-Agent", "Yeliseyup-Domain-Resolver/1.0")
-        val body = connection.inputStream.bufferedReader(Charsets.UTF_8).use { it.readText() }
-        connection.disconnect()
-        JSONObject(body)
-    }.getOrNull()
+    /** Each remote registry has its own six-hour memory + disk cache. */
+    private fun readJson(context: Context, key: String, address: String): JSONObject? {
+        val now = System.currentTimeMillis()
+        val prefs = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+        val memoryValue = jsonMemory[key]
+        if (memoryValue != null && now - memoryValue.first < TTL_MS) {
+            return runCatching { JSONObject(memoryValue.second) }.getOrNull()
+        }
+        val cachedAt = prefs.getLong("registry_time_$key", 0L)
+        val cached = prefs.getString("registry_json_$key", null)
+        if (cachedAt > 0L && now - cachedAt < TTL_MS && !cached.isNullOrBlank()) {
+            jsonMemory[key] = cachedAt to cached
+            return runCatching { JSONObject(cached) }.getOrNull()
+        }
+        return runCatching {
+            val connection = URL(address).openConnection() as HttpURLConnection
+            connection.connectTimeout = 4000
+            connection.readTimeout = 4000
+            connection.setRequestProperty("User-Agent", "Yeliseyup-Domain-Resolver/1.0")
+            val body = connection.inputStream.bufferedReader(Charsets.UTF_8).use { it.readText() }
+            connection.disconnect()
+            val parsed = JSONObject(body)
+            prefs.edit().putString("registry_json_$key", body)
+                .putLong("registry_time_$key", now).apply()
+            jsonMemory[key] = now to body
+            parsed
+        }.getOrElse {
+            if (!cached.isNullOrBlank()) runCatching { JSONObject(cached) }.getOrNull() else null
+        }
+    }
 
     private fun validBaseUrl(value: String): Boolean = runCatching {
         val uri = Uri.parse(value.trim())
