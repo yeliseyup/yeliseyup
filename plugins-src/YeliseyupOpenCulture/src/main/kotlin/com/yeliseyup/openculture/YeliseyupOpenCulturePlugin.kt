@@ -1,6 +1,7 @@
 package com.yeliseyup.openculture
 
 import android.content.Context
+import com.yeliseyup.shared.YeliseyupDomainPanel
 import com.lagradost.cloudstream3.MainAPI
 import com.lagradost.cloudstream3.TvType
 import com.lagradost.cloudstream3.SearchResponse
@@ -17,7 +18,15 @@ import java.net.URLEncoder
 @CloudstreamPlugin
 class YeliseyupOpenCulturePlugin : Plugin() {
     override fun load(context: Context) {
-        registerMainAPI(YeliseyupOpenCultureProvider())
+        val provider = YeliseyupOpenCultureProvider()
+        val prefs = context.getSharedPreferences("yeliseyup_domain_panel", Context.MODE_PRIVATE)
+        provider.mainUrl = prefs.getString("active_openculture", provider.mainUrl) ?: provider.mainUrl
+        registerMainAPI(provider)
+        openSettings = { settingsContext ->
+            YeliseyupDomainPanel.show(settingsContext, "openculture", "Açık Kültür Arşivi", provider.mainUrl) { selected ->
+                provider.mainUrl = selected
+            }
+        }
     }
 }
 
