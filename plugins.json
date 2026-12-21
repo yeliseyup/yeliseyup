@@ -5525,5 +5525,153 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YeliseyupHub/YeliseyupHub.cs3",
     "name": "YeliseyupHub",
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/ArcanaDrama.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "Yeliseyup • ArcanaDrama",
+    "internalName": "ArcanaDrama",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Arcana Drama · Asya mini dizileri, popüler dikey dramalar ve Türkçe altyazılı içerikler.",
+    "fileSize": 119915,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/arcanadrama.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-3dc7cbe56a0c4907ccd352a788bcf0a45c0198e32086ea89861634713ce99330"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/AsidbDrama.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "Yeliseyup • AsidbDrama",
+    "internalName": "AsidbDrama",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "asidbRAMA · Soda Reels popüler dikey kısa drama dizileri ve trend bölümler.",
+    "fileSize": 112371,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/asidbDRAMA.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-3c0434ecd98218a7e97c267e71d1b4e28c9f0e6acc2b30a48b3e9b16c1d266b3"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/SeyirTURK.cs3?v=d67d136d887a",
+    "status": 3,
+    "version": 13,
+    "name": "Yeliseyup • SeyirTURK",
+    "internalName": "SeyirTURK",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "SeyirTURK · Yerli ve yabancı filmler, diziler ve canlı TV kanalları.",
+    "fileSize": 261847,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSpor",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Live"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-d67d136d887adfb38463a402ed2bb9890cc4226200d74002def1aa16f30290d4",
+    "hash": "d67d136d887adfb38463a402ed2bb9890cc4226200d74002def1aa16f30290d4"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/TLC.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "Yeliseyup • TLC",
+    "internalName": "TLC",
+    "authors": [
+      "BTcozum"
+    ],
+    "description": "TLC - Dizi ve belgesel",
+    "fileSize": 14378,
+    "repositoryUrl": "https://github.com/baristomruk-max/BTVault",
+    "language": "tr",
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=tlctv.com.tr&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-71fe7111b8e587c71ee0c2d0c0059e294f95e80726dd660ca90e28d7fe93216c"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/icon.png",
+    "fileHash": "sha256-ecdbee2cbcc53519fb390e7b6120d43712accd0a8b0ea5388110ae2b0301a6af",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 217604,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "MRC"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 7,
+    "internalName": "MRC-Plus",
+    "description": "MRC-Plus - Çok kaynaklı Türkçe film ve dizi kataloğu.",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/MRC-Plus.cs3",
+    "name": "Yeliseyup • MRC-Plus"
+  },
+  {
+    "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
+    "fileHash": "sha256-44a7bf5726e9b48768060319e43183fcc3fbd33670efb7d56e00a8e149755eff",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 45786,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "MRC"
+    ],
+    "tvTypes": [
+      "Movie",
+      "Live",
+      "TvSeries"
+    ],
+    "version": 7,
+    "internalName": "RecTVBC",
+    "description": "RecTV BC - Canlı kanallar, spor yayınları, film ve diziler (API tabanlı).",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/RecTVBC.cs3",
+    "name": "Yeliseyup • RecTVBC"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://sinefy3.com/&size=128",
+    "fileHash": "sha256-86b71e60d2e529167f05d891cf7131b3b900fa8437c43e829e07e62f22b049e1",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 62563,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "MRC"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 6,
+    "internalName": "Sinefy",
+    "description": "Sinefy - Vizyondaki yabancı filmler ve diziler Türkçe dublaj ve altyazılı (selcukflix/dizilla platformu).",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/Sinefy.cs3",
+    "name": "Yeliseyup • Sinefy"
   }
 ]
