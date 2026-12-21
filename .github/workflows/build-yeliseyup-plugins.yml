@@ -25,6 +25,7 @@ concurrency:
 
 jobs:
   build:
+    name: Build (${{ github.event_name }})
     runs-on: ubuntu-latest
     steps:
       - name: Checkout tested source revision
