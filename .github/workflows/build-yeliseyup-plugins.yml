@@ -110,7 +110,7 @@ jobs:
                   if not manifest:
                       raise SystemExit(f"{name}: manifest.json missing")
                   json.loads(archive.read(manifest).decode("utf-8"))
-                  if not any(n.lower().endswith(".jar") for n in names):
+                  if not any(n.lower().endswith((".jar", ".dex")) for n in names):
                       raise SystemExit(f"{name}: plugin JAR missing")
               item = next((x for x in generated if isinstance(x, dict) and x.get("internalName") == name), None)
               if item is None:
@@ -161,7 +161,7 @@ jobs:
               manifest = next((n for n in members if n.lower().endswith("manifest.json")), None)
               if not manifest: raise SystemExit(f"{name}: manifest.json missing")
               json.loads(archive.read(manifest).decode("utf-8"))
-              if not any(n.lower().endswith(".jar") for n in members):
+              if not any(n.lower().endswith((".jar", ".dex")) for n in members):
                   raise SystemExit(f"{name}: plugin JAR missing")
           generated_path = root / "build/plugins.json"
           generated = json.loads(generated_path.read_text(encoding="utf-8"))
