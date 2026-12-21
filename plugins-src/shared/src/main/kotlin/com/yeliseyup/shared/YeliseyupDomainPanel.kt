@@ -22,7 +22,7 @@ object YeliseyupDomainPanel {
     private const val PREFS = "yeliseyup_domain_panel"
     private const val SUPPORT_URL = "https://github.com/yeliseyup/yeliseyup/issues"
     // Filled only after the owner supplies the official Yeliseyup Telegram URL.
-    private const val TELEGRAM_URL = ""
+    private const val TELEGRAM_URL = "https://t.me/root56k"
 
     fun show(
         context: Context,
