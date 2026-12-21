@@ -19,11 +19,11 @@ import java.net.URLEncoder
 class YeliseyupWikimediaPlugin : Plugin() {
     override fun load(context: Context) {
         val provider = YeliseyupWikimediaProvider()
-        val prefs = context.getSharedPreferences("yeliseyup_domain_panel", Context.MODE_PRIVATE)
-        provider.mainUrl = prefs.getString("active_wikimedia", provider.mainUrl) ?: provider.mainUrl
+        provider.mainUrl = YeliseyupDomainResolver.resolve(context, "wikimedia", provider.mainUrl)
         registerMainAPI(provider)
         openSettings = { settingsContext ->
             YeliseyupDomainPanel.show(settingsContext, "wikimedia", "Wikimedia Commons", provider.mainUrl) { selected ->
+                YeliseyupDomainResolver.saveUserOverride(settingsContext, "wikimedia", selected)
                 provider.mainUrl = selected
             }
         }
