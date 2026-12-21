@@ -23,11 +23,26 @@ class YeliseyupNASAPlugin : Plugin() {
         provider.mainUrl = YeliseyupDomainResolver.resolve(context, "nasa", provider.mainUrl)
         registerMainAPI(provider)
         openSettings = { settingsContext ->
-            YeliseyupDomainPanel.show(settingsContext, "nasa", "NASA Arşivi", provider.mainUrl) { selected ->
-                YeliseyupDomainResolver.saveUserOverride(settingsContext, "nasa", selected)
+            YeliseyupDomainPanel.show(settingsContext, PROVIDER_KEY, "NASA Arşivi", provider.mainUrl) { selected ->
+                YeliseyupDomainResolver.saveUserOverride(settingsContext, PROVIDER_KEY, selected)
                 provider.mainUrl = selected
             }
         }
+
+        // Background refresh follows the shared LOC integration pattern.
+        // The resolver re-checks a manually selected domain before invoking this callback.
+        YeliseyupDomainResolver.refresh(
+            context = context.applicationContext,
+            providerKey = PROVIDER_KEY,
+            mainUrl = provider.mainUrl
+        ) { refreshedUrl ->
+            provider.mainUrl = refreshedUrl
+        }
+    }
+
+    companion object {
+        private const val PROVIDER_KEY = "nasa"
+    }
     }
 }
 
