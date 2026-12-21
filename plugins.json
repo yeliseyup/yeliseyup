@@ -2918,10 +2918,10 @@
     "name": "Yeliseyup • Sinefy"
   },
   {
-    "fileHash": "sha256-0381f7694c6382136de7f2f3ef86f2751bafd3e615c053b44eefeb36939e2194",
+    "fileHash": "sha256-6923d8adc77951f12e70ef135b66c68b180b9ae58db6c60fb7f387f198705e42",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 36689,
+    "fileSize": 36603,
     "status": 1,
     "authors": [
       "Yeliseyup"
