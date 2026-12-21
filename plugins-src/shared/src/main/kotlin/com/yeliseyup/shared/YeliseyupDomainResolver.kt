@@ -68,7 +68,7 @@ object YeliseyupDomainResolver {
         }
         executor.execute {
             val resolved = runCatching { findVerifiedCandidate(context, providerKey, mainUrl) }
-                .getOrNull() ?: mainUrl.trimEnd('/')
+                .getOrNull() ?: resolve(context, providerKey, mainUrl)
             if (readUserOverride(context, providerKey) == null && resolved != mainUrl.trimEnd('/')) {
                 val now = System.currentTimeMillis()
                 context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit()
