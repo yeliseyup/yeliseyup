@@ -28,11 +28,25 @@ IGNORED_HOSTS = {
     "t.me", "strawpoll.com", "kreosus.com", "wiojelt.github.io",
 }
 
-def is_ignored_host(host):
+def is_blocked_host(host):
     host = host.lower().strip(".")
     if host.startswith("www."):
         host = host[4:]
     return host in IGNORED_HOSTS or any(host.endswith("." + item) for item in IGNORED_HOSTS)
+
+
+BLOCKED_HOSTS = {
+    "127.0.0.1", "localhost", "example.com", "ornekadres.com",
+    "t.me", "raw.githubusercontent.com", "about",
+    "api.wecollege.net", "api.invidious.io", "firestore.googleapis.com",
+}
+HOST_RE = re.compile(r"^[a-z0-9.-]+\.[a-z]{2,}$")
+
+def is_blocked_host(host):
+    h = (host or "").lower().strip()
+    if not h or h in BLOCKED_HOSTS or not HOST_RE.match(h):
+        return True
+    return any(h == item or h.endswith("." + item) for item in BLOCKED_HOSTS)
 
 def scan(plugin):
     name = plugin.get("name", "Bilinmeyen")
@@ -54,7 +68,7 @@ def scan(plugin):
                 item.decode("ascii").split("://", 1)[-1].lower().split("/", 1)[0].split(":", 1)[0]
                 for item in found
             )
-            if host and not is_ignored_host(host)
+            if host and not is_blocked_host(host)
         ))
         return name, domains, None
 
