@@ -21,6 +21,13 @@ class YeliseyupWikimediaPlugin : Plugin() {
     override fun load(context: Context) {
         val provider = YeliseyupWikimediaProvider()
         provider.mainUrl = YeliseyupDomainResolver.resolve(context, "wikimedia", provider.mainUrl)
+        YeliseyupDomainResolver.refresh(
+            context = context.applicationContext,
+            providerKey = "wikimedia",
+            mainUrl = provider.mainUrl
+        ) { refreshedUrl ->
+            provider.mainUrl = refreshedUrl
+        }
         registerMainAPI(provider)
         openSettings = { settingsContext ->
             YeliseyupDomainPanel.show(settingsContext, "wikimedia", "Wikimedia Commons", provider.mainUrl) { selected ->
