@@ -17,7 +17,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: yeliseyup-plugin-build-${{ github.ref }}
@@ -97,3 +97,95 @@ jobs:
             source/migration/reports/**
           if-no-files-found: error
           retention-days: 30
+
+  publish:
+    needs: build
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - name: Checkout CloudStream feed branch
+        uses: actions/checkout@v4
+        with:
+          ref: builds
+          path: feed
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Download verified CS3 packages
+        uses: actions/download-artifact@v4
+        with:
+          name: yeliseyup-cs3-packages
+          path: /tmp/yeliseyup-cs3
+      - name: Publish first-party providers without replacing existing plugins
+        working-directory: feed
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json
+          import shutil
+          from pathlib import Path
+
+          artifact = Path("/tmp/yeliseyup-cs3")
+          generated_path = next(artifact.rglob("plugins.json"), None)
+          if generated_path is None:
+              raise SystemExit("Generated plugins.json missing from verified build artifact")
+          generated = json.loads(generated_path.read_text(encoding="utf-8"))
+          if isinstance(generated, dict):
+              generated = generated.get("plugins", [])
+          if not isinstance(generated, list):
+              raise SystemExit("Generated plugins.json has an unsupported structure")
+
+          providers = {
+              "YeliseyupLOC",
+              "YeliseyupNASA",
+              "YeliseyupOpenCulture",
+              "YeliseyupPrelinger",
+              "YeliseyupWikimedia",
+          }
+          existing_path = Path("plugins.json")
+          existing = json.loads(existing_path.read_text(encoding="utf-8"))
+          if not isinstance(existing, list):
+              raise SystemExit("Existing feed plugins.json is not a list")
+
+          raw_base = "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds"
+          replacements = {}
+          for name in sorted(providers):
+              package = next(artifact.rglob(f"{name}.cs3"), None)
+              metadata = next(
+                  (item for item in generated if isinstance(item, dict)
+                   and item.get("internalName") == name),
+                  None,
+              )
+              if package is None or metadata is None:
+                  raise SystemExit(f"Missing verified package or metadata for {name}")
+              destination = Path("plugins") / name / f"{name}.cs3"
+              destination.parent.mkdir(parents=True, exist_ok=True)
+              shutil.copy2(package, destination)
+              item = dict(metadata)
+              item["url"] = f"{raw_base}/plugins/{name}/{name}.cs3"
+              item["iconUrl"] = f"{raw_base}/logo.png"
+              replacements[name] = item
+
+          merged = [
+              item for item in existing
+              if not isinstance(item, dict)
+              or item.get("internalName") not in providers
+          ]
+          merged.extend(replacements[name] for name in sorted(replacements))
+          existing_path.write_text(
+              json.dumps(merged, ensure_ascii=False, indent=2) + "\n",
+              encoding="utf-8",
+          )
+          print(f"Prepared {len(replacements)} first-party providers; preserved {len(existing) - len(providers.intersection({item.get('internalName') for item in existing if isinstance(item, dict)}))} existing entries.")
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add plugins.json plugins/YeliseyupLOC plugins/YeliseyupNASA plugins/YeliseyupOpenCulture plugins/YeliseyupPrelinger plugins/YeliseyupWikimedia
+          if git diff --cached --quiet; then
+            echo "No feed changes to publish."
+          else
+            git commit -m "Publish verified Yeliseyup first-party providers"
+            git push origin builds
+          fi
