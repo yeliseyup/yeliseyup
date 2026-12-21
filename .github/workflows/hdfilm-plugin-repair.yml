@@ -26,6 +26,8 @@ jobs:
           python-version: "3.12"
       - name: Verify and patch the original plugin
         run: python .github/scripts/patch_hdfilm_plugin.py
+      - name: Sync root HDFilmCehennemi.cs3 copy
+        run: cp -f plugins/HDFilmCehennemi/HDFilmCehennemi.cs3 HDFilmCehennemi.cs3
       - name: Commit repaired plugin and manifest
         run: |
           if git diff --quiet; then
