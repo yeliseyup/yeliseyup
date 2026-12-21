@@ -160,6 +160,16 @@ private object HubPreferences {
         HubProvider("yeliseyup-yesilcamtv", "Yeliseyup • YesilCamTv", "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YesilCamTv/YesilCamTv.cs3"),
         HubProvider("yeliseyup-youtubedizifilm", "Yeliseyup • YouTubeDiziFilm", "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YouTubeDiziFilm/YouTubeDiziFilm.cs3"),
         HubProvider("yeliseyup-zipfilmizle", "Yeliseyup • ZipFilmizle", "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ZipFilmizle/ZipFilmizle.cs3"),
+        HubProvider("yeliseyup-seyirturk", "Yeliseyup • SeyirTURK", "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/SeyirTURK.cs3?v=d67d136d887a"),
+        HubProvider("yeliseyup-tlc", "Yeliseyup • TLC", "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/TLC.cs3"),
+        HubProvider("yeliseyup-mrc-plus", "Yeliseyup • MRC-Plus", "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/MRC-Plus.cs3"),
+        HubProvider("yeliseyup-rectvbc", "Yeliseyup • RecTVBC", "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/RecTVBC.cs3"),
+        HubProvider("yeliseyup-sinefy", "Yeliseyup • Sinefy", "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/Sinefy.cs3"),
+        HubProvider("yeliseyup-yeliseyuploc", "YeliseyupLOC", "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YeliseyupLOC/YeliseyupLOC.cs3"),
+        HubProvider("yeliseyup-yeliseyupnasa", "YeliseyupNASA", "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YeliseyupNASA/YeliseyupNASA.cs3"),
+        HubProvider("yeliseyup-yeliseyupopenculture", "YeliseyupOpenCulture", "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YeliseyupOpenCulture/YeliseyupOpenCulture.cs3"),
+        HubProvider("yeliseyup-yeliseyupprelinger", "YeliseyupPrelinger", "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YeliseyupPrelinger/YeliseyupPrelinger.cs3"),
+        HubProvider("yeliseyup-yeliseyupwikimedia", "YeliseyupWikimedia", "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YeliseyupWikimedia/YeliseyupWikimedia.cs3"),
     )
 
     private fun prefs(context: Context) =
