@@ -1,0 +1,685 @@
+[
+  {
+    "name": "🧪 TEST • MegaWio",
+    "internalName": "MegaWio",
+    "pluginClassName": "wioland.WioLandPlugin",
+    "version": 3,
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioLand/main/MegaWio.cs3?v=81deaaad458f",
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioLand/main/assets/logo-20261004.png?rev=2",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "TEST ADAYI (WioLand) — WioSinema, WioSpor, WioCinema, WioKids, WioAnime, WioAsya, WioDrama, PltStream ve CloudStream Live Hub depolarını ekler.",
+    "status": 3,
+    "language": "tr",
+    "tvTypes": [
+      "Others"
+    ],
+    "apiVersion": 1,
+    "fileSize": 12581,
+    "fileHash": "sha256-81deaaad458fbd5f681bb1056eb3be018977193a7fd4dfd96b900d2dd4bad846",
+    "repositoryUrl": "https://github.com/Wiojelt/WioLand"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.setfilmizle.ltd&sz=%size%",
+    "fileHash": "sha256-1b223eed1f4f69747eb6c48947552a9c4ba58520e0de22ce4d2b5fc6cd8bb5ee",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/manitux-app/cs-plugins",
+    "fileSize": 56873,
+    "status": 3,
+    "language": "tr",
+    "authors": [
+      "manitux"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 6,
+    "internalName": "SetFilm",
+    "description": "TEST ADAYI (Manitux) — Setfilmizle ile en yeni filmleri ve yabancı dizileri 1080p Full HD kalitesinde, Türkçe dublaj veya altyazılı seçenekleriyle donmadan izleyin. Üyelik gerektirmeden, kesintisiz film keyfi sizi bekliyor.",
+    "url": "https://raw.githubusercontent.com/manitux-app/cs-plugins/main/builds/SetFilm.cs3",
+    "name": "🧪 TEST • SetFilm"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/AileTV.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "🧪 TEST • AileTV",
+    "internalName": "AileTV",
+    "authors": [
+      "Wiojelt",
+      "hakankara"
+    ],
+    "description": "TEST ADAYI (TurkSinema) — Aile TV · hakankara (Forum Sinetech) canlı IPTV eklentisi. Canlı spor, ulusal ve seçilebilir kategoriler.",
+    "fileSize": 124979,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/ailetv.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-a1343043abbe0e5ea358965c0605ef33cd433bb9ee3c534f8dbf6947e9b6f283"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/AltiYuzAltmisAltiFilmIzle.cs3",
+    "status": 3,
+    "version": 8,
+    "name": "🧪 TEST • AltiYuzAltmisAltiFilmIzle",
+    "internalName": "AltiYuzAltmisAltiFilmIzle",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "TEST ADAYI (TurkSinema) — Alti Yuz Altmis Alti Film Izle · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 111863,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/AltiYuzAltmisAltiFilmIzle.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-a414e36c4634e90b9d8aabd717267e8cdd83b4bfb0399ae9fd823170b514dd9f"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/ArcanaDrama.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "🧪 TEST • ArcanaDrama",
+    "internalName": "ArcanaDrama",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "TEST ADAYI (TurkSinema) — Arcana Drama · Asya mini dizileri, popüler dikey dramalar ve Türkçe altyazılı içerikler.",
+    "fileSize": 119915,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/arcanadrama.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-3dc7cbe56a0c4907ccd352a788bcf0a45c0198e32086ea89861634713ce99330"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/AsidbDrama.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "🧪 TEST • AsidbDrama",
+    "internalName": "AsidbDrama",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "TEST ADAYI (TurkSinema) — asidbRAMA · Soda Reels popüler dikey kısa drama dizileri ve trend bölümler.",
+    "fileSize": 112371,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/asidbDRAMA.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-3c0434ecd98218a7e97c267e71d1b4e28c9f0e6acc2b30a48b3e9b16c1d266b3"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/CNCVerseDisneyPlus.cs3",
+    "status": 3,
+    "version": 8,
+    "name": "🧪 TEST • CNCVerseDisneyPlus",
+    "internalName": "CNCVerseDisneyPlus",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "TEST ADAYI (TurkSinema) — Disney Plus · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 154867,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/CNCVerse.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-040e14fd44bc63953b758c4a0ac548df80122073b632506638f7226e07d5e769"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/CNCVerseNetflix.cs3",
+    "status": 3,
+    "version": 8,
+    "name": "🧪 TEST • CNCVerseNetflix",
+    "internalName": "CNCVerseNetflix",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "TEST ADAYI (TurkSinema) — Netflix Mirror · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 154888,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/CNCVerse.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-e2fc1fadfb5a5b3fc7b792cbf839950ece19980e3f5ea2985fc52ff7d5ee99eb"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/CNCVersePrimeVideo.cs3",
+    "status": 3,
+    "version": 8,
+    "name": "🧪 TEST • CNCVersePrimeVideo",
+    "internalName": "CNCVersePrimeVideo",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "TEST ADAYI (TurkSinema) — Prime Video Mirror · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 154885,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/CNCVerse.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-df69cc7d53c6f25375ee3ab3e09e49ff23f17caf232f7aecddb36928c6043099"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/DDiziAlternatif.cs3",
+    "status": 3,
+    "version": 8,
+    "name": "🧪 TEST • DDiziAlternatif",
+    "internalName": "DDiziAlternatif",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "TEST ADAYI (TurkSinema) — D Dizi · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 125140,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.ddizi.tel&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-add4afab495d90552457e036778158838273b0bf28ee3b789392bc2653c62ae8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/DiziPalOriginal.cs3",
+    "status": 3,
+    "version": 10,
+    "name": "🧪 TEST • DiziPalOriginal",
+    "internalName": "DiziPalOriginal",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "TEST ADAYI (TurkSinema) — Dizi Pal Original · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 244879,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/DiziPal.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-355b9580b0106544f117a284b1204bbe76f977bb9662238b7c4c9669a35d3cdf"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/Donkey.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "🧪 TEST • Donkey",
+    "internalName": "Donkey",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "TEST ADAYI (TurkSinema) — Donkey · Ücretsiz yerli ve yabancı film, dizi ve trend akışları.",
+    "fileSize": 884909,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/donkey.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-bac4b1428572916d3b30723cd449862a56ac4f4dcfcf5591829ab5a173aef293"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/DramaFlix.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "🧪 TEST • DramaFlix",
+    "internalName": "DramaFlix",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "TEST ADAYI (TurkSinema) — DramaFlix · Türkçe kısa diziler, platformlar, türler, dublaj, altyazı ve hesap girişi.",
+    "fileSize": 118585,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/providers/DramaFlix.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-66f356a24928b5acbe9cafe19c0f19604a00b1de692a0a92d75b8e3c1aae969a"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/EloDrama.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "🧪 TEST • EloDrama",
+    "internalName": "EloDrama",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "TEST ADAYI (TurkSinema) — eloDRAMA · Popüler dikey kısa diziler, Türkçe dublajlı ve altyazılı trend bölümler.",
+    "fileSize": 112794,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/eloDRAMA.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-8d5cc6701d44985192ecec8b3a9b513a9f91043b7f5c3844ec7c705e8fc07871"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/FilmIzzle.cs3",
+    "status": 3,
+    "version": 7,
+    "name": "🧪 TEST • FilmIzzle",
+    "internalName": "FilmIzzle",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "TEST ADAYI (TurkSinema) — FilmIzzle · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 144474,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=filmizzle.com&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-dcb1493634acbe862a242a31418940ccc00fac5833ae9a28d7ccda30c5a5504f"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/FlickReels.cs3",
+    "status": 3,
+    "version": 2,
+    "name": "🧪 TEST • FlickReels",
+    "internalName": "FlickReels",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "TEST ADAYI (TurkSinema) — FlickReels — Türkçe ve çok dilli dikey kısa drama dizileri ve mini diziler.",
+    "fileSize": 116892,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "apiVersion": 1,
+    "fileHash": "sha256-36855268c2b2209f2b512bfc75d8a0720231c6f73b679bcd6880057ee3941632"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/InatBox.cs3",
+    "status": 3,
+    "version": 9,
+    "name": "🧪 TEST • InatBox",
+    "internalName": "InatBox",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "TEST ADAYI (TurkSinema) — İnatBox · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 155877,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/assets/inatbox.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-0ac9c975d4c5f9c03e16fe1cad681aebb8c299ea2c165b9780f7be6286386550"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/Konflix.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "🧪 TEST • Konflix",
+    "internalName": "Konflix",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "TEST ADAYI (TurkSinema) — KONFLİX · Güncel yerli ve yabancı filmler, diziler, animasyonlar ve özel yapımlar.",
+    "fileSize": 117990,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/konflix.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-eddac42738c8a1be6adb22fd42ed13d21b9aa8dcd2944f40d3fae85745591434"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/McDrama.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "🧪 TEST • McDrama",
+    "internalName": "McDrama",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "TEST ADAYI (TurkSinema) — mcDRAMA · Micro Drama HD dikey kısa diziler ve mini seriler (Canlı Şifreli Gateway).",
+    "fileSize": 111936,
+    "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/mcDRAMA.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-5b693e6497b99690a91686850d911cce7169168f96d66904253a09da92c12222"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/MoreShort.cs3",
+    "status": 3,
+    "version": 1,
+    "name": "🧪 TEST • MoreShort",
+    "internalName": "MoreShort",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "TEST ADAYI (TurkSinema) — MoreShort - Türkçe ve İngilizce dikey kısa drama dizileri.",
+    "fileSize": 115230,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "apiVersion": 1,
+    "fileHash": "sha256-93fc8c47e233328e00bbf3c45ad336443eafb59985b7ecde56f677e7ac53408d"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/MtDrama.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "🧪 TEST • MtDrama",
+    "internalName": "MtDrama",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "TEST ADAYI (TurkSinema) — mtDRAMA · Popüler dikey kısa drama ve trend dizi akışları.",
+    "fileSize": 114687,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/mtDRAMA.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-a7e24bd6976f0b2cbef85e7d83a0959e8b81fd9cc3f581ac08de905f09cfb108"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/NetTV.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "🧪 TEST • NetTV",
+    "internalName": "NetTV",
+    "authors": [
+      "Wiojelt",
+      "Adnan4161"
+    ],
+    "description": "TEST ADAYI (TurkSinema) — Net TV · Canlı TV, Ulusal, Spor, Sinema ve popüler diziler (Adnan4161 & Aksaçlı).",
+    "fileSize": 118830,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "Live",
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/nettv.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-d5c63bcf58b0ff575002405fc63ec51a9ae5f6c240e9c814902c6eae90e2e770"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/ShortsWave.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "🧪 TEST • ShortsWave",
+    "internalName": "ShortsWave",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "TEST ADAYI (TurkSinema) — ShortsWave — Dikey kısa drama dizileri, popüler mini seriler ve zengin drama arşivi.",
+    "fileSize": 115619,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/shortswave.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-0436ad114d068c60629576f5750b84259a0cc8c5e0464b57f2e0104f39fad76f"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/SinemaGG.cs3",
+    "status": 3,
+    "version": 2,
+    "name": "🧪 TEST • SinemaGG",
+    "internalName": "SinemaGG",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "TEST ADAYI (TurkSinema) — SinemaGG · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 116216,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=sinemacc.com&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-06c27c9adea1165686d24aa58e5b198f4e6dd144d9ecd635371cf323f35b519a"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/SportsReplay.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "🧪 TEST • SportsReplay",
+    "internalName": "SportsReplay",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "TEST ADAYI (TurkSinema) — Sports Replay · Formula 1, MotoGP, Futbol, NFL ve Spor Arşivi maç ve yarış tekrarları.",
+    "fileSize": 145474,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "Live",
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/sports.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-917fec572c32daf5ac0b94b1f2fda9e5a4bb8ea56efcf905846afcc57cd79762"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/StardustTV.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "🧪 TEST • StardustTV",
+    "internalName": "StardustTV",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "TEST ADAYI (TurkSinema) — StardustTV — Popüler mini diziler, romantik ve mafya temalı kısa bölümlü dramalar.",
+    "fileSize": 116807,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/stardusttv.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-f15b9c1e943f418eea5f2cfd9f5eefca3d175f255316c4ec3334e060a9c30ba1"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/TrAnimeIzle.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "🧪 TEST • TrAnimeIzle",
+    "internalName": "TrAnimeIzle",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "TEST ADAYI (TurkSinema) — TrAnimeİzle · Türkiye'nin en popüler anime izleme platformu",
+    "fileSize": 117155,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://www.tranimeizle.live/favicon.ico",
+    "apiVersion": 1,
+    "fileHash": "sha256-26083e697666be23cb0869e2157a2a2be54817457bc7a54ff0f41f61b338e8d9"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/TRSesliKitap.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "🧪 TEST • TRSesliKitap",
+    "internalName": "TRSesliKitap",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "TEST ADAYI (TurkSinema) — TR Sesli Kitap · Türkçe sesli kitaplar, romanlar, klasik eserler ve radyo tiyatrosu arşivi.",
+    "fileSize": 110060,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "AudioBook",
+      "Podcast"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/trseslikitap.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-af39d42e8205a027bbd0e339e19a5edda3f2c7bf5564e4af74cf0aa106733a40"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/VibeShort.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "🧪 TEST • VibeShort",
+    "internalName": "VibeShort",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "TEST ADAYI (TurkSinema) — VibeShort · Türkçe dublajlı ve altyazılı dikey kısa drama dizileri.",
+    "fileSize": 115723,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/vibeshort.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-b59915f285421f328c63b0b6e75a53232600da89c65846c6c871848fc83ddf2e"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/Watch2Movies.cs3",
+    "status": 3,
+    "version": 8,
+    "name": "🧪 TEST • Watch2Movies",
+    "internalName": "Watch2Movies",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "TEST ADAYI (TurkSinema) — Watch2 Movies · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 121627,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=movies2watch.watch&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-fca0cfefa18cf0e9e03c0d220f66b61c8b194e22af78eb784e350104f71a548e"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/WioIPTVPanels.cs3",
+    "status": 3,
+    "version": 2,
+    "name": "🧪 TEST • WioIPTVPanels",
+    "internalName": "WioIPTVPanels",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "TEST ADAYI (TurkSinema) — WioIPTVPanels - Tüm Türk Ulusal, Türk Spor ve Dünya Spor Kanalları (Eagle, 8kGold, Spor 20x, World Sport çoklu yayın alternatifleri)",
+    "fileSize": 150087,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-5b0d766add191f9600cca0d348b3702583ff1d0b4ff09cc6cd476a872a6a28a0"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/Youku.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "🧪 TEST • Youku",
+    "internalName": "Youku",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "TEST ADAYI (TurkSinema) — YOUKU (优酷) — Popüler Çin ve Asya dizileri, tarihi ve romantik kısa diziler (Türkçe/İngilizce altyazılı).",
+    "fileSize": 117630,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "zh",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/youku.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-764870b983df49ee5e7dd31a806da6bb65381ca224a8ea5336c00e813d3fbf0c"
+  }
+]
