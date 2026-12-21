@@ -33,4 +33,4 @@ The five provider pilots are `YeliseyupNASA`, `YeliseyupPrelinger`, `YeliseyupWi
 
 ## Yeliseyup ortak alan adı paneli
 
-İlk taraflı sağlayıcı modülleri ortak `YeliseyupDomainPanel` ekranını kullanır. Panelden sağlayıcıyla uyumlu alternatif alan adları eklenebilir, seçilebilir, silinebilir ve etkin alan adı kaydedilebilir. Eklenen alan adı, sağlayıcının beklediği aynı API yollarını sunmalıdır. Telegram bağlantısı, Yeliseyup'un resmî kanal adresi doğrulanınca etkinleştirilecektir. Destek bağlantısı Yeliseyup deposunun Issues sayfasıdır.
+İlk taraflı sağlayıcı modülleri ortak `YeliseyupDomainPanel` ekranını kullanır. Panelden sağlayıcıyla uyumlu alternatif alan adları eklenebilir, seçilebilir, silinebilir ve etkin alan adı kaydedilebilir. Eklenen alan adı, sağlayıcının beklediği aynı API yollarını sunmalıdır. Telegram bağlantısı: https://t.me/root56k. Destek bağlantısı, Yeliseyup deposundaki SUPPORT.md sayfasıdır.
