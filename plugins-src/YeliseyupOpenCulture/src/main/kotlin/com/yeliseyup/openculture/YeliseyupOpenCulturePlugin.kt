@@ -19,11 +19,11 @@ import java.net.URLEncoder
 class YeliseyupOpenCulturePlugin : Plugin() {
     override fun load(context: Context) {
         val provider = YeliseyupOpenCultureProvider()
-        val prefs = context.getSharedPreferences("yeliseyup_domain_panel", Context.MODE_PRIVATE)
-        provider.mainUrl = prefs.getString("active_openculture", provider.mainUrl) ?: provider.mainUrl
+        provider.mainUrl = YeliseyupDomainResolver.resolve(context, "openculture", provider.mainUrl)
         registerMainAPI(provider)
         openSettings = { settingsContext ->
             YeliseyupDomainPanel.show(settingsContext, "openculture", "Açık Kültür Arşivi", provider.mainUrl) { selected ->
+                YeliseyupDomainResolver.saveUserOverride(settingsContext, "openculture", selected)
                 provider.mainUrl = selected
             }
         }
