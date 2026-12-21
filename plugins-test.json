@@ -1430,5 +1430,357 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=youtube.com&sz=%size%",
     "apiVersion": 1,
     "fileHash": "sha256-05ad1b67a614a35ebc1467dca70950d3015f761444a0ad02498c0ff90bdb6414"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=animeav1.com",
+    "fileHash": "sha256-ce013f239e9fb9e12b420824e277fc3a7970618cabc54ad1f0122b11dd156320",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 27763,
+    "status": 1,
+    "language": "mx",
+    "authors": [
+      "MRC"
+    ],
+    "tvTypes": [
+      "Anime"
+    ],
+    "version": 4,
+    "internalName": "AnimeAV",
+    "description": "TEST ADAYI (MRC) — AnimeAV - HD ve altyazılı güncel anime bölümleri, filmler ve OVA arşivi.",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/AnimeAV.cs3",
+    "name": "🧪 TEST • AnimeAV"
+  },
+  {
+    "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.animeworld.ac&size=128",
+    "fileHash": "sha256-c2af9995912010c30b57f436dee9a753afb13ba7e17c734d8a93655481e17f50",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 14967,
+    "status": 1,
+    "language": "it",
+    "authors": [
+      "MRC"
+    ],
+    "tvTypes": [
+      "Anime"
+    ],
+    "version": 3,
+    "internalName": "AnimeWorld",
+    "description": "TEST ADAYI (MRC) — AnimeWorld - Yüksek kaliteli anime dizileri ve filmleri arşivi.",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/AnimeWorld.cs3",
+    "name": "🧪 TEST • AnimeWorld"
+  },
+  {
+    "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://animeyt.cc&size=128",
+    "fileHash": "sha256-a93ce1411a36fe821dd73c1b534ce6d9ac078dd2a845eb0a7e42571ad868d648",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 57191,
+    "status": 1,
+    "language": "mx",
+    "authors": [
+      "MRC"
+    ],
+    "tvTypes": [
+      "Anime"
+    ],
+    "version": 5,
+    "internalName": "AnimeYTX",
+    "description": "TEST ADAYI (MRC) — AnimeYTX - Çevrimiçi anime dizileri ve filmleri izleme platformu.",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/AnimeYTX.cs3",
+    "name": "🧪 TEST • AnimeYTX"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgidizi.net&sz=%size%",
+    "fileHash": "sha256-5e3cc8d4d2b383dffc8574ac9dccfcb337a56f68580abb5ccc6844177f2b36d6",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 75919,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "MRC"
+    ],
+    "tvTypes": [
+      "Cartoon",
+      "Anime",
+      "TvSeries"
+    ],
+    "version": 5,
+    "internalName": "CizgiDizi",
+    "description": "TEST ADAYI (MRC) — ÇizgiDizi - Çizgi filmler, animeler ve diziler için reklamsız izleme platformu.",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/CizgiDizi.cs3",
+    "name": "🧪 TEST • CizgiDizi"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://dizipal2142.com&sz=%size%",
+    "fileHash": "sha256-93c42668080b27a0c6b4d03d92022fd1a3aad0c2a1411b8c1ab4e7f6a7a6b19c",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 40969,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "MRC"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 9,
+    "internalName": "DiziPal2",
+    "description": "TEST ADAYI (MRC) — DiziPal2 - En yeni yabancı dizi ve filmler için hızlı erişim.",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziPal2.cs3",
+    "name": "🧪 TEST • DiziPal2"
+  },
+  {
+    "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://dizipal1581.com&size=128",
+    "fileHash": "sha256-aca5e7619390e022eba61aab59de28fa848e3975814522c900c84ef94af28c8f",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 61600,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "MRC"
+    ],
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "version": 18,
+    "internalName": "DiziPalOrijinal",
+    "description": "TEST ADAYI (MRC) — DiziPal Orijinal - Güncel dizi ve film arşivi.",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziPalOrijinal.cs3",
+    "name": "🧪 TEST • DiziPalOrijinal"
+  },
+  {
+    "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://documentaryarea.com&size=128",
+    "fileHash": "sha256-3e3a4f67f77c613ca8157409254b0595efe07953a265f8b5875af6ed6e11c156",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 16015,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "MRC"
+    ],
+    "tvTypes": [
+      "Documentary"
+    ],
+    "version": 3,
+    "internalName": "DocumentaryArea",
+    "description": "TEST ADAYI (MRC) — DocumentaryArea - Seçkin ve güncel belgesel filmler arşivi.",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DocumentaryArea.cs3",
+    "name": "🧪 TEST • DocumentaryArea"
+  },
+  {
+    "iconUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3vCp6N1K4bECoYRQD-cisJF2_6V_Hk01ZhDmoPR2JuM8O5qr4MqrPO1munM9cRlleBBSK6odYhLtDBWv4E3vhPhynlmS5hVVtJZShHoGA5REQ8_3v8SIlccTEqzVQu2UJyNYQdJNrKIfWy66RQeT0D-CcmFCbHPz5023H6p2v5fv4NVloZ5Rqo_yGrIY/s320/iNat-Box-App.png",
+    "fileHash": "sha256-dc317cfc6d2035b0674e6ce0ed4602a398ad8a43d27f938a2939e9f6cd10bac7",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 62382,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "MRC"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Live"
+    ],
+    "version": 6,
+    "internalName": "InatBoxBC",
+    "description": "TEST ADAYI (MRC) — İnatBox BC - Canlı TV, spor, dizi ve film (v16 APK sunucu zinciriyle).",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/InatBoxBC.cs3",
+    "name": "🧪 TEST • InatBoxBC"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/icon.png",
+    "fileHash": "sha256-764071d3aa827f4dc03d6495453ea51c29abaf8ec77a9a831b64dad281720079",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 71551,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "MRC"
+    ],
+    "tvTypes": [
+      "Live"
+    ],
+    "version": 9,
+    "internalName": "MRC-Live",
+    "description": "TEST ADAYI (MRC) — MRC-Live ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â canlÃƒÆ’Ã¢â‚¬ÂÃƒâ€šÃ‚Â± TV / IPTV kanallarÃƒÆ’Ã¢â‚¬ÂÃƒâ€šÃ‚Â± (TÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¼rkiye ve dÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¼nya).",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/MRC-Live.cs3",
+    "name": "🧪 TEST • MRC-Live"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/icon.png",
+    "fileHash": "sha256-91e48fbb806d8b647552d36da7d03c1faccd30915b8cc2c713a7680f3ff5f2c2",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 43092,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "MRC"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 5,
+    "internalName": "MRC-Naughty",
+    "description": "TEST ADAYI (MRC) — MRC-Naughty - 18+ içerik kataloğu (film ve video).",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/MRC-Naughty.cs3",
+    "name": "🧪 TEST • MRC-Naughty"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/icon.png",
+    "fileHash": "sha256-ecdbee2cbcc53519fb390e7b6120d43712accd0a8b0ea5388110ae2b0301a6af",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 217604,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "MRC"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 7,
+    "internalName": "MRC-Plus",
+    "description": "TEST ADAYI (MRC) — MRC-Plus - Çok kaynaklı Türkçe film ve dizi kataloğu.",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/MRC-Plus.cs3",
+    "name": "🧪 TEST • MRC-Plus"
+  },
+  {
+    "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
+    "fileHash": "sha256-44a7bf5726e9b48768060319e43183fcc3fbd33670efb7d56e00a8e149755eff",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 45786,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "MRC"
+    ],
+    "tvTypes": [
+      "Movie",
+      "Live",
+      "TvSeries"
+    ],
+    "version": 7,
+    "internalName": "RecTVBC",
+    "description": "TEST ADAYI (MRC) — RecTV BC - Canlı kanallar, spor yayınları, film ve diziler (API tabanlı).",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/RecTVBC.cs3",
+    "name": "🧪 TEST • RecTVBC"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://sinefy3.com/&size=128",
+    "fileHash": "sha256-86b71e60d2e529167f05d891cf7131b3b900fa8437c43e829e07e62f22b049e1",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 62563,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "MRC"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 6,
+    "internalName": "Sinefy",
+    "description": "TEST ADAYI (MRC) — Sinefy - Vizyondaki yabancı filmler ve diziler Türkçe dublaj ve altyazılı (selcukflix/dizilla platformu).",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/Sinefy.cs3",
+    "name": "🧪 TEST • Sinefy"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.sinewix.com/&sz=%size%",
+    "fileHash": "sha256-f5d5888170077bbf6cc11a92086ac59a2b20cdf5e94aec391a8379e388213546",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 30741,
+    "status": 0,
+    "language": "tr",
+    "authors": [
+      "MRC"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "version": 4,
+    "internalName": "SineWix",
+    "description": "TEST ADAYI (MRC) — SineWix - Film, dizi ve anime izleme platformu.",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/SineWix.cs3",
+    "name": "🧪 TEST • SineWix"
+  },
+  {
+    "iconUrl": "https://i.imgur.com/LBfX2k3.png",
+    "fileHash": "sha256-c9dd191f906348c31473e3addeaba7d2141c7fbf34f46d105d26e43afa540428",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 11630,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "MRC"
+    ],
+    "tvTypes": [
+      "Cartoon"
+    ],
+    "version": 3,
+    "internalName": "Supercartoons",
+    "description": "TEST ADAYI (MRC) — Supercartoons - Klasik çizgi filmler arşivi.",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/Supercartoons.cs3",
+    "name": "🧪 TEST • Supercartoons"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=yoturkish.to",
+    "fileHash": "sha256-bbe3a1ee80caad59fc6db9d3198be60431e98b0606df9675980c8da923c52b24",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 21200,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "MRC"
+    ],
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "version": 4,
+    "internalName": "YoTurkish",
+    "description": "TEST ADAYI (MRC) — YoTurkish - Türk dizileri ve bölümleri arşivi.",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/YoTurkish.cs3",
+    "name": "🧪 TEST • YoTurkish"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/csprofesor/gsrepo/builds/TavsiyeFilmIzle.cs3?v=b64c710472ecba548b38390940eaf6e124252081941c9fa81253665dd90611f6",
+    "status": 1,
+    "version": 3,
+    "name": "🧪 TEST • TavsiyeFilmIzle",
+    "internalName": "TavsiyeFilmIzle",
+    "authors": [
+      "csprofesor"
+    ],
+    "description": "TEST ADAYI (GSRepo) — TavsiyeFilmIzle - Türkçe Dublaj ve Altyazılı Filmler, Full HD Film izle.",
+    "repositoryUrl": "https://github.com/csprofesor/gsrepo",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=tavsiyefilmizle.net&sz=%size%",
+    "apiVersion": 1,
+    "fileSize": 34500,
+    "fileHash": "sha256-b64c710472ecba548b38390940eaf6e124252081941c9fa81253665dd90611f6"
   }
 ]
