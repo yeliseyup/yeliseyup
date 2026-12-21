@@ -28,6 +28,15 @@ class YeliseyupOpenCulturePlugin : Plugin() {
                 provider.mainUrl = selected
             }
         }
+
+        // Refresh verified domain candidates off-thread; explicit user overrides remain authoritative.
+        YeliseyupDomainResolver.refresh(
+            context = context.applicationContext,
+            providerKey = "openculture",
+            mainUrl = provider.mainUrl
+        ) { refreshedUrl ->
+            provider.mainUrl = refreshedUrl
+        }
     }
 }
 
