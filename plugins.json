@@ -5508,25 +5508,6 @@
     "apiVersion": 1
   },
   {
-    "fileHash": "sha256-45ab2d8bc9426c01f0686a1c62f80a4d76ebd0c3f8279a3ee63cf3db3d0b0f99",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 2276,
-    "status": 3,
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "Others"
-    ],
-    "version": 1,
-    "internalName": "YeliseyupSmokeTest",
-    "description": "Yeliseyup kaynak ve derleme hattı doğrulama eklentisi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YeliseyupSmokeTest/YeliseyupSmokeTest.cs3",
-    "name": "YeliseyupSmokeTest",
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png"
-  },
-  {
     "fileHash": "sha256-092ada52007f2a8ebc77f02f760c51b762be28d91b894c8aa133f21aaf167d30",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
