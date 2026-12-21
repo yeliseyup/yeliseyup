@@ -20,33 +20,23 @@ def read_json(path, default):
     except Exception:
         return default
 
-IGNORED_HOSTS = {
-    "127.0.0.1", "example.com", "ornekadres.com",
-    "api.invidious.io", "inv.nadeko.net", "invidious.f5.si",
-    "invidious.nerdvpn.de", "raw.githubusercontent.com",
-    "drive.google.com", "youtube.com", "youtu.be",
-    "t.me", "strawpoll.com", "kreosus.com", "wiojelt.github.io",
-}
-
-def is_blocked_host(host):
-    host = host.lower().strip(".")
-    if host.startswith("www."):
-        host = host[4:]
-    return host in IGNORED_HOSTS or any(host.endswith("." + item) for item in IGNORED_HOSTS)
-
-
 BLOCKED_HOSTS = {
     "127.0.0.1", "localhost", "example.com", "ornekadres.com",
     "t.me", "raw.githubusercontent.com", "about",
     "api.wecollege.net", "api.invidious.io", "firestore.googleapis.com",
+    "inv.nadeko.net", "invidious.f5.si", "invidious.nerdvpn.de",
+    "drive.google.com", "youtube.com", "youtu.be",
+    "strawpoll.com", "kreosus.com", "wiojelt.github.io",
 }
 HOST_RE = re.compile(r"^[a-z0-9.-]+\.[a-z]{2,}$")
 
 def is_blocked_host(host):
-    h = (host or "").lower().strip()
-    if not h or h in BLOCKED_HOSTS or not HOST_RE.match(h):
+    h = (host or "").lower().strip().strip(".")
+    if h.startswith("www."):
+        h = h[4:]
+    if not h or not HOST_RE.match(h):
         return True
-    return any(h == item or h.endswith("." + item) for item in BLOCKED_HOSTS)
+    return h in BLOCKED_HOSTS or any(h == item or h.endswith("." + item) for item in BLOCKED_HOSTS)
 
 def scan(plugin):
     name = plugin.get("name", "Bilinmeyen")
