@@ -317,10 +317,22 @@ jobs:
               shutil.copy2(package, destination)
               item["url"] = f"{raw_base}/plugins/{name}/{name}.cs3"
               item["iconUrl"] = f"{raw_base}/logo.png"
-          merged = [x for x in existing if not isinstance(x, dict) or x.get("internalName") not in verified]
+          # Remove the legacy public smoke-test package and record. It is a build
+          # utility, not a user-facing CloudStream plugin.
+          stale_utility_modules = {"YeliseyupSmokeTest"}
+          for name in stale_utility_modules:
+              shutil.rmtree(Path("plugins") / name, ignore_errors=True)
+          merged = [
+              x for x in existing
+              if not isinstance(x, dict)
+              or (x.get("internalName") not in verified
+                  and x.get("internalName") not in stale_utility_modules)
+          ]
           merged.extend(verified[name][0] for name in sorted(verified))
+          if any(isinstance(x, dict) and x.get("internalName") in stale_utility_modules for x in merged):
+              raise SystemExit("Build utility leaked into the public feed")
           existing_path.write_text(json.dumps(merged, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-          print(f"Publishing {len(verified)} verified modules; preserved unrelated feed entries.")
+          print(f"Publishing {len(verified)} verified modules; removed stale build utilities and preserved unrelated feed entries.")
           PY
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
