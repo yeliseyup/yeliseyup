@@ -21,14 +21,35 @@ import java.net.URLEncoder
 class YeliseyupLOCPlugin : Plugin() {
     override fun load(context: Context) {
         val provider = YeliseyupLOCProvider()
-        provider.mainUrl = YeliseyupDomainResolver.resolve(context, "loc", provider.mainUrl)
+        provider.mainUrl = YeliseyupDomainResolver.resolve(context, PROVIDER_KEY, provider.mainUrl)
         registerMainAPI(provider)
+
         openSettings = { settingsContext ->
-            YeliseyupDomainPanel.show(settingsContext, "loc", "Kongre Kütüphanesi", provider.mainUrl) { selected ->
-                YeliseyupDomainResolver.saveUserOverride(settingsContext, "loc", selected)
+            YeliseyupDomainPanel.show(
+                settingsContext,
+                PROVIDER_KEY,
+                "YELISEYUP Kontrol Paneli",
+                provider.mainUrl
+            ) { selected ->
+                // A manually selected domain always takes precedence over discovery.
+                YeliseyupDomainResolver.saveUserOverride(settingsContext, PROVIDER_KEY, selected)
                 provider.mainUrl = selected
             }
         }
+
+        // refresh() owns a dedicated background executor; no network work runs on the UI thread.
+        // Its callback also re-checks the user override before returning the final URL.
+        YeliseyupDomainResolver.refresh(
+            context = context.applicationContext,
+            providerKey = PROVIDER_KEY,
+            mainUrl = provider.mainUrl
+        ) { refreshedUrl ->
+            provider.mainUrl = refreshedUrl
+        }
+    }
+
+    companion object {
+        private const val PROVIDER_KEY = "loc"
     }
 }
 
