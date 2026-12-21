@@ -29,4 +29,4 @@ CI also runs when migration inventory or repository tests change.
 
 ## Inventory distinction
 
-Only `YeliseyupNASA`, `YeliseyupPrelinger`, `YeliseyupWikimedia`, and `YeliseyupLOC` are provider pilots. `YeliseyupSmokeTest` is a build-pipeline utility and is not counted as a content provider.
+The five provider pilots are `YeliseyupNASA`, `YeliseyupPrelinger`, `YeliseyupWikimedia`, `YeliseyupLOC`, and `YeliseyupOpenCulture`. `YeliseyupSmokeTest` is a build-pipeline utility and is not counted as a content provider.
