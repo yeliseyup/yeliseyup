@@ -6,3 +6,9 @@ cloudstream {
     status = 1
     tvTypes = ['Movie']
 }
+
+android {
+    sourceSets {
+        main.java.srcDir rootProject.file('shared/src/main/kotlin')
+    }
+}
