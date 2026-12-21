@@ -48,6 +48,32 @@ HEADERS = {
     "Accept-Language": "tr-TR,tr;q=0.9,en;q=0.7",
 }
 
+
+BLOCKED_HOSTS = {
+    "127.0.0.1", "localhost", "example.com", "ornekadres.com",
+    "t.me", "raw.githubusercontent.com", "about",
+    "api.wecollege.net", "api.invidious.io", "firestore.googleapis.com",
+}
+MEDIA_HINTS = (
+    "cdn", "img", "image", "sub", "player", "video",
+    "stream", "tmdb", "invidious", "drive.google", "googleapis", "youtube",
+)
+HOST_RE = re.compile(r"^[a-z0-9.-]+\.[a-z]{2,}$")
+
+def is_blocked_host(host: str) -> bool:
+    h = (host or "").lower().strip()
+    if not h or h in BLOCKED_HOSTS:
+        return True
+    return not HOST_RE.match(h)
+
+def discovery_rank_key(plugin_name: str, item: dict):
+    host = (item.get("domain") or "").lower().strip()
+    key = re.sub(r"[^a-z0-9]", "", (plugin_name or "").lower())
+    is_media = any(hint in host for hint in MEDIA_HINTS)
+    is_yt_primary = key == "youtubelivediscover" and "youtube.com" in host
+    bucket = 0 if is_yt_primary else (1 if not is_media else 2)
+    return (bucket, -int(item.get("score", 0)), host)
+
 def read_json(path, default):
     try:
         return json.loads(path.read_text(encoding="utf-8"))
@@ -471,7 +497,7 @@ def scan_plugin(plugin, baseline, common):
 
     for item in found:
         host = item["domain"]
-        if host in old_set:
+        if host in old_set or is_blocked_host(host):
             continue
 
         host_key = re.sub(r"[^a-z0-9]", "", host.lower())
@@ -502,7 +528,7 @@ def scan_plugin(plugin, baseline, common):
             }
 
     # En güçlü 10 adayı doğrula; tek kaynaklı ama kimliği eşleşen sonuçları LIKELY olarak ayır.
-    ranked = sorted(candidates.values(), key=lambda x: x["score"], reverse=True)
+    ranked = sorted(candidates.values(), key=lambda x: discovery_rank_key(name, x))
     for item in ranked[:10]:
         verification = verify_candidate(item["url"], name, old_domains)
         item.update(verification)
