@@ -187,7 +187,7 @@ object YeliseyupDomainResolver {
             else "https://${raw.trim().trimEnd('/')}"
         val host = runCatching { Uri.parse(candidate).host.orEmpty() }.getOrDefault("")
         val normalizedHost = host.lowercase().removePrefix("www.").filter { it.isLetterOrDigit() }
-        if (normalizedHost.contains(key) && validBaseUrl(candidate)) output.add(candidate)
+        if (!isBlockedHost(host) && normalizedHost.contains(key) && validBaseUrl(candidate)) output.add(candidate)
     }
 
     private fun isReachable(candidate: String, key: String): Boolean = runCatching {
