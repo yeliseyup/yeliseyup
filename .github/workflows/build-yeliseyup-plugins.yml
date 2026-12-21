@@ -57,7 +57,21 @@ jobs:
           python -m unittest discover -s tests -v
       - name: Build Yeliseyup source modules
         working-directory: source/plugins-src
-        run: gradle clean make makePluginsJson --no-daemon --stacktrace
+        shell: bash
+        run: |
+          set -euo pipefail
+          for attempt in 1 2 3; do
+            echo "CloudStream Gradle build attempt ${attempt}/3"
+            if gradle clean make makePluginsJson --no-daemon --stacktrace --refresh-dependencies; then
+              exit 0
+            fi
+            if [ "${attempt}" -lt 3 ]; then
+              echo "Build failed; retrying after a short delay in case JitPack or Maven metadata is temporarily unavailable."
+              sleep 20
+            fi
+          done
+          echo "CloudStream Gradle build failed after 3 attempts."
+          exit 1
       - name: Verify generated packages
         shell: bash
         run: |
