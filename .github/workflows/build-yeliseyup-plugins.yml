@@ -199,7 +199,7 @@ jobs:
           while IFS= read -r module; do
             [ -n "$module" ] || continue
             echo "Optional module: $module"
-            if ! (cd source/plugins-src && gradle "-Pyeliseyup.modules=$module" clean make makePluginsJson --no-daemon --stacktrace); then
+            if ! (cd plugins-src && gradle "-Pyeliseyup.modules=$module" clean make makePluginsJson --no-daemon --stacktrace); then
               echo "::warning::Optional module $module failed to build; protected core remains publishable."
               continue
             fi
@@ -207,7 +207,7 @@ jobs:
           import json, os, shutil, zipfile
           from pathlib import Path
           name = os.environ["MODULE"]
-          root = Path("source/plugins-src")
+          root = Path("plugins-src")
           matches = list(root.glob(f"**/build/{name}.cs3"))
           if len(matches) != 1:
               raise SystemExit(f"{name}: expected one CS3 package, found {len(matches)}")
