@@ -29,6 +29,8 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_*.py' -v
       - name: Validate complete migration inventory
         run: python migration/validate_registry.py
+      - name: Audit independently authored pilot modules
+        run: python migration/audit_independent_pilots.py
       - name: Generate grouped source migration queue
         run: python migration/generate_priority_report.py
       - name: Verify generated queue is tracked and non-empty
