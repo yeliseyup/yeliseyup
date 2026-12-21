@@ -125,26 +125,6 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-6bea8872311d754b8ceb67fb15ec8ce8c8ef420333db26ef54085344b84a2246",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 212350,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "F0Rextasy"
-    ],
-    "tvTypes": [
-      "AsianDrama"
-    ],
-    "version": 17,
-    "internalName": "AsyaDizi",
-    "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AsyaDizi/AsyaDizi.cs3",
-    "name": "Yeliseyup • AsyaDizi"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "fileHash": "sha256-8a1242dc3b5c2de5f7f1b4b16c12fa7c9ee3eff9456ebc224349e4302c6e8070",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
@@ -186,26 +166,6 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-88807e5944941e3e4df65d96678edc53aeb0304e90a9d6b82236308a9a489aab",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 216215,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "F0Rextasy"
-    ],
-    "tvTypes": [
-      "AsianDrama"
-    ],
-    "version": 21,
-    "internalName": "Asyadizileriizle",
-    "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Asyadizileriizle/Asyadizileriizle.cs3",
-    "name": "Yeliseyup • Asyadizileriizle"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "fileHash": "sha256-63a17008fe2bf0664b684dc8cc6ea3cddbe58262a35f87442efeadc6938a40e4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
@@ -244,26 +204,6 @@
     "description": "4K, 1080p ve 720p orijinal dil ve Türkçe altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BigBullPremium/BigBullPremium.cs3",
     "name": "Yeliseyup • Premium Arşiv"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-03b212fcd73bda0eedff648d89cc64fb7746b309278b14efcf31fad678a81835",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 216329,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "F0Rextasy"
-    ],
-    "tvTypes": [
-      "AsianDrama"
-    ],
-    "version": 19,
-    "internalName": "BirAsyaDizi",
-    "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BirAsyaDizi/BirAsyaDizi.cs3",
-    "name": "Yeliseyup • BirAsyaDizi"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -905,26 +845,6 @@
     "description": "Türkçe altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Diziizle/Diziizle.cs3",
     "name": "Yeliseyup • Diziizle"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-1453e89bd137afcec78402c62e8b56b0cc330cf22facc4634776a372482dfb48",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 207478,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "F0Rextasy"
-    ],
-    "tvTypes": [
-      "AsianDrama"
-    ],
-    "version": 22,
-    "internalName": "Dizikorea3",
-    "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizikorea3/Dizikorea3.cs3",
-    "name": "Yeliseyup • Dizikorea3"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1633,29 +1553,6 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-2bf6f65780963e949183837444b84ed37d493ce310d750a34bb8b63fad38e2cb",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 196773,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "F0Rextasy"
-    ],
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "version": 8,
-    "internalName": "MiniDiziIzle",
-    "description": "Türkçe dublaj ve altyazılı kısa dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MiniDiziIzle/MiniDiziIzle.cs3",
-    "name": "Yeliseyup • Mini Dizi İzle",
-    "filesize": 110753,
-    "hash": "8aac6b2adcf4f331ab3b4897bddfe28ebba62d842ca39ff07ccb4d99257f9c4e"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "fileHash": "sha256-2b73ff13be85a4b3dc98e0a9fecb655706af5cb746f707796306f0c8d0daf3ec",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
@@ -1926,27 +1823,6 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Sezonlukdizi/Sezonlukdizi.cs3",
     "name": "Yeliseyup • SezonlukDizi",
     "hash": "98d81130e276abdaef899bb4395d7efef182b57606cb265096ec4c27a4b93f6a"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-bd960a7cae13fb5162e84e9c241ba9a4ae234df597055f845b64377bd75843c0",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 196695,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "F0Rextasy"
-    ],
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "version": 6,
-    "internalName": "Shortizle",
-    "description": "Türkçe dublaj ve altyazılı kısa dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Shortizle/Shortizle.cs3",
-    "name": "Yeliseyup • Shortizle"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2927,53 +2803,6 @@
     "hash": "c0414e91cd833440ca05ac243881479e65b549ed5bdd0a64b8b34bd6bb4f3523"
   },
   {
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziAsya/DiziAsya.cs3",
-    "status": 3,
-    "version": 14,
-    "name": "Yeliseyup • DiziAsya",
-    "internalName": "DiziAsya",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "DiziAsya · Kore, Japon ve Çin Dizileri & Asya Sineması (diziasya.com)",
-    "fileSize": 139017,
-    "repositoryUrl": "https://github.com/Wiojelt/WioAsya",
-    "language": "tr",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries",
-      "Movie"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-26cb586a210ed8b616738d000744203dfbaa14266c8867b2b7df40fbbba91f08",
-    "hash": "26cb586a210ed8b616738d000744203dfbaa14266c8867b2b7df40fbbba91f08"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziKorea/DiziKorea.cs3",
-    "status": 1,
-    "version": 10,
-    "name": "Yeliseyup • DiziKorea",
-    "internalName": "DiziKorea",
-    "authors": [
-      "Wiojelt",
-      "CloudStreamTR",
-      "kraptor"
-    ],
-    "description": "Asya dizileri ve filmleri. Yayınlanmamış bölümlerde 'Bu bölümü sizler için hazırlıyoruz' bilgisi bölüm açıklamasında gösterilir.",
-    "fileSize": 128877,
-    "repositoryUrl": "https://github.com/Wiojelt/WioAsya",
-    "language": "tr",
-    "tvTypes": [
-      "AsianDrama",
-      "Movie"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-e2d6cc1031b5ace39dfa097d9429fe1b529882f71545f7f87018a4e8344d8890",
-    "hash": "e2d6cc1031b5ace39dfa097d9429fe1b529882f71545f7f87018a4e8344d8890"
-  },
-  {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TRasyalog/TRasyalog.cs3",
     "status": 3,
     "version": 9,
@@ -3019,98 +2848,6 @@
     "apiVersion": 1,
     "fileHash": "sha256-3b0d59a0f9bd0f457ccbaf6d2bcf45687a9625135adf13f0b9a207ba4af08741",
     "hash": "3b0d59a0f9bd0f457ccbaf6d2bcf45687a9625135adf13f0b9a207ba4af08741"
-  },
-  {
-    "name": "Yeliseyup • NetShort",
-    "internalName": "NetShort",
-    "version": 4,
-    "description": "NetShort kısa dizi ve dikey mini drama Türkçe dublaj/altyazılı akışları.",
-    "authors": [
-      "Wiojelt"
-    ],
-    "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/NetShort/NetShort.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "tvTypes": [
-      "TvSeries",
-      "AsianDrama"
-    ],
-    "language": "tr",
-    "status": 3,
-    "fileSize": 121850,
-    "fileHash": "sha256-19c979b74aaf13528df524f8e379503304a221fd2053e12b3eda22b77ad68e94",
-    "apiVersion": 1,
-    "filesize": 121850,
-    "hash": "19c979b74aaf13528df524f8e379503304a221fd2053e12b3eda22b77ad68e94"
-  },
-  {
-    "name": "Yeliseyup • Kısa Dizi",
-    "internalName": "WioShort",
-    "version": 6,
-    "description": "Dikey kısa dizi ve mini drama Türkçe dublaj/altyazılı akışları.",
-    "authors": [
-      "Wiojelt"
-    ],
-    "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WioShort/WioShort.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "language": "tr",
-    "status": 3,
-    "fileSize": 111732,
-    "fileHash": "sha256-8d8342228837d7dd6219365fcbe51c6700662c212cc1f28a44804cedfd20a6ab",
-    "apiVersion": 1,
-    "filesize": 111732,
-    "hash": "8d8342228837d7dd6219365fcbe51c6700662c212cc1f28a44804cedfd20a6ab"
-  },
-  {
-    "name": "Yeliseyup • Shot Short",
-    "internalName": "ShotShort",
-    "version": 2,
-    "description": "Shot Short — Türkçe altyazılı dikey kısa drama dizileri ve mini diziler.",
-    "authors": [
-      "Wiojelt"
-    ],
-    "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ShotShort/ShotShort.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "language": "tr",
-    "status": 3,
-    "fileSize": 116106,
-    "fileHash": "sha256-92d5fdfde5df9b173245c7adcd92e6d6400751ec400afc8cf55463ee05612d34",
-    "apiVersion": 1,
-    "filesize": 116106,
-    "hash": "92d5fdfde5df9b173245c7adcd92e6d6400751ec400afc8cf55463ee05612d34"
-  },
-  {
-    "name": "Yeliseyup • ShortMax",
-    "internalName": "ShortMax",
-    "version": 5,
-    "description": "ShortMax · Türkçe dublajlı ve altyazılı dikey mini diziler (HD/1080p).",
-    "authors": [
-      "Wiojelt"
-    ],
-    "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ShortMax/ShortMax.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "language": "tr",
-    "status": 3,
-    "fileSize": 107524,
-    "fileHash": "sha256-9190e6921f7d9eb7dd4485bd64759e5345511f5f5fd477d587d4ae54ecd49088",
-    "apiVersion": 1,
-    "filesize": 107524,
-    "hash": "9190e6921f7d9eb7dd4485bd64759e5345511f5f5fd477d587d4ae54ecd49088"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BingeBang/BingeBang.cs3",
@@ -3416,26 +3153,6 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-3beaa4c0fa292226fa3bc1cd53c5d87f6d244072033b93823ee83c85adb18c48",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 214520,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "F0Rextasy"
-    ],
-    "tvTypes": [
-      "AsianDrama"
-    ],
-    "version": 24,
-    "internalName": "AsyaWatch",
-    "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AsyaWatch/AsyaWatch.cs3",
-    "name": "Yeliseyup • AsyaWatch"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "fileHash": "sha256-4527bdd0a2565d9437365291e1c432c5404a21a0eef81af61b28d0c4d9e3682c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
@@ -3453,52 +3170,6 @@
     "description": "4K dahil Türkçe altyazılı anime arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/OpenAnime/OpenAnime.cs3",
     "name": "Yeliseyup • OpenAnime"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Bollyflix/Bollyflix.cs3",
-    "status": 1,
-    "version": 33,
-    "name": "Yeliseyup • Bollyflix",
-    "internalName": "Bollyflix",
-    "authors": [
-      "megix"
-    ],
-    "description": "Movies and Series upto 4K",
-    "fileSize": 38129,
-    "repositoryUrl": "https://github.com/SaurabhKaperwan/CSX",
-    "language": "hi",
-    "tvTypes": [
-      "TvSeries",
-      "Movie",
-      "AsianDrama",
-      "Anime"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-507b486b195b98903b0cec0fca811c27fdff6cf200f6f94a662c64dd8abe0e59"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MoviesDrive/MoviesDrive.cs3",
-    "status": 1,
-    "version": 33,
-    "name": "Yeliseyup • MoviesDrive",
-    "internalName": "MoviesDrive",
-    "authors": [
-      "megix"
-    ],
-    "description": "High Quality Movies and TV Shows",
-    "fileSize": 47290,
-    "repositoryUrl": "https://github.com/SaurabhKaperwan/CSX",
-    "language": "hi",
-    "tvTypes": [
-      "TvSeries",
-      "Movie",
-      "AsianDrama",
-      "Anime"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-52758210caa1cf0a6dc929d0f73fec5919e0ab66e5eddf6386ed30f7c771980a"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Moviesmod/Moviesmod.cs3",
@@ -3521,29 +3192,6 @@
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-9433fd970480a53f52f3ec4b49d3213c7bda5a26b109dc80ef82cd2ec13a37a7"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/VegaMovies/VegaMovies.cs3",
-    "status": 1,
-    "version": 82,
-    "name": "Yeliseyup • VegaMovies",
-    "internalName": "VegaMovies",
-    "authors": [
-      "megix"
-    ],
-    "description": "Includes LuxMovies, Rogmovies",
-    "fileSize": 41565,
-    "repositoryUrl": "https://github.com/SaurabhKaperwan/CSX",
-    "language": "hi",
-    "tvTypes": [
-      "TvSeries",
-      "Movie",
-      "AsianDrama",
-      "Anime"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-b78635ef4f2f66c134184552fe5e4956cc02ec1c5ce6d6811cccfd3747367883"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DomatesTV/DomatesTV.cs3",
