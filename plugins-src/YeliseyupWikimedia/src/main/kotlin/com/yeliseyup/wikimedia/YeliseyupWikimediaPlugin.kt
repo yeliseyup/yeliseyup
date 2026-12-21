@@ -1,6 +1,7 @@
 package com.yeliseyup.wikimedia
 
 import android.content.Context
+import com.yeliseyup.shared.YeliseyupDomainPanel
 import com.lagradost.cloudstream3.MainAPI
 import com.lagradost.cloudstream3.TvType
 import com.lagradost.cloudstream3.SearchResponse
@@ -17,7 +18,15 @@ import java.net.URLEncoder
 @CloudstreamPlugin
 class YeliseyupWikimediaPlugin : Plugin() {
     override fun load(context: Context) {
-        registerMainAPI(YeliseyupWikimediaProvider())
+        val provider = YeliseyupWikimediaProvider()
+        val prefs = context.getSharedPreferences("yeliseyup_domain_panel", Context.MODE_PRIVATE)
+        provider.mainUrl = prefs.getString("active_wikimedia", provider.mainUrl) ?: provider.mainUrl
+        registerMainAPI(provider)
+        openSettings = { settingsContext ->
+            YeliseyupDomainPanel.show(settingsContext, "wikimedia", "Wikimedia Commons", provider.mainUrl) { selected ->
+                provider.mainUrl = selected
+            }
+        }
     }
 }
 
