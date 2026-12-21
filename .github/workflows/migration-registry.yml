@@ -29,3 +29,7 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_*.py' -v
       - name: Validate complete migration inventory
         run: python migration/validate_registry.py
+      - name: Generate grouped source migration queue
+        run: python migration/generate_priority_report.py
+      - name: Verify generated queue is tracked and non-empty
+        run: test -s migration/reports/source-priorities.md
