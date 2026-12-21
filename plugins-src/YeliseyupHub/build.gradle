@@ -1,0 +1,14 @@
+version = 1
+
+cloudstream {
+    description = 'Yeliseyup için bağımsız ayarlar ve alan adı kontrol merkezi.'
+    authors = ['Yeliseyup']
+    status = 1
+    tvTypes = ['Other']
+}
+
+android {
+    sourceSets {
+        main.java.srcDir rootProject.file('shared/src/main/kotlin')
+    }
+}
