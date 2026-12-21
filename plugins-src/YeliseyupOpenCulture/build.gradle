@@ -1,0 +1,8 @@
+version = 1
+
+cloudstream {
+    description = 'Internet Archive içindeki açık lisanslı ve kamu malı video kayıtları.'
+    authors = ['Yeliseyup']
+    status = 1
+    tvTypes = ['Movie']
+}
