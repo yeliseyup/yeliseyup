@@ -123,6 +123,38 @@ jobs:
           print("Protected core verified:", ", ".join(core))
           PY
 
+      - name: Prove automatic discovery with a temporary sample module
+        working-directory: source
+        shell: bash
+        run: |
+          set -euo pipefail
+          probe="plugins-src/YeliseyupDiscoveryProbe"
+          cp -R tests/fixtures/YeliseyupDiscoveryProbe "$probe"
+          trap 'rm -rf "$probe"' EXIT
+          (cd plugins-src && gradle projects --no-daemon) | tee /tmp/yeliseyup-gradle-projects.txt
+          grep -q ':YeliseyupDiscoveryProbe' /tmp/yeliseyup-gradle-projects.txt
+          (cd plugins-src && gradle -Pyeliseyup.modules=YeliseyupDiscoveryProbe clean make makePluginsJson --no-daemon --stacktrace)
+          python - <<'PY'
+          import zipfile
+          from pathlib import Path
+          packages = list(Path("plugins-src").glob("**/build/YeliseyupDiscoveryProbe.cs3"))
+          if len(packages) != 1:
+              raise SystemExit(f"Discovery probe CS3 missing or duplicated: {len(packages)}")
+          with zipfile.ZipFile(packages[0]) as archive:
+              bad = archive.testzip()
+              if bad:
+                  raise SystemExit(f"Discovery probe ZIP corrupt: {bad}")
+              names = archive.namelist()
+              manifest = next((n for n in names if n.lower().endswith("manifest.json")), None)
+              if not manifest:
+                  raise SystemExit("Discovery probe manifest.json missing")
+              import json
+              json.loads(archive.read(manifest).decode("utf-8"))
+              if not any(n.lower().endswith((".jar", ".dex")) for n in names):
+                  raise SystemExit("Discovery probe bytecode missing")
+          print("Automatic discovery probe produced a valid CS3 package.")
+          PY
+
       # Optional modules are isolated. A failure is recorded and skipped, never fatal to core.
       - name: Discover, build, and verify optional modules independently
         working-directory: source
