@@ -5508,10 +5508,10 @@
     "apiVersion": 1
   },
   {
-    "fileHash": "sha256-02c0f9728004ef6a5bb29633103d790a8d750baedf698ef1953160862abe58aa",
+    "fileHash": "sha256-504ccc08c0c32031ade9c513c0edf2ca436f9e73551878cf207a039f329268fd",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 19886,
+    "fileSize": 27043,
     "status": 1,
     "authors": [
       "Yeliseyup"
@@ -5527,10 +5527,10 @@
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png"
   },
   {
-    "fileHash": "sha256-b34405dc0aac03bf23668589c7ed5aa7a7cde276a2726ef13fa714289dadda26",
+    "fileHash": "sha256-af12521e6d2d67c84b48ba61c44ab4c1ddfedd898ce6ee29ad5dc84f78eab6f8",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 19789,
+    "fileSize": 27001,
     "status": 1,
     "authors": [
       "Yeliseyup"
@@ -5546,10 +5546,10 @@
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png"
   },
   {
-    "fileHash": "sha256-45c44d223eaafb65391e8b81ef25c8c692f88eef17a84564f2b81f3dcf1e929f",
+    "fileHash": "sha256-48eac7699e2350a84de4b1457f5dbff7f2773c8626b497019efa6d9560a08ec0",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 20312,
+    "fileSize": 27453,
     "status": 1,
     "authors": [
       "Yeliseyup"
@@ -5565,10 +5565,10 @@
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png"
   },
   {
-    "fileHash": "sha256-ff9c7790597f6771f8e07fc27a1e335f9e3f9ea472ee1be4a5bcad3196b7d23a",
+    "fileHash": "sha256-61430b0763c4509799af4115d6fb3ef6d6688a440b4b083ce3f57c595415361a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 19579,
+    "fileSize": 26760,
     "status": 1,
     "authors": [
       "Yeliseyup"
@@ -5584,10 +5584,10 @@
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png"
   },
   {
-    "fileHash": "sha256-87f1855e047703985b4c2240833a671cbe5d5cf1fe4c0947cb7fa52a53b5c96e",
+    "fileHash": "sha256-b6a0fda975518d9223bedbca4183f99e54c56c7aa708d7049083029bc44dfe25",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 18719,
+    "fileSize": 25978,
     "status": 1,
     "authors": [
       "Yeliseyup"
