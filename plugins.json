@@ -1,10 +1,10 @@
 [
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-95730ba5e8894ed4b61546351fee2f424eb2c55dcc8a5878b6e1b279ab6a0b72",
+    "fileHash": "sha256-685c9002411382fecfc03b170e7dced76f653bac33be4e9ace58fc3d5a849839",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 199420,
+    "fileSize": 199455,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -16,7 +16,7 @@
     "version": 10,
     "internalName": "ATV",
     "description": "Güncel ve klasik ATV dizileri.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ATV_manifest.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ATV_yeni.cs3",
     "name": "Yeliseyup | ATV"
   },
   {
