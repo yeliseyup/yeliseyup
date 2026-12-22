@@ -164,10 +164,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-9c2093957d6838e59e28106ae5997b4320423c6ee3fb36eaa87dcd17dae761f3",
+    "fileHash": "sha256-bcb5526f32ad52c5df97fc7f58c51744db8a9eb69c3e29ca3595e1659f8e049f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 196983,
+    "fileSize": 196914,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -177,10 +177,10 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 9,
+    "version": 10,
     "internalName": "DDiziBox",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DDiziBox.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DDiziBox_yeni.cs3",
     "name": "Yeliseyup | DDiziBox"
   },
   {
