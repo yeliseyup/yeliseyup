@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-21T04:23:25.946358+00:00",
+  "lastChecked": "2026-12-22T04:17:12.353062+00:00",
   "searchEngines": [
     "Bing",
     "Yandex",
@@ -61,13 +61,13 @@
         },
         {
           "domain": "hdfilmcehennemi.is",
-          "httpStatus": 403,
-          "finalUrl": "https://hdfilmcehennemi.is",
+          "httpStatus": 451,
+          "finalUrl": "https://www.hdfilmcehennemi.is/",
           "identityMatch": false,
-          "accessRestricted": true,
-          "legalRestricted": false,
-          "reachabilityStatus": "ACCESS_RESTRICTED",
-          "verificationError": "HTTP Error 403: Forbidden"
+          "accessRestricted": false,
+          "legalRestricted": true,
+          "reachabilityStatus": "LEGAL_RESTRICTION",
+          "verificationError": "HTTP Error 451: Unavailable For Legal Reasons"
         },
         {
           "domain": "opensubtitles-v3.strem.io",
@@ -127,13 +127,9 @@
         },
         {
           "domain": "videopark.top",
-          "httpStatus": 403,
+          "httpStatus": 200,
           "finalUrl": "https://videopark.top",
-          "identityMatch": false,
-          "accessRestricted": true,
-          "legalRestricted": false,
-          "reachabilityStatus": "ACCESS_RESTRICTED",
-          "verificationError": "HTTP Error 403: Forbidden"
+          "identityMatch": false
         },
         {
           "domain": "vidmoly.biz",
@@ -211,13 +207,13 @@
             "Tavily API"
           ],
           "score": 25,
-          "httpStatus": 403,
+          "httpStatus": 451,
           "finalUrl": "https://www.hdfilmcehennemi.is/",
           "identityMatch": false,
-          "accessRestricted": true,
-          "legalRestricted": false,
-          "reachabilityStatus": "ACCESS_RESTRICTED",
-          "verificationError": "HTTP Error 403: Forbidden",
+          "accessRestricted": false,
+          "legalRestricted": true,
+          "reachabilityStatus": "LEGAL_RESTRICTION",
+          "verificationError": "HTTP Error 451: Unavailable For Legal Reasons",
           "sourceCount": 1,
           "status": "UNVERIFIED"
         },
