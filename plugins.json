@@ -2178,16 +2178,16 @@
     "name": "Yeliseyup | ZipFilmizle"
   },
   {
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmIzleInk_yeni.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmIzleInk_yeni2.cs3",
     "status": 1,
-    "version": 12,
+    "version": 13,
     "name": "Yeliseyup | HDFilmIzleInk",
     "internalName": "HDFilmIzleInk",
     "authors": [
       "Yeliseyup"
     ],
     "description": "HDFilmİzle Ink · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 130467,
+    "fileSize": 130463,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "language": "tr",
     "tvTypes": [
@@ -2198,20 +2198,20 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-6576c9a18a14178e7f0443b982011c64daad2d80dac1c4da3f20fa2cb3c7e550",
+    "fileHash": "sha256-eb3ee1653c9e7304b848756758f09260bfc1461165d10b4c790b77813b4ef6e5",
     "hash": "502b247a1104ff7a46ead371baba72dfd43ee0ff6faed539e7f2ee2fd9e4b5d7"
   },
   {
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmIzleVip_yeni.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmIzleInk_yeni2.cs3",
     "status": 1,
-    "version": 12,
+    "version": 13,
     "name": "Yeliseyup | HDFilmIzleVip",
     "internalName": "HDFilmIzleVip",
     "authors": [
       "Yeliseyup"
     ],
     "description": "HDFilmİzle Vip · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 130454,
+    "fileSize": 130463,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "language": "tr",
     "tvTypes": [
@@ -2222,7 +2222,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-7dc71aa85f96a33d926e372d4c40adffbc3b158068af6631f5d191163492472e",
+    "fileHash": "sha256-eb3ee1653c9e7304b848756758f09260bfc1461165d10b4c790b77813b4ef6e5",
     "hash": "08da877e0577390093907096a93fbbb03859a019225b389fe856aff478c09014"
   },
   {
