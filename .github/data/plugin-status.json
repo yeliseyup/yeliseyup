@@ -1,8 +1,0 @@
-{
-  "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins.json": {
-    "name": "Yeliseyup Internal Catalog",
-    "source": "Yeliseyup",
-    "available": true,
-    "managed": true
-  }
-}
