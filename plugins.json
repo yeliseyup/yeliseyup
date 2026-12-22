@@ -1,10 +1,10 @@
 [
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-685c9002411382fecfc03b170e7dced76f653bac33be4e9ace58fc3d5a849839",
+    "fileHash": "sha256-5ca63742433b9b1a6f37d5fd2624fdbbf64ccbe0dac3622e14fdef28dfd36339",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 199455,
+    "fileSize": 199450,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -13,7 +13,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 10,
+    "version": 11,
     "internalName": "ATV",
     "description": "Güncel ve klasik ATV dizileri.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ATV_yeni.cs3",
