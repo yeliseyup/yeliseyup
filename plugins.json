@@ -17,7 +17,7 @@
     "internalName": "ATV",
     "description": "Güncel ve klasik ATV dizileri.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ATV.cs3",
-    "name": "Yeliseyup • ATV"
+    "name": "Yeliseyup | ATV"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -38,7 +38,7 @@
     "internalName": "AsyaFilmIzle",
     "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AsyaFilmIzle.cs3",
-    "name": "Yeliseyup • AsyaFilmIzle"
+    "name": "Yeliseyup | AsyaFilmIzle"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -58,7 +58,7 @@
     "internalName": "AsyaMax",
     "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AsyaMax.cs3",
-    "name": "Yeliseyup • AsyaMax"
+    "name": "Yeliseyup | AsyaMax"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -78,7 +78,7 @@
     "internalName": "BiCaps",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BiCaps.cs3",
-    "name": "Yeliseyup • BiCaps"
+    "name": "Yeliseyup | BiCaps"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -98,7 +98,7 @@
     "internalName": "BuzFilmizle3",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BuzFilmizle3.cs3",
-    "name": "Yeliseyup • BuzFilmizle3"
+    "name": "Yeliseyup | BuzFilmizle3"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -118,7 +118,7 @@
     "internalName": "CanliDizi",
     "description": "Türkçe altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CanliDizi.cs3",
-    "name": "Yeliseyup • CanliDizi"
+    "name": "Yeliseyup | CanliDizi"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -138,7 +138,7 @@
     "internalName": "CanliTV",
     "description": "Türkiye canlı TV kanalları.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CanliTV.cs3",
-    "name": "Yeliseyup • CanliTV"
+    "name": "Yeliseyup | CanliTV"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -159,7 +159,7 @@
     "internalName": "CizgiVeDizi",
     "description": "Türkçe çizgi dizi, anime ve film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CizgiVeDizi.cs3",
-    "name": "Yeliseyup • CizgiVeDizi",
+    "name": "Yeliseyup | CizgiVeDizi",
     "hash": "597fbd7e6c2b2ce4d38968ff3b30866cc8e47279676b14688ef63ec874275c5e"
   },
   {
@@ -181,7 +181,7 @@
     "internalName": "DDiziBox",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DDiziBox.cs3",
-    "name": "Yeliseyup • DDiziBox"
+    "name": "Yeliseyup | DDiziBox"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -201,7 +201,7 @@
     "internalName": "DDizimag",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DDizimag.cs3",
-    "name": "Yeliseyup • DDizimag"
+    "name": "Yeliseyup | DDizimag"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -222,7 +222,7 @@
     "internalName": "DMAX",
     "description": "DMAX belgesel ve program arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DMAX.cs3",
-    "name": "Yeliseyup • Dmax",
+    "name": "Yeliseyup | Dmax",
     "hash": "98fd0e49f8a1cfac184cc88d54d31c910a0b25d903f6a9aa357580d7d5dbcd1b"
   },
   {
@@ -243,7 +243,7 @@
     "internalName": "Ddizi",
     "description": "Yerli dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Ddizi.cs3",
-    "name": "Yeliseyup • DDizi",
+    "name": "Yeliseyup | DDizi",
     "hash": "d61c9ec1a1c617630d2d53772b40dc556614cbdf6ab8b05164d35630e2ef03fc"
   },
   {
@@ -264,7 +264,7 @@
     "internalName": "DiziAbi",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziAbi.cs3",
-    "name": "Yeliseyup • DiziAbi"
+    "name": "Yeliseyup | DiziAbi"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -284,7 +284,7 @@
     "internalName": "DiziBak",
     "description": "Türkçe altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziBak.cs3",
-    "name": "Yeliseyup • DiziBak"
+    "name": "Yeliseyup | DiziBak"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -305,7 +305,7 @@
     "internalName": "DiziBal",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziBal.cs3",
-    "name": "Yeliseyup • DiziBal"
+    "name": "Yeliseyup | DiziBal"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -326,7 +326,7 @@
     "internalName": "DiziBol",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziBol.cs3",
-    "name": "Yeliseyup • DiziBol",
+    "name": "Yeliseyup | DiziBol",
     "hash": "c385b038f643561560aa957de1a563bbdb399f44b6ce6202f2785c0ee964c8c9"
   },
   {
@@ -347,7 +347,7 @@
     "internalName": "DiziCaN",
     "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziCaN.cs3",
-    "name": "Yeliseyup • DiziCaN"
+    "name": "Yeliseyup | DiziCaN"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -369,7 +369,7 @@
     "internalName": "DiziCehennemi",
     "description": "Türkçe film, dizi ve anime arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziCehennemi.cs3",
-    "name": "Yeliseyup • DiziCehennemi"
+    "name": "Yeliseyup | DiziCehennemi"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -389,7 +389,7 @@
     "internalName": "DiziDad",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziDad.cs3",
-    "name": "Yeliseyup • DiziDad"
+    "name": "Yeliseyup | DiziDad"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -410,7 +410,7 @@
     "internalName": "DiziFilmIzle",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziFilmIzle.cs3",
-    "name": "Yeliseyup • DiziFilmIzle"
+    "name": "Yeliseyup | DiziFilmIzle"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -431,7 +431,7 @@
     "internalName": "DiziLife",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziLife.cs3",
-    "name": "Yeliseyup • DiziLife"
+    "name": "Yeliseyup | DiziLife"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -451,7 +451,7 @@
     "internalName": "DiziMom",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziMom.cs3",
-    "name": "Yeliseyup • DiziMom",
+    "name": "Yeliseyup | DiziMom",
     "hash": "b9077ce04fb6e96733117dc145707c27211966df3a21a8f59e307aae354f918a"
   },
   {
@@ -473,7 +473,7 @@
     "internalName": "DiziPal",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziPal.cs3",
-    "name": "Yeliseyup • DiziPal"
+    "name": "Yeliseyup | DiziPal"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -494,7 +494,7 @@
     "internalName": "DiziPod",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziPod.cs3",
-    "name": "Yeliseyup • DiziPod"
+    "name": "Yeliseyup | DiziPod"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -514,7 +514,7 @@
     "internalName": "DiziRoll",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziRoll.cs3",
-    "name": "Yeliseyup • DiziRoll"
+    "name": "Yeliseyup | DiziRoll"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -535,7 +535,7 @@
     "internalName": "DiziSol",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziSol.cs3",
-    "name": "Yeliseyup • DiziSol"
+    "name": "Yeliseyup | DiziSol"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -555,7 +555,7 @@
     "internalName": "DiziYou",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziYou.cs3",
-    "name": "Yeliseyup • DiziYou",
+    "name": "Yeliseyup | DiziYou",
     "hash": "990f7b1dc8e0c2ddc2c561aa4808fc7dbd35c661caf4a3a739e18cb4e1a93f60"
   },
   {
@@ -576,7 +576,7 @@
     "internalName": "Diziasia",
     "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Diziasia.cs3",
-    "name": "Yeliseyup • Diziasia"
+    "name": "Yeliseyup | Diziasia"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -596,7 +596,7 @@
     "internalName": "Dizibaba",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizibaba.cs3",
-    "name": "Yeliseyup • Dizibaba"
+    "name": "Yeliseyup | Dizibaba"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -616,7 +616,7 @@
     "internalName": "Dizibox",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizibox.cs3",
-    "name": "Yeliseyup • DiziBox",
+    "name": "Yeliseyup | DiziBox",
     "hash": "d0b24eaecf272b269ca2c062f82ffb3e4fbb13c0c07b672a8f2b2b79715f2ebb"
   },
   {
@@ -637,7 +637,7 @@
     "internalName": "DiziboxIzle",
     "description": "Türkçe altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziboxIzle.cs3",
-    "name": "Yeliseyup • DiziboxIzle"
+    "name": "Yeliseyup | DiziboxIzle"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -657,7 +657,7 @@
     "internalName": "Dizifon",
     "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizifon.cs3",
-    "name": "Yeliseyup • Dizifon"
+    "name": "Yeliseyup | Dizifon"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -678,7 +678,7 @@
     "internalName": "Dizigom",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizigom.cs3",
-    "name": "Yeliseyup • Dizigom"
+    "name": "Yeliseyup | Dizigom"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -698,7 +698,7 @@
     "internalName": "Diziizle",
     "description": "Türkçe altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Diziizle.cs3",
-    "name": "Yeliseyup • Diziizle"
+    "name": "Yeliseyup | Diziizle"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -718,7 +718,7 @@
     "internalName": "Dizilab",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizilab.cs3",
-    "name": "Yeliseyup • Dizilab"
+    "name": "Yeliseyup | Dizilab"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -738,7 +738,7 @@
     "internalName": "Dizilla",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizilla.cs3",
-    "name": "Yeliseyup • Dizilla",
+    "name": "Yeliseyup | Dizilla",
     "hash": "25eb5161b0d10f052034562729ca5abe5474a1e63b902378be920e4a34497a73"
   },
   {
@@ -759,7 +759,7 @@
     "internalName": "Dizimanya",
     "description": "Türkçe altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizimanya.cs3",
-    "name": "Yeliseyup • Dizimanya"
+    "name": "Yeliseyup | Dizimanya"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -779,7 +779,7 @@
     "internalName": "Dizirella",
     "description": "Türkçe altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizirella.cs3",
-    "name": "Yeliseyup • DiziRella",
+    "name": "Yeliseyup | DiziRella",
     "hash": "b74027f1f77d13c3b22873ce0546691a32e1e45fb45707154f47566228754b55"
   },
   {
@@ -800,7 +800,7 @@
     "internalName": "Dizist",
     "description": "Türkçe altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizist.cs3",
-    "name": "Yeliseyup • Dizist"
+    "name": "Yeliseyup | Dizist"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -821,7 +821,7 @@
     "internalName": "FilmBurada",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmBurada.cs3",
-    "name": "Yeliseyup • FilmBurada"
+    "name": "Yeliseyup | FilmBurada"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -841,7 +841,7 @@
     "internalName": "FilmDozu",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmDozu.cs3",
-    "name": "Yeliseyup • FilmDozu"
+    "name": "Yeliseyup | FilmDozu"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -861,7 +861,7 @@
     "internalName": "FilmEkseni",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmEkseni.cs3",
-    "name": "Yeliseyup • FilmEkseni"
+    "name": "Yeliseyup | FilmEkseni"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -881,7 +881,7 @@
     "internalName": "FilmKovasi",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmKovasi.cs3",
-    "name": "Yeliseyup • FilmKovasi"
+    "name": "Yeliseyup | FilmKovasi"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -902,7 +902,7 @@
     "internalName": "FilmMakinesi",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmMakinesi.cs3",
-    "name": "Yeliseyup • FilmMakinesi",
+    "name": "Yeliseyup | FilmMakinesi",
     "hash": "d46a7acccdab79343e591b8c3a585c1b8db21357fa331e8f9bb383c5db8ec174"
   },
   {
@@ -923,7 +923,7 @@
     "internalName": "FilmMakinesi2",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmMakinesi2.cs3",
-    "name": "Yeliseyup • FilmMakinesi2"
+    "name": "Yeliseyup | FilmMakinesi2"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -943,7 +943,7 @@
     "internalName": "FilmModu",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmModu.cs3",
-    "name": "Yeliseyup • FilmModu",
+    "name": "Yeliseyup | FilmModu",
     "hash": "820c90db1e66f3b5ebdfa3cf505214e45bd79f5319ee0ccc864de5b23390704d"
   },
   {
@@ -965,7 +965,7 @@
     "internalName": "FilmciBaba",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmciBaba.cs3",
-    "name": "Yeliseyup • FilmciBaba"
+    "name": "Yeliseyup | FilmciBaba"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -986,7 +986,7 @@
     "internalName": "Filmgecesi",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Filmgecesi.cs3",
-    "name": "Yeliseyup • Filmgecesi"
+    "name": "Yeliseyup | Filmgecesi"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1006,7 +1006,7 @@
     "internalName": "FilmiFullizle",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmiFullizle.cs3",
-    "name": "Yeliseyup • FilmiFullizle"
+    "name": "Yeliseyup | FilmiFullizle"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1026,7 +1026,7 @@
     "internalName": "Filmizle",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Filmizle.cs3",
-    "name": "Yeliseyup • Filmizle"
+    "name": "Yeliseyup | Filmizle"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1048,7 +1048,7 @@
     "internalName": "FilmizleCH",
     "description": "Türkçe film, dizi ve anime arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmizleCH.cs3",
-    "name": "Yeliseyup • FilmizleCH"
+    "name": "Yeliseyup | FilmizleCH"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1068,7 +1068,7 @@
     "internalName": "FilmizleHell",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmizleHell.cs3",
-    "name": "Yeliseyup • FilmizleHell"
+    "name": "Yeliseyup | FilmizleHell"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1089,7 +1089,7 @@
     "internalName": "Filmizyon",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Filmizyon.cs3",
-    "name": "Yeliseyup • Filmizyon"
+    "name": "Yeliseyup | Filmizyon"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1109,7 +1109,7 @@
     "internalName": "FullHDFilm",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FullHDFilm.cs3",
-    "name": "Yeliseyup • FullHDFilm",
+    "name": "Yeliseyup | FullHDFilm",
     "hash": "1ab1d7abe8141bc1ee92c0b8f7ebc4377dab2b1263e37264b9d2aaaad0eb91fb"
   },
   {
@@ -1130,7 +1130,7 @@
     "internalName": "FullHDFilmizlesene",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FullHDFilmizlesene.cs3",
-    "name": "Yeliseyup • FullHDFilmizlesene",
+    "name": "Yeliseyup | FullHDFilmizlesene",
     "hash": "f337db4a52a38e3f67d4333a0b75b0aa68928b26022475de7c073ccf34281a06"
   },
   {
@@ -1152,7 +1152,7 @@
     "internalName": "HDFilmCehennemi",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmCehennemi.cs3",
-    "name": "Yeliseyup • HDFilmCehennemi",
+    "name": "Yeliseyup | HDFilmCehennemi",
     "hash": "abfac0159658c11d2d8a7aa2869faa3e3554c1021257883b0fa3eee1a0eeb996"
   },
   {
@@ -1174,7 +1174,7 @@
     "internalName": "HDFilmCehennemi2",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmCehennemi2.cs3",
-    "name": "Yeliseyup • HDFilmCehennemi2"
+    "name": "Yeliseyup | HDFilmCehennemi2"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1195,7 +1195,7 @@
     "internalName": "HDFilmDelisi",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmDelisi.cs3",
-    "name": "Yeliseyup • HDFilmDelisi",
+    "name": "Yeliseyup | HDFilmDelisi",
     "hash": "a908d12d974e0d88a912d07f418534a63b96e860afee153bae1fa16be87829ae"
   },
   {
@@ -1217,7 +1217,7 @@
     "internalName": "HDFilmizleBest",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmizleBest.cs3",
-    "name": "Yeliseyup • HDFilmizleBest",
+    "name": "Yeliseyup | HDFilmizleBest",
     "hash": "b604848edde95b30e616ea98acefbbacbdf29166f4d8231633719389f41a895e"
   },
   {
@@ -1239,7 +1239,7 @@
     "internalName": "InatTV",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/InatTV.cs3",
-    "name": "Yeliseyup • InatTV"
+    "name": "Yeliseyup | InatTV"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1260,7 +1260,7 @@
     "internalName": "Izle7",
     "description": "Kanal 7 dizi ve TV filmi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Izle7.cs3",
-    "name": "Yeliseyup • Izle7"
+    "name": "Yeliseyup | Izle7"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1280,7 +1280,7 @@
     "internalName": "IzleFilm",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/IzleFilm.cs3",
-    "name": "Yeliseyup • IzleFilm"
+    "name": "Yeliseyup | IzleFilm"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1300,7 +1300,7 @@
     "internalName": "JetFilmizle",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/JetFilmizle.cs3",
-    "name": "Yeliseyup • JetFilmizle",
+    "name": "Yeliseyup | JetFilmizle",
     "hash": "4fce895fc6e6dbe2e80605b8c608b544e0709a6e80b61241917b438ea2386b23"
   },
   {
@@ -1321,7 +1321,7 @@
     "internalName": "KanalD",
     "description": "Kanal D dizi ve program arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KanalD.cs3",
-    "name": "Yeliseyup • KanalD"
+    "name": "Yeliseyup | KanalD"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1341,7 +1341,7 @@
     "internalName": "KoreanTurk",
     "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KoreanTurk.cs3",
-    "name": "Yeliseyup • KoreanTurk"
+    "name": "Yeliseyup | KoreanTurk"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1362,7 +1362,7 @@
     "internalName": "KralFilmizle",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KralFilmizle.cs3",
-    "name": "Yeliseyup • KralFilmizle"
+    "name": "Yeliseyup | KralFilmizle"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1382,7 +1382,7 @@
     "internalName": "Kultfilmler",
     "description": "Türkçe dublaj ve altyazılı kült film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Kultfilmler.cs3",
-    "name": "Yeliseyup • KultFilmler",
+    "name": "Yeliseyup | KultFilmler",
     "hash": "0acb57009e00cbaae645d3a2d071f500595af41549bd64d244bc68d73f766979"
   },
   {
@@ -1403,7 +1403,7 @@
     "internalName": "LoveFilm",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/LoveFilm.cs3",
-    "name": "Yeliseyup • LoveFilm"
+    "name": "Yeliseyup | LoveFilm"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1423,7 +1423,7 @@
     "internalName": "MinikaGO",
     "description": "Türkçe çocuk dizileri ve çizgi filmleri.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MinikaGO.cs3",
-    "name": "Yeliseyup • MinikaGO",
+    "name": "Yeliseyup | MinikaGO",
     "hash": "6ce240da330e70021d4a21ca00798bb3d62bce897627e560d18a042487eff6e8"
   },
   {
@@ -1444,7 +1444,7 @@
     "internalName": "NetFilmizle",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/NetFilmizle.cs3",
-    "name": "Yeliseyup • NetFilmizle"
+    "name": "Yeliseyup | NetFilmizle"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1465,7 +1465,7 @@
     "internalName": "NowTV",
     "description": "NOW dizi, program ve film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/NowTV.cs3",
-    "name": "Yeliseyup • NowTV"
+    "name": "Yeliseyup | NowTV"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1485,7 +1485,7 @@
     "internalName": "OnlineDizi",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/OnlineDizi.cs3",
-    "name": "Yeliseyup • OnlineDizi"
+    "name": "Yeliseyup | OnlineDizi"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1505,7 +1505,7 @@
     "internalName": "OnlineFilmizle",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/OnlineFilmizle.cs3",
-    "name": "Yeliseyup • OnlineFilmizle"
+    "name": "Yeliseyup | OnlineFilmizle"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1526,7 +1526,7 @@
     "internalName": "PuhuTV",
     "description": "Yerli dizi, orijinal yapım ve film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/PuhuTV.cs3",
-    "name": "Yeliseyup • PuhuTV"
+    "name": "Yeliseyup | PuhuTV"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1548,7 +1548,7 @@
     "internalName": "RecTV",
     "description": "RecTV - Canlı TV, Spor, Film ve Dizi sağlayıcısı.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RecTV.cs3",
-    "name": "Yeliseyup • RecTV",
+    "name": "Yeliseyup | RecTV",
     "hash": "b3daa145d9510dad1bbc7e16c5f491d761f37b04afd3d8a62bc1babd31c4e2df",
     "filesize": 144889
   },
@@ -1571,7 +1571,7 @@
     "internalName": "RoketDizi",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RoketDizi.cs3",
-    "name": "Yeliseyup • RoketDizi"
+    "name": "Yeliseyup | RoketDizi"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1592,7 +1592,7 @@
     "internalName": "SelcukFlix",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SelcukFlix.cs3",
-    "name": "Yeliseyup • FlixArşiv",
+    "name": "Yeliseyup | FlixArşiv",
     "hash": "49298e40fa5a2d6f56b7f01d7ab239e68a99851761656f78ef8d98fab80c569b"
   },
   {
@@ -1614,7 +1614,7 @@
     "internalName": "SetFilmIzle",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SetFilmIzle.cs3",
-    "name": "Yeliseyup • SetFilmIzle",
+    "name": "Yeliseyup | SetFilmIzle",
     "hash": "aa6481230ed571706eb3bf9c537692cb754d243a441748f9964fbfc2d7665054"
   },
   {
@@ -1635,7 +1635,7 @@
     "internalName": "Sezonlukdizi",
     "description": "Türkçe altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Sezonlukdizi.cs3",
-    "name": "Yeliseyup • SezonlukDizi",
+    "name": "Yeliseyup | SezonlukDizi",
     "hash": "89c6693ed6720119a31ee6408be0bfa64b6ca44aea544af8b2bb081f9e3ab4ef"
   },
   {
@@ -1656,7 +1656,7 @@
     "internalName": "ShowTV",
     "description": "Show TV dizi ve program arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ShowTV.cs3",
-    "name": "Yeliseyup • ShowTV"
+    "name": "Yeliseyup | ShowTV"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1676,7 +1676,7 @@
     "internalName": "SinemaCX",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SinemaCX.cs3",
-    "name": "Yeliseyup • SinemaCX"
+    "name": "Yeliseyup | SinemaCX"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1697,7 +1697,7 @@
     "internalName": "SinemaIzle",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SinemaIzle.cs3",
-    "name": "Yeliseyup • SinemaIzle"
+    "name": "Yeliseyup | SinemaIzle"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1717,7 +1717,7 @@
     "internalName": "Sinemakolik",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Sinemakolik.cs3",
-    "name": "Yeliseyup • Sinemakolik"
+    "name": "Yeliseyup | Sinemakolik"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1738,7 +1738,7 @@
     "internalName": "Sinemetrik",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Sinemetrik.cs3",
-    "name": "Yeliseyup • Sinemetrik"
+    "name": "Yeliseyup | Sinemetrik"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1758,7 +1758,7 @@
     "internalName": "Sinezy",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Sinezy.cs3",
-    "name": "Yeliseyup • Sinezy"
+    "name": "Yeliseyup | Sinezy"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1778,7 +1778,7 @@
     "internalName": "StarTV",
     "description": "Star TV dizi ve program arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/StarTV.cs3",
-    "name": "Yeliseyup • StarTV"
+    "name": "Yeliseyup | StarTV"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1799,7 +1799,7 @@
     "internalName": "StreamImdb",
     "description": "Yabancı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/StreamImdb.cs3",
-    "name": "Yeliseyup • StreamImdb"
+    "name": "Yeliseyup | StreamImdb"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1821,7 +1821,7 @@
     "internalName": "TLCtr",
     "description": "TLC belgesel ve program arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TLCtr.cs3",
-    "name": "Yeliseyup • Tlctr",
+    "name": "Yeliseyup | Tlctr",
     "hash": "941f71aa39b710f784ce51728c45ab23255fa55203e19b03f9aed92287aa794e"
   },
   {
@@ -1842,7 +1842,7 @@
     "internalName": "TRT1",
     "description": "TRT 1 dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TRT1.cs3",
-    "name": "Yeliseyup • TRT1"
+    "name": "Yeliseyup | TRT1"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1863,7 +1863,7 @@
     "internalName": "TV2",
     "description": "TV2 dizi ve film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TV2.cs3",
-    "name": "Yeliseyup • TV2"
+    "name": "Yeliseyup | TV2"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1883,7 +1883,7 @@
     "internalName": "TV8",
     "description": "TV8 program ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TV8.cs3",
-    "name": "Yeliseyup • TV8"
+    "name": "Yeliseyup | TV8"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1903,7 +1903,7 @@
     "internalName": "TrDiziIzle",
     "description": "Yerli dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TrDiziIzle.cs3",
-    "name": "Yeliseyup • TrDiziIzle",
+    "name": "Yeliseyup | TrDiziIzle",
     "hash": "00a54fe17faeaf9e8bcf701cc99540ba11a97e66b0a9e35bcce852033e14c7a7"
   },
   {
@@ -1925,7 +1925,7 @@
     "internalName": "TurkceCizgiFilmArsivi",
     "description": "Türkçe dublajlı çizgi film ve çizgi dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TurkceCizgiFilmArsivi.cs3",
-    "name": "Yeliseyup • TurkceCizgiFilmArsivi",
+    "name": "Yeliseyup | TurkceCizgiFilmArsivi",
     "hash": "e3264848b4ff210827ba30de684f3d8e99e653987b31de06bb0151b45a9df2fe"
   },
   {
@@ -1947,7 +1947,7 @@
     "internalName": "TurkceDizi",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TurkceDizi.cs3",
-    "name": "Yeliseyup • TurkceDizi"
+    "name": "Yeliseyup | TurkceDizi"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1967,7 +1967,7 @@
     "internalName": "TvDiziler",
     "description": "Yerli dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TvDiziler.cs3",
-    "name": "Yeliseyup • TvDiziler",
+    "name": "Yeliseyup | TvDiziler",
     "hash": "3da1130503ae5dca8f59062d59e75973b3da9917cfd5d8e0b88eee1522ebacdd"
   },
   {
@@ -1988,7 +1988,7 @@
     "internalName": "UltraFilmizle",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/UltraFilmizle.cs3",
-    "name": "Yeliseyup • UltraFilmizle"
+    "name": "Yeliseyup | UltraFilmizle"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2008,7 +2008,7 @@
     "internalName": "VenusFilmizle",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/VenusFilmizle.cs3",
-    "name": "Yeliseyup • VenusFilmizle"
+    "name": "Yeliseyup | VenusFilmizle"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2028,7 +2028,7 @@
     "internalName": "WebFilmizle",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WebFilmizle.cs3",
-    "name": "Yeliseyup • WebFilmizle"
+    "name": "Yeliseyup | WebFilmizle"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2049,7 +2049,7 @@
     "internalName": "Weboo",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Weboo.cs3",
-    "name": "Yeliseyup • Weboo"
+    "name": "Yeliseyup | Weboo"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2069,7 +2069,7 @@
     "internalName": "WebteIzle",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WebteIzle.cs3",
-    "name": "Yeliseyup • WebteIzle",
+    "name": "Yeliseyup | WebteIzle",
     "hash": "96ea4d80d7acb95b2d9773bfd312cb8f1dc975379eb6b2194f65128ed4b0d0ec"
   },
   {
@@ -2091,7 +2091,7 @@
     "internalName": "Yabancidizi",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Yabancidizi.cs3",
-    "name": "Yeliseyup • YabanciDizi",
+    "name": "Yeliseyup | YabanciDizi",
     "hash": "6da98662bc916d78c89dd32f2e59fbc838af4ec295cbe8398c687dd2ad5347e1"
   },
   {
@@ -2112,7 +2112,7 @@
     "internalName": "YerliDiziler",
     "description": "Yerli dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YerliDiziler.cs3",
-    "name": "Yeliseyup • YerliDiziler"
+    "name": "Yeliseyup | YerliDiziler"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2133,7 +2133,7 @@
     "internalName": "YesilCamTv",
     "description": "Klasik Yeşilçam filmleri arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YesilCamTv.cs3",
-    "name": "Yeliseyup • YesilCamTv",
+    "name": "Yeliseyup | YesilCamTv",
     "hash": "86c525eca2c3a2956d6a6a7c9b19f68932a7c7c91ce47a2af36b6d290fc6cc63"
   },
   {
@@ -2155,7 +2155,7 @@
     "internalName": "YouTubeDiziFilm",
     "description": "Resmî Türkçe dizi ve film oynatma listeleri.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YouTubeDiziFilm.cs3",
-    "name": "Yeliseyup • YouTubeDiziFilm"
+    "name": "Yeliseyup | YouTubeDiziFilm"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2175,13 +2175,13 @@
     "internalName": "ZipFilmizle",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ZipFilmizle.cs3",
-    "name": "Yeliseyup • ZipFilmizle"
+    "name": "Yeliseyup | ZipFilmizle"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmIzleInk.cs3",
     "status": 1,
     "version": 11,
-    "name": "Yeliseyup • HDFilmIzleInk",
+    "name": "Yeliseyup | HDFilmIzleInk",
     "internalName": "HDFilmIzleInk",
     "authors": [
       "Yeliseyup"
@@ -2205,7 +2205,7 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmIzleVip.cs3",
     "status": 1,
     "version": 11,
-    "name": "Yeliseyup • HDFilmIzleVip",
+    "name": "Yeliseyup | HDFilmIzleVip",
     "internalName": "HDFilmIzleVip",
     "authors": [
       "Yeliseyup"
@@ -2229,7 +2229,7 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/LiderFilmIzle.cs3",
     "status": 1,
     "version": 10,
-    "name": "Yeliseyup • LiderFilmIzle",
+    "name": "Yeliseyup | LiderFilmIzle",
     "internalName": "LiderFilmIzle",
     "authors": [
       "Yeliseyup"
@@ -2253,7 +2253,7 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/PowerSinema.cs3",
     "status": 1,
     "version": 1,
-    "name": "Yeliseyup • PowerSinema",
+    "name": "Yeliseyup | PowerSinema",
     "internalName": "PowerSinema",
     "authors": [
       "Yeliseyup"
@@ -2273,7 +2273,7 @@
     "hash": "bee588c8b4e22ce9335c7e887d8b7f7c34fd5a9eaae9468754141c88d824e944"
   },
   {
-    "name": "Yeliseyup • TRanimaci",
+    "name": "Yeliseyup | TRanimaci",
     "internalName": "TRanimaci",
     "version": 11,
     "description": "TRanimaci · Anime sağlayıcısı",
@@ -2300,7 +2300,7 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Wfilmizle.cs3",
     "status": 1,
     "version": 1,
-    "name": "Yeliseyup • Wfilmizle",
+    "name": "Yeliseyup | Wfilmizle",
     "internalName": "Wfilmizle",
     "authors": [
       "Yeliseyup"
@@ -2320,7 +2320,7 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArdaSpor.cs3",
     "status": 1,
     "version": 13,
-    "name": "Yeliseyup • ArdaSpor",
+    "name": "Yeliseyup | ArdaSpor",
     "internalName": "ArdaSpor",
     "authors": [
       "Yeliseyup"
@@ -2340,7 +2340,7 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MahsunSports.cs3",
     "status": 1,
     "version": 10,
-    "name": "Yeliseyup • MahsunSports",
+    "name": "Yeliseyup | MahsunSports",
     "internalName": "MahsunSports",
     "authors": [
       "Yeliseyup"
@@ -2360,7 +2360,7 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/PapazSports.cs3",
     "status": 1,
     "version": 2,
-    "name": "Yeliseyup • PapazSports",
+    "name": "Yeliseyup | PapazSports",
     "internalName": "PapazSports",
     "authors": [
       "Yeliseyup"
@@ -2380,7 +2380,7 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TRGoals.cs3",
     "status": 1,
     "version": 4,
-    "name": "Yeliseyup • TRGoals",
+    "name": "Yeliseyup | TRGoals",
     "internalName": "TRGoals",
     "authors": [
       "Yeliseyup"
@@ -2397,7 +2397,7 @@
     "fileHash": "sha256-41d1c18b945166c7d12b09e07e4d72aac649a99f7a6b0011d0f005e239ef92e6"
   },
   {
-    "name": "Yeliseyup • AtomSpor",
+    "name": "Yeliseyup | AtomSpor",
     "internalName": "AtomSpor",
     "version": 3,
     "description": "AtomSporTV canlı spor kanalları ve maç yayınları",
@@ -2420,7 +2420,7 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TRasyalog.cs3",
     "status": 1,
     "version": 9,
-    "name": "Yeliseyup • TRasyalog",
+    "name": "Yeliseyup | TRasyalog",
     "internalName": "TRasyalog",
     "authors": [
       "Yeliseyup"
@@ -2444,7 +2444,7 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HintFilmIzle.cs3",
     "status": 1,
     "version": 2,
-    "name": "Yeliseyup • HintFilmİzle",
+    "name": "Yeliseyup | HintFilmİzle",
     "internalName": "HintFilmIzle",
     "authors": [
       "Yeliseyup"
@@ -2467,7 +2467,7 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BingeBang.cs3",
     "status": 1,
     "version": 1,
-    "name": "Yeliseyup • BingeBang",
+    "name": "Yeliseyup | BingeBang",
     "internalName": "BingeBang",
     "authors": [
       "Yeliseyup"
@@ -2489,7 +2489,7 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FlixNetwork.cs3",
     "status": 1,
     "version": 7,
-    "name": "Yeliseyup • FlixNetwork",
+    "name": "Yeliseyup | FlixNetwork",
     "internalName": "FlixNetwork",
     "authors": [
       "Yeliseyup"
@@ -2510,7 +2510,7 @@
   },
   {
     "internalName": "MovieBoxProvider",
-    "name": "Yeliseyup • MovieBoxProvider",
+    "name": "Yeliseyup | MovieBoxProvider",
     "version": 47,
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MovieBoxProvider.cs3",
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
@@ -2533,7 +2533,7 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RareFilmm.cs3",
     "status": 1,
     "version": 7,
-    "name": "Yeliseyup • RareFilmm",
+    "name": "Yeliseyup | RareFilmm",
     "internalName": "RareFilmm",
     "authors": [
       "Yeliseyup"
@@ -2553,7 +2553,7 @@
     "fileHash": "sha256-5382caf4f6d2881e18ae8f256fb954265e5a5122b4b2e22b57bfec08020f8d4a"
   },
   {
-    "name": "Yeliseyup • Velarium",
+    "name": "Yeliseyup | Velarium",
     "internalName": "Velarium",
     "version": 5,
     "description": "Velarium • 4K Master M3U8 Direct Router with SHA-256 PoW Solver",
@@ -2574,7 +2574,7 @@
     "apiVersion": 1
   },
   {
-    "name": "Yeliseyup • 7Reels",
+    "name": "Yeliseyup | 7Reels",
     "internalName": "SevenReels",
     "version": 4,
     "description": "7Reels • 4K Direct Master Stream Router (VidFast, VidCore, VixSrc)",
@@ -2595,7 +2595,7 @@
     "apiVersion": 1
   },
   {
-    "name": "Yeliseyup • LightArşiv",
+    "name": "Yeliseyup | LightArşiv",
     "internalName": "LightFlix",
     "pluginClassName": "dev.wiojelt.lightflix.LightFlixPlugin",
     "version": 2,
@@ -2620,7 +2620,7 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CizgiFilmIzleInfo.cs3",
     "status": 1,
     "version": 3,
-    "name": "Yeliseyup • CizgiFilmIzleInfo",
+    "name": "Yeliseyup | CizgiFilmIzleInfo",
     "internalName": "CizgiFilmIzleInfo",
     "authors": [
       "Yeliseyup"
@@ -2643,7 +2643,7 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/IzleOyna.cs3",
     "status": 1,
     "version": 3,
-    "name": "Yeliseyup • IzleOyna",
+    "name": "Yeliseyup | IzleOyna",
     "internalName": "IzleOyna",
     "authors": [
       "Yeliseyup"
@@ -2681,14 +2681,14 @@
     "internalName": "LiveHub",
     "description": "All top live streams in one place — Twitch, Kick, YouTube Live, Rumble",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/LiveHub.cs3",
-    "name": "Yeliseyup • Live Hub",
+    "name": "Yeliseyup | Live Hub",
     "language": "uni"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DomatesTV.cs3",
     "status": 1,
     "version": 6,
-    "name": "Yeliseyup • DomatesTV",
+    "name": "Yeliseyup | DomatesTV",
     "internalName": "DomatesTV",
     "authors": [
       "Yeliseyup"
@@ -2708,7 +2708,7 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/NetVGold.cs3",
     "status": 1,
     "version": 3,
-    "name": "Yeliseyup • NetVGold",
+    "name": "Yeliseyup | NetVGold",
     "internalName": "NetVGold",
     "authors": [
       "Yeliseyup"
@@ -2725,7 +2725,7 @@
     "fileHash": "sha256-4c6fdb99ae6475cbda87369778af1b97c33c30cd583fb9abced8447d7e321077"
   },
   {
-    "name": "Yeliseyup • MienArşiv",
+    "name": "Yeliseyup | MienArşiv",
     "internalName": "VionTV",
     "pluginClassName": "dev.wiojelt.viontv.VionTVPlugin",
     "version": 7,
@@ -2766,10 +2766,10 @@
     "internalName": "BigBullPremium",
     "description": "4K, 1080p ve 720p orijinal dil ve Türkçe altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BigBullPremium.cs3",
-    "name": "Yeliseyup • Premium Arşiv"
+    "name": "Yeliseyup | Premium Arşiv"
   },
   {
-    "name": "Yeliseyup • Sinema Merkezi",
+    "name": "Yeliseyup | Sinema Merkezi",
     "internalName": "WioSinema",
     "version": 104,
     "description": "Türkçe film ve dizi sağlayıcılarını tek katalogda birleştiren eklenti.",
@@ -2792,7 +2792,7 @@
     "hash": "adfff76cc227571ef1eaa3cb2b8fb7ca2e996555691e705cf659bff3db276fb4"
   },
   {
-    "name": "Yeliseyup • Spor Merkezi",
+    "name": "Yeliseyup | Spor Merkezi",
     "internalName": "WioSpor",
     "version": 59,
     "description": "Yeliseyup Spor Merkezi · Canlı spor ve TV kanalları.",
@@ -2816,7 +2816,7 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SeyirTURK.cs3",
     "status": 1,
     "version": 13,
-    "name": "Yeliseyup • SeyirTURK",
+    "name": "Yeliseyup | SeyirTURK",
     "internalName": "SeyirTURK",
     "authors": [
       "Yeliseyup"
@@ -2839,7 +2839,7 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TLC.cs3",
     "status": 1,
     "version": 2,
-    "name": "Yeliseyup • TLC",
+    "name": "Yeliseyup | TLC",
     "internalName": "TLC",
     "authors": [
       "Yeliseyup"
@@ -2874,7 +2874,7 @@
     "internalName": "MRC-Plus",
     "description": "MRC-Plus - Çok kaynaklı Türkçe film ve dizi kataloğu.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MRC-Plus.cs3",
-    "name": "Yeliseyup • MRC-Plus"
+    "name": "Yeliseyup | MRC-Plus"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2896,7 +2896,7 @@
     "internalName": "RecTVBC",
     "description": "RecTV BC - Canlı kanallar, spor yayınları, film ve diziler (API tabanlı).",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RecTVBC.cs3",
-    "name": "Yeliseyup • RecTVBC"
+    "name": "Yeliseyup | RecTVBC"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2917,7 +2917,7 @@
     "internalName": "Sinefy",
     "description": "Sinefy - Vizyondaki yabancı filmler ve diziler Türkçe dublaj ve altyazılı.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Sinefy.cs3",
-    "name": "Yeliseyup • Sinefy"
+    "name": "Yeliseyup | Sinefy"
   },
   {
     "fileHash": "sha256-e0c33e2ab336f1552da777a3e9a72badfdf6004d9783a50adca9d3b0c9b0fcdd",
@@ -2935,7 +2935,7 @@
     "internalName": "YeliseyupHub",
     "description": "Yeliseyup için bağımsız ayarlar ve alan adı kontrol merkezi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YeliseyupHub.cs3",
-    "name": "YeliseyupHub",
+    "name": "Yeliseyup | Hub",
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png"
   },
   {
@@ -2954,7 +2954,7 @@
     "internalName": "YeliseyupLOC",
     "description": "Library of Congress kamu kataloğundaki video kayıtlarını arar ve sunulan akış bağlantılarını listeler. Hak durumu kayda göre değişir.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YeliseyupLOC.cs3",
-    "name": "YeliseyupLOC",
+    "name": "Yeliseyup | LOC",
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png"
   },
   {
@@ -2973,7 +2973,7 @@
     "internalName": "YeliseyupNASA",
     "description": "NASA Image and Video Library içindeki herkese açık video arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YeliseyupNASA.cs3",
-    "name": "YeliseyupNASA",
+    "name": "Yeliseyup | NASA",
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png"
   },
   {
@@ -2992,7 +2992,7 @@
     "internalName": "YeliseyupOpenCulture",
     "description": "Internet Archive içindeki açık lisanslı ve kamu malı video kayıtları.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YeliseyupOpenCulture.cs3",
-    "name": "YeliseyupOpenCulture",
+    "name": "Yeliseyup | OpenCulture",
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png"
   },
   {
@@ -3011,7 +3011,7 @@
     "internalName": "YeliseyupPrelinger",
     "description": "Internet Archive Prelinger arşiv koleksiyonundaki filmler.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YeliseyupPrelinger.cs3",
-    "name": "YeliseyupPrelinger",
+    "name": "Yeliseyup | Prelinger",
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png"
   },
   {
@@ -3030,7 +3030,7 @@
     "internalName": "YeliseyupWikimedia",
     "description": "Wikimedia Commons üzerindeki açık lisanslı ve kamu malı video dosyalarını arar.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YeliseyupWikimedia.cs3",
-    "name": "YeliseyupWikimedia",
+    "name": "Yeliseyup | Wikimedia",
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png"
   }
 ]
