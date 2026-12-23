@@ -1,0 +1,45 @@
+name: Weekly Backup
+
+on:
+  schedule:
+    - cron: '0 3 * * 0'   # Her Pazar 03:00 UTC (06:00 TR)
+  workflow_dispatch:
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Backup olustur
+        run: |
+          DATE=$(date +%Y-%m-%d)
+          TAG="backup-$DATE"
+          mkdir -p backup
+          tar -czf "backup/yeliseyup-plugins-$DATE.tar.gz" plugins plugins.json repo.json sources.json 2>/dev/null || true
+          tar -czf "backup/yeliseyup-full-$DATE.tar.gz" --exclude=.git --exclude=backup --exclude=tmp . 2>/dev/null || true
+          ls -lh backup/
+          echo "TAG=$TAG" >> $GITHUB_ENV
+          echo "DATE=$DATE" >> $GITHUB_ENV
+
+      - name: Release olustur
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release create "$TAG" \
+            backup/yeliseyup-plugins-$DATE.tar.gz \
+            backup/yeliseyup-full-$DATE.tar.gz \
+            --title "Yeliseyup Backup $DATE" \
+            --notes "Haftalik otomatik yedek. 139 eklenti + plugins.json + kaynak dosyalar." \
+            --latest || echo "Release zaten var veya hata"
+
+      - name: Eski release'leri temizle (son 5 kalsin)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release list --limit 100 --json tagName --jq '.[].tagName' | grep '^backup-' | tail -n +6 | while read tag; do
+            echo "Siliniyor: $tag"
+            gh release delete "$tag" --yes || true
+          done
