@@ -176,9 +176,9 @@ def main():
 
                 index = find_existing(plugins, item)
                 if index is None:
-                    plugins.append(item)
-                    added += 1
-                    label = "YENİ"
+                    # Yeni eklenti ekleme — manuel onay gerekli
+                    print(f"ATLANDI (yeni): {item.get('internalName')}")
+                    continue
                 else:
                     old = plugins[index]
                     merged = dict(old)
