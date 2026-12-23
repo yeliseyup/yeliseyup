@@ -2701,7 +2701,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-ff9ce6909f75a4e7c7160ba33fb112cfae906ae7fc898dec9221d08f0362d091",
+    "fileHash": "sha256-de9f6007a6659ea17b2ed30df41f7c046f9f659f20663df0fa44d61b7d91398c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 253565,
@@ -2714,7 +2714,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 7,
+    "version": 8,
     "internalName": "BigBullPremium",
     "description": "4K, 1080p ve 720p orijinal dil ve Türkçe altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BigBullPremium_yeni.cs3",
@@ -2723,7 +2723,7 @@
   {
     "name": "Yeliseyup | Sinema",
     "internalName": "WioSinema",
-    "version": 106,
+    "version": 107,
     "description": "Türkçe film ve dizi sağlayıcılarını tek katalogda birleştiren eklenti.",
     "authors": [
       "Yeliseyup"
@@ -2739,7 +2739,7 @@
     "language": "tr",
     "status": 1,
     "fileSize": 2442537,
-    "fileHash": "sha256-613384746fd40442429f36885a6c3011f4542e3472d79f00a10c3731c258b10c",
+    "fileHash": "sha256-aa928da166fc064483514462dbfca7b563815d6ab8ab4b7f4f0516941a641834",
     "apiVersion": 1,
     "hash": "adfff76cc227571ef1eaa3cb2b8fb7ca2e996555691e705cf659bff3db276fb4"
   },
@@ -2965,9 +2965,9 @@
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png"
   },
   {
-    "name": "Yeliseyup | WioSpor",
+    "name": "Yeliseyup | Spor",
     "internalName": "WioSpor",
-    "version": 70,
+    "version": 71,
     "description": "Yeliseyup Spor Merkezi · Canlı spor ve TV kanalları.",
     "authors": [
       "Wiojelt"
@@ -2981,7 +2981,7 @@
     "language": "tr",
     "status": 1,
     "fileSize": 751522,
-    "fileHash": "sha256-0d4e620a9c8d8212eebf5eb2df8b97faab6ea9946c75eaeb5278f1dd35cec444",
+    "fileHash": "sha256-f81feaa649ad9302c232e84d715a1fe8c6ae38795216b1d5a2f3be445ca23eea",
     "apiVersion": 1
   },
   {
@@ -3008,7 +3008,7 @@
   {
     "name": "Yeliseyup Kontrol Paneli",
     "internalName": "YeliseyupControlPanel",
-    "version": 4,
+    "version": 5,
     "description": "Yeliseyup Kontrol Paneli - Tum eklentileri tek ekranda yonet",
     "authors": [
       "Yeliseyup"
@@ -3022,7 +3022,7 @@
     "language": "tr",
     "status": 1,
     "fileSize": 12373,
-    "fileHash": "sha256-3e15e8fb0696038b392e7347a89d628915afdbb168bad8e3a9a4b5bdf609d774",
+    "fileHash": "sha256-6630608ce5941a5620714ec8e84cb44ed0df4de41deb503e51c7fefcc9d15008",
     "apiVersion": 1
   }
 ]
