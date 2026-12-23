@@ -2721,9 +2721,9 @@
     "name": "Yeliseyup | Premium Arşiv"
   },
   {
-    "name": "Yeliseyup | Sinema Merkezi",
+    "name": "Yeliseyup | Sinema",
     "internalName": "WioSinema",
-    "version": 105,
+    "version": 106,
     "description": "Türkçe film ve dizi sağlayıcılarını tek katalogda birleştiren eklenti.",
     "authors": [
       "Yeliseyup"
@@ -2738,8 +2738,8 @@
     ],
     "language": "tr",
     "status": 1,
-    "fileSize": 2445461,
-    "fileHash": "sha256-55668d783b9f0af3440f59c1c900a43c3eb6d0f664f234f7dc62a26d8f1facea",
+    "fileSize": 2444460,
+    "fileHash": "sha256-16d827a50f0dc0d089f67b64368420d5cc8f7477dc4d5b749b83ec0a4cc41b1c",
     "apiVersion": 1,
     "hash": "adfff76cc227571ef1eaa3cb2b8fb7ca2e996555691e705cf659bff3db276fb4"
   },
