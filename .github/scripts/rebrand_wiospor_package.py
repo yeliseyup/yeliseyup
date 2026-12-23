@@ -28,7 +28,7 @@ def main():
             if info.filename == "manifest.json":
                 meta = json.loads(body.decode("utf-8"))
                 if meta.get("name") != "Yeliseyup":
-                    meta["name"] = "Yeliseyup | WioSpor"
+                    meta["name"] = "Yeliseyup | Spor"
                     changed = True
                 body = json.dumps(meta, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
             dst.writestr(info, body)
@@ -42,7 +42,7 @@ def main():
     if len(matches) != 1:
         raise SystemExit(f"plugins.json içinde WioSpor kaydı tekil değil: {len(matches)}")
     item = matches[0]
-    item["name"] = "Yeliseyup | WioSpor"
+    item["name"] = "Yeliseyup | Spor"
     item["description"] = "Yeliseyup Spor Merkezi · Canlı spor ve TV kanalları."
     item["fileSize"] = PACKAGE.stat().st_size
     item["fileHash"] = "sha256-" + hashlib.sha256(PACKAGE.read_bytes()).hexdigest()
