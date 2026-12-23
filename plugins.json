@@ -2226,16 +2226,16 @@
     "hash": "08da877e0577390093907096a93fbbb03859a019225b389fe856aff478c09014"
   },
   {
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/LiderFilmIzle.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/LiderFilmIzle_yeni.cs3",
     "status": 1,
-    "version": 10,
+    "version": 11,
     "name": "Yeliseyup | LiderFilmIzle",
     "internalName": "LiderFilmIzle",
     "authors": [
       "Yeliseyup"
     ],
     "description": "LiderFilmİzle · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 137792,
+    "fileSize": 138835,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "language": "tr",
     "tvTypes": [
@@ -2246,7 +2246,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-6545638cc1fee6c1f628c15d3fac0632e4a30aa068cdafed8c80ba2e7f062c2a",
+    "fileHash": "sha256-157310ff64bf85ed3a32fae1b66216b27a4e2c3eefc7676e6f710758aa3ba89e",
     "hash": "6545638cc1fee6c1f628c15d3fac0632e4a30aa068cdafed8c80ba2e7f062c2a"
   },
   {
