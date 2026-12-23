@@ -18,4 +18,6 @@ jobs:
           python-version: '3.11'
 
       - name: Kalite kontrol script'ini calistir
-        run: python3 .github/scripts/quality_check.py
+        run: |
+          python3 .github/scripts/quality_check.py
+          python3 .github/scripts/quality_check_extra.py
