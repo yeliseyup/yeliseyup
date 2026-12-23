@@ -2794,21 +2794,21 @@
   {
     "name": "Yeliseyup | WioSpor",
     "internalName": "WioSpor",
-    "version": 67,
+    "version": 65,
     "description": "Yeliseyup Spor Merkezi · Canlı spor ve TV kanalları.",
     "authors": [
       "Yeliseyup"
     ],
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WioSpor_yeni3.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WioSpor_orig_fix.cs3",
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "tvTypes": [
       "Live"
     ],
     "language": "tr",
     "status": 1,
-    "fileSize": 847547,
-    "fileHash": "sha256-2a2325be08a0754a94138e88b5d42572ef43ad4a677e36ef78e10da1495741c3",
+    "fileSize": 847591,
+    "fileHash": "sha256-ee7a91a04a3d1d7fbe5ee3775b4acbb37abbb9bd1581d01f5133d5d73eb13adc",
     "apiVersion": 1
   },
   {
