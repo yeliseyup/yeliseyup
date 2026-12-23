@@ -2809,8 +2809,7 @@
     "status": 1,
     "fileSize": 847547,
     "fileHash": "sha256-2a2325be08a0754a94138e88b5d42572ef43ad4a677e36ef78e10da1495741c3",
-    "apiVersion": 1,
-    "hash": "2a2325be08a0754a94138e88b5d42572ef43ad4a677e36ef78e10da1495741c3"
+    "apiVersion": 1
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SeyirTURK_yeni.cs3",
