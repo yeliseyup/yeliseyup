@@ -2965,7 +2965,7 @@
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png"
   },
   {
-    "name": "Yeliseyup | Spor",
+    "name": "Yeliseyup | WioSpor",
     "internalName": "WioSpor",
     "version": 71,
     "description": "Yeliseyup Spor Merkezi · Canlı spor ve TV kanalları.",
@@ -2981,7 +2981,7 @@
     "language": "tr",
     "status": 1,
     "fileSize": 751522,
-    "fileHash": "sha256-f81feaa649ad9302c232e84d715a1fe8c6ae38795216b1d5a2f3be445ca23eea",
+    "fileHash": "sha256-467350126b8bdc89fde1337530ffc4bc61927475cf7081c190b446d274b07760",
     "apiVersion": 1
   },
   {
