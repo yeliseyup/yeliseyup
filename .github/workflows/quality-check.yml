@@ -1,0 +1,21 @@
+name: Quality Check
+
+on:
+  push:
+    branches: [builds]
+  pull_request:
+    branches: [builds]
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Kalite kontrol script'ini calistir
+        run: python3 .github/scripts/quality_check.py
