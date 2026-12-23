@@ -2701,10 +2701,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-a7ac6ec818aa713dcf0d944b2eaf0e7748982635fed5d204a6a4f25efa877d40",
+    "fileHash": "sha256-44612c02c537aaea37bb29e8454a0f4c427d8fdeb738458c13c18d685ceeefd0",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 253555,
+    "fileSize": 253570,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2714,7 +2714,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 9,
+    "version": 10,
     "internalName": "BigBullPremium",
     "description": "4K, 1080p ve 720p orijinal dil ve Türkçe altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BigBullPremium_yeni.cs3",
@@ -2723,7 +2723,7 @@
   {
     "name": "Yeliseyup | Sinema",
     "internalName": "WioSinema",
-    "version": 108,
+    "version": 109,
     "description": "Türkçe film ve dizi sağlayıcılarını tek katalogda birleştiren eklenti.",
     "authors": [
       "Yeliseyup"
@@ -2738,8 +2738,8 @@
     ],
     "language": "tr",
     "status": 1,
-    "fileSize": 2442614,
-    "fileHash": "sha256-d0f96fe1e4826b7486bc9e13f5d82fa2914c11717d0fe5fb5e9c25c26b382519",
+    "fileSize": 2442628,
+    "fileHash": "sha256-e5cc0027c98057cf38048511c84062e06516276837253020a7fa129bdee600e1",
     "apiVersion": 1,
     "hash": "adfff76cc227571ef1eaa3cb2b8fb7ca2e996555691e705cf659bff3db276fb4"
   },
@@ -2967,10 +2967,10 @@
   {
     "name": "Yeliseyup | Spor",
     "internalName": "WioSpor",
-    "version": 72,
+    "version": 73,
     "description": "Yeliseyup Spor Merkezi · Canlı spor ve TV kanalları.",
     "authors": [
-      "Wiojelt"
+      "Yeliseyup"
     ],
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WioSpor/WioSpor.cs3",
@@ -2980,8 +2980,8 @@
     ],
     "language": "tr",
     "status": 1,
-    "fileSize": 751383,
-    "fileHash": "sha256-8a4a7976f037392be76627cab67a6dd572495d46d945fd311d7cd7240a23a12a",
+    "fileSize": 751397,
+    "fileHash": "sha256-a7c49170d44a6091205436a8e7e029b941e46a56f4fbf0691f417bdc869e18eb",
     "apiVersion": 1
   },
   {
