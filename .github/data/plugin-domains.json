@@ -14212,5 +14212,29 @@
       "yeni-alan-adi.example"
     ],
     "error": null
+  },
+  "Yeliseyup | HDFilmCehennemi": {
+    "domains": [
+      "api.wecollege.net",
+      "db.wecollege.net",
+      "dygvideo.dygdigital.com",
+      "image.tmdb.org",
+      "my.mail.ru",
+      "ok.ru",
+      "opensubtitles-v3.strem.io",
+      "pixeldrain.com",
+      "pl.vixolity.com",
+      "playerx.info",
+      "rapidrame.com",
+      "subtitles.vidy.st",
+      "video.sibnet.ru",
+      "videopark.top",
+      "vidmoly.biz",
+      "vk.com",
+      "www.dailymotion.com",
+      "www.hdfilmcehennemi.is",
+      "www.vidy.st"
+    ],
+    "error": null
   }
 }

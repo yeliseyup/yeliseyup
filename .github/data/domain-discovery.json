@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-22T04:17:12.353062+00:00",
+  "lastChecked": "2026-12-23T08:39:59.957193+00:00",
   "searchEngines": [
     "Bing",
     "Yandex",
@@ -16,11 +16,11 @@
   "priorityTarget": "HDFilmCehennemi",
   "scanMode": "priority-only",
   "candidatePlugins": 1,
-  "candidateCount": 34,
+  "candidateCount": 35,
   "promotedVerifiedDomains": [],
   "results": [
     {
-      "plugin": "Yeliseyup • HDFilmCehennemi",
+      "plugin": "Yeliseyup | HDFilmCehennemi",
       "oldDomains": [
         "api.wecollege.net",
         "db.wecollege.net",
@@ -61,13 +61,13 @@
         },
         {
           "domain": "hdfilmcehennemi.is",
-          "httpStatus": 451,
+          "httpStatus": 403,
           "finalUrl": "https://www.hdfilmcehennemi.is/",
-          "identityMatch": false,
-          "accessRestricted": false,
-          "legalRestricted": true,
-          "reachabilityStatus": "LEGAL_RESTRICTION",
-          "verificationError": "HTTP Error 451: Unavailable For Legal Reasons"
+          "identityMatch": true,
+          "accessRestricted": true,
+          "legalRestricted": false,
+          "reachabilityStatus": "ACCESS_RESTRICTED",
+          "verificationError": "HTTP Error 403: Forbidden"
         },
         {
           "domain": "opensubtitles-v3.strem.io",
@@ -145,7 +145,6 @@
         }
       ],
       "searchEngines": [
-        "Bing",
         "Tavily API"
       ],
       "candidates": [
@@ -180,6 +179,40 @@
           "status": "LIKELY"
         },
         {
+          "url": "https://www.hdfilmcehennemi.nl/hdfilmcehennemi-yeni-adresimiz",
+          "domain": "hdfilmcehennemi.nl",
+          "title": "Hdfilmcehennemi yeni adresimiz. | HD Film izle - Hdfilmcehennemi",
+          "source": "Tavily API",
+          "sources": [
+            "Tavily API"
+          ],
+          "score": 25,
+          "httpStatus": 403,
+          "finalUrl": "https://www.hdfilmcehennemi.is/hdfilmcehennemi-yeni-adresimiz",
+          "identityMatch": true,
+          "accessRestricted": true,
+          "legalRestricted": false,
+          "reachabilityStatus": "ACCESS_RESTRICTED",
+          "verificationError": "HTTP Error 403: Forbidden",
+          "sourceCount": 1,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://hdfilmcehennemi27.org",
+          "domain": "hdfilmcehennemi27.org",
+          "title": "HDFilmCehennemi | Film izle - Yabancı Dizi izle",
+          "source": "Tavily API",
+          "sources": [
+            "Tavily API"
+          ],
+          "score": 25,
+          "httpStatus": 200,
+          "finalUrl": "https://hdfilmcehennemi27.org",
+          "identityMatch": true,
+          "sourceCount": 1,
+          "status": "LIKELY"
+        },
+        {
           "url": "https://tavily.com/knowledge/company/6roXrhxDZ5sm",
           "domain": "tavily.com",
           "title": "Hdfilmcehennemi",
@@ -199,50 +232,35 @@
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://www.hdfilmcehennemi.nl",
-          "domain": "hdfilmcehennemi.nl",
-          "title": "Hdfilmcehennemi | Film izle | HD Film izle",
+          "url": "https://tracxn.com/d/companies/hdfilmcehennemi/__8EQzj-KLWqYTTULycBSyWZItyOXEUqCXgkl8MxliaoE",
+          "domain": "tracxn.com",
+          "title": "HdFilmCehennemi - 2026 Company Profile & Competitors - Tracxn",
           "source": "Tavily API",
           "sources": [
             "Tavily API"
           ],
           "score": 25,
-          "httpStatus": 451,
-          "finalUrl": "https://www.hdfilmcehennemi.is/",
+          "httpStatus": 403,
+          "finalUrl": "https://tracxn.com/d/companies/hdfilmcehennemi/__8EQzj-KLWqYTTULycBSyWZItyOXEUqCXgkl8MxliaoE",
           "identityMatch": false,
-          "accessRestricted": false,
-          "legalRestricted": true,
-          "reachabilityStatus": "LEGAL_RESTRICTION",
-          "verificationError": "HTTP Error 451: Unavailable For Legal Reasons",
+          "accessRestricted": true,
+          "legalRestricted": false,
+          "reachabilityStatus": "ACCESS_RESTRICTED",
+          "verificationError": "HTTP Error 403: Forbidden",
           "sourceCount": 1,
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://www.hdfilmcehennemiizle.com",
-          "domain": "hdfilmcehennemiizle.com",
-          "title": "hdfilmcehennemiizle.com is registered at Namecheap",
+          "url": "https://www.hdfilmcehennemi.land",
+          "domain": "hdfilmcehennemi.land",
+          "title": "Hdfilmcehennemi | HD Film izle | Yabancı dizi | Film izle",
           "source": "Tavily API",
           "sources": [
             "Tavily API"
           ],
           "score": 25,
           "httpStatus": 200,
-          "finalUrl": "https://www.hdfilmcehennemiizle.com",
-          "identityMatch": false,
-          "sourceCount": 1,
-          "status": "UNVERIFIED"
-        },
-        {
-          "url": "https://hdfilmcehennemini.org/seytani-racim",
-          "domain": "hdfilmcehennemini.org",
-          "title": "Şeytanı Racim | HDFilmcehennemi | HD Film izle",
-          "source": "Tavily API",
-          "sources": [
-            "Tavily API"
-          ],
-          "score": 25,
-          "httpStatus": 200,
-          "finalUrl": "https://hdfilmcehennemini.org/seytani-racim/",
+          "finalUrl": "https://www.hdfilmcehennemi.land",
           "identityMatch": true,
           "sourceCount": 1,
           "status": "LIKELY"
@@ -263,16 +281,16 @@
           "status": "LIKELY"
         },
         {
-          "url": "https://www.hdfilmcehennemi.land",
-          "domain": "hdfilmcehennemi.land",
-          "title": "Hdfilmcehennemi | HD Film izle | Yabancı dizi | Film izle",
+          "url": "https://www.hdfilmcehennemi2.biz",
+          "domain": "hdfilmcehennemi2.biz",
+          "title": "hdfilmcehennemi2 | Türkçe Dublaj Full HD Kalite Film izle",
           "source": "Tavily API",
           "sources": [
             "Tavily API"
           ],
           "score": 25,
           "httpStatus": 200,
-          "finalUrl": "https://www.hdfilmcehennemi.land",
+          "finalUrl": "https://www.hdfilmcehennemi2.biz",
           "identityMatch": true,
           "sourceCount": 1,
           "status": "LIKELY"
@@ -293,36 +311,9 @@
           "status": "LIKELY"
         },
         {
-          "url": "https://www.hdfilmcehennemi2.biz",
-          "domain": "hdfilmcehennemi2.biz",
-          "title": "hdfilmcehennemi2 | Türkçe Dublaj Full HD Kalite Film izle",
-          "source": "Tavily API",
-          "sources": [
-            "Tavily API"
-          ],
-          "score": 25,
-          "httpStatus": 200,
-          "finalUrl": "https://www.hdfilmcehennemi2.biz",
-          "identityMatch": true,
-          "sourceCount": 1,
-          "status": "LIKELY"
-        },
-        {
-          "url": "https://film-izle-t-rk-e-dublaj-full-hd-film-izl.software.informer.com",
-          "domain": "film-izle-t-rk-e-dublaj-full-hd-film-izl.software.informer.com",
-          "title": "Film izle Türkçe Dublaj Full HD Film izle HDFilmCehennemi...",
-          "source": "Tavily API",
-          "sources": [
-            "Tavily API"
-          ],
-          "score": 25,
-          "sourceCount": 1,
-          "status": "UNVERIFIED"
-        },
-        {
-          "url": "https://www.hdfilmcehennemi.my",
-          "domain": "hdfilmcehennemi.my",
-          "title": "Film izle | Full HD Film izle | HDFilmcehennemi",
+          "url": "https://filehippo.com/android/download_hd-film-cehennemi",
+          "domain": "filehippo.com",
+          "title": "Download HD Film Cehennemi 1.0.3 for Android - Filehippo.com",
           "source": "Tavily API",
           "sources": [
             "Tavily API"
@@ -368,6 +359,18 @@
           "status": "UNVERIFIED"
         },
         {
+          "url": "https://www.appbrain.com/app/hdfilmcehennemi-film-dizi/com.hdfilmcehennemi.ammomoviesshiesapp",
+          "domain": "appbrain.com",
+          "title": "Hdfilmcehennemi - Film & Dizi for Android - Free App",
+          "source": "Tavily API",
+          "sources": [
+            "Tavily API"
+          ],
+          "score": 25,
+          "sourceCount": 1,
+          "status": "UNVERIFIED"
+        },
+        {
           "url": "https://hdfilmcehennemi103.vip",
           "domain": "hdfilmcehennemi103.vip",
           "title": "HdFilmCehennemi | HD Film izle | Film izle",
@@ -383,18 +386,6 @@
           "url": "https://hdfilmcehennemi.living/cast/932001/marthe-marty",
           "domain": "hdfilmcehennemi.living",
           "title": "Marthe Marty Movies - HdFilmCehennemi",
-          "source": "Tavily API",
-          "sources": [
-            "Tavily API"
-          ],
-          "score": 25,
-          "sourceCount": 1,
-          "status": "UNVERIFIED"
-        },
-        {
-          "url": "https://www.hdfilmcehennemi.now/film/illegal-hayatlar-meclis-izle-1",
-          "domain": "hdfilmcehennemi.now",
-          "title": "İllegal Hayatlar: Meclis izle (2024) | HDFilmcehennemi",
           "source": "Tavily API",
           "sources": [
             "Tavily API"
@@ -428,9 +419,9 @@
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://www.appbrain.com/app/hd-film-cehennemi-aifilmler/com.hdfilmcehennemiai.hdfilmcehennemi",
-          "domain": "appbrain.com",
-          "title": "HD Film Cehennemi: AIFilmler for Android - Free App",
+          "url": "https://hdfilmcehennemiv9.com",
+          "domain": "hdfilmcehennemiv9.com",
+          "title": "Film İzle, HD Film İzle – Türkçe Dublaj | hdfilmcehennemi",
           "source": "Tavily API",
           "sources": [
             "Tavily API"
@@ -452,9 +443,9 @@
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://www.hdfilmcehennemi.forum",
-          "domain": "hdfilmcehennemi.forum",
-          "title": "Hdfilmcehennemi | Film izle | HD Film izle",
+          "url": "https://hdfilmcehennemini.org/seytani-racim",
+          "domain": "hdfilmcehennemini.org",
+          "title": "Şeytanı Racim | HDFilmcehennemi | HD Film izle",
           "source": "Tavily API",
           "sources": [
             "Tavily API"
@@ -464,9 +455,9 @@
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://hdfilmcehennemi27.org",
-          "domain": "hdfilmcehennemi27.org",
-          "title": "HDFilmCehennemi | Film izle - Yabancı Dizi izle",
+          "url": "https://www.hdfilmcehennemi.forum",
+          "domain": "hdfilmcehennemi.forum",
+          "title": "Hdfilmcehennemi | Film izle | HD Film izle",
           "source": "Tavily API",
           "sources": [
             "Tavily API"
@@ -488,9 +479,9 @@
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://www.similarweb.com/company/hdfilmcehennemi.com",
+          "url": "https://www.similarweb.com/website/hdfilmcehennemi.nl/competitors",
           "domain": "similarweb.com",
-          "title": "Hdfilmcehennemi Analysis & Market Share Overview | Similarweb",
+          "title": "hdfilmcehennemi.nl Competitors - Top Sites Like ... - Similarweb",
           "source": "Tavily API",
           "sources": [
             "Tavily API"
@@ -503,6 +494,18 @@
           "url": "https://www.fullhdfilmcehennemi.org",
           "domain": "fullhdfilmcehennemi.org",
           "title": "HDFilmCehennemi | Film İzle - Yabancı Dizi İzle",
+          "source": "Tavily API",
+          "sources": [
+            "Tavily API"
+          ],
+          "score": 25,
+          "sourceCount": 1,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://website.informer.com/hdfilmcehennemi.com",
+          "domain": "website.informer.com",
+          "title": "hdfilmcehennemi.com at WI. Hdfilmcehennemi | Film izle | HD Film izle",
           "source": "Tavily API",
           "sources": [
             "Tavily API"
@@ -536,9 +539,9 @@
           "status": "UNVERIFIED"
         },
         {
-          "url": "https://eksisozluk.com/hdfilmcehennemi-com--5227763?p=4",
+          "url": "https://eksisozluk.com/hdfilmcehennemi-com--5227763?p=8",
           "domain": "eksisozluk.com",
-          "title": "hdfilmcehennemi.com - sayfa 4 - Ekşi Sözlük",
+          "title": "hdfilmcehennemi.com - sayfa 8 - ekşi sözlük",
           "source": "Tavily API",
           "sources": [
             "Tavily API"
@@ -560,9 +563,33 @@
           "status": "UNVERIFIED"
         },
         {
+          "url": "https://hdfilmcehennemi.news/filmler/suc-filmleri",
+          "domain": "hdfilmcehennemi.news",
+          "title": "Suç Filmleri – Hdfilmcehennemi | Film izle | HD Film izle | Hdfilmcehennemi | Film izle | HD Film izle",
+          "source": "Tavily API",
+          "sources": [
+            "Tavily API"
+          ],
+          "score": 25,
+          "sourceCount": 1,
+          "status": "UNVERIFIED"
+        },
+        {
           "url": "https://ahrefs.com/websites/hdfilmcehennemi.cx/competitors",
           "domain": "ahrefs.com",
           "title": "Top hdfilmcehennemi.cx competitors & alternatives - AhrefsTop",
+          "source": "Tavily API",
+          "sources": [
+            "Tavily API"
+          ],
+          "score": 25,
+          "sourceCount": 1,
+          "status": "UNVERIFIED"
+        },
+        {
+          "url": "https://hdfilmcehennemi.apktodo.io",
+          "domain": "hdfilmcehennemi.apktodo.io",
+          "title": "HDFilmcehennemi APK v4.0 Download Free Latest Version 2026",
           "source": "Tavily API",
           "sources": [
             "Tavily API"
@@ -582,31 +609,19 @@
           "score": 25,
           "sourceCount": 1,
           "status": "UNVERIFIED"
-        },
-        {
-          "url": "https://www.straja.io/report/hdfilmcehennemi.now",
-          "domain": "straja.io",
-          "title": "Is hdfilmcehennemi.now a scam?",
-          "source": "Tavily API",
-          "sources": [
-            "Tavily API"
-          ],
-          "score": 25,
-          "sourceCount": 1,
-          "status": "UNVERIFIED"
         }
       ]
     }
   ],
   "errors": [
     {
-      "plugin": "Yeliseyup • HDFilmCehennemi",
+      "plugin": "Yeliseyup | HDFilmCehennemi",
       "errors": [
-        "Brave: HTTP Error 429: Too Many Requests",
-        "Startpage: Startpage sonuçları alınamadı veya HTML değişti",
         "Yahoo: HTTP Error 500: Service not available",
+        "Brave: HTTP Error 429: Too Many Requests",
         "DuckDuckGo: DuckDuckGo sonuçları alınamadı veya HTML değişti",
         "Mojeek: HTTP Error 403: Forbidden",
+        "Startpage: Startpage CAPTCHA/robot kontrolü",
         "Yandex: Yandex sonuçları ayrıştırılamadı"
       ]
     }
