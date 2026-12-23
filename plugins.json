@@ -3011,5 +3011,25 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YeliseyupWikimedia_yeni.cs3",
     "name": "Yeliseyup | Wikimedia",
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png"
+  },
+  {
+    "name": "WioSpor",
+    "internalName": "WioSpor",
+    "version": 69,
+    "description": "Canlı TV ve spor kanalları tek eklentide.",
+    "authors": [
+      "Wiojelt"
+    ],
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WioSpor.cs3",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "tvTypes": [
+      "Live"
+    ],
+    "language": "tr",
+    "status": 1,
+    "fileSize": 751593,
+    "fileHash": "sha256-bcf7798c5a2cd450a030a2456d5f59db72c9d8934cddb95494109da15c25ce43",
+    "apiVersion": 1
   }
 ]
