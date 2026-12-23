@@ -2718,7 +2718,7 @@
     "internalName": "BigBullPremium",
     "description": "4K, 1080p ve 720p orijinal dil ve Türkçe altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BigBullPremium_yeni.cs3",
-    "name": "Yeliseyup | Premium Arşiv"
+    "name": "Yeliseyup | Arşiv"
   },
   {
     "name": "Yeliseyup | Sinema",
@@ -2965,7 +2965,7 @@
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png"
   },
   {
-    "name": "Yeliseyup | WioSpor",
+    "name": "Yeliseyup | Spor",
     "internalName": "WioSpor",
     "version": 70,
     "description": "Yeliseyup Spor Merkezi · Canlı spor ve TV kanalları.",
