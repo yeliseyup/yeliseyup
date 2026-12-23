@@ -2178,54 +2178,6 @@
     "name": "Yeliseyup | ZipFilmizle"
   },
   {
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmIzleInk_yeni2.cs3",
-    "status": 1,
-    "version": 13,
-    "name": "Yeliseyup | HDFilmIzleInk",
-    "internalName": "HDFilmIzleInk",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "description": "HDFilmİzle Ink · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 130463,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-eb3ee1653c9e7304b848756758f09260bfc1461165d10b4c790b77813b4ef6e5",
-    "hash": "502b247a1104ff7a46ead371baba72dfd43ee0ff6faed539e7f2ee2fd9e4b5d7"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmIzleInk_yeni2.cs3",
-    "status": 1,
-    "version": 13,
-    "name": "Yeliseyup | HDFilmIzleVip",
-    "internalName": "HDFilmIzleVip",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "description": "HDFilmİzle Vip · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 130463,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-eb3ee1653c9e7304b848756758f09260bfc1461165d10b4c790b77813b4ef6e5",
-    "hash": "08da877e0577390093907096a93fbbb03859a019225b389fe856aff478c09014"
-  },
-  {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/LiderFilmIzle_yeni.cs3",
     "status": 1,
     "version": 11,
@@ -3021,7 +2973,7 @@
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WioSpor.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WioSpor/WioSpor.cs3",
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "tvTypes": [
       "Live"
@@ -3030,6 +2982,27 @@
     "status": 1,
     "fileSize": 751343,
     "fileHash": "sha256-927ea36b2736c1603afd464f650af05554ed42eab5187c2b4afaee807f8eb910",
+    "apiVersion": 1
+  },
+  {
+    "name": "Yeliseyup | HDFilmIzle",
+    "internalName": "HDFilmIzle",
+    "version": 13,
+    "description": "HDFilmizle Ink ve Vip saglayicilari.",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmIzleInk_yeni2.cs3",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "language": "tr",
+    "status": 1,
+    "fileSize": 130463,
+    "fileHash": "sha256-eb3ee1653c9e7304b848756758f09260bfc1461165d10b4c790b77813b4ef6e5",
     "apiVersion": 1
   }
 ]
