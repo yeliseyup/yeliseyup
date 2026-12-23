@@ -1,0 +1,29 @@
+name: Health Check
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Health check calistir
+        run: python3 .github/scripts/health_check.py
+
+      - name: Health report'u commit et
+        if: always()
+        run: |
+          git config --global user.email "actions@github.com"
+          git config --global user.name "GitHub Actions"
+          git add health_report.json
+          git commit -m "chore: health report guncellendi [skip ci]" || echo "degisiklik yok"
+          git push origin builds || echo "push basarisiz"
