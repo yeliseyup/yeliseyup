@@ -30,7 +30,7 @@ def main():
     now = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
 
     for src in sources:
-        url = src.get("url", "")
+        url = src.get("url", "") or src.get("manifest", "")
         name = src.get("name", url)
         if not url:
             continue
