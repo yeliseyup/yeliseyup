@@ -1,0 +1,24 @@
+[
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-b73eb2061755b56ee6d3e131a8f74be0cd75500c138b7d8e4987233b52f4d0d3",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 262442,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 39,
+    "internalName": "HDFilmCehennemi",
+    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+    "url": "http://127.0.0.1:8080/HDFilmCehennemi_yeni_new.cs3",
+    "name": "Yeliseyup | HDFilmCehennemi",
+    "hash": "b73eb2061755b56ee6d3e131a8f74be0cd75500c138b7d8e4987233b52f4d0d3"
+  }
+]

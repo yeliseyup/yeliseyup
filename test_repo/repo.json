@@ -1,0 +1,8 @@
+{
+  "name": "Yeliseyup Test",
+  "description": "Test repo - HDFilmCehennemi BigBull temizligi testi",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "http://127.0.0.1:8080/plugins.json"
+  ]
+}
