@@ -2860,11 +2860,7 @@
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "status": 1,
     "apiVersion": 1,
-    "requiresVpn": false,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "sourceRepos": [
-      "DPI & DoH Korumalı (Özel Süper Sağlayıcı)"
-    ],
     "fileSize": 50917,
     "fileHash": "sha256-b7c1afa56454eef2030ffd695b0552ccf62f5831d0ecc8bdd358d026dbbe8c27",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/LiveIptvProvider/LiveIptvProvider.cs3",
@@ -2888,11 +2884,7 @@
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "status": 1,
     "apiVersion": 1,
-    "requiresVpn": false,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "sourceRepos": [
-      "DPI & DoH Korumalı (Özel Süper Sağlayıcı)"
-    ],
     "fileSize": 43700,
     "fileHash": "sha256-739ceddf4e0dbe5387ecc4bcac8bc5560965d890757013cb9228df3f365f9ca1",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmDiziProvider/FilmDiziProvider.cs3",
