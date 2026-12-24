@@ -2844,50 +2844,5 @@
     "fileSize": 20986,
     "fileHash": "sha256-d70696305a5969ef3938666388a4cc4146263aeb7448e5c8e5c731c7b6e3d820",
     "apiVersion": 1
-  },
-  {
-    "name": "Yeliseyup | LiveIptvProvider",
-    "internalName": "LiveIptvProvider",
-    "version": 2,
-    "description": "🛡️ [Dahili DoH & DPI Korumalı | Canlı TV & Spor] Ulusal kanallar, spor yayınları, sinema, belgesel ve haber kanalları. Kesintisiz HLS akışı.",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "Live"
-    ],
-    "language": "tr",
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "status": 1,
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 50917,
-    "fileHash": "sha256-b7c1afa56454eef2030ffd695b0552ccf62f5831d0ecc8bdd358d026dbbe8c27",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/LiveIptvProvider_yeni.cs3",
-    "hash": "b7c1afa56454eef2030ffd695b0552ccf62f5831d0ecc8bdd358d026dbbe8c27"
-  },
-  {
-    "name": "Yeliseyup | FilmDiziProvider",
-    "internalName": "FilmDiziProvider",
-    "version": 2,
-    "description": "🛡️ [Dahili DoH & DPI Korumalı | Sıfır Ayar] DiziPal, HDFilmCehennemi, FullHDFilm, DiziBox, Dizilla, FilmModu, SetFilmIzle, SezonlukDizi, RecTV, InatBox tek çatıda. CloudStream'de hiçbir DNS veya DoH ayarı yapmanıza gerek kalmadan doğrudan sansürsüz açar.",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "language": "tr",
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "status": 1,
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 43700,
-    "fileHash": "sha256-739ceddf4e0dbe5387ecc4bcac8bc5560965d890757013cb9228df3f365f9ca1",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmDiziProvider_yeni.cs3",
-    "hash": "739ceddf4e0dbe5387ecc4bcac8bc5560965d890757013cb9228df3f365f9ca1"
   }
 ]
