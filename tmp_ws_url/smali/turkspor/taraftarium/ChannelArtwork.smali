@@ -1,0 +1,1008 @@
+.class public final Lturkspor/taraftarium/ChannelArtwork;
+.super Ljava/lang/Object;
+.source "ChannelArtwork.kt"
+
+
+# annotations
+.annotation system Ldalvik/annotation/SourceDebugExtension;
+    value = "SMAP\nChannelArtwork.kt\nKotlin\n*S Kotlin\n*F\n+ 1 ChannelArtwork.kt\nturkspor/taraftarium/ChannelArtwork\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,69:1\n1#2:70\n*E\n"
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u00008\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010 \n\u0002\u0010\u0002\n\u0002\u0008\u0004\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u00a2\u0006\u0004\u0008\u0004\u0010\u0005J\u0010\u0010\n\u001a\u00020\u00072\u0006\u0010\u000b\u001a\u00020\u000cH\u0002J\u000e\u0010\r\u001a\u00020\u000e2\u0006\u0010\u000b\u001a\u00020\u000cJ\"\u0010\u000f\u001a\u0008\u0012\u0004\u0012\u00020\u00110\u00102\u000c\u0010\u0012\u001a\u0008\u0012\u0004\u0012\u00020\u000c0\u0010H\u0086@\u00a2\u0006\u0002\u0010\u0013J\u0010\u0010\u0014\u001a\u00020\u00112\u0006\u0010\u000b\u001a\u00020\u000cH\u0002R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u0004\u00a2\u0006\u0002\n\u0000R\u000e\u0010\u0008\u001a\u00020\tX\u0082\u0004\u00a2\u0006\u0002\n\u0000\u00a8\u0006\u0015"
+    }
+    d2 = {
+        "Lturkspor/taraftarium/ChannelArtwork;",
+        "",
+        "context",
+        "Landroid/content/Context;",
+        "<init>",
+        "(Landroid/content/Context;)V",
+        "directory",
+        "Ljava/io/File;",
+        "semaphore",
+        "Lkotlinx/coroutines/sync/Semaphore;",
+        "file",
+        "channel",
+        "Lturkspor/taraftarium/SportsChannel;",
+        "poster",
+        "",
+        "prepare",
+        "",
+        "",
+        "channels",
+        "(Ljava/util/List;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;",
+        "render",
+        "Yeliseyup | Spor"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x4,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+.annotation build Lkotlin/jvm/internal/SourceDebugExtension;
+    value = {
+        "SMAP\nChannelArtwork.kt\nKotlin\n*S Kotlin\n*F\n+ 1 ChannelArtwork.kt\nturkspor/taraftarium/ChannelArtwork\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,69:1\n1#2:70\n*E\n"
+    }
+.end annotation
+
+
+# instance fields
+.field private final directory:Ljava/io/File;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+.field private final semaphore:Lkotlinx/coroutines/sync/Semaphore;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;)V
+    .registers 6
+    .param p1, "context"    # Landroid/content/Context;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    .line 14
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 15
+    new-instance v0, Ljava/io/File;
+
+    invoke-virtual {p1}, Landroid/content/Context;->getCacheDir()Ljava/io/File;
+
+    move-result-object v1
+
+    const-string v2, "turkspor_taraftarium_cards_v1"
+
+    invoke-direct {v0, v1, v2}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
+
+    .line 70
+    move-object v1, v0
+
+    .local v1, "$this$directory_u24lambda_u240":Ljava/io/File;
+    const/4 v2, 0x0
+
+    .line 15
+    .local v2, "$i$a$-apply-ChannelArtwork$directory$1":I
+    invoke-virtual {v1}, Ljava/io/File;->mkdirs()Z
+
+    .end local v1    # "$this$directory_u24lambda_u240":Ljava/io/File;
+    .end local v2    # "$i$a$-apply-ChannelArtwork$directory$1":I
+    iput-object v0, p0, Lturkspor/taraftarium/ChannelArtwork;->directory:Ljava/io/File;
+
+    .line 16
+    const/4 v0, 0x2
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x4
+
+    const/4 v3, 0x0
+
+    invoke-static {v2, v3, v0, v1}, Lkotlinx/coroutines/sync/SemaphoreKt;->Semaphore$default(IIILjava/lang/Object;)Lkotlinx/coroutines/sync/Semaphore;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lturkspor/taraftarium/ChannelArtwork;->semaphore:Lkotlinx/coroutines/sync/Semaphore;
+
+    .line 14
+    return-void
+.end method
+
+.method public static final synthetic access$getSemaphore$p(Lturkspor/taraftarium/ChannelArtwork;)Lkotlinx/coroutines/sync/Semaphore;
+    .registers 2
+    .param p0, "$this"    # Lturkspor/taraftarium/ChannelArtwork;
+
+    .line 14
+    iget-object v0, p0, Lturkspor/taraftarium/ChannelArtwork;->semaphore:Lkotlinx/coroutines/sync/Semaphore;
+
+    return-object v0
+.end method
+
+.method public static final synthetic access$render(Lturkspor/taraftarium/ChannelArtwork;Lturkspor/taraftarium/SportsChannel;)V
+    .registers 2
+    .param p0, "$this"    # Lturkspor/taraftarium/ChannelArtwork;
+    .param p1, "channel"    # Lturkspor/taraftarium/SportsChannel;
+
+    .line 14
+    invoke-direct {p0, p1}, Lturkspor/taraftarium/ChannelArtwork;->render(Lturkspor/taraftarium/SportsChannel;)V
+
+    return-void
+.end method
+
+.method private final file(Lturkspor/taraftarium/SportsChannel;)Ljava/io/File;
+    .registers 6
+    .param p1, "channel"    # Lturkspor/taraftarium/SportsChannel;
+
+    .line 17
+    new-instance v0, Ljava/io/File;
+
+    iget-object v1, p0, Lturkspor/taraftarium/ChannelArtwork;->directory:Ljava/io/File;
+
+    invoke-virtual {p1}, Lturkspor/taraftarium/SportsChannel;->getId()Ljava/lang/String;
+
+    move-result-object v2
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    const-string v3, ".png"
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {v0, v1, v2}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
+
+    return-object v0
+.end method
+
+.method private final render(Lturkspor/taraftarium/SportsChannel;)V
+    .registers 24
+    .param p1, "channel"    # Lturkspor/taraftarium/SportsChannel;
+
+    .line 26
+    move-object/from16 v1, p0
+
+    invoke-direct/range {p0 .. p1}, Lturkspor/taraftarium/ChannelArtwork;->file(Lturkspor/taraftarium/SportsChannel;)Ljava/io/File;
+
+    move-result-object v3
+
+    .line 27
+    .local v3, "output":Ljava/io/File;
+    invoke-virtual {v3}, Ljava/io/File;->isFile()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1d
+
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v4
+
+    invoke-virtual {v3}, Ljava/io/File;->lastModified()J
+
+    move-result-wide v6
+
+    sub-long/2addr v4, v6
+
+    const-wide/32 v6, 0x5265c00
+
+    cmp-long v0, v4, v6
+
+    if-gez v0, :cond_1d
+
+    return-void
+
+    .line 28
+    :cond_1d
+    sget-object v0, Lturkspor/taraftarium/ChannelBranding;->INSTANCE:Lturkspor/taraftarium/ChannelBranding;
+
+    move-object/from16 v8, p1
+
+    invoke-virtual {v0, v8}, Lturkspor/taraftarium/ChannelBranding;->forChannel(Lturkspor/taraftarium/SportsChannel;)Lturkspor/taraftarium/ChannelBranding$Brand;
+
+    move-result-object v9
+
+    .line 29
+    .local v9, "brand":Lturkspor/taraftarium/ChannelBranding$Brand;
+    const/4 v2, 0x0
+
+    :try_start_26
+    sget-object v0, Lkotlin/Result;->Companion:Lkotlin/Result$Companion;
+
+    move-object v0, v1
+
+    check-cast v0, Lturkspor/taraftarium/ChannelArtwork;
+
+    move-object v4, v0
+
+    .local v4, "$this$render_u24lambda_u240":Lturkspor/taraftarium/ChannelArtwork;
+    const/4 v5, 0x0
+
+    .line 30
+    .local v5, "$i$a$-runCatching-ChannelArtwork$render$logo$1":I
+    new-instance v0, Ljava/net/URL;
+
+    invoke-virtual {v9}, Lturkspor/taraftarium/ChannelBranding$Brand;->getLogo()Ljava/lang/String;
+
+    move-result-object v6
+
+    invoke-direct {v0, v6}, Ljava/net/URL;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0}, Ljava/net/URL;->openConnection()Ljava/net/URLConnection;
+
+    move-result-object v0
+
+    const-string v6, "null cannot be cast to non-null type java.net.HttpURLConnection"
+
+    invoke-static {v0, v6}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)V
+
+    check-cast v0, Ljava/net/HttpURLConnection;
+
+    move-object v6, v0
+
+    .line 31
+    .local v6, "connection":Ljava/net/HttpURLConnection;
+    const/16 v0, 0xfa0
+
+    invoke-virtual {v6, v0}, Ljava/net/HttpURLConnection;->setConnectTimeout(I)V
+
+    .line 32
+    invoke-virtual {v6, v0}, Ljava/net/HttpURLConnection;->setReadTimeout(I)V
+    :try_end_4a
+    .catchall {:try_start_26 .. :try_end_4a} :catchall_71
+
+    .line 33
+    :try_start_4a
+    invoke-virtual {v6}, Ljava/net/HttpURLConnection;->getInputStream()Ljava/io/InputStream;
+
+    move-result-object v0
+
+    move-object v7, v0
+
+    check-cast v7, Ljava/io/Closeable;
+    :try_end_51
+    .catchall {:try_start_4a .. :try_end_51} :catchall_6c
+
+    :try_start_51
+    move-object v0, v7
+
+    check-cast v0, Ljava/io/InputStream;
+
+    .line 70
+    .local v0, "it":Ljava/io/InputStream;
+    const/4 v10, 0x0
+
+    .line 33
+    .local v10, "$i$a$-use-ChannelArtwork$render$logo$1$1":I
+    invoke-static {v0}, Landroid/graphics/BitmapFactory;->decodeStream(Ljava/io/InputStream;)Landroid/graphics/Bitmap;
+
+    move-result-object v11
+    :try_end_59
+    .catchall {:try_start_51 .. :try_end_59} :catchall_64
+
+    .end local v0    # "it":Ljava/io/InputStream;
+    .end local v10    # "$i$a$-use-ChannelArtwork$render$logo$1$1":I
+    :try_start_59
+    invoke-static {v7, v2}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    :try_end_5c
+    .catchall {:try_start_59 .. :try_end_5c} :catchall_6c
+
+    .line 34
+    :try_start_5c
+    invoke-virtual {v6}, Ljava/net/HttpURLConnection;->disconnect()V
+
+    .line 29
+    .end local v4    # "$this$render_u24lambda_u240":Lturkspor/taraftarium/ChannelArtwork;
+    .end local v5    # "$i$a$-runCatching-ChannelArtwork$render$logo$1":I
+    .end local v6    # "connection":Ljava/net/HttpURLConnection;
+    invoke-static {v11}, Lkotlin/Result;->constructor-impl(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+    :try_end_63
+    .catchall {:try_start_5c .. :try_end_63} :catchall_71
+
+    goto :goto_7c
+
+    .line 33
+    .restart local v4    # "$this$render_u24lambda_u240":Lturkspor/taraftarium/ChannelArtwork;
+    .restart local v5    # "$i$a$-runCatching-ChannelArtwork$render$logo$1":I
+    .restart local v6    # "connection":Ljava/net/HttpURLConnection;
+    :catchall_64
+    move-exception v0
+
+    move-object v10, v0
+
+    .end local v3    # "output":Ljava/io/File;
+    .end local v4    # "$this$render_u24lambda_u240":Lturkspor/taraftarium/ChannelArtwork;
+    .end local v5    # "$i$a$-runCatching-ChannelArtwork$render$logo$1":I
+    .end local v6    # "connection":Ljava/net/HttpURLConnection;
+    .end local v9    # "brand":Lturkspor/taraftarium/ChannelBranding$Brand;
+    .end local p1    # "channel":Lturkspor/taraftarium/SportsChannel;
+    :try_start_66
+    throw v10
+    :try_end_67
+    .catchall {:try_start_66 .. :try_end_67} :catchall_67
+
+    .restart local v3    # "output":Ljava/io/File;
+    .restart local v4    # "$this$render_u24lambda_u240":Lturkspor/taraftarium/ChannelArtwork;
+    .restart local v5    # "$i$a$-runCatching-ChannelArtwork$render$logo$1":I
+    .restart local v6    # "connection":Ljava/net/HttpURLConnection;
+    .restart local v9    # "brand":Lturkspor/taraftarium/ChannelBranding$Brand;
+    .restart local p1    # "channel":Lturkspor/taraftarium/SportsChannel;
+    :catchall_67
+    move-exception v0
+
+    :try_start_68
+    invoke-static {v7, v10}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+
+    .end local v3    # "output":Ljava/io/File;
+    .end local v4    # "$this$render_u24lambda_u240":Lturkspor/taraftarium/ChannelArtwork;
+    .end local v5    # "$i$a$-runCatching-ChannelArtwork$render$logo$1":I
+    .end local v6    # "connection":Ljava/net/HttpURLConnection;
+    .end local v9    # "brand":Lturkspor/taraftarium/ChannelBranding$Brand;
+    .end local p1    # "channel":Lturkspor/taraftarium/SportsChannel;
+    throw v0
+    :try_end_6c
+    .catchall {:try_start_68 .. :try_end_6c} :catchall_6c
+
+    .line 34
+    .restart local v3    # "output":Ljava/io/File;
+    .restart local v4    # "$this$render_u24lambda_u240":Lturkspor/taraftarium/ChannelArtwork;
+    .restart local v5    # "$i$a$-runCatching-ChannelArtwork$render$logo$1":I
+    .restart local v6    # "connection":Ljava/net/HttpURLConnection;
+    .restart local v9    # "brand":Lturkspor/taraftarium/ChannelBranding$Brand;
+    .restart local p1    # "channel":Lturkspor/taraftarium/SportsChannel;
+    :catchall_6c
+    move-exception v0
+
+    :try_start_6d
+    invoke-virtual {v6}, Ljava/net/HttpURLConnection;->disconnect()V
+
+    .end local v3    # "output":Ljava/io/File;
+    .end local v9    # "brand":Lturkspor/taraftarium/ChannelBranding$Brand;
+    .end local p1    # "channel":Lturkspor/taraftarium/SportsChannel;
+    throw v0
+    :try_end_71
+    .catchall {:try_start_6d .. :try_end_71} :catchall_71
+
+    .line 29
+    .end local v4    # "$this$render_u24lambda_u240":Lturkspor/taraftarium/ChannelArtwork;
+    .end local v5    # "$i$a$-runCatching-ChannelArtwork$render$logo$1":I
+    .end local v6    # "connection":Ljava/net/HttpURLConnection;
+    .restart local v3    # "output":Ljava/io/File;
+    .restart local v9    # "brand":Lturkspor/taraftarium/ChannelBranding$Brand;
+    .restart local p1    # "channel":Lturkspor/taraftarium/SportsChannel;
+    :catchall_71
+    move-exception v0
+
+    sget-object v4, Lkotlin/Result;->Companion:Lkotlin/Result$Companion;
+
+    invoke-static {v0}, Lkotlin/ResultKt;->createFailure(Ljava/lang/Throwable;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lkotlin/Result;->constructor-impl(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    .line 35
+    :goto_7c
+    invoke-static {v0}, Lkotlin/Result;->isFailure-impl(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_83
+
+    move-object v0, v2
+
+    :cond_83
+    check-cast v0, Landroid/graphics/Bitmap;
+
+    .line 29
+    move-object v10, v0
+
+    .line 36
+    .local v10, "logo":Landroid/graphics/Bitmap;
+    const/16 v0, 0x168
+
+    sget-object v4, Landroid/graphics/Bitmap$Config;->ARGB_8888:Landroid/graphics/Bitmap$Config;
+
+    const/16 v5, 0x280
+
+    invoke-static {v5, v0, v4}, Landroid/graphics/Bitmap;->createBitmap(IILandroid/graphics/Bitmap$Config;)Landroid/graphics/Bitmap;
+
+    move-result-object v11
+
+    .line 37
+    .local v11, "bitmap":Landroid/graphics/Bitmap;
+    new-instance v0, Landroid/graphics/Canvas;
+
+    invoke-direct {v0, v11}, Landroid/graphics/Canvas;-><init>(Landroid/graphics/Bitmap;)V
+
+    move-object v12, v0
+
+    .line 38
+    .local v12, "canvas":Landroid/graphics/Canvas;
+    const/16 v0, 0x16
+
+    const/16 v4, 0x20
+
+    const/16 v5, 0x10
+
+    invoke-static {v5, v0, v4}, Landroid/graphics/Color;->rgb(III)I
+
+    move-result v0
+
+    invoke-virtual {v12, v0}, Landroid/graphics/Canvas;->drawColor(I)V
+
+    .line 39
+    new-instance v0, Landroid/graphics/Paint;
+
+    const/4 v4, 0x3
+
+    invoke-direct {v0, v4}, Landroid/graphics/Paint;-><init>(I)V
+
+    move-object v13, v0
+
+    .line 40
+    .local v13, "paint":Landroid/graphics/Paint;
+    const/16 v0, 0xfa
+
+    const/16 v4, 0xfc
+
+    const/16 v5, 0xf8
+
+    invoke-static {v5, v0, v4}, Landroid/graphics/Color;->rgb(III)I
+
+    move-result v0
+
+    invoke-virtual {v13, v0}, Landroid/graphics/Paint;->setColor(I)V
+
+    .line 41
+    new-instance v0, Landroid/graphics/RectF;
+
+    const/high16 v4, 0x44120000    # 584.0f
+
+    const/high16 v5, 0x43780000    # 248.0f
+
+    const/high16 v6, 0x42600000    # 56.0f
+
+    invoke-direct {v0, v6, v6, v4, v5}, Landroid/graphics/RectF;-><init>(FFFF)V
+
+    const/high16 v4, 0x41b00000    # 22.0f
+
+    invoke-virtual {v12, v0, v4, v4, v13}, Landroid/graphics/Canvas;->drawRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Paint;)V
+
+    .line 42
+    const/high16 v5, 0x43e80000    # 464.0f
+
+    const-string v7, "sans-serif"
+
+    if-eqz v10, :cond_115
+
+    .line 43
+    invoke-virtual {v10}, Landroid/graphics/Bitmap;->getWidth()I
+
+    move-result v15
+
+    int-to-float v15, v15
+
+    div-float/2addr v5, v15
+
+    invoke-virtual {v10}, Landroid/graphics/Bitmap;->getHeight()I
+
+    move-result v15
+
+    int-to-float v15, v15
+
+    const/high16 v16, 0x43100000    # 144.0f
+
+    div-float v15, v16, v15
+
+    invoke-static {v5, v15}, Ljava/lang/Math;->min(FF)F
+
+    move-result v5
+
+    .line 44
+    .local v5, "scale":F
+    invoke-virtual {v10}, Landroid/graphics/Bitmap;->getWidth()I
+
+    move-result v15
+
+    int-to-float v15, v15
+
+    mul-float/2addr v15, v5
+
+    .line 45
+    .local v15, "width":F
+    const/high16 v16, 0x3f800000    # 1.0f
+
+    invoke-virtual {v10}, Landroid/graphics/Bitmap;->getHeight()I
+
+    move-result v0
+
+    int-to-float v0, v0
+
+    mul-float/2addr v0, v5
+
+    .line 46
+    .local v0, "height":F
+    const/high16 v17, 0x41900000    # 18.0f
+
+    new-instance v4, Landroid/graphics/RectF;
+
+    const/high16 v18, 0x40000000    # 2.0f
+
+    div-float v19, v15, v18
+
+    const/high16 v20, 0x43a00000    # 320.0f
+
+    sub-float v14, v20, v19
+
+    div-float v19, v0, v18
+
+    const/high16 v21, 0x43180000    # 152.0f
+
+    sub-float v6, v21, v19
+
+    div-float v19, v15, v18
+
+    add-float v2, v19, v20
+
+    div-float v18, v0, v18
+
+    move/from16 v19, v0
+
+    .end local v0    # "height":F
+    .local v19, "height":F
+    add-float v0, v18, v21
+
+    invoke-direct {v4, v14, v6, v2, v0}, Landroid/graphics/RectF;-><init>(FFFF)V
+
+    const/4 v2, 0x0
+
+    invoke-virtual {v12, v10, v2, v4, v13}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;Landroid/graphics/Rect;Landroid/graphics/RectF;Landroid/graphics/Paint;)V
+
+    .line 47
+    invoke-virtual {v10}, Landroid/graphics/Bitmap;->recycle()V
+
+    .end local v5    # "scale":F
+    .end local v15    # "width":F
+    .end local v19    # "height":F
+    goto :goto_163
+
+    .line 49
+    :cond_115
+    const/high16 v16, 0x3f800000    # 1.0f
+
+    const/high16 v17, 0x41900000    # 18.0f
+
+    const/high16 v20, 0x43a00000    # 320.0f
+
+    const/16 v0, 0x28
+
+    const/16 v2, 0x3c
+
+    const/16 v4, 0x1e
+
+    invoke-static {v4, v0, v2}, Landroid/graphics/Color;->rgb(III)I
+
+    move-result v0
+
+    invoke-virtual {v13, v0}, Landroid/graphics/Paint;->setColor(I)V
+
+    .line 50
+    const/4 v0, 0x1
+
+    invoke-static {v7, v0}, Landroid/graphics/Typeface;->create(Ljava/lang/String;I)Landroid/graphics/Typeface;
+
+    move-result-object v2
+
+    invoke-virtual {v13, v2}, Landroid/graphics/Paint;->setTypeface(Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
+
+    .line 51
+    sget-object v0, Landroid/graphics/Paint$Align;->CENTER:Landroid/graphics/Paint$Align;
+
+    invoke-virtual {v13, v0}, Landroid/graphics/Paint;->setTextAlign(Landroid/graphics/Paint$Align;)V
+
+    .line 52
+    const/high16 v0, 0x42180000    # 38.0f
+
+    invoke-virtual {v13, v0}, Landroid/graphics/Paint;->setTextSize(F)V
+
+    .line 53
+    :goto_13a
+    invoke-virtual {v9}, Lturkspor/taraftarium/ChannelBranding$Brand;->getTitle()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v13, v0}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
+
+    move-result v0
+
+    cmpl-float v0, v0, v5
+
+    if-lez v0, :cond_158
+
+    invoke-virtual {v13}, Landroid/graphics/Paint;->getTextSize()F
+
+    move-result v0
+
+    cmpl-float v0, v0, v17
+
+    if-lez v0, :cond_158
+
+    invoke-virtual {v13}, Landroid/graphics/Paint;->getTextSize()F
+
+    move-result v0
+
+    sub-float v0, v0, v16
+
+    invoke-virtual {v13, v0}, Landroid/graphics/Paint;->setTextSize(F)V
+
+    goto :goto_13a
+
+    .line 54
+    :cond_158
+    invoke-virtual {v9}, Lturkspor/taraftarium/ChannelBranding$Brand;->getTitle()Ljava/lang/String;
+
+    move-result-object v0
+
+    const/high16 v2, 0x43260000    # 166.0f
+
+    move/from16 v4, v20
+
+    invoke-virtual {v12, v0, v4, v2, v13}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    .line 56
+    :goto_163
+    const/4 v0, -0x1
+
+    invoke-virtual {v13, v0}, Landroid/graphics/Paint;->setColor(I)V
+
+    .line 57
+    const/4 v0, 0x1
+
+    invoke-static {v7, v0}, Landroid/graphics/Typeface;->create(Ljava/lang/String;I)Landroid/graphics/Typeface;
+
+    move-result-object v0
+
+    invoke-virtual {v13, v0}, Landroid/graphics/Paint;->setTypeface(Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
+
+    .line 58
+    sget-object v0, Landroid/graphics/Paint$Align;->CENTER:Landroid/graphics/Paint$Align;
+
+    invoke-virtual {v13, v0}, Landroid/graphics/Paint;->setTextAlign(Landroid/graphics/Paint$Align;)V
+
+    .line 59
+    const/high16 v0, 0x42000000    # 32.0f
+
+    invoke-virtual {v13, v0}, Landroid/graphics/Paint;->setTextSize(F)V
+
+    .line 60
+    :goto_179
+    invoke-virtual {v9}, Lturkspor/taraftarium/ChannelBranding$Brand;->getTitle()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v13, v0}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
+
+    move-result v0
+
+    const/high16 v2, 0x44020000    # 520.0f
+
+    cmpl-float v0, v0, v2
+
+    if-lez v0, :cond_199
+
+    invoke-virtual {v13}, Landroid/graphics/Paint;->getTextSize()F
+
+    move-result v0
+
+    cmpl-float v0, v0, v17
+
+    if-lez v0, :cond_199
+
+    invoke-virtual {v13}, Landroid/graphics/Paint;->getTextSize()F
+
+    move-result v0
+
+    sub-float v0, v0, v16
+
+    invoke-virtual {v13, v0}, Landroid/graphics/Paint;->setTextSize(F)V
+
+    goto :goto_179
+
+    .line 61
+    :cond_199
+    invoke-virtual {v9}, Lturkspor/taraftarium/ChannelBranding$Brand;->getTitle()Ljava/lang/String;
+
+    move-result-object v0
+
+    const/high16 v2, 0x439b0000    # 310.0f
+
+    const/high16 v4, 0x43a00000    # 320.0f
+
+    invoke-virtual {v12, v0, v4, v2, v13}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    .line 62
+    new-instance v2, Ljava/io/File;
+
+    iget-object v0, v1, Lturkspor/taraftarium/ChannelArtwork;->directory:Ljava/io/File;
+
+    invoke-virtual {v8}, Lturkspor/taraftarium/SportsChannel;->getId()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object v5
+
+    invoke-virtual {v5}, Ljava/lang/Thread;->getId()J
+
+    move-result-wide v5
+
+    new-instance v7, Ljava/lang/StringBuilder;
+
+    invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v7, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v4
+
+    const-string v7, "."
+
+    invoke-virtual {v4, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v4
+
+    invoke-virtual {v4, v5, v6}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    move-result-object v4
+
+    const-string v5, ".tmp"
+
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v4
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-direct {v2, v0, v4}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
+
+    .line 63
+    .local v2, "temp":Ljava/io/File;
+    :try_start_1d4
+    new-instance v0, Ljava/io/FileOutputStream;
+
+    .line 64
+    invoke-direct {v0, v2}, Ljava/io/FileOutputStream;-><init>(Ljava/io/File;)V
+
+    move-object v4, v0
+
+    check-cast v4, Ljava/io/Closeable;
+    :try_end_1dc
+    .catchall {:try_start_1d4 .. :try_end_1dc} :catchall_20a
+
+    :try_start_1dc
+    move-object v0, v4
+
+    check-cast v0, Ljava/io/FileOutputStream;
+
+    .line 70
+    .local v0, "it":Ljava/io/FileOutputStream;
+    const/4 v5, 0x0
+
+    .line 64
+    .local v5, "$i$a$-use-ChannelArtwork$render$1":I
+    sget-object v6, Landroid/graphics/Bitmap$CompressFormat;->PNG:Landroid/graphics/Bitmap$CompressFormat;
+
+    move-object v7, v0
+
+    check-cast v7, Ljava/io/OutputStream;
+
+    const/16 v14, 0x64
+
+    invoke-virtual {v11, v6, v14, v7}, Landroid/graphics/Bitmap;->compress(Landroid/graphics/Bitmap$CompressFormat;ILjava/io/OutputStream;)Z
+    :try_end_1ea
+    .catchall {:try_start_1dc .. :try_end_1ea} :catchall_202
+
+    .end local v0    # "it":Ljava/io/FileOutputStream;
+    .end local v5    # "$i$a$-use-ChannelArtwork$render$1":I
+    const/4 v5, 0x0
+
+    :try_start_1eb
+    invoke-static {v4, v5}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+
+    .line 65
+    invoke-virtual {v2, v3}, Ljava/io/File;->renameTo(Ljava/io/File;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_1fb
+
+    const/4 v6, 0x4
+
+    const/4 v7, 0x0
+
+    const/4 v4, 0x1
+
+    const/4 v5, 0x0
+
+    invoke-static/range {v2 .. v7}, Lkotlin/io/FilesKt;->copyTo$default(Ljava/io/File;Ljava/io/File;ZIILjava/lang/Object;)Ljava/io/File;
+    :try_end_1fb
+    .catchall {:try_start_1eb .. :try_end_1fb} :catchall_20a
+
+    .line 66
+    :cond_1fb
+    invoke-virtual {v2}, Ljava/io/File;->delete()Z
+
+    invoke-virtual {v11}, Landroid/graphics/Bitmap;->recycle()V
+
+    .line 67
+    return-void
+
+    .line 64
+    :catchall_202
+    move-exception v0
+
+    move-object v5, v0
+
+    .end local v2    # "temp":Ljava/io/File;
+    .end local v3    # "output":Ljava/io/File;
+    .end local v9    # "brand":Lturkspor/taraftarium/ChannelBranding$Brand;
+    .end local v10    # "logo":Landroid/graphics/Bitmap;
+    .end local v11    # "bitmap":Landroid/graphics/Bitmap;
+    .end local v12    # "canvas":Landroid/graphics/Canvas;
+    .end local v13    # "paint":Landroid/graphics/Paint;
+    .end local p1    # "channel":Lturkspor/taraftarium/SportsChannel;
+    :try_start_204
+    throw v5
+    :try_end_205
+    .catchall {:try_start_204 .. :try_end_205} :catchall_205
+
+    .restart local v2    # "temp":Ljava/io/File;
+    .restart local v3    # "output":Ljava/io/File;
+    .restart local v9    # "brand":Lturkspor/taraftarium/ChannelBranding$Brand;
+    .restart local v10    # "logo":Landroid/graphics/Bitmap;
+    .restart local v11    # "bitmap":Landroid/graphics/Bitmap;
+    .restart local v12    # "canvas":Landroid/graphics/Canvas;
+    .restart local v13    # "paint":Landroid/graphics/Paint;
+    .restart local p1    # "channel":Lturkspor/taraftarium/SportsChannel;
+    :catchall_205
+    move-exception v0
+
+    :try_start_206
+    invoke-static {v4, v5}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+
+    .end local v2    # "temp":Ljava/io/File;
+    .end local v3    # "output":Ljava/io/File;
+    .end local v9    # "brand":Lturkspor/taraftarium/ChannelBranding$Brand;
+    .end local v10    # "logo":Landroid/graphics/Bitmap;
+    .end local v11    # "bitmap":Landroid/graphics/Bitmap;
+    .end local v12    # "canvas":Landroid/graphics/Canvas;
+    .end local v13    # "paint":Landroid/graphics/Paint;
+    .end local p1    # "channel":Lturkspor/taraftarium/SportsChannel;
+    throw v0
+    :try_end_20a
+    .catchall {:try_start_206 .. :try_end_20a} :catchall_20a
+
+    .line 66
+    .restart local v2    # "temp":Ljava/io/File;
+    .restart local v3    # "output":Ljava/io/File;
+    .restart local v9    # "brand":Lturkspor/taraftarium/ChannelBranding$Brand;
+    .restart local v10    # "logo":Landroid/graphics/Bitmap;
+    .restart local v11    # "bitmap":Landroid/graphics/Bitmap;
+    .restart local v12    # "canvas":Landroid/graphics/Canvas;
+    .restart local v13    # "paint":Landroid/graphics/Paint;
+    .restart local p1    # "channel":Lturkspor/taraftarium/SportsChannel;
+    :catchall_20a
+    move-exception v0
+
+    invoke-virtual {v2}, Ljava/io/File;->delete()Z
+
+    invoke-virtual {v11}, Landroid/graphics/Bitmap;->recycle()V
+
+    throw v0
+.end method
+
+
+# virtual methods
+.method public final poster(Lturkspor/taraftarium/SportsChannel;)Ljava/lang/String;
+    .registers 3
+    .param p1, "channel"    # Lturkspor/taraftarium/SportsChannel;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .line 18
+    invoke-direct {p0, p1}, Lturkspor/taraftarium/ChannelArtwork;->file(Lturkspor/taraftarium/SportsChannel;)Ljava/io/File;
+
+    move-result-object v0
+
+    invoke-static {v0}, Landroid/net/Uri;->fromFile(Ljava/io/File;)Landroid/net/Uri;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/net/Uri;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final prepare(Ljava/util/List;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    .registers 6
+    .param p1, "channels"    # Ljava/util/List;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2, "$completion"    # Lkotlin/coroutines/Continuation;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "Lturkspor/taraftarium/SportsChannel;",
+            ">;",
+            "Lkotlin/coroutines/Continuation<",
+            "-",
+            "Ljava/util/List<",
+            "Lkotlin/Unit;",
+            ">;>;)",
+            "Ljava/lang/Object;"
+        }
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/Nullable;
+    .end annotation
+
+    .line 20
+    invoke-static {}, Lkotlinx/coroutines/Dispatchers;->getIO()Lkotlinx/coroutines/CoroutineDispatcher;
+
+    move-result-object v0
+
+    check-cast v0, Lkotlin/coroutines/CoroutineContext;
+
+    new-instance v1, Lturkspor/taraftarium/ChannelArtwork$prepare$2;
+
+    const/4 v2, 0x0
+
+    invoke-direct {v1, p1, p0, v2}, Lturkspor/taraftarium/ChannelArtwork$prepare$2;-><init>(Ljava/util/List;Lturkspor/taraftarium/ChannelArtwork;Lkotlin/coroutines/Continuation;)V
+
+    check-cast v1, Lkotlin/jvm/functions/Function2;
+
+    invoke-static {v0, v1, p2}, Lkotlinx/coroutines/BuildersKt;->withContext(Lkotlin/coroutines/CoroutineContext;Lkotlin/jvm/functions/Function2;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    .line 24
+    return-object v0
+.end method
