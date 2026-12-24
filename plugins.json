@@ -2780,7 +2780,7 @@
   },
   {
     "name": "Yeliseyup | RecTV",
-    "internalName": "RecTVProvider",
+    "internalName": "YeliseyupRecTV",
     "description": "RecTV - Canlı TV ve Sinema Platformu",
     "version": 26,
     "tvTypes": [
@@ -2795,15 +2795,15 @@
     "language": "tr",
     "status": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RecTVProvider_yeni.cs3",
-    "fileSize": 37317,
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YeliseyupRecTV_yeni.cs3",
+    "fileSize": 37312,
     "apiVersion": 1,
-    "fileHash": "sha256-3f541eb59ad35370ea697a4aa85f8e6b75845e2a21e2ef00a7d4e347a41e62b7",
-    "hash": "3f541eb59ad35370ea697a4aa85f8e6b75845e2a21e2ef00a7d4e347a41e62b7"
+    "fileHash": "sha256-467adb4de26041ee246342cdb11b717aa306c7b8ff3be19f5f046f9aa53cddc4",
+    "hash": "467adb4de26041ee246342cdb11b717aa306c7b8ff3be19f5f046f9aa53cddc4"
   },
   {
     "name": "Yeliseyup | InatBox",
-    "internalName": "InatBoxProvider",
+    "internalName": "YeliseyupInatBox",
     "description": "İnat Box Canlı TV, Spor, Film ve Dizi İçerikleri",
     "version": 14,
     "tvTypes": [
@@ -2818,10 +2818,10 @@
     "language": "tr",
     "status": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/InatBoxProvider_yeni.cs3",
-    "fileSize": 91045,
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YeliseyupInatBox_yeni.cs3",
+    "fileSize": 91041,
     "apiVersion": 1,
-    "fileHash": "sha256-a21d41731b738e9dd64e4b1c987851f8c5500ca18ec2f9942e4dc98ff0609929",
-    "hash": "a21d41731b738e9dd64e4b1c987851f8c5500ca18ec2f9942e4dc98ff0609929"
+    "fileHash": "sha256-5ce42c15314abe6f10030070675dcda6f41195bc95880e313505b09f520ed12b",
+    "hash": "5ce42c15314abe6f10030070675dcda6f41195bc95880e313505b09f520ed12b"
   }
 ]
