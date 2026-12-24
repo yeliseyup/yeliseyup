@@ -421,11 +421,6 @@
       "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/StarTV_yeni.cs3"
     },
     {
-      "internalName": "StreamImdb",
-      "name": "Yeliseyup | StreamImdb",
-      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/StreamImdb_yeni.cs3"
-    },
-    {
       "internalName": "TLCtr",
       "name": "Yeliseyup | Tlctr",
       "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TLCtr_yeni.cs3"
@@ -571,16 +566,6 @@
       "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HintFilmIzle_yeni.cs3"
     },
     {
-      "internalName": "LightFlix",
-      "name": "Yeliseyup | LightArşiv",
-      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/LightFlix_yeni.cs3"
-    },
-    {
-      "internalName": "CizgiFilmIzleInfo",
-      "name": "Yeliseyup | CizgiFilmIzleInfo",
-      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CizgiFilmIzleInfo_yeni.cs3"
-    },
-    {
       "internalName": "IzleOyna",
       "name": "Yeliseyup | IzleOyna",
       "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/IzleOyna_yeni.cs3"
@@ -636,11 +621,6 @@
       "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Sinefy_yeni.cs3"
     },
     {
-      "internalName": "WioSpor",
-      "name": "Yeliseyup | Spor",
-      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WioSpor/WioSpor.cs3"
-    },
-    {
       "internalName": "HDFilmIzle",
       "name": "Yeliseyup | HDFilmIzle",
       "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmIzleInk_yeni2.cs3"
@@ -651,74 +631,14 @@
       "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ControlPanel.cs3"
     },
     {
-      "internalName": "RecTVProvider",
+      "internalName": "YeliseyupRecTV",
       "name": "Yeliseyup | RecTV",
-      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RecTVProvider_yeni.cs3"
+      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YeliseyupRecTV_yeni.cs3"
     },
     {
-      "internalName": "InatBoxProvider",
+      "internalName": "YeliseyupInatBox",
       "name": "Yeliseyup | InatBox",
-      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/InatBoxProvider_yeni.cs3"
-    },
-    {
-      "internalName": "CanliSporProvider",
-      "name": "Yeliseyup | Canlı Spor",
-      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CanliSporProvider_yeni.cs3"
-    },
-    {
-      "internalName": "PatronSporProvider",
-      "name": "Yeliseyup | Patronspor",
-      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/PatronSporProvider_yeni.cs3"
-    },
-    {
-      "internalName": "SelcukSporIzleProvider",
-      "name": "Yeliseyup | SelçukSporİzle",
-      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SelcukSporIzleProvider_yeni.cs3"
-    },
-    {
-      "internalName": "SinewixProvider",
-      "name": "Yeliseyup | Sinewix",
-      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SinewixProvider_yeni.cs3"
-    },
-    {
-      "internalName": "YabanciDiziProvider",
-      "name": "Yeliseyup | YabanciDizi",
-      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YabanciDiziProvider_yeni.cs3"
-    },
-    {
-      "internalName": "DiziGomProvider",
-      "name": "Yeliseyup | DiziGom",
-      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziGomProvider_yeni.cs3"
-    },
-    {
-      "internalName": "DizipodProvider",
-      "name": "Yeliseyup | Dizipod",
-      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DizipodProvider_yeni.cs3"
-    },
-    {
-      "internalName": "WebteIzleProvider",
-      "name": "Yeliseyup | WebteIzle",
-      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WebteIzleProvider_yeni.cs3"
-    },
-    {
-      "internalName": "HDFilmIzleProvider",
-      "name": "Yeliseyup | HDFilmİzle",
-      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmIzleProvider_yeni.cs3"
-    },
-    {
-      "internalName": "RareFilmmProvider",
-      "name": "Yeliseyup | RareFilmm",
-      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RareFilmmProvider_yeni.cs3"
-    },
-    {
-      "internalName": "KultFilmlerProvider",
-      "name": "Yeliseyup | KultFilmler",
-      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KultFilmlerProvider_yeni.cs3"
-    },
-    {
-      "internalName": "BelgeselXProvider",
-      "name": "Yeliseyup | BelgeselX",
-      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BelgeselXProvider_yeni.cs3"
+      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YeliseyupInatBox_yeni.cs3"
     }
   ]
 }
