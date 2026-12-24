@@ -1845,10 +1845,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-59e1fa5e5646daafca4397ab09a39ffb57875528ebcc1ba3de6986cec28be8a3",
+    "fileHash": "sha256-89d50bcc98cd9ddc1c5cbc21d2601bb34cb315b061c6507d36535dbcc7d5fcb0",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 223864,
+    "fileSize": 223863,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1858,12 +1858,12 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 13,
+    "version": 14,
     "internalName": "StreamImdb",
     "description": "Yabancı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/StreamImdb_yeni.cs3",
     "name": "Yeliseyup | StreamImdb",
-    "hash": "59e1fa5e5646daafca4397ab09a39ffb57875528ebcc1ba3de6986cec28be8a3"
+    "hash": "89d50bcc98cd9ddc1c5cbc21d2601bb34cb315b061c6507d36535dbcc7d5fcb0"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2632,10 +2632,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-d2a3b8414411f34949b6feda404a0f9479814742931c064ae7c77cc8e5d44624",
+    "fileHash": "sha256-ee2384863e63b58c24d9bd8a5108dc5f8037a61992ba18f6bb23dfaa61a3ee11",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 254008,
+    "fileSize": 254034,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2645,17 +2645,17 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 12,
+    "version": 13,
     "internalName": "BigBullPremium",
     "description": "4K, 1080p ve 720p orijinal dil ve Türkçe altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BigBullPremium_yeni.cs3",
     "name": "Yeliseyup | Arşiv",
-    "hash": "d2a3b8414411f34949b6feda404a0f9479814742931c064ae7c77cc8e5d44624"
+    "hash": "ee2384863e63b58c24d9bd8a5108dc5f8037a61992ba18f6bb23dfaa61a3ee11"
   },
   {
     "name": "Yeliseyup | Sinema",
     "internalName": "WioSinema",
-    "version": 113,
+    "version": 114,
     "description": "Türkçe film ve dizi sağlayıcılarını tek katalogda birleştiren eklenti.",
     "authors": [
       "Yeliseyup"
@@ -2670,10 +2670,10 @@
     ],
     "language": "tr",
     "status": 1,
-    "fileSize": 2444968,
-    "fileHash": "sha256-2e4d3ab140143794ff5bb4bbe890d8f08890c420cfa79e8905008dcc4810cb61",
+    "fileSize": 2444996,
+    "fileHash": "sha256-57ed23c0961af1fb225f6bcf3e9fc187409a3008302511ed55ea721e4abe45fa",
     "apiVersion": 1,
-    "hash": "2e4d3ab140143794ff5bb4bbe890d8f08890c420cfa79e8905008dcc4810cb61"
+    "hash": "57ed23c0961af1fb225f6bcf3e9fc187409a3008302511ed55ea721e4abe45fa"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SeyirTURK_yeni.cs3",
