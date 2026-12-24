@@ -2798,8 +2798,8 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RecTVProvider_yeni.cs3",
     "fileSize": 37317,
     "apiVersion": 1,
-    "fileHash": "sha256-51cef539484f01e21670b63f5b50660e05c0fcb41114425d04d989f62c2941c3",
-    "hash": "51cef539484f01e21670b63f5b50660e05c0fcb41114425d04d989f62c2941c3"
+    "fileHash": "sha256-3f541eb59ad35370ea697a4aa85f8e6b75845e2a21e2ef00a7d4e347a41e62b7",
+    "hash": "3f541eb59ad35370ea697a4aa85f8e6b75845e2a21e2ef00a7d4e347a41e62b7"
   },
   {
     "name": "Yeliseyup | InatBox",
@@ -2821,7 +2821,7 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/InatBoxProvider_yeni.cs3",
     "fileSize": 91045,
     "apiVersion": 1,
-    "fileHash": "sha256-16ecdac96187415688e4eb9568a118e047ecff52d34d3b4e067121e2f4ea6d63",
-    "hash": "16ecdac96187415688e4eb9568a118e047ecff52d34d3b4e067121e2f4ea6d63"
+    "fileHash": "sha256-a21d41731b738e9dd64e4b1c987851f8c5500ca18ec2f9942e4dc98ff0609929",
+    "hash": "a21d41731b738e9dd64e4b1c987851f8c5500ca18ec2f9942e4dc98ff0609929"
   }
 ]
