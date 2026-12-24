@@ -2782,7 +2782,7 @@
     "name": "Yeliseyup | RecTV",
     "internalName": "YeliseyupRecTV",
     "description": "RecTV - Canlı TV ve Sinema Platformu",
-    "version": 26,
+    "version": 27,
     "tvTypes": [
       "Movie",
       "Live",
@@ -2796,16 +2796,16 @@
     "status": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YeliseyupRecTV_yeni.cs3",
-    "fileSize": 37312,
+    "fileSize": 36938,
     "apiVersion": 1,
-    "fileHash": "sha256-467adb4de26041ee246342cdb11b717aa306c7b8ff3be19f5f046f9aa53cddc4",
+    "fileHash": "sha256-62195c0e828d5aee290313535291643b255766bee8ddefa2a826dd004b0ffc7d",
     "hash": "467adb4de26041ee246342cdb11b717aa306c7b8ff3be19f5f046f9aa53cddc4"
   },
   {
     "name": "Yeliseyup | InatBox",
     "internalName": "YeliseyupInatBox",
     "description": "İnat Box Canlı TV, Spor, Film ve Dizi İçerikleri",
-    "version": 14,
+    "version": 15,
     "tvTypes": [
       "Live",
       "Movie",
@@ -2819,9 +2819,9 @@
     "status": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YeliseyupInatBox_yeni.cs3",
-    "fileSize": 91041,
+    "fileSize": 90885,
     "apiVersion": 1,
-    "fileHash": "sha256-5ce42c15314abe6f10030070675dcda6f41195bc95880e313505b09f520ed12b",
+    "fileHash": "sha256-3e6363f11c0b669a74b9f994722f52788a3d576c145e2b7715251009e71a78a8",
     "hash": "5ce42c15314abe6f10030070675dcda6f41195bc95880e313505b09f520ed12b"
   }
 ]
