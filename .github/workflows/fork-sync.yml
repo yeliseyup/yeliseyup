@@ -23,7 +23,6 @@ jobs:
             git fetch upstream main --depth 1 2>/dev/null || true
             # Veri dosyalarini upstream'den al (dex/eklenti dosyalarina dokunma)
             git checkout upstream/main -- domains.json catalogs domino_live.json channel-rules.json 2>/dev/null || true
-            git checkout upstream/main -- assets logos 2>/dev/null || true
             git add -A
             git commit -m "Fork sync: upstream veri dosyalari" 2>/dev/null || echo "degisiklik yok"
             git push origin main 2>/dev/null || echo "push basarisiz"
