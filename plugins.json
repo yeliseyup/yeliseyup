@@ -1799,28 +1799,6 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-89d50bcc98cd9ddc1c5cbc21d2601bb34cb315b061c6507d36535dbcc7d5fcb0",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 223863,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 14,
-    "internalName": "StreamImdb",
-    "description": "Yabancı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/StreamImdb_yeni.cs3",
-    "name": "Yeliseyup | StreamImdb",
-    "hash": "89d50bcc98cd9ddc1c5cbc21d2601bb34cb315b061c6507d36535dbcc7d5fcb0"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "fileHash": "sha256-134e771f487971e2ef8425fecc94b162543d08312c739596361ca6acd2cdb9b7",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
@@ -2449,52 +2427,6 @@
     "apiVersion": 1,
     "fileHash": "sha256-bcc318855bdf6a7860f37fdad2657f2dfbcf6573a41fa50c016d9859098fe130",
     "hash": "bcc318855bdf6a7860f37fdad2657f2dfbcf6573a41fa50c016d9859098fe130"
-  },
-  {
-    "name": "Yeliseyup | LightArşiv",
-    "internalName": "LightFlix",
-    "pluginClassName": "com.yeliseyup.lightflix.LightFlixPlugin",
-    "version": 4,
-    "status": 1,
-    "fileSize": 141223,
-    "fileHash": "sha256-93d3df005cb21cb881e7b906ec7d92cb2c7b3690bfacb1ceaa8fd0419bde93eb",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/LightFlix_yeni.cs3",
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "language": "en",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "authors": [
-      "Yeliseyup"
-    ],
-    "description": "Yeliseyup • 4K Master M3U8 Direct Router with SHA-256 PoW Solver",
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "apiVersion": 1,
-    "hash": "93d3df005cb21cb881e7b906ec7d92cb2c7b3690bfacb1ceaa8fd0419bde93eb"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CizgiFilmIzleInfo_yeni.cs3",
-    "status": 1,
-    "version": 5,
-    "name": "Yeliseyup | CizgiFilmIzleInfo",
-    "internalName": "CizgiFilmIzleInfo",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "description": "Cizgifilmizle.info çizgi film arşivi",
-    "fileSize": 107203,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "language": "tr",
-    "tvTypes": [
-      "Cartoon",
-      "TvSeries",
-      "Movie"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-65b85c480b08a5061bd47026fd9561d3ec7bee2bfc7d40da6c6b305925833c92",
-    "hash": "65b85c480b08a5061bd47026fd9561d3ec7bee2bfc7d40da6c6b305925833c92"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/IzleOyna_yeni.cs3",
