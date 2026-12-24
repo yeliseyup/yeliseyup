@@ -21,6 +21,14 @@ def read_json(path, default):
         return default
 
 IGNORED_HOSTS = {
+    "google.com", "googlevideo.com", "googletagmanager.com", "googleapis.com",
+    "tmdb.org", "themoviedb.org", "image.tmdb.org", "mail.ru", "my.mail.ru",
+    "ok.ru", "vk.com", "youtube.com", "youtu.be", "fbcdn.net", "facebook.com",
+    "strem.io", "wecollege.net", "cloudflare.com", "jsdelivr.net",
+    "gstatic.com", "jquery.com", "bootstrapcdn.com", "fontawesome.com",
+    "sentry.io", "doubleclick.net", "playerx.info", "videopark.top",
+    "hdplayer.rest", "sibnet.ru", "pixeldrain.com", "dygvideo.dygdigital.com",
+    "subtitles.vidy.st", "pl.vixolity.com", "video.sibnet.ru",
     "127.0.0.1", "example.com", "ornekadres.com",
     "api.invidious.io", "inv.nadeko.net", "invidious.f5.si",
     "invidious.nerdvpn.de", "raw.githubusercontent.com",
@@ -56,6 +64,9 @@ def scan(plugin):
             )
             if host and not is_ignored_host(host)
         ))
+        import re as _re
+        _valid = _re.compile(r"^[a-z0-9][a-z0-9-]*\.[a-z]{2,}$")
+        domains = [d for d in domains if _valid.match(d) and not d.startswith("about")]
         return name, domains, None
 
     except Exception as exc:
