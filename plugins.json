@@ -128,10 +128,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-795b238c1c712f853575dbbaabed479c67449ceaa10133a28e7b19d75c7b2a3f",
+    "fileHash": "sha256-6fe53a7227652cc3e2cf8062fc234cc5900ab038fa7db074373aa902dfa80d3c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 324122,
+    "fileSize": 324093,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -145,7 +145,7 @@
     "description": "Türkiye canlı TV kanalları.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CanliTV_yeni.cs3",
     "name": "Yeliseyup | CanliTV",
-    "hash": "795b238c1c712f853575dbbaabed479c67449ceaa10133a28e7b19d75c7b2a3f"
+    "hash": "6fe53a7227652cc3e2cf8062fc234cc5900ab038fa7db074373aa902dfa80d3c"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1585,10 +1585,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-4c76f70b040ad57d67f56b141221b28c4b785f4237ead67acb76adde6cdcb242",
+    "fileHash": "sha256-c945d725c83db373ef457bc900a9c880c05c737bf28d396856e5b5dadba04f16",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 145659,
+    "fileSize": 145624,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1604,7 +1604,7 @@
     "description": "RecTV - Canlı TV, Spor, Film ve Dizi sağlayıcısı.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RecTV_yeni.cs3",
     "name": "Yeliseyup | RecTV",
-    "hash": "4c76f70b040ad57d67f56b141221b28c4b785f4237ead67acb76adde6cdcb242",
+    "hash": "c945d725c83db373ef457bc900a9c880c05c737bf28d396856e5b5dadba04f16",
     "filesize": 144889
   },
   {
@@ -2262,7 +2262,7 @@
       "Yeliseyup"
     ],
     "description": "LiderFilmİzle · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 138918,
+    "fileSize": 138940,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "language": "tr",
     "tvTypes": [
@@ -2273,8 +2273,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-73eb2593d92e3e89abee43da00614a4d82674f72c795a0e0b1ae9db94cdbbd17",
-    "hash": "73eb2593d92e3e89abee43da00614a4d82674f72c795a0e0b1ae9db94cdbbd17"
+    "fileHash": "sha256-da335494932dc9dc7d5b2b89865231f1d6ad30f995fd00d1746cc6ef3aca5421",
+    "hash": "da335494932dc9dc7d5b2b89865231f1d6ad30f995fd00d1746cc6ef3aca5421"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/PowerSinema_yeni.cs3",
@@ -2286,7 +2286,7 @@
       "Yeliseyup"
     ],
     "description": "Power Sinema · 9.000+ Yerli & Yabancı Sinema, Animasyon ve Seri Filmler",
-    "fileSize": 126953,
+    "fileSize": 126956,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "language": "tr",
     "tvTypes": [
@@ -2296,8 +2296,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-c4a4757a4fad90814d045757f2b7274a4b37f0560d8f802b1069006d15cf73e2",
-    "hash": "c4a4757a4fad90814d045757f2b7274a4b37f0560d8f802b1069006d15cf73e2"
+    "fileHash": "sha256-ca999bb6ee993522f29be7d3e10c25cac03905f1e2a7af1a9ad672edad964703",
+    "hash": "ca999bb6ee993522f29be7d3e10c25cac03905f1e2a7af1a9ad672edad964703"
   },
   {
     "name": "Yeliseyup | TRanimaci",
@@ -2318,10 +2318,10 @@
     ],
     "language": "tr",
     "status": 1,
-    "fileSize": 123488,
-    "fileHash": "sha256-8a290fad15f84584971e36d0ffc61bf792efd238a9d4c4d3d54d1fdd3dacbbef",
+    "fileSize": 123455,
+    "fileHash": "sha256-d2e217ca87944363bb8e68b059c5f7d3cd1b3352091b2a27189c35efef245ead",
     "apiVersion": 1,
-    "hash": "8a290fad15f84584971e36d0ffc61bf792efd238a9d4c4d3d54d1fdd3dacbbef"
+    "hash": "d2e217ca87944363bb8e68b059c5f7d3cd1b3352091b2a27189c35efef245ead"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Wfilmizle_yeni.cs3",
@@ -2333,7 +2333,7 @@
       "Yeliseyup"
     ],
     "description": "Wfilmizle · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 119671,
+    "fileSize": 119666,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "language": "tr",
     "tvTypes": [
@@ -2341,8 +2341,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-124e74a78a5ab5b06c924317f44c9f3a81b282b9a9914cdf2c98bfe64f1e02d1",
-    "hash": "124e74a78a5ab5b06c924317f44c9f3a81b282b9a9914cdf2c98bfe64f1e02d1"
+    "fileHash": "sha256-2cdb905dcc6be4a3edd4298db3335e8e85e2620b693585c7d70361ae7729019e",
+    "hash": "2cdb905dcc6be4a3edd4298db3335e8e85e2620b693585c7d70361ae7729019e"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArdaSpor_yeni.cs3",
@@ -2354,7 +2354,7 @@
       "Yeliseyup"
     ],
     "description": "ArdaSpor canlı spor kanalları ve yayın bağlantıları.",
-    "fileSize": 183694,
+    "fileSize": 183702,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "language": "tr",
     "tvTypes": [
@@ -2362,8 +2362,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-43f93ac4d0a6604495fa0a65e58bf42f8176b87b1494d4ed34d8631420bdafc1",
-    "hash": "43f93ac4d0a6604495fa0a65e58bf42f8176b87b1494d4ed34d8631420bdafc1"
+    "fileHash": "sha256-f88c6e771af9484b6eaf4055eb223891d3981bd563a8bbe9e11825fc7f1e07e4",
+    "hash": "f88c6e771af9484b6eaf4055eb223891d3981bd563a8bbe9e11825fc7f1e07e4"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MahsunSports_yeni.cs3",
@@ -2375,7 +2375,7 @@
       "Yeliseyup"
     ],
     "description": "MahsunSports canlı spor yayın sağlayıcısı.",
-    "fileSize": 179663,
+    "fileSize": 179662,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "language": "tr",
     "tvTypes": [
@@ -2383,8 +2383,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-3b32eda4cca70bbb705ea4c9f4390af20e00b72b784a64eb88e69f4f18b29348",
-    "hash": "3b32eda4cca70bbb705ea4c9f4390af20e00b72b784a64eb88e69f4f18b29348"
+    "fileHash": "sha256-0fc4001be1dca6a45838136904ffd95b1f23827519ada627eb61186cb13274d8",
+    "hash": "0fc4001be1dca6a45838136904ffd95b1f23827519ada627eb61186cb13274d8"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/PapazSports_yeni.cs3",
@@ -2396,7 +2396,7 @@
       "Yeliseyup"
     ],
     "description": "PapazSports canlı kanal ve maç listesi, artan alan adı keşfi ve güncelleme ekranı.",
-    "fileSize": 230701,
+    "fileSize": 230711,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "language": "tr",
     "tvTypes": [
@@ -2404,8 +2404,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-3a48cce7c794df16d4346c7ee0c13b0ad573c175bd3b5923a711f06f2c66b2d6",
-    "hash": "3a48cce7c794df16d4346c7ee0c13b0ad573c175bd3b5923a711f06f2c66b2d6"
+    "fileHash": "sha256-8e5e496787ab69e8b9f5f22cb4729e2350e8442c7f13ce051907284357ca71bd",
+    "hash": "8e5e496787ab69e8b9f5f22cb4729e2350e8442c7f13ce051907284357ca71bd"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TRGoals_yeni.cs3",
@@ -2417,7 +2417,7 @@
       "Yeliseyup"
     ],
     "description": "TRGoals dinamik spor kanalları ve alan güncelleme ekranı",
-    "fileSize": 233133,
+    "fileSize": 233148,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "language": "tr",
     "tvTypes": [
@@ -2425,8 +2425,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-582c0aee15f53bce311aae93534ac95195384f7301b127bcc7579d5a928f966c",
-    "hash": "582c0aee15f53bce311aae93534ac95195384f7301b127bcc7579d5a928f966c"
+    "fileHash": "sha256-4c41c883edb3313ae9bd9db1965fc0664c9bff590404dc2b13d61bb9eda67bd4",
+    "hash": "4c41c883edb3313ae9bd9db1965fc0664c9bff590404dc2b13d61bb9eda67bd4"
   },
   {
     "name": "Yeliseyup | AtomSpor",
@@ -2459,7 +2459,7 @@
       "Yeliseyup"
     ],
     "description": "AsyaLog · Asya dizileri sağlayıcısı",
-    "fileSize": 107996,
+    "fileSize": 108023,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "language": "tr",
     "tvTypes": [
@@ -2470,8 +2470,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-32d159ddc6d819a70dbded73179293313cc29825cc37ad5d8612def58afd0229",
-    "hash": "32d159ddc6d819a70dbded73179293313cc29825cc37ad5d8612def58afd0229"
+    "fileHash": "sha256-0ad54c03aaba219add36808047cd49f83ed33ac0bd251f6f36723ecc302245a6",
+    "hash": "0ad54c03aaba219add36808047cd49f83ed33ac0bd251f6f36723ecc302245a6"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HintFilmIzle_yeni.cs3",
@@ -2483,7 +2483,7 @@
       "Yeliseyup"
     ],
     "description": "HintFilmİzle · En yeni Hint ve Asya filmleri & dizileri (hintfilmizle.com)",
-    "fileSize": 165404,
+    "fileSize": 165434,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "language": "tr",
     "tvTypes": [
@@ -2493,8 +2493,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-06054b23e1eae8cb6b56b3cae483db98791ee560d83c0c3e953116f35b42c490",
-    "hash": "06054b23e1eae8cb6b56b3cae483db98791ee560d83c0c3e953116f35b42c490"
+    "fileHash": "sha256-bcc318855bdf6a7860f37fdad2657f2dfbcf6573a41fa50c016d9859098fe130",
+    "hash": "bcc318855bdf6a7860f37fdad2657f2dfbcf6573a41fa50c016d9859098fe130"
   },
   {
     "name": "Yeliseyup | LightArşiv",
@@ -2502,8 +2502,8 @@
     "pluginClassName": "com.yeliseyup.lightflix.LightFlixPlugin",
     "version": 4,
     "status": 1,
-    "fileSize": 141226,
-    "fileHash": "sha256-729038c00a4bd8c15dc0a82a9699b21b19707e5475b92f047aa8fe615c3fe236",
+    "fileSize": 141223,
+    "fileHash": "sha256-93d3df005cb21cb881e7b906ec7d92cb2c7b3690bfacb1ceaa8fd0419bde93eb",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/LightFlix_yeni.cs3",
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "language": "en",
@@ -2517,7 +2517,7 @@
     "description": "Yeliseyup • 4K Master M3U8 Direct Router with SHA-256 PoW Solver",
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
-    "hash": "729038c00a4bd8c15dc0a82a9699b21b19707e5475b92f047aa8fe615c3fe236"
+    "hash": "93d3df005cb21cb881e7b906ec7d92cb2c7b3690bfacb1ceaa8fd0419bde93eb"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CizgiFilmIzleInfo_yeni.cs3",
@@ -2529,7 +2529,7 @@
       "Yeliseyup"
     ],
     "description": "Cizgifilmizle.info çizgi film arşivi",
-    "fileSize": 107147,
+    "fileSize": 107191,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "language": "tr",
     "tvTypes": [
@@ -2539,8 +2539,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-31055b5c9fa5d816fc60ead6ec63f15ec8b6fa918420139748c612d6509cd889",
-    "hash": "31055b5c9fa5d816fc60ead6ec63f15ec8b6fa918420139748c612d6509cd889"
+    "fileHash": "sha256-a424d44a09905a8a6a12fc76b55b0089eea15f6c68b9684765c1795416b5c856",
+    "hash": "a424d44a09905a8a6a12fc76b55b0089eea15f6c68b9684765c1795416b5c856"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/IzleOyna_yeni.cs3",
@@ -2552,7 +2552,7 @@
       "Yeliseyup"
     ],
     "description": "IzleOyna çizgi film kaynağı",
-    "fileSize": 102969,
+    "fileSize": 102968,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "language": "tr",
     "tvTypes": [
@@ -2562,8 +2562,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-27e71f2cfdf10089a3bb31fe427328443a4a879cf2a28928dc42c9903598736a",
-    "hash": "27e71f2cfdf10089a3bb31fe427328443a4a879cf2a28928dc42c9903598736a"
+    "fileHash": "sha256-3031ab8b89348478ef34d735ddeab8675a615ab128f99a3b9ba19b2ed7b0c804",
+    "hash": "3031ab8b89348478ef34d735ddeab8675a615ab128f99a3b9ba19b2ed7b0c804"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DomatesTV_yeni.cs3",
@@ -2575,7 +2575,7 @@
       "Yeliseyup"
     ],
     "description": "Domates TV dinamik spor kanalları",
-    "fileSize": 172233,
+    "fileSize": 172227,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "language": "tr",
     "tvTypes": [
@@ -2583,8 +2583,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-2553a1ba4aa79f047f687bbc1b2da3976e857cfd41c925b35f99ca9ffd87f265",
-    "hash": "2553a1ba4aa79f047f687bbc1b2da3976e857cfd41c925b35f99ca9ffd87f265"
+    "fileHash": "sha256-7f052754e830e19d6c2704613842d1dad21acbbd7335c085ee363dc0f98e3a45",
+    "hash": "7f052754e830e19d6c2704613842d1dad21acbbd7335c085ee363dc0f98e3a45"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/NetVGold_yeni.cs3",
@@ -2596,7 +2596,7 @@
       "Yeliseyup"
     ],
     "description": "NETV Gold uygulamasının doğrulanmış spor kanalları",
-    "fileSize": 231261,
+    "fileSize": 231265,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "language": "tr",
     "tvTypes": [
@@ -2604,8 +2604,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-4df72f84c21e11e5d3f0f87df8049e753eb27368d6143aa57e896744af6e8e2d",
-    "hash": "4df72f84c21e11e5d3f0f87df8049e753eb27368d6143aa57e896744af6e8e2d"
+    "fileHash": "sha256-776535fc7fcfe2d3e04de9c7d322d21ff176f74222fe4a57667196ae7340ab52",
+    "hash": "776535fc7fcfe2d3e04de9c7d322d21ff176f74222fe4a57667196ae7340ab52"
   },
   {
     "name": "Yeliseyup | MienArşiv",
@@ -2624,11 +2624,11 @@
     ],
     "language": "tr",
     "status": 1,
-    "fileSize": 162595,
-    "fileHash": "sha256-72bf9db872fa84ddd890aa2a736209f49fedd272199e3e5dab2bc8bcea5482eb",
+    "fileSize": 162577,
+    "fileHash": "sha256-8ac3568e790876c73ad5f2dcdd5e3ca0f82252618d22785581b155606eadefc0",
     "apiVersion": 1,
     "filesize": 160859,
-    "hash": "72bf9db872fa84ddd890aa2a736209f49fedd272199e3e5dab2bc8bcea5482eb"
+    "hash": "8ac3568e790876c73ad5f2dcdd5e3ca0f82252618d22785581b155606eadefc0"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2685,7 +2685,7 @@
       "Yeliseyup"
     ],
     "description": "SeyirTURK · Yerli ve yabancı filmler, diziler ve canlı TV kanalları.",
-    "fileSize": 261754,
+    "fileSize": 261749,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "language": "tr",
     "tvTypes": [
@@ -2694,8 +2694,8 @@
       "Live"
     ],
     "apiVersion": 1,
-    "fileHash": "sha256-5c21e77affcd55882e2a9513c697f7057dd4c4482d29cc510052e759309e2e4d",
-    "hash": "5c21e77affcd55882e2a9513c697f7057dd4c4482d29cc510052e759309e2e4d",
+    "fileHash": "sha256-4fd4ac98227aa7e569754a21714c85a3798fe681e988d2cd1965639663688d75",
+    "hash": "4fd4ac98227aa7e569754a21714c85a3798fe681e988d2cd1965639663688d75",
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png"
   },
   {
@@ -2820,10 +2820,10 @@
     ],
     "language": "tr",
     "status": 1,
-    "fileSize": 130541,
-    "fileHash": "sha256-b6e62d3101bdddf078db0477e7cd1db82a0b82d5caa2be9001d4b053b5bf8d04",
+    "fileSize": 130550,
+    "fileHash": "sha256-fa7d8463174d12b0e37aa4600e7bd13263f61a4af3e60715a028d3696b6f7adf",
     "apiVersion": 1,
-    "hash": "b6e62d3101bdddf078db0477e7cd1db82a0b82d5caa2be9001d4b053b5bf8d04"
+    "hash": "fa7d8463174d12b0e37aa4600e7bd13263f61a4af3e60715a028d3696b6f7adf"
   },
   {
     "name": "Yeliseyup Kontrol Paneli",
