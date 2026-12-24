@@ -2844,5 +2844,58 @@
     "fileSize": 20986,
     "fileHash": "sha256-d70696305a5969ef3938666388a4cc4146263aeb7448e5c8e5c731c7b6e3d820",
     "apiVersion": 1
+  },
+  {
+    "name": "Yeliseyup | LiveIptvProvider",
+    "internalName": "LiveIptvProvider",
+    "version": 2,
+    "description": "🛡️ [Dahili DoH & DPI Korumalı | Canlı TV & Spor] Ulusal kanallar, spor yayınları, sinema, belgesel ve haber kanalları. Kesintisiz HLS akışı.",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live"
+    ],
+    "language": "tr",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "status": 1,
+    "apiVersion": 1,
+    "requiresVpn": false,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "sourceRepos": [
+      "DPI & DoH Korumalı (Özel Süper Sağlayıcı)"
+    ],
+    "fileSize": 50904,
+    "fileHash": "sha256-efa3971d595cea6a442358b24bf73933daee5ea0e7a8fa6afbe48d642967b770",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/LiveIptvProvider/LiveIptvProvider.cs3",
+    "hash": "efa3971d595cea6a442358b24bf73933daee5ea0e7a8fa6afbe48d642967b770"
+  },
+  {
+    "name": "Yeliseyup | FilmDiziProvider",
+    "internalName": "FilmDiziProvider",
+    "version": 2,
+    "description": "🛡️ [Dahili DoH & DPI Korumalı | Sıfır Ayar] DiziPal, HDFilmCehennemi, FullHDFilm, DiziBox, Dizilla, FilmModu, SetFilmIzle, SezonlukDizi, RecTV, InatBox tek çatıda. CloudStream'de hiçbir DNS veya DoH ayarı yapmanıza gerek kalmadan doğrudan sansürsüz açar.",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "language": "tr",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "status": 1,
+    "apiVersion": 1,
+    "requiresVpn": false,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "sourceRepos": [
+      "DPI & DoH Korumalı (Özel Süper Sağlayıcı)"
+    ],
+    "fileSize": 43666,
+    "fileHash": "sha256-8e5d88b2be8d98a2273ae538627ea06b3484960340a2721bc03015c77c5a298d",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmDiziProvider/FilmDiziProvider.cs3",
+    "hash": "8e5d88b2be8d98a2273ae538627ea06b3484960340a2721bc03015c77c5a298d"
   }
 ]
