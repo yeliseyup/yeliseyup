@@ -2785,7 +2785,7 @@
   {
     "name": "Yeliseyup | Spor",
     "internalName": "WioSpor",
-    "version": 78,
+    "version": 79,
     "description": "Yeliseyup Spor Merkezi · Canlı spor ve TV kanalları.",
     "authors": [
       "Yeliseyup"
@@ -2798,9 +2798,10 @@
     ],
     "language": "tr",
     "status": 1,
-    "fileSize": 750080,
-    "fileHash": "sha256-41f1d3a0842501dbda0ae91ccc32c45ff1de287819d46a1e7a3e1913870fd200",
-    "apiVersion": 1
+    "fileSize": 727980,
+    "fileHash": "sha256-246a762dfbcbb301285abd1f80fb843b2aa415c2e31ca26e6c658db34454e3e6",
+    "apiVersion": 1,
+    "hash": "246a762dfbcbb301285abd1f80fb843b2aa415c2e31ca26e6c658db34454e3e6"
   },
   {
     "name": "Yeliseyup | HDFilmIzle",
