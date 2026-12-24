@@ -296,11 +296,6 @@
       "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmizleBest_yeni.cs3"
     },
     {
-      "internalName": "InatTV",
-      "name": "Yeliseyup | InatTV",
-      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/InatTV_yeni.cs3"
-    },
-    {
       "internalName": "Izle7",
       "name": "Yeliseyup | Izle7",
       "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Izle7_yeni.cs3"
@@ -369,11 +364,6 @@
       "internalName": "PuhuTV",
       "name": "Yeliseyup | PuhuTV",
       "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/PuhuTV_yeni.cs3"
-    },
-    {
-      "internalName": "RecTV",
-      "name": "Yeliseyup | RecTV",
-      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RecTV_yeni.cs3"
     },
     {
       "internalName": "RoketDizi",
@@ -659,6 +649,76 @@
       "internalName": "YeliseyupControlPanel",
       "name": "Yeliseyup Kontrol Paneli",
       "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ControlPanel.cs3"
+    },
+    {
+      "internalName": "RecTVProvider",
+      "name": "Yeliseyup | RecTV",
+      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RecTVProvider_yeni.cs3"
+    },
+    {
+      "internalName": "InatBoxProvider",
+      "name": "Yeliseyup | InatBox",
+      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/InatBoxProvider_yeni.cs3"
+    },
+    {
+      "internalName": "CanliSporProvider",
+      "name": "Yeliseyup | Canlı Spor",
+      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CanliSporProvider_yeni.cs3"
+    },
+    {
+      "internalName": "PatronSporProvider",
+      "name": "Yeliseyup | Patronspor",
+      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/PatronSporProvider_yeni.cs3"
+    },
+    {
+      "internalName": "SelcukSporIzleProvider",
+      "name": "Yeliseyup | SelçukSporİzle",
+      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SelcukSporIzleProvider_yeni.cs3"
+    },
+    {
+      "internalName": "SinewixProvider",
+      "name": "Yeliseyup | Sinewix",
+      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SinewixProvider_yeni.cs3"
+    },
+    {
+      "internalName": "YabanciDiziProvider",
+      "name": "Yeliseyup | YabanciDizi",
+      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YabanciDiziProvider_yeni.cs3"
+    },
+    {
+      "internalName": "DiziGomProvider",
+      "name": "Yeliseyup | DiziGom",
+      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziGomProvider_yeni.cs3"
+    },
+    {
+      "internalName": "DizipodProvider",
+      "name": "Yeliseyup | Dizipod",
+      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DizipodProvider_yeni.cs3"
+    },
+    {
+      "internalName": "WebteIzleProvider",
+      "name": "Yeliseyup | WebteIzle",
+      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WebteIzleProvider_yeni.cs3"
+    },
+    {
+      "internalName": "HDFilmIzleProvider",
+      "name": "Yeliseyup | HDFilmİzle",
+      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmIzleProvider_yeni.cs3"
+    },
+    {
+      "internalName": "RareFilmmProvider",
+      "name": "Yeliseyup | RareFilmm",
+      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RareFilmmProvider_yeni.cs3"
+    },
+    {
+      "internalName": "KultFilmlerProvider",
+      "name": "Yeliseyup | KultFilmler",
+      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KultFilmlerProvider_yeni.cs3"
+    },
+    {
+      "internalName": "BelgeselXProvider",
+      "name": "Yeliseyup | BelgeselX",
+      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BelgeselXProvider_yeni.cs3"
     }
   ]
 }
