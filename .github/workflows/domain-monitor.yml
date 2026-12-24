@@ -9,6 +9,7 @@ on:
       - ".github/scripts/domain_monitor.py"
       - ".github/workflows/domain-monitor.yml"
       - ".github/data/plugin-domains.json"
+      - ".github/data/domain-search-cache.json"
   schedule:
     - cron: "30 3 * * *"
   workflow_dispatch:
