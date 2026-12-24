@@ -1585,30 +1585,6 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-c945d725c83db373ef457bc900a9c880c05c737bf28d396856e5b5dadba04f16",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 145624,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "Live",
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 7,
-    "internalName": "RecTV",
-    "description": "RecTV - Canlı TV, Spor, Film ve Dizi sağlayıcısı.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RecTV_yeni.cs3",
-    "name": "Yeliseyup | RecTV",
-    "hash": "c945d725c83db373ef457bc900a9c880c05c737bf28d396856e5b5dadba04f16",
-    "filesize": 144889
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "fileHash": "sha256-0eb94290cc6257ef22879b8ea9976c078dfda3386048d13a26a162b1f1b30229",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
@@ -2844,5 +2820,310 @@
     "fileSize": 20986,
     "fileHash": "sha256-d70696305a5969ef3938666388a4cc4146263aeb7448e5c8e5c731c7b6e3d820",
     "apiVersion": 1
+  },
+  {
+    "name": "Yeliseyup | RecTV",
+    "internalName": "RecTVProvider",
+    "description": "RecTV - Canlı TV ve Sinema Platformu",
+    "version": 26,
+    "tvTypes": [
+      "Movie",
+      "Live",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "language": "tr",
+    "status": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RecTVProvider_yeni.cs3",
+    "fileSize": 37295,
+    "apiVersion": 1,
+    "fileHash": "sha256-fc980914c6e684d2bdc85354e2e8d4dc3a3242aa153408eccc516e986b0ab35f",
+    "hash": "fc980914c6e684d2bdc85354e2e8d4dc3a3242aa153408eccc516e986b0ab35f"
+  },
+  {
+    "name": "Yeliseyup | InatBox",
+    "internalName": "InatBoxProvider",
+    "description": "İnat Box Canlı TV, Spor, Film ve Dizi İçerikleri",
+    "version": 14,
+    "tvTypes": [
+      "Live",
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "language": "tr",
+    "status": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/InatBoxProvider_yeni.cs3",
+    "fileSize": 91025,
+    "apiVersion": 1,
+    "fileHash": "sha256-681be1dfc16834d26d0186150e4c2330ac37af212a9eaa64f82f2695097078a4",
+    "hash": "681be1dfc16834d26d0186150e4c2330ac37af212a9eaa64f82f2695097078a4"
+  },
+  {
+    "name": "Yeliseyup | Canlı Spor",
+    "internalName": "CanliSporProvider",
+    "description": "Canlı Spor & Maç TV — Kesintisiz Canlı Maç, Spor Kanalları ve HLS Yayınları",
+    "version": 12,
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "language": "tr",
+    "status": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CanliSporProvider_yeni.cs3",
+    "fileSize": 64672,
+    "apiVersion": 1,
+    "fileHash": "sha256-f71d2575659f8b60cd4ecc14ce2cad435142b02757344d0f46855ba235a926e6",
+    "hash": "f71d2575659f8b60cd4ecc14ce2cad435142b02757344d0f46855ba235a926e6"
+  },
+  {
+    "name": "Yeliseyup | Patronspor",
+    "internalName": "PatronSporProvider",
+    "description": "PatronSpor — Canlı Maçlar ve 7/24 Spor Kanalları",
+    "version": 2,
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "language": "tr",
+    "status": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/PatronSporProvider_yeni.cs3",
+    "fileSize": 22633,
+    "apiVersion": 1,
+    "fileHash": "sha256-58d17a2afdaf9ece5fc19a62748e0cde457d76c54dadf6ca0afab10c661e6442",
+    "hash": "58d17a2afdaf9ece5fc19a62748e0cde457d76c54dadf6ca0afab10c661e6442"
+  },
+  {
+    "name": "Yeliseyup | SelçukSporİzle",
+    "internalName": "SelcukSporIzleProvider",
+    "description": "SelçukSporİzle — Canlı Maç ve 7/24 Spor Kanalları",
+    "version": 1,
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "language": "tr",
+    "status": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SelcukSporIzleProvider_yeni.cs3",
+    "fileSize": 23963,
+    "apiVersion": 1,
+    "fileHash": "sha256-e53bcf3454b81e2b30daa84fa1699846dd600c2743798e9dde32da189be987ef",
+    "hash": "e53bcf3454b81e2b30daa84fa1699846dd600c2743798e9dde32da189be987ef"
+  },
+  {
+    "name": "Yeliseyup | Sinewix",
+    "internalName": "SinewixProvider",
+    "description": "SineWix - Full HD Film ve Dizi Platformu",
+    "version": 5,
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "language": "tr",
+    "status": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SinewixProvider_yeni.cs3",
+    "fileSize": 30734,
+    "apiVersion": 1,
+    "fileHash": "sha256-bbfbd96061079bf6b0afa5f4f1d54e9efbf706ade33e8c17fff4e323ffde91e2",
+    "hash": "bbfbd96061079bf6b0afa5f4f1d54e9efbf706ade33e8c17fff4e323ffde91e2"
+  },
+  {
+    "name": "Yeliseyup | YabanciDizi",
+    "internalName": "YabanciDiziProvider",
+    "description": "YabanciDizi - Yabancı Dizi ve Film İzle",
+    "version": 1,
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "language": "tr",
+    "status": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YabanciDiziProvider_yeni.cs3",
+    "fileSize": 35000,
+    "apiVersion": 1,
+    "fileHash": "sha256-7b95c1be1d7585a7ce0bdd12fa9d3e41c1a0b8f2fe6ef87a1ad6feb0f674286d",
+    "hash": "7b95c1be1d7585a7ce0bdd12fa9d3e41c1a0b8f2fe6ef87a1ad6feb0f674286d"
+  },
+  {
+    "name": "Yeliseyup | DiziGom",
+    "internalName": "DiziGomProvider",
+    "description": "DiziGom - Yabancı Dizi, Anime ve Film İzle",
+    "version": 4,
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "language": "tr",
+    "status": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziGomProvider_yeni.cs3",
+    "fileSize": 25123,
+    "apiVersion": 1,
+    "fileHash": "sha256-86c271d3a7e846e305b95c4ce83dbc5a1d4ca062848f4b6b58e110905d701236",
+    "hash": "86c271d3a7e846e305b95c4ce83dbc5a1d4ca062848f4b6b58e110905d701236"
+  },
+  {
+    "name": "Yeliseyup | Dizipod",
+    "internalName": "DizipodProvider",
+    "description": "Dizipod - Dizi ve Film İzle",
+    "version": 1,
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "language": "tr",
+    "status": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DizipodProvider_yeni.cs3",
+    "fileSize": 27102,
+    "apiVersion": 1,
+    "fileHash": "sha256-15a4dd73b0637f71c1fcc46f90bf6a989fed39f937147f72a1bd2d890b15076c",
+    "hash": "15a4dd73b0637f71c1fcc46f90bf6a989fed39f937147f72a1bd2d890b15076c"
+  },
+  {
+    "name": "Yeliseyup | WebteIzle",
+    "internalName": "WebteIzleProvider",
+    "description": "WebteIzle - Yüksek Kaliteli Film Arşivi",
+    "version": 8,
+    "tvTypes": [
+      "Movie"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "language": "tr",
+    "status": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WebteIzleProvider_yeni.cs3",
+    "fileSize": 27495,
+    "apiVersion": 1,
+    "fileHash": "sha256-ce9b571fad74a2d02682cef918e45434b6015fe68c9ac8ae81641a0e85646f33",
+    "hash": "ce9b571fad74a2d02682cef918e45434b6015fe68c9ac8ae81641a0e85646f33"
+  },
+  {
+    "name": "Yeliseyup | HDFilmİzle",
+    "internalName": "HDFilmIzleProvider",
+    "description": "HDFilmİzle - HD Film ve Dizi İzle",
+    "version": 1,
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "language": "tr",
+    "status": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmIzleProvider_yeni.cs3",
+    "fileSize": 39021,
+    "apiVersion": 1,
+    "fileHash": "sha256-9701f781fbd0c117a58cb7c309393353fed619468289487971072a99144560df",
+    "hash": "9701f781fbd0c117a58cb7c309393353fed619468289487971072a99144560df"
+  },
+  {
+    "name": "Yeliseyup | RareFilmm",
+    "internalName": "RareFilmmProvider",
+    "description": "RareFilmm — The Cave of Forgotten & Rare Films",
+    "version": 5,
+    "tvTypes": [
+      "Movie"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "language": "tr",
+    "status": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RareFilmmProvider_yeni.cs3",
+    "fileSize": 18265,
+    "apiVersion": 1,
+    "fileHash": "sha256-d573168c321a4ed834348e35e1baf6a7f8b94cfedeec9aad74beae963cad464c",
+    "hash": "d573168c321a4ed834348e35e1baf6a7f8b94cfedeec9aad74beae963cad464c"
+  },
+  {
+    "name": "Yeliseyup | KultFilmler",
+    "internalName": "KultFilmlerProvider",
+    "description": "Kült Filmler - IMDb Yüksek Puanlı Filmler",
+    "version": 4,
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "language": "tr",
+    "status": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KultFilmlerProvider_yeni.cs3",
+    "fileSize": 29113,
+    "apiVersion": 1,
+    "fileHash": "sha256-b3ff55d40dad828803d563ac00b8b92794b4c5ca919187e1d572b474e6f2b505",
+    "hash": "b3ff55d40dad828803d563ac00b8b92794b4c5ca919187e1d572b474e6f2b505"
+  },
+  {
+    "name": "Yeliseyup | BelgeselX",
+    "internalName": "BelgeselXProvider",
+    "description": "BelgeselX - Türkçe Dublajlı Belgesel Arşivi",
+    "version": 5,
+    "tvTypes": [
+      "Documentary"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "language": "tr",
+    "status": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BelgeselXProvider_yeni.cs3",
+    "fileSize": 30998,
+    "apiVersion": 1,
+    "fileHash": "sha256-53e2c7a67ac2eb25154d2bc00fded219aa84324f8f925ae6807ed963c28171cf",
+    "hash": "53e2c7a67ac2eb25154d2bc00fded219aa84324f8f925ae6807ed963c28171cf"
   }
 ]
