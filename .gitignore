@@ -2,3 +2,16 @@ tmp/
 plugins_yedek/
 plugins.json.bak
 tmp/
+
+# Bagimsizlastirma calisma dosyalari
+bagimsiz/
+bagimsiz_wio/
+plugins_yedek_bigbull/
+tmp_v40/
+tmp_wio/
+tmp_wio2/
+tmp_work/
+tmp_work_*/
+server.log
+bagimsizlastir_bigbull.sh
+bagimsizlastir_wio.sh
