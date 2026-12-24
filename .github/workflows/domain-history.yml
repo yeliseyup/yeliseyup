@@ -19,12 +19,6 @@ jobs:
       - name: Domain history calistir
         run: python3 .github/scripts/domain_history.py
 
-      - name: Telegram bildirimi
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python3 .github/scripts/telegram_notify.py
-        continue-on-error: true
 
       - name: Degisiklikleri commit et
         run: |
