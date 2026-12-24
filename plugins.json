@@ -2529,7 +2529,7 @@
       "Yeliseyup"
     ],
     "description": "Cizgifilmizle.info çizgi film arşivi",
-    "fileSize": 107191,
+    "fileSize": 107203,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "language": "tr",
     "tvTypes": [
@@ -2539,8 +2539,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-a424d44a09905a8a6a12fc76b55b0089eea15f6c68b9684765c1795416b5c856",
-    "hash": "a424d44a09905a8a6a12fc76b55b0089eea15f6c68b9684765c1795416b5c856"
+    "fileHash": "sha256-65b85c480b08a5061bd47026fd9561d3ec7bee2bfc7d40da6c6b305925833c92",
+    "hash": "65b85c480b08a5061bd47026fd9561d3ec7bee2bfc7d40da6c6b305925833c92"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/IzleOyna_yeni.cs3",
@@ -2552,7 +2552,7 @@
       "Yeliseyup"
     ],
     "description": "IzleOyna çizgi film kaynağı",
-    "fileSize": 102968,
+    "fileSize": 102954,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "language": "tr",
     "tvTypes": [
@@ -2562,8 +2562,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-3031ab8b89348478ef34d735ddeab8675a615ab128f99a3b9ba19b2ed7b0c804",
-    "hash": "3031ab8b89348478ef34d735ddeab8675a615ab128f99a3b9ba19b2ed7b0c804"
+    "fileHash": "sha256-8661cb65aa7a17a86a48db53829db194550b0a06e5db26675db7627263b1bc41",
+    "hash": "8661cb65aa7a17a86a48db53829db194550b0a06e5db26675db7627263b1bc41"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DomatesTV_yeni.cs3",
