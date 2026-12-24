@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-24T15:26:44.059889+00:00",
+  "lastChecked": "2026-12-24T15:28:54.339335+00:00",
   "changes": [
     {
       "checkedAt": "2026-12-20T15:57:16.107915+00:00",
@@ -11303,6 +11303,32 @@
         "odnoklassniki.ru",
         "photos.google.com",
         "video-downloads"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-24T15:28:54.339335+00:00",
+      "plugin": "Yeliseyup | HDFilmCehennemi",
+      "added": [
+        "api.wecollege.net",
+        "db.wecollege.net",
+        "dygvideo.dygdigital.com",
+        "image.tmdb.org",
+        "my.mail.ru",
+        "ok.ru",
+        "opensubtitles-v3.strem.io",
+        "pixeldrain.com",
+        "pl.vixolity.com",
+        "playerx.info",
+        "rapidrame.com",
+        "subtitles.vidy.st",
+        "video.sibnet.ru",
+        "videopark.top",
+        "vidmoly.biz",
+        "vk.com",
+        "www.dailymotion.com",
+        "www.hdfilmcehennemi.is",
+        "www.vidy.st"
       ],
       "removed": []
     }
