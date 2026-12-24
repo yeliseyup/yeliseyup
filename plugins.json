@@ -2693,7 +2693,7 @@
   {
     "name": "Yeliseyup Kontrol Paneli",
     "internalName": "YeliseyupControlPanel",
-    "version": 10,
+    "version": 11,
     "description": "Yeliseyup Kontrol Paneli - Tum eklentileri tek ekranda yonet",
     "authors": [
       "Yeliseyup"
@@ -2706,8 +2706,8 @@
     ],
     "language": "tr",
     "status": 1,
-    "fileSize": 30359,
-    "fileHash": "sha256-6787b6330b2f8d8f9989b01b49084a506ceb299d2784ed9b3856cacf45051646",
+    "fileSize": 30828,
+    "fileHash": "sha256-c0e8326e47e91d10e1b3e716bf6878fbc1cb6affdaa0fa54e1fe5d425a8bcc43",
     "apiVersion": 1
   },
   {
