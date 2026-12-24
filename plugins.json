@@ -2670,10 +2670,10 @@
     ],
     "language": "tr",
     "status": 1,
-    "fileSize": 2444996,
-    "fileHash": "sha256-57ed23c0961af1fb225f6bcf3e9fc187409a3008302511ed55ea721e4abe45fa",
+    "fileSize": 2442799,
+    "fileHash": "sha256-2973990ef5bc7241fcf80157d2b256be97072fdb49fad4cabde2d8db7c644229",
     "apiVersion": 1,
-    "hash": "57ed23c0961af1fb225f6bcf3e9fc187409a3008302511ed55ea721e4abe45fa"
+    "hash": "2973990ef5bc7241fcf80157d2b256be97072fdb49fad4cabde2d8db7c644229"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SeyirTURK_yeni.cs3",
