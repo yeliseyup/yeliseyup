@@ -13,5 +13,7 @@ tmp_wio2/
 tmp_work/
 tmp_work_*/
 server.log
-bagimsizlastir_bigbull.sh
-bagimsizlastir_wio.sh
+
+# Kok dizindeki gecici kopyalar
+/bagimsizlastir_bigbull.sh
+/bagimsizlastir_wio.sh
