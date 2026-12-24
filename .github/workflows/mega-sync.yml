@@ -6,7 +6,7 @@ on:
     paths:
       - 'plugins.json'
       - 'sources.json'
-      - 'plugins/**'
+      - 'plugins/WioSpor/WioSpor.cs3'
       - '.github/scripts/**'
       - '.github/workflows/mega-sync.yml'
   workflow_dispatch:
