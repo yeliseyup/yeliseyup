@@ -43,7 +43,6 @@ jobs:
             git fetch origin builds
             git reset --hard origin/builds
             python .github/scripts/mega_sync.py
-            python .github/scripts/rebrand_wiospor_package.py
             python .github/scripts/independence_check.py
             git add plugins.json sources.json plugins/ .github/data/
             if git diff --cached --quiet; then
