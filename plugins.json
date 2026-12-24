@@ -1265,28 +1265,6 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-6bdad61fbd0b44e38d334552d02361d83e81088d60350ec1c21dfaeb095da61d",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 278738,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "TvSeries",
-      "Movie"
-    ],
-    "version": 29,
-    "internalName": "InatTV",
-    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/InatTV_yeni.cs3",
-    "name": "Yeliseyup | InatTV",
-    "hash": "6bdad61fbd0b44e38d334552d02361d83e81088d60350ec1c21dfaeb095da61d"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "fileHash": "sha256-1280539d792e207521ab01973432c42c852cccc87baa25c4f8063d991e11b562",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
