@@ -2865,10 +2865,10 @@
     "sourceRepos": [
       "DPI & DoH Korumalı (Özel Süper Sağlayıcı)"
     ],
-    "fileSize": 50904,
-    "fileHash": "sha256-efa3971d595cea6a442358b24bf73933daee5ea0e7a8fa6afbe48d642967b770",
+    "fileSize": 50917,
+    "fileHash": "sha256-b7c1afa56454eef2030ffd695b0552ccf62f5831d0ecc8bdd358d026dbbe8c27",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/LiveIptvProvider/LiveIptvProvider.cs3",
-    "hash": "efa3971d595cea6a442358b24bf73933daee5ea0e7a8fa6afbe48d642967b770"
+    "hash": "b7c1afa56454eef2030ffd695b0552ccf62f5831d0ecc8bdd358d026dbbe8c27"
   },
   {
     "name": "Yeliseyup | FilmDiziProvider",
@@ -2893,9 +2893,9 @@
     "sourceRepos": [
       "DPI & DoH Korumalı (Özel Süper Sağlayıcı)"
     ],
-    "fileSize": 43666,
-    "fileHash": "sha256-8e5d88b2be8d98a2273ae538627ea06b3484960340a2721bc03015c77c5a298d",
+    "fileSize": 43700,
+    "fileHash": "sha256-739ceddf4e0dbe5387ecc4bcac8bc5560965d890757013cb9228df3f365f9ca1",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmDiziProvider/FilmDiziProvider.cs3",
-    "hash": "8e5d88b2be8d98a2273ae538627ea06b3484960340a2721bc03015c77c5a298d"
+    "hash": "739ceddf4e0dbe5387ecc4bcac8bc5560965d890757013cb9228df3f365f9ca1"
   }
 ]
