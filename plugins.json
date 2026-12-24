@@ -2499,7 +2499,7 @@
   {
     "name": "Yeliseyup | LightArşiv",
     "internalName": "LightFlix",
-    "pluginClassName": "dev.wiojelt.lightflix.LightFlixPlugin",
+    "pluginClassName": "com.yeliseyup.lightflix.LightFlixPlugin",
     "version": 4,
     "status": 1,
     "fileSize": 141226,
@@ -2610,7 +2610,7 @@
   {
     "name": "Yeliseyup | MienArşiv",
     "internalName": "VionTV",
-    "pluginClassName": "dev.wiojelt.viontv.VionTVPlugin",
+    "pluginClassName": "com.yeliseyup.viontv.VionTVPlugin",
     "version": 12,
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/VionTV_yeni.cs3",
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
