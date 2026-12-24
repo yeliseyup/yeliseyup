@@ -2737,27 +2737,6 @@
     "name": "Yeliseyup | Sinefy"
   },
   {
-    "name": "Yeliseyup | Spor",
-    "internalName": "WioSpor",
-    "version": 79,
-    "description": "Yeliseyup Spor Merkezi · Canlı spor ve TV kanalları.",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WioSpor/WioSpor.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "tvTypes": [
-      "Live"
-    ],
-    "language": "tr",
-    "status": 1,
-    "fileSize": 727657,
-    "fileHash": "sha256-f83d9db3472a967ae9974a254de7f1934731ff5a98934cbb5aa8c07651c19ae7",
-    "apiVersion": 1,
-    "hash": "7ee1724d63a76c4a4aea4e1b0924b913dc7ac79997abf5f8e9429a8bbfe79d3d"
-  },
-  {
     "name": "Yeliseyup | HDFilmIzle",
     "internalName": "HDFilmIzle",
     "version": 14,
