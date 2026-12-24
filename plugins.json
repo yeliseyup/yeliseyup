@@ -1,10 +1,10 @@
 [
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-5ca63742433b9b1a6f37d5fd2624fdbbf64ccbe0dac3622e14fdef28dfd36339",
+    "fileHash": "sha256-d88a94d0dfc04139453983506778fb2c112cbfa2edc8987c599303a5de595317",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 199450,
+    "fileSize": 199634,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -13,18 +13,19 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 11,
+    "version": 12,
     "internalName": "ATV",
     "description": "Güncel ve klasik ATV dizileri.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ATV_yeni.cs3",
-    "name": "Yeliseyup | ATV"
+    "name": "Yeliseyup | ATV",
+    "hash": "d88a94d0dfc04139453983506778fb2c112cbfa2edc8987c599303a5de595317"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-628fe1e675e0dabfd88e01cebf7398803d39ae45b98406c3e432cd345f0cc34e",
+    "fileHash": "sha256-286f83eda22761897c1ec93c909663620a1cc7e4c5b8170036bc5b3c2cc0fe27",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 196620,
+    "fileSize": 196832,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -34,18 +35,19 @@
       "AsianDrama",
       "Movie"
     ],
-    "version": 11,
+    "version": 12,
     "internalName": "AsyaFilmIzle",
     "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AsyaFilmIzle_yeni.cs3",
-    "name": "Yeliseyup | AsyaFilmIzle"
+    "name": "Yeliseyup | AsyaFilmIzle",
+    "hash": "286f83eda22761897c1ec93c909663620a1cc7e4c5b8170036bc5b3c2cc0fe27"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-54017c80db3d6f416024caf1a5ef16b383888868b3465b048442cf7d85631c9a",
+    "fileHash": "sha256-af9a4d6ed61bdafa6d647fa7a66939b67a45b07519c464be48ade09a2a4ff1d1",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 202989,
+    "fileSize": 203269,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -54,18 +56,19 @@
     "tvTypes": [
       "AsianDrama"
     ],
-    "version": 11,
+    "version": 12,
     "internalName": "AsyaMax",
     "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AsyaMax_yeni.cs3",
-    "name": "Yeliseyup | AsyaMax"
+    "name": "Yeliseyup | AsyaMax",
+    "hash": "af9a4d6ed61bdafa6d647fa7a66939b67a45b07519c464be48ade09a2a4ff1d1"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-2adf5866f7ce71f7fd6855fd92ec783fa37405b1107879d8f549495880795453",
+    "fileHash": "sha256-16b3a054a688c870dcdfe0508deb97f87bba8cd6d3e67638dce835f45825389e",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 203229,
+    "fileSize": 203504,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -74,18 +77,19 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 9,
+    "version": 10,
     "internalName": "BiCaps",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BiCaps_yeni.cs3",
-    "name": "Yeliseyup | BiCaps"
+    "name": "Yeliseyup | BiCaps",
+    "hash": "16b3a054a688c870dcdfe0508deb97f87bba8cd6d3e67638dce835f45825389e"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-cb434493540bfb9cbec7de8e4e80656b6d2eb5b16cb2e911662641ed23c03bbd",
+    "fileHash": "sha256-30913b1ff576a9f1318e3dbe296be07a66ebab1c50ff0088ca66665aabcd5d2c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 199086,
+    "fileSize": 199591,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -94,18 +98,19 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 11,
+    "version": 12,
     "internalName": "BuzFilmizle3",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BuzFilmizle3_yeni.cs3",
-    "name": "Yeliseyup | BuzFilmizle3"
+    "name": "Yeliseyup | BuzFilmizle3",
+    "hash": "30913b1ff576a9f1318e3dbe296be07a66ebab1c50ff0088ca66665aabcd5d2c"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-6a44c96f361d010c47d10351edaad91348be5df136a1ef316e2475eb2223a9d0",
+    "fileHash": "sha256-f20b58bd9d7bac021f31d91a65ea25274a71c0141f8b1d4f7cb201860f5a2836",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 203858,
+    "fileSize": 204423,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -114,18 +119,19 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 14,
+    "version": 15,
     "internalName": "CanliDizi",
     "description": "Türkçe altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CanliDizi_yeni.cs3",
-    "name": "Yeliseyup | CanliDizi"
+    "name": "Yeliseyup | CanliDizi",
+    "hash": "f20b58bd9d7bac021f31d91a65ea25274a71c0141f8b1d4f7cb201860f5a2836"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-b0d564b29f94e5f7b6a1c67adc504c17dd597cd432650240055b13bec46f27b2",
+    "fileHash": "sha256-e45c869df12eb2a4dfd54a3e9c9e2cead1049bb7820acd4cdc4cc825d9e58889",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 323845,
+    "fileSize": 324088,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -134,18 +140,19 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 38,
+    "version": 39,
     "internalName": "CanliTV",
     "description": "Türkiye canlı TV kanalları.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CanliTV_yeni.cs3",
-    "name": "Yeliseyup | CanliTV"
+    "name": "Yeliseyup | CanliTV",
+    "hash": "e45c869df12eb2a4dfd54a3e9c9e2cead1049bb7820acd4cdc4cc825d9e58889"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-94717a220acc799e82078d2f55720b178648a7c14941fcd000671e00eb42e9b4",
+    "fileHash": "sha256-2558c6147f46894dbc07b753b4a4b2bb4ce7b5955dfa9c2baa6ea16c8ea21ba8",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 222330,
+    "fileSize": 222936,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -155,19 +162,19 @@
       "Cartoon",
       "Anime"
     ],
-    "version": 14,
+    "version": 15,
     "internalName": "CizgiVeDizi",
     "description": "Türkçe çizgi dizi, anime ve film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CizgiVeDizi_yeni.cs3",
     "name": "Yeliseyup | CizgiVeDizi",
-    "hash": "597fbd7e6c2b2ce4d38968ff3b30866cc8e47279676b14688ef63ec874275c5e"
+    "hash": "2558c6147f46894dbc07b753b4a4b2bb4ce7b5955dfa9c2baa6ea16c8ea21ba8"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-bcb5526f32ad52c5df97fc7f58c51744db8a9eb69c3e29ca3595e1659f8e049f",
+    "fileHash": "sha256-1d15ccb994693f8665401c678603cc59e7b1adf092161b81942370966b2613ff",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 196914,
+    "fileSize": 197049,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -177,81 +184,19 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 10,
+    "version": 11,
     "internalName": "DDiziBox",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DDiziBox_yeni.cs3",
-    "name": "Yeliseyup | DDiziBox"
+    "name": "Yeliseyup | DDiziBox",
+    "hash": "1d15ccb994693f8665401c678603cc59e7b1adf092161b81942370966b2613ff"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-8e0e0e908ac72d707d2fe58dfe2f9252e7bc08787bbab9855a39a17c6175b916",
+    "fileHash": "sha256-e5bb4bec6472d6c840f46619e2427aaa60ec9d7bc71ee3bb7f9679bc07073619",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 196631,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "TvSeries"
-    ],
-    "version": 15,
-    "internalName": "DDizimag",
-    "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DDizimag_yeni.cs3",
-    "name": "Yeliseyup | DDizimag"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-736d8b4d7d8147ba962db4d5579b6f6cf767f9a7d4394bfb24a41db2f473318b",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 199351,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "Documentary",
-      "TvSeries"
-    ],
-    "version": 17,
-    "internalName": "DMAX",
-    "description": "DMAX belgesel ve program arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DMAX_yeni.cs3",
-    "name": "Yeliseyup | Dmax",
-    "hash": "98fd0e49f8a1cfac184cc88d54d31c910a0b25d903f6a9aa357580d7d5dbcd1b"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-2e0f2f485ef7c83899027ddadc2500a67f067498d32d6d372b84545054e6520f",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 209229,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "TvSeries"
-    ],
-    "version": 18,
-    "internalName": "Ddizi",
-    "description": "Yerli dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Ddizi_yeni.cs3",
-    "name": "Yeliseyup | DDizi",
-    "hash": "d61c9ec1a1c617630d2d53772b40dc556614cbdf6ab8b05164d35630e2ef03fc"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-8a9a6ffb88764b5c24958a3b40d25930175bc68fa74ad9f844c2f22656871608",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 206556,
+    "fileSize": 196833,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -261,17 +206,40 @@
       "TvSeries"
     ],
     "version": 16,
-    "internalName": "DiziAbi",
+    "internalName": "DDizimag",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziAbi_yeni.cs3",
-    "name": "Yeliseyup | DiziAbi"
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DDizimag_yeni.cs3",
+    "name": "Yeliseyup | DDizimag",
+    "hash": "e5bb4bec6472d6c840f46619e2427aaa60ec9d7bc71ee3bb7f9679bc07073619"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-51e646f47ab75cc034779218ad848af4d222de3ff8e11aab226c71e7c82483bf",
+    "fileHash": "sha256-96617e7d95d9de67d287cecac6abc8b96bbd0fb375fc964ba2b993667cac2f7a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 213977,
+    "fileSize": 199266,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Documentary",
+      "TvSeries"
+    ],
+    "version": 18,
+    "internalName": "DMAX",
+    "description": "DMAX belgesel ve program arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DMAX_yeni.cs3",
+    "name": "Yeliseyup | Dmax",
+    "hash": "96617e7d95d9de67d287cecac6abc8b96bbd0fb375fc964ba2b993667cac2f7a"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-5f8ec6b33d4ca1393844c9c288e954422137bcbf4299b8d353c3e421d295829e",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 209749,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -280,18 +248,61 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 7,
+    "version": 19,
+    "internalName": "Ddizi",
+    "description": "Yerli dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Ddizi_yeni.cs3",
+    "name": "Yeliseyup | DDizi",
+    "hash": "5f8ec6b33d4ca1393844c9c288e954422137bcbf4299b8d353c3e421d295829e"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-863bfa1b4f095b4094a3d74e026adcbd5aa20d4d335f76d79faf84607741e409",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 206593,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "version": 17,
+    "internalName": "DiziAbi",
+    "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziAbi_yeni.cs3",
+    "name": "Yeliseyup | DiziAbi",
+    "hash": "863bfa1b4f095b4094a3d74e026adcbd5aa20d4d335f76d79faf84607741e409"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-f275ad0b1874805a4d6197677dc37e318cc8563da299b880586a6a4f727e2f20",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 214066,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "version": 8,
     "internalName": "DiziBak",
     "description": "Türkçe altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziBak_yeni.cs3",
-    "name": "Yeliseyup | DiziBak"
+    "name": "Yeliseyup | DiziBak",
+    "hash": "f275ad0b1874805a4d6197677dc37e318cc8563da299b880586a6a4f727e2f20"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-edce903cffe2b43a937df2d8451d8d912edac101c1988383128a9c7367094295",
+    "fileHash": "sha256-eacd46f53eb45ce57f8de24fb88fcea0bba6e15566a2c4573db2ffb8cfb1bdfb",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 204275,
+    "fileSize": 204315,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -301,18 +312,19 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 15,
+    "version": 16,
     "internalName": "DiziBal",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziBal_yeni.cs3",
-    "name": "Yeliseyup | DiziBal"
+    "name": "Yeliseyup | DiziBal",
+    "hash": "eacd46f53eb45ce57f8de24fb88fcea0bba6e15566a2c4573db2ffb8cfb1bdfb"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-c98aae3004a22538602e50e2df3f0469eb5a731b0fa77f21f9b6280abab4f2b0",
+    "fileHash": "sha256-d922e145be25b9347a7ab309fd6f259deb76238b14ef6aa47e9126a11cd4d0d3",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 203967,
+    "fileSize": 204168,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -322,19 +334,19 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 10,
+    "version": 11,
     "internalName": "DiziBol",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziBol_yeni.cs3",
     "name": "Yeliseyup | DiziBol",
-    "hash": "c385b038f643561560aa957de1a563bbdb399f44b6ce6202f2785c0ee964c8c9"
+    "hash": "d922e145be25b9347a7ab309fd6f259deb76238b14ef6aa47e9126a11cd4d0d3"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-d8dc2126e54234efd2a39d48061b82c6b1d23aeca9cbaa4799658cae397c6997",
+    "fileHash": "sha256-12875df7856b770087fa06b322935d397458711bbe23537b93fa716eeeb79a08",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 223224,
+    "fileSize": 223296,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -343,18 +355,19 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 26,
+    "version": 27,
     "internalName": "DiziCaN",
     "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziCaN_yeni.cs3",
-    "name": "Yeliseyup | DiziCaN"
+    "name": "Yeliseyup | DiziCaN",
+    "hash": "12875df7856b770087fa06b322935d397458711bbe23537b93fa716eeeb79a08"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-9246c2250736e3c5d6a611a046f2385cb3a9141b1274fe6ae3eced645283f8b2",
+    "fileHash": "sha256-632d858f95f72c87198003110a9c2b8b3932a469e5445e883fd5288cc7942f38",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 208734,
+    "fileSize": 208794,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -365,18 +378,19 @@
       "Movie",
       "Anime"
     ],
-    "version": 15,
+    "version": 16,
     "internalName": "DiziCehennemi",
     "description": "Türkçe film, dizi ve anime arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziCehennemi_yeni.cs3",
-    "name": "Yeliseyup | DiziCehennemi"
+    "name": "Yeliseyup | DiziCehennemi",
+    "hash": "632d858f95f72c87198003110a9c2b8b3932a469e5445e883fd5288cc7942f38"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-142fa505c743e99d6841801fffff59db2ba0496003ee852eaca8f55ee2477253",
+    "fileHash": "sha256-c6d89b0dabf9fd1cfca40cacee284785a539dffbcbf4824d65a2923b83539603",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 199903,
+    "fileSize": 199946,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -385,18 +399,19 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 14,
+    "version": 15,
     "internalName": "DiziDad",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziDad_yeni.cs3",
-    "name": "Yeliseyup | DiziDad"
+    "name": "Yeliseyup | DiziDad",
+    "hash": "c6d89b0dabf9fd1cfca40cacee284785a539dffbcbf4824d65a2923b83539603"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-ea019446caf32c11e8c09ed699cbdbe84bd8ce9737d25e511d75faee9b6c6ce1",
+    "fileHash": "sha256-dea9b105d6c9e9962c33662f31e2581134fc1d99128d42eb77dff677d9fd62bb",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 210209,
+    "fileSize": 210181,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -406,18 +421,19 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 17,
+    "version": 18,
     "internalName": "DiziFilmIzle",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziFilmIzle_yeni.cs3",
-    "name": "Yeliseyup | DiziFilmIzle"
+    "name": "Yeliseyup | DiziFilmIzle",
+    "hash": "dea9b105d6c9e9962c33662f31e2581134fc1d99128d42eb77dff677d9fd62bb"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-2ba35b0f979565d95db6273583f3d9ca5e624160580b6867184a4ecb562882b9",
+    "fileHash": "sha256-6497dd38b73a94368e3df4766cbf520a96f4ecdd245044c5490d7098d89ca60c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 204153,
+    "fileSize": 204401,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -427,204 +443,19 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 29,
+    "version": 30,
     "internalName": "DiziLife",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziLife_yeni.cs3",
-    "name": "Yeliseyup | DiziLife"
+    "name": "Yeliseyup | DiziLife",
+    "hash": "6497dd38b73a94368e3df4766cbf520a96f4ecdd245044c5490d7098d89ca60c"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-66178bbea7fd0d080cebd74b1c5ffcaacd967dc9598f8ba76b3036c5c5c136ba",
+    "fileHash": "sha256-b8749b21b8d0b13c96b24fdca5b1c90bd5c7c98979d397c279b4fb9cfa818b35",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 201371,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "TvSeries"
-    ],
-    "version": 20,
-    "internalName": "DiziMom",
-    "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziMom_yeni.cs3",
-    "name": "Yeliseyup | DiziMom",
-    "hash": "b9077ce04fb6e96733117dc145707c27211966df3a21a8f59e307aae354f918a"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-f56312b84d5d17e83f87fa3d3ac0ab5ef5ce946ba6ae83d70db9d19ab2800a70",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 225813,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "TvSeries",
-      "Movie"
-    ],
-    "version": 40,
-    "internalName": "DiziPal",
-    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziPal_yeni.cs3",
-    "name": "Yeliseyup | DiziPal"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-8fdaf0be395f21f37aa13cc2b8217c8e4edc016b53a06da33c40a581882959c9",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 215390,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "TvSeries",
-      "Movie"
-    ],
-    "version": 19,
-    "internalName": "DiziPod",
-    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziPod_yeni.cs3",
-    "name": "Yeliseyup | DiziPod"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-08555215ab37cf7a90ce1186c46709439ca0f3347018bcc6f0d81320dec7b340",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 206730,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "TvSeries"
-    ],
-    "version": 14,
-    "internalName": "DiziRoll",
-    "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziRoll_yeni.cs3",
-    "name": "Yeliseyup | DiziRoll"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-a3c782f62e42f2067b09ff501b95a9f2b242c2b784b35f87e085a501ad557c64",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 204574,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 8,
-    "internalName": "DiziSol",
-    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziSol_yeni.cs3",
-    "name": "Yeliseyup | DiziSol"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-ea205f6a074bb195cdd66aad97a084c948184407ccff8aae7883b881da0c025c",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 198003,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "TvSeries"
-    ],
-    "version": 19,
-    "internalName": "DiziYou",
-    "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziYou_yeni.cs3",
-    "name": "Yeliseyup | DiziYou",
-    "hash": "990f7b1dc8e0c2ddc2c561aa4808fc7dbd35c661caf4a3a739e18cb4e1a93f60"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-e35a751fa03778f81be66391982a4c8db8747fff86a546cd94ff8d84ebde520e",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 206010,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "AsianDrama"
-    ],
-    "version": 20,
-    "internalName": "Diziasia",
-    "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Diziasia_yeni.cs3",
-    "name": "Yeliseyup | Diziasia"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-d49bf0d70c67b289ce4ba25d52cadb8cf9155df4f91288887cec9671a487abb7",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 193214,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "Movie"
-    ],
-    "version": 17,
-    "internalName": "Dizibaba",
-    "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizibaba_yeni.cs3",
-    "name": "Yeliseyup | Dizibaba"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-b8c4688a1ce5cb6db5753806090e83b2d778bb0cbcb0c6e511774a2e5932c3b3",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 205790,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "TvSeries"
-    ],
-    "version": 25,
-    "internalName": "Dizibox",
-    "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizibox_yeni.cs3",
-    "name": "Yeliseyup | DiziBox",
-    "hash": "d0b24eaecf272b269ca2c062f82ffb3e4fbb13c0c07b672a8f2b2b79715f2ebb"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-bb0dabb06bf97ba8cc251da1b3007011c8c707cf723bac4189981e5e67e18596",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 200080,
+    "fileSize": 201214,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -634,58 +465,62 @@
       "TvSeries"
     ],
     "version": 21,
-    "internalName": "DiziboxIzle",
-    "description": "Türkçe altyazılı yabancı dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziboxIzle_yeni.cs3",
-    "name": "Yeliseyup | DiziboxIzle"
+    "internalName": "DiziMom",
+    "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziMom_yeni.cs3",
+    "name": "Yeliseyup | DiziMom",
+    "hash": "b8749b21b8d0b13c96b24fdca5b1c90bd5c7c98979d397c279b4fb9cfa818b35"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-86d36d6b2cc92ac507a41c6ead0c9df1e1ddbf3415ee30cb929346092bad1fbb",
+    "fileHash": "sha256-ed69152471b9843435b9a2dad5c2e876cf398ad25b819ee8318f1f72f70b1a99",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 218654,
+    "fileSize": 226035,
     "status": 1,
     "language": "tr",
     "authors": [
       "Yeliseyup"
     ],
     "tvTypes": [
-      "TvSeries"
+      "TvSeries",
+      "Movie"
     ],
-    "version": 22,
-    "internalName": "Dizifon",
-    "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizifon_yeni.cs3",
-    "name": "Yeliseyup | Dizifon"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-22a0d93351f3c5314d69676ad06beb5a5ff91c408cf4457b14f10588ebd08c84",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 205498,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 16,
-    "internalName": "Dizigom",
+    "version": 41,
+    "internalName": "DiziPal",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizigom_yeni.cs3",
-    "name": "Yeliseyup | Dizigom"
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziPal_yeni.cs3",
+    "name": "Yeliseyup | DiziPal",
+    "hash": "ed69152471b9843435b9a2dad5c2e876cf398ad25b819ee8318f1f72f70b1a99"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-416b026a55f53c773a88b083906f1741e50d4fe1b7b7f35bebeb8095aef149bd",
+    "fileHash": "sha256-a50961516f1960f243642d18a1f5ba91955df3cbeb1b80142ceb6d2f5067f8ef",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 198158,
+    "fileSize": 215538,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 20,
+    "internalName": "DiziPod",
+    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziPod_yeni.cs3",
+    "name": "Yeliseyup | DiziPod",
+    "hash": "a50961516f1960f243642d18a1f5ba91955df3cbeb1b80142ceb6d2f5067f8ef"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-a5b3ede3630f6e6a40c15b75152d7633353fad4a003b571824d6c5edb4aa8974",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 206808,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -694,120 +529,19 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 14,
-    "internalName": "Diziizle",
-    "description": "Türkçe altyazılı yabancı dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Diziizle_yeni.cs3",
-    "name": "Yeliseyup | Diziizle"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-dfac0078512b1ac827f55d9a8f7df80cfce24949e2f6c9516e4b1883cc2af43d",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 199031,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "TvSeries"
-    ],
-    "version": 16,
-    "internalName": "Dizilab",
+    "version": 15,
+    "internalName": "DiziRoll",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizilab_yeni.cs3",
-    "name": "Yeliseyup | Dizilab"
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziRoll_yeni.cs3",
+    "name": "Yeliseyup | DiziRoll",
+    "hash": "a5b3ede3630f6e6a40c15b75152d7633353fad4a003b571824d6c5edb4aa8974"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-469407eb531a92214df7c6f12f19750b5148d4043a218873d02ede849bc46dcb",
+    "fileHash": "sha256-31ff9030db302040293734b3550752e06d0b9af21ce649a1a84043a4cc512015",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 213296,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "TvSeries"
-    ],
-    "version": 28,
-    "internalName": "Dizilla",
-    "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizilla_yeni.cs3",
-    "name": "Yeliseyup | Dizilla",
-    "hash": "25eb5161b0d10f052034562729ca5abe5474a1e63b902378be920e4a34497a73"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-9dd78e4f7bacad0775cd0b8d7388d3877a5ff0a65d898d16d2af738eeca6c4e5",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 201538,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "TvSeries"
-    ],
-    "version": 12,
-    "internalName": "Dizimanya",
-    "description": "Türkçe altyazılı yabancı dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizimanya_yeni.cs3",
-    "name": "Yeliseyup | Dizimanya"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-22f03df6f32d6f8612c0df4075bea17161bf533b648a6dbaad3a36d7de3a910c",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 208321,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "TvSeries"
-    ],
-    "version": 16,
-    "internalName": "Dizirella",
-    "description": "Türkçe altyazılı yabancı dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizirella_yeni.cs3",
-    "name": "Yeliseyup | DiziRella",
-    "hash": "b74027f1f77d13c3b22873ce0546691a32e1e45fb45707154f47566228754b55"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-65eb3d5579e939d1e8fb0b8ef2ede2e8db4391a0d9ad3e9d59e063ebd6c362ec",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 215937,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "TvSeries"
-    ],
-    "version": 25,
-    "internalName": "Dizist",
-    "description": "Türkçe altyazılı yabancı dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizist_yeni.cs3",
-    "name": "Yeliseyup | Dizist"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-fc8d963d89b1caf80f6fbbbbdedb8ee44e2adf6fd76aa3cab60db8474e275c44",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 202679,
+    "fileSize": 204635,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -818,17 +552,60 @@
       "TvSeries"
     ],
     "version": 9,
-    "internalName": "FilmBurada",
+    "internalName": "DiziSol",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmBurada_yeni.cs3",
-    "name": "Yeliseyup | FilmBurada"
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziSol_yeni.cs3",
+    "name": "Yeliseyup | DiziSol",
+    "hash": "31ff9030db302040293734b3550752e06d0b9af21ce649a1a84043a4cc512015"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-ea20b3a12213e267ccf3e9b0c940ba91c9d1660f2bb5e068b7c5b3d64d2e8a00",
+    "fileHash": "sha256-ca993496e2a981f46f792e837f1fc859b6f7b7b680a13c5490141dc960c9535c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 192061,
+    "fileSize": 197978,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "version": 20,
+    "internalName": "DiziYou",
+    "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziYou_yeni.cs3",
+    "name": "Yeliseyup | DiziYou",
+    "hash": "ca993496e2a981f46f792e837f1fc859b6f7b7b680a13c5490141dc960c9535c"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-8cab6b925669b0ceaadb9b5b50a334bc7b343bbc7ab2c44eb15cb1fc8b54813f",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 206292,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "AsianDrama"
+    ],
+    "version": 21,
+    "internalName": "Diziasia",
+    "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Diziasia_yeni.cs3",
+    "name": "Yeliseyup | Diziasia",
+    "hash": "8cab6b925669b0ceaadb9b5b50a334bc7b343bbc7ab2c44eb15cb1fc8b54813f"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-93f3c5449235c55c2be7f5ff21311c02371ca2c0305f301052485a351f3d33ae",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 193240,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -837,58 +614,82 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 13,
-    "internalName": "FilmDozu",
+    "version": 18,
+    "internalName": "Dizibaba",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmDozu_yeni.cs3",
-    "name": "Yeliseyup | FilmDozu"
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizibaba_yeni.cs3",
+    "name": "Yeliseyup | Dizibaba",
+    "hash": "93f3c5449235c55c2be7f5ff21311c02371ca2c0305f301052485a351f3d33ae"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-ae73629f960fcca5d376ee3aa3931104df7c83fe4945c40d5fc92e5ea1c66e49",
+    "fileHash": "sha256-a6f221ce2367ce5c04876664cba34df3b90924c213318c502c6e4c6a4ba9449b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 205616,
+    "fileSize": 205872,
     "status": 1,
     "language": "tr",
     "authors": [
       "Yeliseyup"
     ],
     "tvTypes": [
-      "Movie"
+      "TvSeries"
     ],
-    "version": 14,
-    "internalName": "FilmEkseni",
-    "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmEkseni_yeni.cs3",
-    "name": "Yeliseyup | FilmEkseni"
+    "version": 26,
+    "internalName": "Dizibox",
+    "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizibox_yeni.cs3",
+    "name": "Yeliseyup | DiziBox",
+    "hash": "a6f221ce2367ce5c04876664cba34df3b90924c213318c502c6e4c6a4ba9449b"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-dba041ee744bf5d06a8cae8203dd9fd28a5f78fe0aa7c3f61d2f65cdaf61bf84",
+    "fileHash": "sha256-e6e4d9987be28418c61eb9b0ec1b4782fe3ad1c41677ed80625ae3e430d696e0",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 200551,
+    "fileSize": 200049,
     "status": 1,
     "language": "tr",
     "authors": [
       "Yeliseyup"
     ],
     "tvTypes": [
-      "Movie"
+      "TvSeries"
     ],
-    "version": 19,
-    "internalName": "FilmKovasi",
-    "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmKovasi_yeni.cs3",
-    "name": "Yeliseyup | FilmKovasi"
+    "version": 22,
+    "internalName": "DiziboxIzle",
+    "description": "Türkçe altyazılı yabancı dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziboxIzle_yeni.cs3",
+    "name": "Yeliseyup | DiziboxIzle",
+    "hash": "e6e4d9987be28418c61eb9b0ec1b4782fe3ad1c41677ed80625ae3e430d696e0"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-86c5471c014ba28df169cb8632becfe7e0a9d01460ac1dcca8107dc8e502ca16",
+    "fileHash": "sha256-377b4222ed8bd4fab7a8a2f033d7e6f355616b00a531ad9639e314de551b6ff5",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 242607,
+    "fileSize": 218614,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "version": 23,
+    "internalName": "Dizifon",
+    "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizifon_yeni.cs3",
+    "name": "Yeliseyup | Dizifon",
+    "hash": "377b4222ed8bd4fab7a8a2f033d7e6f355616b00a531ad9639e314de551b6ff5"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-3d2ed2153c58a58d55c5f86db1057d124badbb43dd4a5dffa5d184664a71cc90",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 205624,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -898,19 +699,167 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 20,
-    "internalName": "FilmMakinesi",
+    "version": 17,
+    "internalName": "Dizigom",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmMakinesi_yeni.cs3",
-    "name": "Yeliseyup | FilmMakinesi",
-    "hash": "d46a7acccdab79343e591b8c3a585c1b8db21357fa331e8f9bb383c5db8ec174"
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizigom_yeni.cs3",
+    "name": "Yeliseyup | Dizigom",
+    "hash": "3d2ed2153c58a58d55c5f86db1057d124badbb43dd4a5dffa5d184664a71cc90"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-81f6a854d43223b7ce4318480b53e4bb8050ab9242f187f5415dde7cec8a748f",
+    "fileHash": "sha256-9b9b29a738da0086e987eff43ecfdb04ef7192bcafc74e293d478da62467cd71",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 199541,
+    "fileSize": 198279,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "version": 15,
+    "internalName": "Diziizle",
+    "description": "Türkçe altyazılı yabancı dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Diziizle_yeni.cs3",
+    "name": "Yeliseyup | Diziizle",
+    "hash": "9b9b29a738da0086e987eff43ecfdb04ef7192bcafc74e293d478da62467cd71"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-487a4bb6eceac91982150e87476f8f7e496ba55bdd8dd8d74d081bce0232d752",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 199009,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "version": 17,
+    "internalName": "Dizilab",
+    "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizilab_yeni.cs3",
+    "name": "Yeliseyup | Dizilab",
+    "hash": "487a4bb6eceac91982150e87476f8f7e496ba55bdd8dd8d74d081bce0232d752"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-c665017e7d0866cfced099f5180c205d109e8af801b96e5e3677b63834a841a6",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 213416,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "version": 29,
+    "internalName": "Dizilla",
+    "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizilla_yeni.cs3",
+    "name": "Yeliseyup | Dizilla",
+    "hash": "c665017e7d0866cfced099f5180c205d109e8af801b96e5e3677b63834a841a6"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-3b65eeef4af9ad78f9bda9418e9f0546977ae20da1907c547b1fd71c49577fff",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 201507,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "version": 13,
+    "internalName": "Dizimanya",
+    "description": "Türkçe altyazılı yabancı dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizimanya_yeni.cs3",
+    "name": "Yeliseyup | Dizimanya",
+    "hash": "3b65eeef4af9ad78f9bda9418e9f0546977ae20da1907c547b1fd71c49577fff"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-8e66242e49b0ac927bd4c22c816b044709d29f984b4ff4acc27c98b0e9d2ff5b",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 208650,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "version": 17,
+    "internalName": "Dizirella",
+    "description": "Türkçe altyazılı yabancı dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizirella_yeni.cs3",
+    "name": "Yeliseyup | DiziRella",
+    "hash": "8e66242e49b0ac927bd4c22c816b044709d29f984b4ff4acc27c98b0e9d2ff5b"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-7960adfdf4e54609b8e0b09c344837c6a683c2db64f4793fa07d22bb839cf162",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 216008,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "version": 26,
+    "internalName": "Dizist",
+    "description": "Türkçe altyazılı yabancı dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizist_yeni.cs3",
+    "name": "Yeliseyup | Dizist",
+    "hash": "7960adfdf4e54609b8e0b09c344837c6a683c2db64f4793fa07d22bb839cf162"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-a905c3dba78b982693094c3bf55b395fc853baece8756be1b25c45d2cbce7133",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 202689,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 10,
+    "internalName": "FilmBurada",
+    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmBurada_yeni.cs3",
+    "name": "Yeliseyup | FilmBurada",
+    "hash": "a905c3dba78b982693094c3bf55b395fc853baece8756be1b25c45d2cbce7133"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-c7f14d7d91df031ab245279b6601ba5364e4cfa18e36e58b247cde8e8fa2f9d5",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 192084,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -920,17 +869,18 @@
       "Movie"
     ],
     "version": 14,
-    "internalName": "FilmMakinesi2",
+    "internalName": "FilmDozu",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmMakinesi2_yeni.cs3",
-    "name": "Yeliseyup | FilmMakinesi2"
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmDozu_yeni.cs3",
+    "name": "Yeliseyup | FilmDozu",
+    "hash": "c7f14d7d91df031ab245279b6601ba5364e4cfa18e36e58b247cde8e8fa2f9d5"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-8c6df963582187b217c70e575b1d701da9ae87389a2b9397d52d14a78c323d62",
+    "fileHash": "sha256-741ed84820654f202532c89b2b0cf43dcdf7e65085e37fb8d5ac86bf979f9835",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 193699,
+    "fileSize": 205642,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -939,19 +889,126 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 17,
+    "version": 15,
+    "internalName": "FilmEkseni",
+    "description": "Türkçe dublaj ve altyazılı film arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmEkseni_yeni.cs3",
+    "name": "Yeliseyup | FilmEkseni",
+    "hash": "741ed84820654f202532c89b2b0cf43dcdf7e65085e37fb8d5ac86bf979f9835"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-0e1cec9b23295ed5eb6df39b0d05c767d318e82000838a370b87e72199e1c443",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 200525,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 20,
+    "internalName": "FilmKovasi",
+    "description": "Türkçe dublaj ve altyazılı film arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmKovasi_yeni.cs3",
+    "name": "Yeliseyup | FilmKovasi",
+    "hash": "0e1cec9b23295ed5eb6df39b0d05c767d318e82000838a370b87e72199e1c443"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-82c9d4c5c49476663000008716147f3ead0ae29d2c4a736a88f77794bd78058c",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 242781,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 21,
+    "internalName": "FilmMakinesi",
+    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmMakinesi_yeni.cs3",
+    "name": "Yeliseyup | FilmMakinesi",
+    "hash": "82c9d4c5c49476663000008716147f3ead0ae29d2c4a736a88f77794bd78058c"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-c31187987204287a73236c571ef99528fb8dbd7272c8ac03ebc4a4c360f3bce7",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 199528,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 15,
+    "internalName": "FilmMakinesi2",
+    "description": "Türkçe dublaj ve altyazılı film arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmMakinesi2_yeni.cs3",
+    "name": "Yeliseyup | FilmMakinesi2",
+    "hash": "c31187987204287a73236c571ef99528fb8dbd7272c8ac03ebc4a4c360f3bce7"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-751636297b516f5a8733caea59fa6fb0bddf142f510d7d99c64628be49dfa944",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 193774,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 18,
     "internalName": "FilmModu",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmModu_yeni.cs3",
     "name": "Yeliseyup | FilmModu",
-    "hash": "820c90db1e66f3b5ebdfa3cf505214e45bd79f5319ee0ccc864de5b23390704d"
+    "hash": "751636297b516f5a8733caea59fa6fb0bddf142f510d7d99c64628be49dfa944"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-def9385766760ef4b0531d271f48f4ec9adac4c267dd280ce3653e884b059347",
+    "fileHash": "sha256-371b04e56245431e91dd76ee5c4593afe62d6571053dc08e2acb09e5f2373cf9",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 199528,
+    "fileSize": 199552,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 13,
+    "internalName": "FilmciBaba",
+    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmciBaba_yeni.cs3",
+    "name": "Yeliseyup | FilmciBaba",
+    "hash": "371b04e56245431e91dd76ee5c4593afe62d6571053dc08e2acb09e5f2373cf9"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-7dee32cb890e4285dc2ee8f3f8fe6d4b9aad126585e926cfa08eccfcbd020d60",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 199696,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -962,38 +1019,18 @@
       "TvSeries"
     ],
     "version": 12,
-    "internalName": "FilmciBaba",
-    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmciBaba_yeni.cs3",
-    "name": "Yeliseyup | FilmciBaba"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-27eb7a45c651710e46debfed2f1ac18ec1095a032c5185791dffab4f5ff1e01f",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 199761,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 11,
     "internalName": "Filmgecesi",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Filmgecesi_yeni.cs3",
-    "name": "Yeliseyup | Filmgecesi"
+    "name": "Yeliseyup | Filmgecesi",
+    "hash": "7dee32cb890e4285dc2ee8f3f8fe6d4b9aad126585e926cfa08eccfcbd020d60"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-610b9a976b21e4361fc48fad7dfd5f19fff0fdae5815ec3a7376f8e62d7f0df4",
+    "fileHash": "sha256-f4e6d898a1198d9c543020aed20fcb459bff320d012c55bcd2dbe92092774d8b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 194265,
+    "fileSize": 194440,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1002,18 +1039,19 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 10,
+    "version": 11,
     "internalName": "FilmiFullizle",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmiFullizle_yeni.cs3",
-    "name": "Yeliseyup | FilmiFullizle"
+    "name": "Yeliseyup | FilmiFullizle",
+    "hash": "f4e6d898a1198d9c543020aed20fcb459bff320d012c55bcd2dbe92092774d8b"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-d08d1afaa3bba0b4092de06ea813660627fc1f3286e59166dee34f17f1e91bea",
+    "fileHash": "sha256-1ecf6bdfcd87f10c6e8f7e80e1ec859f577f976eaa130e534af3efa440b9a336",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 198298,
+    "fileSize": 198365,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1022,18 +1060,19 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 10,
+    "version": 11,
     "internalName": "Filmizle",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Filmizle_yeni.cs3",
-    "name": "Yeliseyup | Filmizle"
+    "name": "Yeliseyup | Filmizle",
+    "hash": "1ecf6bdfcd87f10c6e8f7e80e1ec859f577f976eaa130e534af3efa440b9a336"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-f15c5361d2db282366cc06dc7e76be0aff239f63be1217ddb9123025456bae45",
+    "fileHash": "sha256-321d043a4f539faf06e933e7bbab7e208ce909e93296fc6ba682cdf8ddae9ac1",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 226262,
+    "fileSize": 226348,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1044,230 +1083,19 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 6,
+    "version": 7,
     "internalName": "FilmizleCH",
     "description": "Türkçe film, dizi ve anime arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmizleCH_yeni.cs3",
-    "name": "Yeliseyup | FilmizleCH"
+    "name": "Yeliseyup | FilmizleCH",
+    "hash": "321d043a4f539faf06e933e7bbab7e208ce909e93296fc6ba682cdf8ddae9ac1"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-9feb205c1e37840c4501325e045af4d7c8e82172de75f7be00557632f1a82bdd",
+    "fileHash": "sha256-885c26e8c0f9f8fa881e2cc42af832ef577f08194863f70867640a3ed4cee6e5",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 192595,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "Movie"
-    ],
-    "version": 12,
-    "internalName": "FilmizleHell",
-    "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmizleHell_yeni.cs3",
-    "name": "Yeliseyup | FilmizleHell"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-ea02ef7a4b3246bd411cbff7e609596d2c83f51db19d64355de2b08ee28d8c1c",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 200237,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 12,
-    "internalName": "Filmizyon",
-    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Filmizyon_yeni.cs3",
-    "name": "Yeliseyup | Filmizyon"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-6d4c975178dbdabaed4fc4fb9303704847fbc5df3dbb3b403a7ecc0002c55869",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 206727,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "Movie"
-    ],
-    "version": 19,
-    "internalName": "FullHDFilm",
-    "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FullHDFilm_yeni.cs3",
-    "name": "Yeliseyup | FullHDFilm",
-    "hash": "1ab1d7abe8141bc1ee92c0b8f7ebc4377dab2b1263e37264b9d2aaaad0eb91fb"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-f444b74d0c45f0bef6854f964f8d12e08903a41e9f0f326f145768a950e6790d",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 198760,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "Movie"
-    ],
-    "version": 17,
-    "internalName": "FullHDFilmizlesene",
-    "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FullHDFilmizlesene_yeni.cs3",
-    "name": "Yeliseyup | FullHDFilmizlesene",
-    "hash": "f337db4a52a38e3f67d4333a0b75b0aa68928b26022475de7c073ccf34281a06"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-70f37e625f9b197e5d7c3f9bf83e898c8d5dde775d76afac40cc154d17b9312b",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 262428,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 38,
-    "internalName": "HDFilmCehennemi",
-    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmCehennemi_yeni.cs3",
-    "name": "Yeliseyup | HDFilmCehennemi",
-    "hash": "abfac0159658c11d2d8a7aa2869faa3e3554c1021257883b0fa3eee1a0eeb996"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-152fbd5f2273c76a94e68cd5dd75a1705638c64a3485c265079626448082d0bb",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 218368,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 14,
-    "internalName": "HDFilmCehennemi2",
-    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmCehennemi2_yeni.cs3",
-    "name": "Yeliseyup | HDFilmCehennemi2"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-b2a4c1428fab0c14049aaba3478e397af879afefc9dc146ab87b3eef9c010daf",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 206662,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 17,
-    "internalName": "HDFilmDelisi",
-    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmDelisi_yeni.cs3",
-    "name": "Yeliseyup | HDFilmDelisi",
-    "hash": "a908d12d974e0d88a912d07f418534a63b96e860afee153bae1fa16be87829ae"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-a89a15f1163d531db5112da34ddb769bdd8d5ec5673c06132e530968452cff6c",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 206982,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 14,
-    "internalName": "HDFilmizleBest",
-    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmizleBest_yeni.cs3",
-    "name": "Yeliseyup | HDFilmizleBest",
-    "hash": "b604848edde95b30e616ea98acefbbacbdf29166f4d8231633719389f41a895e"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-b2ff08d491e74a74b936e2518c88f3f52ccbdea6258f8f136bbd1988560af574",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 278696,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "TvSeries",
-      "Movie"
-    ],
-    "version": 27,
-    "internalName": "InatTV",
-    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/InatTV_yeni.cs3",
-    "name": "Yeliseyup | InatTV"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-8b69adcb3be60df52093f47bb73e5d16d3119dc8b25362054538805f20ca2779",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 194930,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "TvSeries",
-      "Movie"
-    ],
-    "version": 9,
-    "internalName": "Izle7",
-    "description": "Kanal 7 dizi ve TV filmi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Izle7_yeni.cs3",
-    "name": "Yeliseyup | Izle7"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-e252021ab433aae6d45892225f2013e39c4ce3c91af9e5b2e9f9424431cd4485",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 191381,
+    "fileSize": 192683,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1277,78 +1105,18 @@
       "Movie"
     ],
     "version": 13,
-    "internalName": "IzleFilm",
+    "internalName": "FilmizleHell",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/IzleFilm_yeni.cs3",
-    "name": "Yeliseyup | IzleFilm"
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmizleHell_yeni.cs3",
+    "name": "Yeliseyup | FilmizleHell",
+    "hash": "885c26e8c0f9f8fa881e2cc42af832ef577f08194863f70867640a3ed4cee6e5"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-55c80898eb951f18d2f2afcf7d05658b10e4232efc4343560de749498e1a0178",
+    "fileHash": "sha256-48dae8f932990c3ca9c689bf1436f47a0ea5f5899783d4011d4edfcf34e05195",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 213491,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "Movie"
-    ],
-    "version": 20,
-    "internalName": "JetFilmizle",
-    "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/JetFilmizle_yeni.cs3",
-    "name": "Yeliseyup | JetFilmizle",
-    "hash": "4fce895fc6e6dbe2e80605b8c608b544e0709a6e80b61241917b438ea2386b23"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-99da1ee699f769687bb6b8142efc0bf132c9085073e7e8f3f18d2f2cbb41f6ad",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 197838,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "TvSeries"
-    ],
-    "version": 15,
-    "internalName": "KanalD",
-    "description": "Kanal D dizi ve program arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KanalD_yeni.cs3",
-    "name": "Yeliseyup | KanalD"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-649d748c4995ce099dbba6fa2da660f0e6d7c93f44a7d03cbd151b4743035346",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 201534,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "AsianDrama"
-    ],
-    "version": 18,
-    "internalName": "KoreanTurk",
-    "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KoreanTurk_yeni.cs3",
-    "name": "Yeliseyup | KoreanTurk"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-6bd2ac8ac6be8c13c3b37528d034b9116a3d9593d9464fad0bf8bbdcbfd7e422",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 193341,
+    "fileSize": 200343,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1358,18 +1126,193 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 11,
-    "internalName": "KralFilmizle",
+    "version": 13,
+    "internalName": "Filmizyon",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KralFilmizle_yeni.cs3",
-    "name": "Yeliseyup | KralFilmizle"
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Filmizyon_yeni.cs3",
+    "name": "Yeliseyup | Filmizyon",
+    "hash": "48dae8f932990c3ca9c689bf1436f47a0ea5f5899783d4011d4edfcf34e05195"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-839483f15670ead64e9adae4899a7a52bc92a33e95612279675a6b4785a02347",
+    "fileHash": "sha256-6fb0c3bfea9f6f2d33c896baed2e0b86adf89160e7fefe9a4215df10c623d856",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 197658,
+    "fileSize": 206765,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 20,
+    "internalName": "FullHDFilm",
+    "description": "Türkçe dublaj ve altyazılı film arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FullHDFilm_yeni.cs3",
+    "name": "Yeliseyup | FullHDFilm",
+    "hash": "6fb0c3bfea9f6f2d33c896baed2e0b86adf89160e7fefe9a4215df10c623d856"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-921a1de2632f26100ac2fad6a381ff123ac7e23024fb4b69038863d8d9caaaba",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 198871,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 18,
+    "internalName": "FullHDFilmizlesene",
+    "description": "Türkçe dublaj ve altyazılı film arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FullHDFilmizlesene_yeni.cs3",
+    "name": "Yeliseyup | FullHDFilmizlesene",
+    "hash": "921a1de2632f26100ac2fad6a381ff123ac7e23024fb4b69038863d8d9caaaba"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-a7c5d0d5a8d4439660d703fd36b35d6833e921ab545d35de750c185d71eb9ccc",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 262462,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 39,
+    "internalName": "HDFilmCehennemi",
+    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmCehennemi_yeni.cs3",
+    "name": "Yeliseyup | HDFilmCehennemi",
+    "hash": "a7c5d0d5a8d4439660d703fd36b35d6833e921ab545d35de750c185d71eb9ccc"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-7cd6542f75352ee8def68b64a6f3eb024ed161f0846168e949008fa68a6d7ae9",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 218376,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 15,
+    "internalName": "HDFilmCehennemi2",
+    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmCehennemi2_yeni.cs3",
+    "name": "Yeliseyup | HDFilmCehennemi2",
+    "hash": "7cd6542f75352ee8def68b64a6f3eb024ed161f0846168e949008fa68a6d7ae9"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-941423e9af8456902a193ed3a64fa2cf0fad4c6e64e4d45c039e0d2564de997a",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 206633,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 18,
+    "internalName": "HDFilmDelisi",
+    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmDelisi_yeni.cs3",
+    "name": "Yeliseyup | HDFilmDelisi",
+    "hash": "941423e9af8456902a193ed3a64fa2cf0fad4c6e64e4d45c039e0d2564de997a"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-e8067257d08f56f3ad7fc3489f8182227a5cb9ad82d8eebd4c574bc374043051",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 206960,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 15,
+    "internalName": "HDFilmizleBest",
+    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmizleBest_yeni.cs3",
+    "name": "Yeliseyup | HDFilmizleBest",
+    "hash": "e8067257d08f56f3ad7fc3489f8182227a5cb9ad82d8eebd4c574bc374043051"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-fc2d413074bf39dba64472e6f10ce83ddfa71ef24f2ef411537e6df2d942278d",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 278746,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 28,
+    "internalName": "InatTV",
+    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/InatTV_yeni.cs3",
+    "name": "Yeliseyup | InatTV",
+    "hash": "fc2d413074bf39dba64472e6f10ce83ddfa71ef24f2ef411537e6df2d942278d"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-73d771a007eed5e416edcd12b6df4bce6a8c87bf2c3957d2a673fa3cff76b41e",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 194948,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 10,
+    "internalName": "Izle7",
+    "description": "Kanal 7 dizi ve TV filmi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Izle7_yeni.cs3",
+    "name": "Yeliseyup | Izle7",
+    "hash": "73d771a007eed5e416edcd12b6df4bce6a8c87bf2c3957d2a673fa3cff76b41e"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-30e65e994086ac6de86223e591df9e4a249b4877e2afa8257dba3df3f5fcd055",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 191476,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1379,18 +1322,103 @@
       "Movie"
     ],
     "version": 14,
-    "internalName": "Kultfilmler",
-    "description": "Türkçe dublaj ve altyazılı kült film arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Kultfilmler_yeni.cs3",
-    "name": "Yeliseyup | KultFilmler",
-    "hash": "0acb57009e00cbaae645d3a2d071f500595af41549bd64d244bc68d73f766979"
+    "internalName": "IzleFilm",
+    "description": "Türkçe dublaj ve altyazılı film arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/IzleFilm_yeni.cs3",
+    "name": "Yeliseyup | IzleFilm",
+    "hash": "30e65e994086ac6de86223e591df9e4a249b4877e2afa8257dba3df3f5fcd055"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-8075bb0833d8472c9addd56201ad5eac387c275c44bea349a44780e00176697c",
+    "fileHash": "sha256-314e71306e906c24fda51af81b0908ece4d8f923de9f036c1d4263ed2b237d3a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 206202,
+    "fileSize": 213816,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 21,
+    "internalName": "JetFilmizle",
+    "description": "Türkçe dublaj ve altyazılı film arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/JetFilmizle_yeni.cs3",
+    "name": "Yeliseyup | JetFilmizle",
+    "hash": "314e71306e906c24fda51af81b0908ece4d8f923de9f036c1d4263ed2b237d3a"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-25003659e8d5b58c3226763184953d7f17de82e31d04b5b99986b6b02fa1820c",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 197950,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "version": 16,
+    "internalName": "KanalD",
+    "description": "Kanal D dizi ve program arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KanalD_yeni.cs3",
+    "name": "Yeliseyup | KanalD",
+    "hash": "25003659e8d5b58c3226763184953d7f17de82e31d04b5b99986b6b02fa1820c"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-c98d92a09f96e0d728e49a346f596a0c73408df3e2910545293671b25ba5196e",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 201485,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "AsianDrama"
+    ],
+    "version": 19,
+    "internalName": "KoreanTurk",
+    "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KoreanTurk_yeni.cs3",
+    "name": "Yeliseyup | KoreanTurk",
+    "hash": "c98d92a09f96e0d728e49a346f596a0c73408df3e2910545293671b25ba5196e"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-76f837a2c53a8e87d6ef9009aa86010e64397c26f0d5c2249ed1191901f58b08",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 193402,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 12,
+    "internalName": "KralFilmizle",
+    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KralFilmizle_yeni.cs3",
+    "name": "Yeliseyup | KralFilmizle",
+    "hash": "76f837a2c53a8e87d6ef9009aa86010e64397c26f0d5c2249ed1191901f58b08"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-42aad9c812b6343fc32cdf70ad9e8c9e1b6b220fbc1d52a394ec6ac2f1c8f91f",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 197693,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1400,38 +1428,18 @@
       "Movie"
     ],
     "version": 15,
-    "internalName": "LoveFilm",
-    "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/LoveFilm_yeni.cs3",
-    "name": "Yeliseyup | LoveFilm"
+    "internalName": "Kultfilmler",
+    "description": "Türkçe dublaj ve altyazılı kült film arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Kultfilmler_yeni.cs3",
+    "name": "Yeliseyup | KultFilmler",
+    "hash": "42aad9c812b6343fc32cdf70ad9e8c9e1b6b220fbc1d52a394ec6ac2f1c8f91f"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-8eb6373a4fc22f75de541c7fcb63dea9b00d7923e032ab5bc3761ba440307351",
+    "fileHash": "sha256-a1799a1b1ead9ff4d1c5e42ef5178068501a2421dd35af32290cdd88d1a83f61",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 190859,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "Cartoon"
-    ],
-    "version": 15,
-    "internalName": "MinikaGO",
-    "description": "Türkçe çocuk dizileri ve çizgi filmleri.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MinikaGO_yeni.cs3",
-    "name": "Yeliseyup | MinikaGO",
-    "hash": "6ce240da330e70021d4a21ca00798bb3d62bce897627e560d18a042487eff6e8"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-ff55662febe3195e028c0d8735f94d737f749ba7422704d150f5ba1f700a7bce",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 203229,
+    "fileSize": 206352,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1441,17 +1449,60 @@
       "Movie"
     ],
     "version": 16,
-    "internalName": "NetFilmizle",
+    "internalName": "LoveFilm",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/NetFilmizle_yeni.cs3",
-    "name": "Yeliseyup | NetFilmizle"
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/LoveFilm_yeni.cs3",
+    "name": "Yeliseyup | LoveFilm",
+    "hash": "a1799a1b1ead9ff4d1c5e42ef5178068501a2421dd35af32290cdd88d1a83f61"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-50bb09731efd43761766544daa07a13d273327b5023d7bab3c593ee073f30131",
+    "fileHash": "sha256-3b87b9cb923c52366be065423ecb232dc7642929c75871fbfcbeb1abd747ad98",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 196116,
+    "fileSize": 190961,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Cartoon"
+    ],
+    "version": 16,
+    "internalName": "MinikaGO",
+    "description": "Türkçe çocuk dizileri ve çizgi filmleri.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MinikaGO_yeni.cs3",
+    "name": "Yeliseyup | MinikaGO",
+    "hash": "3b87b9cb923c52366be065423ecb232dc7642929c75871fbfcbeb1abd747ad98"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-7953802e60ade023cda4e8ea1f5ed7497724678d2f18953cb289b52cc9affe9a",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 203323,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 17,
+    "internalName": "NetFilmizle",
+    "description": "Türkçe dublaj ve altyazılı film arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/NetFilmizle_yeni.cs3",
+    "name": "Yeliseyup | NetFilmizle",
+    "hash": "7953802e60ade023cda4e8ea1f5ed7497724678d2f18953cb289b52cc9affe9a"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-f7f89b074887e5da0d05a4cf5188238d2602f449df019f3bf38a9f84ce35d620",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 196232,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1461,18 +1512,19 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 8,
+    "version": 9,
     "internalName": "NowTV",
     "description": "NOW dizi, program ve film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/NowTV_yeni.cs3",
-    "name": "Yeliseyup | NowTV"
+    "name": "Yeliseyup | NowTV",
+    "hash": "f7f89b074887e5da0d05a4cf5188238d2602f449df019f3bf38a9f84ce35d620"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-f9684bf836fbbfe1c2a38e7b24864080e4ee5b2bf8ad2b3bc8a287e1cc3351d9",
+    "fileHash": "sha256-603e1d86930e8f59516acc15ae2cf4d6234c85e7f00e093205e207211956df7e",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 203109,
+    "fileSize": 203140,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1481,18 +1533,19 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 18,
+    "version": 19,
     "internalName": "OnlineDizi",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/OnlineDizi_yeni.cs3",
-    "name": "Yeliseyup | OnlineDizi"
+    "name": "Yeliseyup | OnlineDizi",
+    "hash": "603e1d86930e8f59516acc15ae2cf4d6234c85e7f00e093205e207211956df7e"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-2e7014a5bffb4ef6cfd3cb57d08c9bf222488785b4479d944d428daab3167e99",
+    "fileHash": "sha256-1407e9e9240d0a8bd3b21473ee750d686d0ac5f842ec893d693c07daf49fcff2",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 189639,
+    "fileSize": 189670,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1501,18 +1554,19 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 9,
+    "version": 10,
     "internalName": "OnlineFilmizle",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/OnlineFilmizle_yeni.cs3",
-    "name": "Yeliseyup | OnlineFilmizle"
+    "name": "Yeliseyup | OnlineFilmizle",
+    "hash": "1407e9e9240d0a8bd3b21473ee750d686d0ac5f842ec893d693c07daf49fcff2"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-eb4eb70286e00cad7ed3600943fb0d3912931f6a5d59fbc4163312dee3c3cf67",
+    "fileHash": "sha256-c6b2bc5a44ca6e794bdcd5a2582441c34110b756491d9dafd167708c2e33689f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 198662,
+    "fileSize": 198696,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1522,11 +1576,12 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 11,
+    "version": 12,
     "internalName": "PuhuTV",
     "description": "Yerli dizi, orijinal yapım ve film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/PuhuTV_yeni.cs3",
-    "name": "Yeliseyup | PuhuTV"
+    "name": "Yeliseyup | PuhuTV",
+    "hash": "c6b2bc5a44ca6e794bdcd5a2582441c34110b756491d9dafd167708c2e33689f"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1554,10 +1609,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-b28ad9bad3375754c19729d448640d3a8d1ce7675bda7552f720da62c307d5a4",
+    "fileHash": "sha256-cdde4844de88c3de1ad0ff6408fc82915165ae90faa512832c94ed02dde916c9",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 209622,
+    "fileSize": 209663,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1567,18 +1622,19 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 13,
+    "version": 14,
     "internalName": "RoketDizi",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RoketDizi_yeni.cs3",
-    "name": "Yeliseyup | RoketDizi"
+    "name": "Yeliseyup | RoketDizi",
+    "hash": "cdde4844de88c3de1ad0ff6408fc82915165ae90faa512832c94ed02dde916c9"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-fe32a211d514b2fabebe67a42faeee85cd6fa848f0dbfff9e2385f0545220182",
+    "fileHash": "sha256-562bbbcb41a0e2d3856ab0c4cc3f33210fbe7c867b2dfe46ad8c2fa7bfdcd879",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 217067,
+    "fileSize": 217210,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1588,19 +1644,19 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 22,
+    "version": 23,
     "internalName": "SelcukFlix",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SelcukFlix_yeni.cs3",
     "name": "Yeliseyup | FlixArşiv",
-    "hash": "49298e40fa5a2d6f56b7f01d7ab239e68a99851761656f78ef8d98fab80c569b"
+    "hash": "562bbbcb41a0e2d3856ab0c4cc3f33210fbe7c867b2dfe46ad8c2fa7bfdcd879"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-1cf11d7d3c413fd0fec40cc7bea4b9d496b39e67a04c0d73149248d4c87e8289",
+    "fileHash": "sha256-0616bab1723066158fa7f6eef630780eed79e8eed0db9ca1eca3102d28d2111a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 202170,
+    "fileSize": 202167,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1610,19 +1666,19 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 18,
+    "version": 19,
     "internalName": "SetFilmIzle",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SetFilmIzle_yeni.cs3",
     "name": "Yeliseyup | SetFilmIzle",
-    "hash": "aa6481230ed571706eb3bf9c537692cb754d243a441748f9964fbfc2d7665054"
+    "hash": "0616bab1723066158fa7f6eef630780eed79e8eed0db9ca1eca3102d28d2111a"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-86dfafcad79a953c7d97948cc1b09521d4bff05406027661f4ef9ab6a4749dc8",
+    "fileHash": "sha256-79de2f4ea2814612edddd07ab773e342525026d17889b36ef321c54a8d40bd92",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 214248,
+    "fileSize": 214348,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1631,19 +1687,19 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 21,
+    "version": 22,
     "internalName": "Sezonlukdizi",
     "description": "Türkçe altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Sezonlukdizi_yeni.cs3",
     "name": "Yeliseyup | SezonlukDizi",
-    "hash": "89c6693ed6720119a31ee6408be0bfa64b6ca44aea544af8b2bb081f9e3ab4ef"
+    "hash": "79de2f4ea2814612edddd07ab773e342525026d17889b36ef321c54a8d40bd92"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-063fffcb1975176f31912f7fd60c161072cc29d79133d23f3d9b9c967e70f500",
+    "fileHash": "sha256-419f36de91cfdcba3f2250e4c48312e0688c52f9fc6f8e19c72363af755f2452",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 190595,
+    "fileSize": 190680,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1652,18 +1708,19 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 13,
+    "version": 14,
     "internalName": "ShowTV",
     "description": "Show TV dizi ve program arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ShowTV_yeni.cs3",
-    "name": "Yeliseyup | ShowTV"
+    "name": "Yeliseyup | ShowTV",
+    "hash": "419f36de91cfdcba3f2250e4c48312e0688c52f9fc6f8e19c72363af755f2452"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-01c7b10aca4107d282eba77ec0970d2025116f6c87dab8c511802a7858d337e3",
+    "fileHash": "sha256-854d5149046d4988669b22660d49abe99de83a6169317e3586d39d29c88afa4a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 196681,
+    "fileSize": 196803,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1672,120 +1729,19 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 13,
+    "version": 14,
     "internalName": "SinemaCX",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SinemaCX_yeni.cs3",
-    "name": "Yeliseyup | SinemaCX"
+    "name": "Yeliseyup | SinemaCX",
+    "hash": "854d5149046d4988669b22660d49abe99de83a6169317e3586d39d29c88afa4a"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-da149bead7938c17a5f7363545330dc3366e7513c3372d80123cd1559f5a13a1",
+    "fileHash": "sha256-2bf656a673973f56fb1fa156bdd5a3fc091fc5741c673606f1e5676cc4b68199",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 205523,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 10,
-    "internalName": "SinemaIzle",
-    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SinemaIzle_yeni.cs3",
-    "name": "Yeliseyup | SinemaIzle"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-5999567c39179963158211455a85ac35530bd986ad8921fcdecdc281a8c6791a",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 195420,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "Movie"
-    ],
-    "version": 13,
-    "internalName": "Sinemakolik",
-    "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Sinemakolik_yeni.cs3",
-    "name": "Yeliseyup | Sinemakolik"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-e939e9f3618ff2e251de67e87ac2836198790b301dd952dc3542154b22955a1d",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 214985,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 15,
-    "internalName": "Sinemetrik",
-    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Sinemetrik_yeni.cs3",
-    "name": "Yeliseyup | Sinemetrik"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-d4626ff6ca8de2c8f3498772762728f4a34320139e6f6bf9615575567b4bb0c2",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 198405,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "Movie"
-    ],
-    "version": 17,
-    "internalName": "Sinezy",
-    "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Sinezy_yeni.cs3",
-    "name": "Yeliseyup | Sinezy"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-360bcd5cd8a3def0bac2f78630bb24bca9b3839ff611dc9ae41014f44c833957",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 193287,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "TvSeries"
-    ],
-    "version": 16,
-    "internalName": "StarTV",
-    "description": "Star TV dizi ve program arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/StarTV_yeni.cs3",
-    "name": "Yeliseyup | StarTV"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-8f1252db6c2899775f0c60b6719ff146fdff93706cd60d186a417b2004975488",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 223833,
+    "fileSize": 205728,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1796,81 +1752,82 @@
       "TvSeries"
     ],
     "version": 11,
-    "internalName": "StreamImdb",
-    "description": "Yabancı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/StreamImdb_yeni.cs3",
-    "name": "Yeliseyup | StreamImdb"
+    "internalName": "SinemaIzle",
+    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SinemaIzle_yeni.cs3",
+    "name": "Yeliseyup | SinemaIzle",
+    "hash": "2bf656a673973f56fb1fa156bdd5a3fc091fc5741c673606f1e5676cc4b68199"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-71325db0d7617533171adde950e8476504daa1d08e3c6ae36180df778c59c121",
+    "fileHash": "sha256-5411dc7b38e20c7448d4b39e81215c2112b721bb81a9c25216dec3e29f1b4be7",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 198751,
+    "fileSize": 195462,
     "status": 1,
     "language": "tr",
     "authors": [
       "Yeliseyup"
     ],
     "tvTypes": [
-      "Documentary",
-      "TvSeries",
-      "Live"
-    ],
-    "version": 19,
-    "internalName": "TLCtr",
-    "description": "TLC belgesel ve program arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TLCtr_yeni.cs3",
-    "name": "Yeliseyup | Tlctr",
-    "hash": "941f71aa39b710f784ce51728c45ab23255fa55203e19b03f9aed92287aa794e"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-0cda4f8ac63b54f0f63a419d0813fac35f5d1f6f34819961b453b0c5931bc2b1",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 203633,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "TvSeries"
-    ],
-    "version": 13,
-    "internalName": "TRT1",
-    "description": "TRT 1 dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TRT1_yeni.cs3",
-    "name": "Yeliseyup | TRT1"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-6d715f12a2f01b5c261f9224d66a373adf236caff254a383ec1c851f0539667b",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 195515,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "TvSeries",
       "Movie"
     ],
-    "version": 9,
-    "internalName": "TV2",
-    "description": "TV2 dizi ve film arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TV2_yeni.cs3",
-    "name": "Yeliseyup | TV2"
+    "version": 14,
+    "internalName": "Sinemakolik",
+    "description": "Türkçe dublaj ve altyazılı film arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Sinemakolik_yeni.cs3",
+    "name": "Yeliseyup | Sinemakolik",
+    "hash": "5411dc7b38e20c7448d4b39e81215c2112b721bb81a9c25216dec3e29f1b4be7"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-b4704be472e3fb9496390ca9fb196d58cdb449415da03b3c790863a478c9e4bd",
+    "fileHash": "sha256-0b0cd3b8b315d4f187bdb05fc02ed62044a25c6fddfcd37d57832eb60f3c0e26",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 192405,
+    "fileSize": 215074,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 16,
+    "internalName": "Sinemetrik",
+    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Sinemetrik_yeni.cs3",
+    "name": "Yeliseyup | Sinemetrik",
+    "hash": "0b0cd3b8b315d4f187bdb05fc02ed62044a25c6fddfcd37d57832eb60f3c0e26"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-ecd349fcf21d4105668ba13d443c18a0f1f51850c04a8a8afc78533f739953d8",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 198436,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 18,
+    "internalName": "Sinezy",
+    "description": "Türkçe dublaj ve altyazılı film arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Sinezy_yeni.cs3",
+    "name": "Yeliseyup | Sinezy",
+    "hash": "ecd349fcf21d4105668ba13d443c18a0f1f51850c04a8a8afc78533f739953d8"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-39d8898361b0c63171e70587885636b59440f817115858cfab79648243424f12",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 193385,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1880,246 +1837,18 @@
       "TvSeries"
     ],
     "version": 17,
-    "internalName": "TV8",
-    "description": "TV8 program ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TV8_yeni.cs3",
-    "name": "Yeliseyup | TV8"
+    "internalName": "StarTV",
+    "description": "Star TV dizi ve program arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/StarTV_yeni.cs3",
+    "name": "Yeliseyup | StarTV",
+    "hash": "39d8898361b0c63171e70587885636b59440f817115858cfab79648243424f12"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-761ba84ef149d2bf8b5e86d78882fbc3257fd7634a61d6299a13f10675eca575",
+    "fileHash": "sha256-b818edca484787c81d781f85c17125c188aa36b7c5dc20070b2a2dfae68eef86",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 200300,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "TvSeries"
-    ],
-    "version": 14,
-    "internalName": "TrDiziIzle",
-    "description": "Yerli dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TrDiziIzle_yeni.cs3",
-    "name": "Yeliseyup | TrDiziIzle",
-    "hash": "00a54fe17faeaf9e8bcf701cc99540ba11a97e66b0a9e35bcce852033e14c7a7"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-19a3e892859f75c5ab2b70a00037859dd3c31ca2c6c113e12fad2a5d55d01fe4",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 204263,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 10,
-    "internalName": "TurkceCizgiFilmArsivi",
-    "description": "Türkçe dublajlı çizgi film ve çizgi dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TurkceCizgiFilmArsivi_yeni.cs3",
-    "name": "Yeliseyup | TurkceCizgiFilmArsivi",
-    "hash": "e3264848b4ff210827ba30de684f3d8e99e653987b31de06bb0151b45a9df2fe"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-26b931642fb0c519cd4bb4fe84a16ba07cf54d2110307ad90234efee9c5ed01e",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 210932,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 21,
-    "internalName": "TurkceDizi",
-    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TurkceDizi_yeni.cs3",
-    "name": "Yeliseyup | TurkceDizi"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-f941672934f7e57aac1030f647df303565534140d114788aa3d75b6e249f0714",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 200152,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "TvSeries"
-    ],
-    "version": 9,
-    "internalName": "TvDiziler",
-    "description": "Yerli dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TvDiziler_yeni.cs3",
-    "name": "Yeliseyup | TvDiziler",
-    "hash": "3da1130503ae5dca8f59062d59e75973b3da9917cfd5d8e0b88eee1522ebacdd"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-4d4f8788c37ac44baa96d519deeeab9278d2130552b1ad4ef17d6bdc33bb6d44",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 199545,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "Movie"
-    ],
-    "version": 20,
-    "internalName": "UltraFilmizle",
-    "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/UltraFilmizle_yeni.cs3",
-    "name": "Yeliseyup | UltraFilmizle"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-f91e98ca275efc391d01911a1d6b40a9d038099e3708b8cfa8dbd8f232d8c9e1",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 200841,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "Movie"
-    ],
-    "version": 10,
-    "internalName": "VenusFilmizle",
-    "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/VenusFilmizle_yeni.cs3",
-    "name": "Yeliseyup | VenusFilmizle"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-48008426cf999d5e90a592709f0f56d50a6def88e9c1cdf55578cdac1e70c47e",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 198482,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "Movie"
-    ],
-    "version": 10,
-    "internalName": "WebFilmizle",
-    "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WebFilmizle_yeni.cs3",
-    "name": "Yeliseyup | WebFilmizle"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-7875a119fea71c44f712449bb8da036414a93f88c77cd79bef1a7f9a2d73670b",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 204371,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 14,
-    "internalName": "Weboo",
-    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Weboo_yeni.cs3",
-    "name": "Yeliseyup | Weboo"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-71e41cd6b482095c2a315f52a6775d605e9f8c2f7eff06af69737ef3c46a7843",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 203155,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "Movie"
-    ],
-    "version": 16,
-    "internalName": "WebteIzle",
-    "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WebteIzle_yeni.cs3",
-    "name": "Yeliseyup | WebteIzle",
-    "hash": "96ea4d80d7acb95b2d9773bfd312cb8f1dc975379eb6b2194f65128ed4b0d0ec"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-9392bd354f0d30c42a561ec2635deb507de346834ea75c7684a19cb8eb7ccc20",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 215903,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "TvSeries",
-      "Movie"
-    ],
-    "version": 26,
-    "internalName": "Yabancidizi",
-    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Yabancidizi_yeni.cs3",
-    "name": "Yeliseyup | YabanciDizi",
-    "hash": "6da98662bc916d78c89dd32f2e59fbc838af4ec295cbe8398c687dd2ad5347e1"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-4515978cde9f6a361a6206f7aca224b3170d6d46479a5b9f94ca4d62e8b97c0d",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 205268,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "TvSeries"
-    ],
-    "version": 13,
-    "internalName": "YerliDiziler",
-    "description": "Yerli dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YerliDiziler_yeni.cs3",
-    "name": "Yeliseyup | YerliDiziler"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-7290a4cfece09ea67d49c1bef02f6f35704afd57aca38e4273b6e8698e895029",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 202186,
+    "fileSize": 223861,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2130,18 +1859,62 @@
       "TvSeries"
     ],
     "version": 12,
-    "internalName": "YesilCamTv",
-    "description": "Klasik Yeşilçam filmleri arşivi.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YesilCamTv_yeni.cs3",
-    "name": "Yeliseyup | YesilCamTv",
-    "hash": "86c525eca2c3a2956d6a6a7c9b19f68932a7c7c91ce47a2af36b6d290fc6cc63"
+    "internalName": "StreamImdb",
+    "description": "Yabancı film ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/StreamImdb_yeni.cs3",
+    "name": "Yeliseyup | StreamImdb",
+    "hash": "b818edca484787c81d781f85c17125c188aa36b7c5dc20070b2a2dfae68eef86"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-0090e5467a5da58e9d1beba5d616eeda3bedf82b69887935c0287a03687d7ff7",
+    "fileHash": "sha256-28941af51f9591ca0a68144b6d0839883ecbba9446bc930d241f3a097e5e8f93",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 210210,
+    "fileSize": 198583,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Documentary",
+      "TvSeries",
+      "Live"
+    ],
+    "version": 20,
+    "internalName": "TLCtr",
+    "description": "TLC belgesel ve program arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TLCtr_yeni.cs3",
+    "name": "Yeliseyup | Tlctr",
+    "hash": "28941af51f9591ca0a68144b6d0839883ecbba9446bc930d241f3a097e5e8f93"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-ec643c0426929f28acd4ec1fd2afc90e4a2085098d898a4e56499c3f742dc377",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 203896,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "version": 14,
+    "internalName": "TRT1",
+    "description": "TRT 1 dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TRT1_yeni.cs3",
+    "name": "Yeliseyup | TRT1",
+    "hash": "ec643c0426929f28acd4ec1fd2afc90e4a2085098d898a4e56499c3f742dc377"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-f003466029e9fe667e78fe42a6e889aa769e2f2763de2bbd4decb0a0a8bae898",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 195553,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2151,18 +1924,147 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 9,
-    "internalName": "YouTubeDiziFilm",
-    "description": "Resmî Türkçe dizi ve film oynatma listeleri.",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YouTubeDiziFilm_yeni.cs3",
-    "name": "Yeliseyup | YouTubeDiziFilm"
+    "version": 10,
+    "internalName": "TV2",
+    "description": "TV2 dizi ve film arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TV2_yeni.cs3",
+    "name": "Yeliseyup | TV2",
+    "hash": "f003466029e9fe667e78fe42a6e889aa769e2f2763de2bbd4decb0a0a8bae898"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-bc3fbdd27702c708b0b18be9e184b779b2874f8af98f153f45fc5bd6923b8fba",
+    "fileHash": "sha256-b1e522f8b992139526f8b4cae0e6963cbe679e40be1c657a79751b46682dd45a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 198926,
+    "fileSize": 192438,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "version": 18,
+    "internalName": "TV8",
+    "description": "TV8 program ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TV8_yeni.cs3",
+    "name": "Yeliseyup | TV8",
+    "hash": "b1e522f8b992139526f8b4cae0e6963cbe679e40be1c657a79751b46682dd45a"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-98f4488e5398327e897fbf3bd1df7094ca736a75c8e7b4cc72876ae081cf4116",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 200318,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "version": 15,
+    "internalName": "TrDiziIzle",
+    "description": "Yerli dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TrDiziIzle_yeni.cs3",
+    "name": "Yeliseyup | TrDiziIzle",
+    "hash": "98f4488e5398327e897fbf3bd1df7094ca736a75c8e7b4cc72876ae081cf4116"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-acba408d62785c2147816cfcd7b145ee2025a0f99afb2dc899df61cb4041bf5b",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 204573,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 11,
+    "internalName": "TurkceCizgiFilmArsivi",
+    "description": "Türkçe dublajlı çizgi film ve çizgi dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TurkceCizgiFilmArsivi_yeni.cs3",
+    "name": "Yeliseyup | TurkceCizgiFilmArsivi",
+    "hash": "acba408d62785c2147816cfcd7b145ee2025a0f99afb2dc899df61cb4041bf5b"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-f4305c8c73eca755473cd021b52eec856cfe9fecb6c3a62dca2f15da3083aedc",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 211062,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 22,
+    "internalName": "TurkceDizi",
+    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TurkceDizi_yeni.cs3",
+    "name": "Yeliseyup | TurkceDizi",
+    "hash": "f4305c8c73eca755473cd021b52eec856cfe9fecb6c3a62dca2f15da3083aedc"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-6a8f13858a958ba14c1ed5fe21bf6b66e676d6a45a530f79bd0a4848984d79fc",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 200173,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "version": 10,
+    "internalName": "TvDiziler",
+    "description": "Yerli dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TvDiziler_yeni.cs3",
+    "name": "Yeliseyup | TvDiziler",
+    "hash": "6a8f13858a958ba14c1ed5fe21bf6b66e676d6a45a530f79bd0a4848984d79fc"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-52af006538d4de229cc91813897972b0c46062a1bc726c7cf70158c969ad6190",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 199525,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 21,
+    "internalName": "UltraFilmizle",
+    "description": "Türkçe dublaj ve altyazılı film arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/UltraFilmizle_yeni.cs3",
+    "name": "Yeliseyup | UltraFilmizle",
+    "hash": "52af006538d4de229cc91813897972b0c46062a1bc726c7cf70158c969ad6190"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-c0c370573e19b9ab9e8b55f9b0ab3c7d146691fb0b9b841ab9255116615602c4",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 200872,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2172,10 +2074,183 @@
       "Movie"
     ],
     "version": 11,
+    "internalName": "VenusFilmizle",
+    "description": "Türkçe dublaj ve altyazılı film arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/VenusFilmizle_yeni.cs3",
+    "name": "Yeliseyup | VenusFilmizle",
+    "hash": "c0c370573e19b9ab9e8b55f9b0ab3c7d146691fb0b9b841ab9255116615602c4"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-5303a0e26d6005d983536cdceb1b3749a4bdb471907e0a7801551314678c80f5",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 198501,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 11,
+    "internalName": "WebFilmizle",
+    "description": "Türkçe dublaj ve altyazılı film arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WebFilmizle_yeni.cs3",
+    "name": "Yeliseyup | WebFilmizle",
+    "hash": "5303a0e26d6005d983536cdceb1b3749a4bdb471907e0a7801551314678c80f5"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-e6e53e5d7fa35fee663554049b4f086969d9d7a2ff511338decc4e3e0f2feb4d",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 204537,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 15,
+    "internalName": "Weboo",
+    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Weboo_yeni.cs3",
+    "name": "Yeliseyup | Weboo",
+    "hash": "e6e53e5d7fa35fee663554049b4f086969d9d7a2ff511338decc4e3e0f2feb4d"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-c78bfd33c1249ed78c7051b369abbda48b4a65de972c2801d7b69dff6df2845d",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 203217,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 17,
+    "internalName": "WebteIzle",
+    "description": "Türkçe dublaj ve altyazılı film arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WebteIzle_yeni.cs3",
+    "name": "Yeliseyup | WebteIzle",
+    "hash": "c78bfd33c1249ed78c7051b369abbda48b4a65de972c2801d7b69dff6df2845d"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-a3e04b37c2059b027848b43f65cbd036100463bf043b2cb183092c63812420aa",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 215954,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 27,
+    "internalName": "Yabancidizi",
+    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Yabancidizi_yeni.cs3",
+    "name": "Yeliseyup | YabanciDizi",
+    "hash": "a3e04b37c2059b027848b43f65cbd036100463bf043b2cb183092c63812420aa"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-dc6872aa536e394ff3f3ae6332be0556781c9d2c233cc3261f5cf1200989da93",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 205343,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "version": 14,
+    "internalName": "YerliDiziler",
+    "description": "Yerli dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YerliDiziler_yeni.cs3",
+    "name": "Yeliseyup | YerliDiziler",
+    "hash": "dc6872aa536e394ff3f3ae6332be0556781c9d2c233cc3261f5cf1200989da93"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-ce22cf99807bf381ccc0482b51d6d550807304fef21e41933c403a3bc981d8a4",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 202296,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 13,
+    "internalName": "YesilCamTv",
+    "description": "Klasik Yeşilçam filmleri arşivi.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YesilCamTv_yeni.cs3",
+    "name": "Yeliseyup | YesilCamTv",
+    "hash": "ce22cf99807bf381ccc0482b51d6d550807304fef21e41933c403a3bc981d8a4"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-d06020cb496fc124cef7ce724162aab94f278142c9e0bea13496932a96675b6b",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 210216,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 10,
+    "internalName": "YouTubeDiziFilm",
+    "description": "Resmî Türkçe dizi ve film oynatma listeleri.",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YouTubeDiziFilm_yeni.cs3",
+    "name": "Yeliseyup | YouTubeDiziFilm",
+    "hash": "d06020cb496fc124cef7ce724162aab94f278142c9e0bea13496932a96675b6b"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-b38ef8c8178a8c47df27045f8b1563fa04bee73603cf042a398e8e5cb3571686",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 199089,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 12,
     "internalName": "ZipFilmizle",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ZipFilmizle_yeni.cs3",
-    "name": "Yeliseyup | ZipFilmizle"
+    "name": "Yeliseyup | ZipFilmizle",
+    "hash": "b38ef8c8178a8c47df27045f8b1563fa04bee73603cf042a398e8e5cb3571686"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/LiderFilmIzle_yeni.cs3",
@@ -2548,10 +2623,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-44612c02c537aaea37bb29e8454a0f4c427d8fdeb738458c13c18d685ceeefd0",
+    "fileHash": "sha256-0bdc2c9490e60c0b1088a42057fc9428f50e2608889872f0ce723885eba9be0a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 253570,
+    "fileSize": 253997,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2561,11 +2636,12 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 10,
+    "version": 11,
     "internalName": "BigBullPremium",
     "description": "4K, 1080p ve 720p orijinal dil ve Türkçe altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BigBullPremium_yeni.cs3",
-    "name": "Yeliseyup | Arşiv"
+    "name": "Yeliseyup | Arşiv",
+    "hash": "0bdc2c9490e60c0b1088a42057fc9428f50e2608889872f0ce723885eba9be0a"
   },
   {
     "name": "Yeliseyup | Sinema",
