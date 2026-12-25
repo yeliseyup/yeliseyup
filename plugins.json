@@ -2279,14 +2279,14 @@
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArdaSpor_yeni.cs3",
     "status": 1,
-    "version": 15,
+    "version": 16,
     "name": "Yeliseyup | ArdaSpor",
     "internalName": "ArdaSpor",
     "authors": [
       "Yeliseyup"
     ],
     "description": "ArdaSpor canlı spor kanalları ve yayın bağlantıları. | Telegram: t.me/root56k",
-    "fileSize": 183702,
+    "fileSize": 183696,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "language": "tr",
     "tvTypes": [
@@ -2294,8 +2294,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-f88c6e771af9484b6eaf4055eb223891d3981bd563a8bbe9e11825fc7f1e07e4",
-    "hash": "f88c6e771af9484b6eaf4055eb223891d3981bd563a8bbe9e11825fc7f1e07e4"
+    "fileHash": "sha256-c1203f281bfb6d7b1d8af500106081dda734408246d7ee8b52aad43b6c6a4116",
+    "hash": "c1203f281bfb6d7b1d8af500106081dda734408246d7ee8b52aad43b6c6a4116"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MahsunSports_yeni.cs3",
