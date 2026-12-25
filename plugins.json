@@ -2300,14 +2300,14 @@
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MahsunSports_yeni.cs3",
     "status": 1,
-    "version": 12,
-    "name": "Yeliseyup | MahsunSports",
+    "version": 13,
+    "name": "Yeliseyup | MahsunSports (Arşiv)",
     "internalName": "MahsunSports",
     "authors": [
       "Yeliseyup"
     ],
-    "description": "MahsunSports canlı spor yayın sağlayıcısı. | Telegram: t.me/root56k",
-    "fileSize": 179662,
+    "description": "MahsunSports canlı spor yayın sağlayıcısı. | Telegram: t.me/root56k | Arşiv: Platform ve sunucuları kapandı (Ekim 2026).",
+    "fileSize": 179675,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "language": "tr",
     "tvTypes": [
@@ -2315,8 +2315,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-0fc4001be1dca6a45838136904ffd95b1f23827519ada627eb61186cb13274d8",
-    "hash": "0fc4001be1dca6a45838136904ffd95b1f23827519ada627eb61186cb13274d8"
+    "fileHash": "sha256-ce2a510bafb71413f761a9444aff60e62243d5a1a62128aa210830b3ab38bea0",
+    "hash": "ce2a510bafb71413f761a9444aff60e62243d5a1a62128aa210830b3ab38bea0"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/PapazSports_yeni.cs3",
@@ -2361,10 +2361,10 @@
     "hash": "847df8cc719ff6186b6e1ee48869e06e97e32a0fded3bf5f906e94d4aabb4689"
   },
   {
-    "name": "Yeliseyup | AtomSpor",
+    "name": "Yeliseyup | AtomSpor (Arşiv)",
     "internalName": "AtomSpor",
-    "version": 5,
-    "description": "AtomSporTV canlı spor kanalları ve maç yayınları | Telegram: t.me/root56k",
+    "version": 6,
+    "description": "AtomSporTV canlı spor kanalları ve maç yayınları | Telegram: t.me/root56k | Arşiv: Tüm domainler BTK engelli veya ölü. Platform erişilemiyor.",
     "authors": [
       "Yeliseyup"
     ],
@@ -2376,10 +2376,10 @@
     ],
     "language": "tr",
     "status": 1,
-    "fileSize": 158154,
-    "fileHash": "sha256-d3d907de619534f7f8239054b5ca6e3b784fc16fa8b4852a926c389a09170bc9",
+    "fileSize": 158165,
+    "fileHash": "sha256-aa1b7adfe8d0a1907a2c4f3d0a4f827f391af7705b645d33683b0bfcd9c0ced9",
     "apiVersion": 1,
-    "hash": "d3d907de619534f7f8239054b5ca6e3b784fc16fa8b4852a926c389a09170bc9"
+    "hash": "aa1b7adfe8d0a1907a2c4f3d0a4f827f391af7705b645d33683b0bfcd9c0ced9"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TRasyalog_yeni.cs3",
