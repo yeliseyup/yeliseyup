@@ -1,0 +1,650 @@
+{
+  "generated_at": "2026-12-25T08:02:43.649446Z",
+  "deep": true,
+  "total": 128,
+  "clean": 128,
+  "warning": 0,
+  "error": 0,
+  "plugins": [
+    {
+      "internalName": "ATV",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "ArdaSpor",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "AsyaFilmIzle",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "AsyaMax",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "AtomSpor",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "BiCaps",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "BigBullPremium",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "BuzFilmizle3",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "CanliDizi",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "CanliTV",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "CizgiVeDizi",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "DDiziBox",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "DDizimag",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "DMAX",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "Ddizi",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "DiziAbi",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "DiziBak",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "DiziBal",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "DiziBol",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "DiziCaN",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "DiziCehennemi",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "DiziDad",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "DiziFilmIzle",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "DiziLife",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "DiziMom",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "DiziPal",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "DiziPod",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "DiziRoll",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "DiziSol",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "DiziYou",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "Diziasia",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "Dizibaba",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "Dizibox",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "DiziboxIzle",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "Dizifon",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "Dizigom",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "Diziizle",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "Dizilab",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "Dizilla",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "Dizimanya",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "Dizirella",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "Dizist",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "DomatesTV",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "FilmBurada",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "FilmDozu",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "FilmEkseni",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "FilmKovasi",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "FilmMakinesi",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "FilmMakinesi2",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "FilmModu",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "FilmciBaba",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "Filmgecesi",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "FilmiFullizle",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "Filmizle",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "FilmizleCH",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "FilmizleHell",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "Filmizyon",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "FullHDFilm",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "FullHDFilmizlesene",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "HDFilmCehennemi",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "HDFilmCehennemi2",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "HDFilmDelisi",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "HDFilmIzle",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "HDFilmizleBest",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "HintFilmIzle",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "Izle7",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "IzleFilm",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "IzleOyna",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "JetFilmizle",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "KanalD",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "KoreanTurk",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "KralFilmizle",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "Kultfilmler",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "LiderFilmIzle",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "LoveFilm",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "MRC-Plus",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "MahsunSports",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "MinikaGO",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "NetFilmizle",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "NetVGold",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "NowTV",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "OnlineDizi",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "OnlineFilmizle",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "PapazSports",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "PowerSinema",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "PuhuTV",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "RecTVBC",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "RoketDizi",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "SelcukFlix",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "SetFilmIzle",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "SeyirTURK",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "Sezonlukdizi",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "ShowTV",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "Sinefy",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "SinemaCX",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "SinemaIzle",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "Sinemakolik",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "Sinemetrik",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "Sinezy",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "StarTV",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "TLC",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "TLCtr",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "TRGoals",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "TRT1",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "TRanimaci",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "TRasyalog",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "TV2",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "TV8",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "TrDiziIzle",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "TurkceCizgiFilmArsivi",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "TurkceDizi",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "TvDiziler",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "UltraFilmizle",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "VenusFilmizle",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "VionTV",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "WebFilmizle",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "Weboo",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "WebteIzle",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "Wfilmizle",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "WioSinema",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "Yabancidizi",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "YeliseyupControlPanel",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "YeliseyupInatBox",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "YeliseyupRecTV",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "YerliDiziler",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "YesilCamTv",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "YouTubeDiziFilm",
+      "status": "clean",
+      "issues": []
+    },
+    {
+      "internalName": "ZipFilmizle",
+      "status": "clean",
+      "issues": []
+    }
+  ]
+}

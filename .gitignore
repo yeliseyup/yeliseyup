@@ -17,3 +17,6 @@ server.log
 # Kok dizindeki gecici kopyalar
 /bagimsizlastir_bigbull.sh
 /bagimsizlastir_wio.sh
+tmp_audit/
+__pycache__/
+tmp_papaz_clean/
