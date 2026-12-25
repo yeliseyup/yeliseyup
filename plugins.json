@@ -2342,14 +2342,14 @@
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TRGoals_yeni.cs3",
     "status": 1,
-    "version": 6,
+    "version": 7,
     "name": "Yeliseyup | TRGoals",
     "internalName": "TRGoals",
     "authors": [
       "Yeliseyup"
     ],
     "description": "TRGoals dinamik spor kanalları ve alan güncelleme ekranı | Telegram: t.me/root56k",
-    "fileSize": 233148,
+    "fileSize": 233141,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "language": "tr",
     "tvTypes": [
@@ -2357,8 +2357,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-4c41c883edb3313ae9bd9db1965fc0664c9bff590404dc2b13d61bb9eda67bd4",
-    "hash": "4c41c883edb3313ae9bd9db1965fc0664c9bff590404dc2b13d61bb9eda67bd4"
+    "fileHash": "sha256-847df8cc719ff6186b6e1ee48869e06e97e32a0fded3bf5f906e94d4aabb4689",
+    "hash": "847df8cc719ff6186b6e1ee48869e06e97e32a0fded3bf5f906e94d4aabb4689"
   },
   {
     "name": "Yeliseyup | AtomSpor",
