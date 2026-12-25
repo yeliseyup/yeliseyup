@@ -45,7 +45,7 @@ jobs:
       - name: baksmali indir
         run: |
           mkdir -p tmp
-          curl -sL https://github.com/baksmali/smali/releases/download/v2.5.2/baksmali-2.5.2-fat.jar \
+          curl -sL https://github.com/baksmali/smali/releases/download/v2.5.2/baksmali-2.5.2.jar \
             -o tmp/baksmali-2.5.2.jar
           ls -la tmp/baksmali-2.5.2.jar
 
