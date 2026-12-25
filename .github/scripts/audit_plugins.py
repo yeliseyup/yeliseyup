@@ -173,12 +173,59 @@ def audit_one(item, domains, deep):
                 known_domains.add(c.rstrip("/"))
     known_hosts = {re.sub(r"^https?://", "", d).rstrip("/") for d in known_domains}
 
+    # R4: bu eklentinin kendi domains.json kaydini bul ve smali'deki domain sabitleriyle karsilastir
+    r4_source_key = None
+    r4_candidates = set()
+    r4_package_prefix = None
+    if domains and isinstance(domains.get("sources"), dict):
+        # internalName -> normalize -> sources anahtari
+        n_internal = re.sub(r'[^a-z0-9]', '', internal.lower())
+        for key, v in domains["sources"].items():
+            n_key = re.sub(r'[^a-z0-9]', '', key.lower())
+            if n_internal == n_key or n_internal.startswith(n_key) or n_key.startswith(n_internal):
+                r4_source_key = key
+                for c in (v.get("candidates") or []) + (v.get("gateways") or []):
+                    host = re.sub(r"^https?://", "", c).rstrip("/").split("/")[0].lower()
+                    if host:
+                        r4_candidates.add(host)
+                break
+        # eklenti kendi paketi: pluginClassName'den turet
+        if pcn:
+            # com.yeliseyup.trgoals.TRGoalsPlugin -> com/yeliseyup/trgoals
+            parts = pcn.split(".")
+            if len(parts) >= 3:
+                r4_package_prefix = "/".join(parts[:-1])
+
     smali_files = list(smali_dir.rglob("*.smali"))
     for sf in smali_files:
         try:
             txt = sf.read_text(encoding="utf-8", errors="ignore")
         except Exception:
             continue
+        # R4: eski domain sabiti (sadece eklentinin kendi paketinde) — arsivlerde muaf
+        if not is_archive and r4_candidates and r4_package_prefix and r4_package_prefix in str(sf):
+            for m in re.finditer(r'const-string\s+v\d+,\s*"(https?://[^"\s]+)"', txt):
+                url = m.group(1)
+                rest = re.sub(r"^https?://", "", url)
+                host = rest.split("/")[0].lower()
+                if not host or ":" in host:
+                    continue
+                # ayni domain ailesi mi? (ornek: papazsports -> papazsports1022.pro)
+                # kok host'un ilk kelimesi (noktadan once, rakamlari at)
+                base = re.sub(r'\d+', '', host.split(".")[0])
+                if len(base) < 4:
+                    continue
+                # candidates'te ayni base var mi?
+                same_family = any(base in re.sub(r'\d+', '', c.split(".")[0]) for c in r4_candidates)
+                if not same_family:
+                    continue
+                # bu host candidates'te var mi?
+                if host in r4_candidates or any(host == c or host.endswith("." + c) for c in r4_candidates):
+                    continue
+                issues.append({"rule": "R4", "severity": "warning",
+                               "message": f"eski domain sabiti: {host} (domains.json[{r4_source_key}] guncel adaylar: {sorted(r4_candidates)[:3]})"})
+                break  # ayni dosyada bir kez uyar
+
         # R8 — arsiv eklentilerinde muaf
         if not is_archive:
             low = txt.lower()
