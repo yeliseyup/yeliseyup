@@ -2321,14 +2321,14 @@
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/PapazSports_yeni.cs3",
     "status": 1,
-    "version": 4,
+    "version": 5,
     "name": "Yeliseyup | PapazSports",
     "internalName": "PapazSports",
     "authors": [
       "Yeliseyup"
     ],
     "description": "PapazSports canlı kanal ve maç listesi, artan alan adı keşfi ve güncelleme ekranı. | Telegram: t.me/root56k",
-    "fileSize": 230711,
+    "fileSize": 230714,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "language": "tr",
     "tvTypes": [
@@ -2336,8 +2336,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-8e5e496787ab69e8b9f5f22cb4729e2350e8442c7f13ce051907284357ca71bd",
-    "hash": "8e5e496787ab69e8b9f5f22cb4729e2350e8442c7f13ce051907284357ca71bd"
+    "fileHash": "sha256-9ab96ee89fedb2e3d7f88c6d72e0f33c0df24743660b21917176789a6b902c4a",
+    "hash": "9ab96ee89fedb2e3d7f88c6d72e0f33c0df24743660b21917176789a6b902c4a"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TRGoals_yeni.cs3",
