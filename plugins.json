@@ -2,7 +2,7 @@
   {
     "name": "Yeliseyup | 0 Kontrol Paneli",
     "internalName": "YeliseyupControlPanel",
-    "version": 39,
+    "version": 40,
     "description": "Yeliseyup Kontrol Paneli - Tum eklentileri tek ekranda yonet | Telegram: t.me/root56k",
     "authors": [
       "Yeliseyup"
@@ -16,7 +16,7 @@
     "language": "tr",
     "status": 1,
     "fileSize": 40964,
-    "fileHash": "sha256-3243e13e9ee12feeb3f87a011f086735968a113cc3792ce287b52a89ed1c22bc",
+    "fileHash": "sha256-98941a9277452a5effd85a0a2b1fc58b95b8b0577fdf624b7a220bbd53127d38",
     "apiVersion": 1
   },
   {
