@@ -1,0 +1,65 @@
+name: Plugin Audit
+
+on:
+  push:
+    branches: [builds]
+    paths:
+      - 'plugins/**'
+      - 'plugins.json'
+      - 'builds/domains.json'
+      - '.github/scripts/audit_plugins.py'
+      - '.github/workflows/audit.yml'
+  schedule:
+    - cron: '0 8 * * *'   # Her gun 08:00 UTC (11:00 TR)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: plugin-audit
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Depoyu al
+        uses: actions/checkout@v4
+        with:
+          ref: builds
+          fetch-depth: 0
+
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Java kur (baksmali icin)
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: baksmali indir
+        run: |
+          mkdir -p tmp
+          curl -sL https://github.com/baksmali/smali/releases/download/v2.5.2/baksmali-2.5.2-fat.jar \
+            -o tmp/baksmali-2.5.2.jar
+          ls -la tmp/baksmali-2.5.2.jar
+
+      - name: Audit calistir
+        run: python .github/scripts/audit_plugins.py --deep --workers 4
+
+      - name: Raporu commit et
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add builds/audit_report.json
+          if git diff --cached --quiet; then
+            echo "Degisiklik yok"
+          else
+            git commit -m "chore: audit report guncellendi [skip ci]"
+            git push origin HEAD:builds
+          fi
