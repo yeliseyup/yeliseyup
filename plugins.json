@@ -1,5 +1,25 @@
 [
   {
+    "name": "Yeliseyup | Kontrol Paneli",
+    "internalName": "YeliseyupControlPanel",
+    "version": 24,
+    "description": "Yeliseyup Kontrol Paneli - Tum eklentileri tek ekranda yonet | Telegram: t.me/root56k",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "repositoryUrl": "https://github.com/yeliseyup/control-panel",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ControlPanel.cs3",
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "tvTypes": [
+      "Others"
+    ],
+    "language": "tr",
+    "status": 1,
+    "fileSize": 40964,
+    "fileHash": "sha256-9a65535f3a957036e276b4b1d08ee1497884f49cd0302d1dcdb440419a21fb1c",
+    "apiVersion": 1
+  },
+  {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "fileHash": "sha256-4dc50244e24c044046e0969754651970d3f48d8a291638ade411e56b3d06f4c7",
     "apiVersion": 1,
@@ -2689,26 +2709,6 @@
     "fileHash": "sha256-fa7d8463174d12b0e37aa4600e7bd13263f61a4af3e60715a028d3696b6f7adf",
     "apiVersion": 1,
     "hash": "fa7d8463174d12b0e37aa4600e7bd13263f61a4af3e60715a028d3696b6f7adf"
-  },
-  {
-    "name": "Yeliseyup | Kontrol Paneli",
-    "internalName": "YeliseyupControlPanel",
-    "version": 24,
-    "description": "Yeliseyup Kontrol Paneli - Tum eklentileri tek ekranda yonet | Telegram: t.me/root56k",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "repositoryUrl": "https://github.com/yeliseyup/control-panel",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ControlPanel.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "tvTypes": [
-      "Others"
-    ],
-    "language": "tr",
-    "status": 1,
-    "fileSize": 40964,
-    "fileHash": "sha256-9a65535f3a957036e276b4b1d08ee1497884f49cd0302d1dcdb440419a21fb1c",
-    "apiVersion": 1
   },
   {
     "name": "Yeliseyup | RecTV",
