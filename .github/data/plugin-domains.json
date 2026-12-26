@@ -1,6 +1,11 @@
 {
   "raw.githubusercontent.com": [
     {
+      "internalName": "YeliseyupControlPanel",
+      "name": "Yeliseyup | 0 Kontrol Paneli",
+      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ControlPanel.cs3"
+    },
+    {
       "internalName": "ATV",
       "name": "Yeliseyup | ATV",
       "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ATV_yeni.cs3"
@@ -537,7 +542,7 @@
     },
     {
       "internalName": "MahsunSports",
-      "name": "Yeliseyup | MahsunSports",
+      "name": "Yeliseyup | MahsunSports (Arşiv)",
       "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MahsunSports_yeni.cs3"
     },
     {
@@ -552,7 +557,7 @@
     },
     {
       "internalName": "AtomSpor",
-      "name": "Yeliseyup | AtomSpor",
+      "name": "Yeliseyup | AtomSpor (Arşiv)",
       "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AtomSpor_yeni.cs3"
     },
     {
@@ -626,11 +631,6 @@
       "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmIzleInk_yeni2.cs3"
     },
     {
-      "internalName": "YeliseyupControlPanel",
-      "name": "Yeliseyup Kontrol Paneli",
-      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ControlPanel.cs3"
-    },
-    {
       "internalName": "YeliseyupRecTV",
       "name": "Yeliseyup | RecTV",
       "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YeliseyupRecTV_yeni.cs3"
@@ -639,6 +639,11 @@
       "internalName": "YeliseyupInatBox",
       "name": "Yeliseyup | InatBox",
       "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YeliseyupInatBox_yeni.cs3"
+    },
+    {
+      "internalName": "GolgeTV",
+      "name": "Yeliseyup | Gölge TV",
+      "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/GolgeTV.cs3"
     }
   ]
 }

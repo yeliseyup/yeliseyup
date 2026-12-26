@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-25T04:18:50.559807+00:00",
+  "lastChecked": "2026-12-26T04:08:44.316895+00:00",
   "changes": [
     {
       "checkedAt": "2026-12-24T15:26:44.059889+00:00",
@@ -1357,160 +1357,1547 @@
         "twitter.com"
       ],
       "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | ATV",
+      "added": [
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | AsyaFilmIzle",
+      "added": [
+        "asyafilmizle.com",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | AsyaMax",
+      "added": [
+        "asyamax.com",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | BiCaps",
+      "added": [
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | BuzFilmizle3",
+      "added": [
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | CanliDizi",
+      "added": [
+        "canlidizi.sbs",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | CanliTV",
+      "added": [
+        "cdnlivetv.tv",
+        "diziboxen.top",
+        "kool.ws",
+        "ntv.cx",
+        "radyotelekomtv.com",
+        "speedrestapi.com",
+        "sprbox.top",
+        "vidmoly.biz",
+        "vkvideo.ru"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | CizgiVeDizi",
+      "added": [
+        "cizgivedizi.net",
+        "vidmoly.biz",
+        "wsrv.nl"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | DDiziBox",
+      "added": [
+        "ddizibox.live",
+        "pilavyerplay.top",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | DDizimag",
+      "added": [
+        "ddizimag4.live",
+        "pilavyerplay.top",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | Dmax",
+      "added": [
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | DDizi",
+      "added": [
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | DiziAbi",
+      "added": [
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | DiziBak",
+      "added": [
+        "dizibak.net",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | DiziBal",
+      "added": [
+        "dizibal.org",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | DiziBol",
+      "added": [
+        "dizibol.org",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | DiziCaN",
+      "added": [
+        "dizican.net",
+        "vidmoly.biz",
+        "vkvideo.ru"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | DiziCehennemi",
+      "added": [
+        "dizicehennemi.art",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | DiziDad",
+      "added": [
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | DiziFilmIzle",
+      "added": [
+        "dizifilmizle.to",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | DiziLife",
+      "added": [
+        "dizi91.life",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | DiziMom",
+      "added": [
+        "ddizimom.biz",
+        "pilavyerplay.top",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | DiziPal",
+      "added": [
+        "dizipal1608.com",
+        "selcukflix.app",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | DiziPod",
+      "added": [
+        "dizipod.com",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | DiziRoll",
+      "added": [
+        "dizilla.la",
+        "diziroll.club",
+        "selcukflix.app",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | DiziSol",
+      "added": [
+        "dizisol.com",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | DiziYou",
+      "added": [
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | Diziasia",
+      "added": [
+        "diziasia.com",
+        "vidmoly.biz",
+        "vkvideo.ru"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | Dizibaba",
+      "added": [
+        "dizibaba.space",
+        "pilavyerplay.top",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | DiziBox",
+      "added": [
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | DiziboxIzle",
+      "added": [
+        "diziboxizle.com",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | Dizifon",
+      "added": [
+        "vidmoly.biz",
+        "vkvideo.ru"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | Dizigom",
+      "added": [
+        "dizigom2.biz",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | Diziizle",
+      "added": [
+        "diziizle3.biz",
+        "pilavyerplay.top",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | Dizilab",
+      "added": [
+        "dizilab.cc",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | Dizilla",
+      "added": [
+        "dizilla.la",
+        "selcukflix.app",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | Dizimanya",
+      "added": [
+        "dizimanya.com",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | DiziRella",
+      "added": [
+        "dizirella.one",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | Dizist",
+      "added": [
+        "dizilla.la",
+        "dizist.live",
+        "selcukflix.app",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | FilmBurada",
+      "added": [
+        "filmizletv.to",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | FilmDozu",
+      "added": [
+        "filmdozu.com",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | FilmEkseni",
+      "added": [
+        "filmekseni.pro",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | FilmKovasi",
+      "added": [
+        "filmkovasi.co",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | FilmMakinesi",
+      "added": [
+        "filmmakinesi.to",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | FilmMakinesi2",
+      "added": [
+        "filmmakinesi.co",
+        "oynatloload.top",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | FilmModu",
+      "added": [
+        "filmmodu2.live",
+        "pilavyerplay.top",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | FilmciBaba",
+      "added": [
+        "filmizlefull.click",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | Filmgecesi",
+      "added": [
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | FilmiFullizle",
+      "added": [
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | Filmizle",
+      "added": [
+        "hdfilmizle.biz",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | FilmizleCH",
+      "added": [
+        "filmizlech.net",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | FilmizleHell",
+      "added": [
+        "filmizlehell.net",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | Filmizyon",
+      "added": [
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | FullHDFilm",
+      "added": [
+        "fullhdfilmizlebox.vip",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | FullHDFilmizlesene",
+      "added": [
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | HDFilmCehennemi",
+      "added": [
+        "rapidrame.com",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | HDFilmCehennemi2",
+      "added": [
+        "rumble.com",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | HDFilmDelisi",
+      "added": [
+        "hdfilmdelisi1.com",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | HDFilmizleBest",
+      "added": [
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | Izle7",
+      "added": [
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | IzleFilm",
+      "added": [
+        "izlefilm.net",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | JetFilmizle",
+      "added": [
+        "jetfilmizle.uk",
+        "paretocdn.site",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | KanalD",
+      "added": [
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | KoreanTurk",
+      "added": [
+        "koreanturk.tv",
+        "vidmoly.biz",
+        "vkvideo.ru"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | KralFilmizle",
+      "added": [
+        "filmizlehd.click",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | KultFilmler",
+      "added": [
+        "kultfilmler.net",
+        "vidmoly.biz",
+        "vidpapi.xyz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | LoveFilm",
+      "added": [
+        "lovefilmizle.net",
+        "videoseyred.in",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | MinikaGO",
+      "added": [
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | NetFilmizle",
+      "added": [
+        "netfilmizle.com",
+        "vidmixi.com",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | NowTV",
+      "added": [
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | OnlineDizi",
+      "added": [
+        "onlinedizi.eu",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | OnlineFilmizle",
+      "added": [
+        "onlinefilmizle.net",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | PuhuTV",
+      "added": [
+        "puhutv.com",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | RoketDizi",
+      "added": [
+        "roketdizi.life",
+        "selcukflix.app",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | FlixArşiv",
+      "added": [
+        "selcukflix.app",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | SetFilmIzle",
+      "added": [
+        "setplay.sbs",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | SezonlukDizi",
+      "added": [
+        "sezonlukdizi.cc",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | ShowTV",
+      "added": [
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | SinemaCX",
+      "added": [
+        "sinemacc.com",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | SinemaIzle",
+      "added": [
+        "sinemaizle.org",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | Sinemakolik",
+      "added": [
+        "sinemakolik.com",
+        "vidmixi.com",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | Sinemetrik",
+      "added": [
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | Sinezy",
+      "added": [
+        "sinezy.si",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | StarTV",
+      "added": [
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | Tlctr",
+      "added": [
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | TRT1",
+      "added": [
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | TV2",
+      "added": [
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | TV8",
+      "added": [
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | TrDiziIzle",
+      "added": [
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | TurkceCizgiFilmArsivi",
+      "added": [
+        "turkcecizgifilmarsivi.online",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | TurkceDizi",
+      "added": [
+        "turkcedizi.com",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | TvDiziler",
+      "added": [
+        "streambox.xyz",
+        "tvdiziler.tv",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | UltraFilmizle",
+      "added": [
+        "hdultraizle.com",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | VenusFilmizle",
+      "added": [
+        "venusfilmizle.com",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | WebFilmizle",
+      "added": [
+        "vidmoly.biz",
+        "webfilmizle.com"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | Weboo",
+      "added": [
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | WebteIzle",
+      "added": [
+        "bysezoxexe.com",
+        "streamruby.com",
+        "vidmoly.biz",
+        "vidmoly.net",
+        "webteizle.info"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | YabanciDizi",
+      "added": [
+        "dizipal1606.com",
+        "selcukflix.app",
+        "vidmoly.biz",
+        "ybncidizi.com"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | YerliDiziler",
+      "added": [
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | YesilCamTv",
+      "added": [
+        "rumble.com",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | YouTubeDiziFilm",
+      "added": [
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | ZipFilmizle",
+      "added": [
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | LiderFilmIzle",
+      "added": [
+        "dizibal.org",
+        "dizibol.org",
+        "dizifilmizle.org",
+        "dizirella.one",
+        "example.invalid",
+        "filmizletv.com",
+        "liderfilmizle.vip",
+        "pilavyerplay.top"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | PowerSinema",
+      "added": [
+        "example.invalid",
+        "vidmody.com"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | TRanimaci",
+      "added": [
+        "tranimaci.com"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | Wfilmizle",
+      "added": [
+        "wfilmizle.click"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | ArdaSpor",
+      "added": [
+        "ardaspor43.top",
+        "betmatiktv155.com",
+        "beyazelma78.com",
+        "daddylive.pk",
+        "dembed.top",
+        "dlhd.pk",
+        "dlhd.st",
+        "dlive.sx",
+        "dlstreams.st",
+        "example.invalid",
+        "intersportv1.live",
+        "mahsunsports.com",
+        "streamea.st",
+        "taraftarium24.ch",
+        "zbahistv65.com"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | MahsunSports (Arşiv)",
+      "added": [
+        "betmatiktv155.com",
+        "beyazelma78.com",
+        "daddylive.pk",
+        "dembed.top",
+        "dlhd.pk",
+        "dlhd.st",
+        "dlive.sx",
+        "dlstreams.st",
+        "example.invalid",
+        "intersportv1.live",
+        "mahsunsports.com",
+        "mahsunsports55.xyz",
+        "streamea.st",
+        "taraftarium24.ch",
+        "zbahistv65.com"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | PapazSports",
+      "added": [
+        "101baywintv.live",
+        "betmatiktv155.com",
+        "betmatiktv156.com",
+        "beyazelma78.com",
+        "daddylive.pk",
+        "dembed.top",
+        "dlhd.pk",
+        "dlhd.st",
+        "dlive.sx",
+        "dlstreams.st",
+        "example.invalid",
+        "github.com",
+        "intersportv1.live",
+        "mahsunsports.com",
+        "patronhd8.cfd",
+        "streamea.st",
+        "taraftarium24.ch",
+        "zbahistv65.com"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | TRGoals",
+      "added": [
+        "100baywintv.live",
+        "betmatiktv155.com",
+        "betmatiktv156.com",
+        "beyazelma78.com",
+        "daddylive.pk",
+        "dembed.top",
+        "dlhd.pk",
+        "dlhd.st",
+        "dlive.sx",
+        "dlstreams.st",
+        "example.invalid",
+        "github.com",
+        "intersportv1.live",
+        "mahsunsports.com",
+        "patronhd8.cfd",
+        "streamea.st",
+        "taraftarium24.ch",
+        "www.trgoals",
+        "zbahistv65.com"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | AtomSpor (Arşiv)",
+      "added": [
+        "atomsportv519.top",
+        "betmatiktv155.com",
+        "beyazelma78.com",
+        "daddylive.pk",
+        "dembed.top",
+        "dlhd.pk",
+        "dlhd.st",
+        "dlive.sx",
+        "dlstreams.st",
+        "example.invalid",
+        "intersportv1.live",
+        "mahsunsports.com",
+        "streamea.st",
+        "taraftarium24.ch",
+        "zbahistv65.com"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | TRasyalog",
+      "added": [
+        "asyalog.co",
+        "example.invalid"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | HintFilmİzle",
+      "added": [
+        "example.invalid",
+        "graphicslab.io"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | IzleOyna",
+      "added": [
+        "example.invalid"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | DomatesTV",
+      "added": [
+        "betmatiktv155.com",
+        "beyazelma78.com",
+        "daddylive.pk",
+        "dembed.top",
+        "dlhd.pk",
+        "dlhd.st",
+        "dlive.sx",
+        "dlstreams.st",
+        "example.invalid",
+        "intersportv1.live",
+        "mahsunsports.com",
+        "streamea.st",
+        "taraftarium24.ch",
+        "zbahistv65.com"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | NetVGold",
+      "added": [
+        "101baywintv.live",
+        "betmatiktv156.com",
+        "beyazelma78.com",
+        "crex.com",
+        "dembed.top",
+        "dlhd.pk",
+        "dlhd.st",
+        "dlive.sx",
+        "dlstreams.st",
+        "example.invalid",
+        "github.com",
+        "intersportv1.live",
+        "intersportv2.live",
+        "mahsunsports.com",
+        "patronhd10.cfd",
+        "patronhd8.cfd",
+        "taraftarium1093.xyz",
+        "taraftarium24.io",
+        "thedaddy.li",
+        "zbahistv67.com"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | MienArşiv",
+      "added": [
+        "101baywintv.live",
+        "213231.xyz",
+        "betmatiktv156.com",
+        "beyazelma78.com",
+        "crex.com",
+        "dembed.top",
+        "dlhd.pk",
+        "dlhd.st",
+        "dlive.sx",
+        "dlstreams.st",
+        "example.invalid",
+        "intersportv2.live",
+        "mahsunsports.com",
+        "taraftarium1093.xyz",
+        "taraftarium24.io",
+        "thedaddy.li"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | Arşiv",
+      "added": [
+        "koddo.to",
+        "vidmoly.biz"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | Sinema",
+      "added": [
+        "0123movie.space",
+        "111movies.net",
+        "4khdhub.one",
+        "666filmizle.org",
+        "abstream.to",
+        "airflix1.com",
+        "akwam.it",
+        "allmovieland.link",
+        "allmovieland.one",
+        "anidao.to",
+        "anidb.app",
+        "anikage.cc",
+        "anikototv.to",
+        "animecix.tv",
+        "animekizz.live",
+        "animepahe.pw",
+        "animesalt.ac",
+        "animetosho.xyz",
+        "anineko.to",
+        "anizium.co",
+        "anizone.to",
+        "archive.org",
+        "asiaflix.net",
+        "asianload.cfd",
+        "asyaanimeleri.pw",
+        "asyaanimeleri.top",
+        "asyalog.co",
+        "asyawatch.com",
+        "av1encodes.com",
+        "belgeselx.com",
+        "bibiemb.xyz",
+        "bingebang.sx",
+        "bollyflix.free",
+        "bulgu.net",
+        "bysejikuar.com",
+        "bysekoze.com",
+        "bysezoxexe.com",
+        "cinecat.eu",
+        "cinemacity.cc",
+        "cinemaos.tech",
+        "cizgiduo.online",
+        "cizgimax.online",
+        "cizgipass5.online",
+        "cizgivedizi.net",
+        "cloudnestra.com",
+        "cloudorchestranova.com",
+        "contentx.me",
+        "ctgmovies.com",
+        "ddizimom.biz",
+        "ddizipal.com",
+        "deokwave.com",
+        "diziasya.com",
+        "dizibal.org",
+        "dizibol.org",
+        "diziboxen.help",
+        "dizifilmizle.org",
+        "dizikorea3.com",
+        "dizilabmedia.click",
+        "dizilla.la",
+        "dizilla.now",
+        "dizipal1599.com",
+        "dizipal1601.com",
+        "dizipal2225.com",
+        "dizipalorjinal15.com",
+        "dizipalorjinal20.com",
+        "dizirella.net",
+        "dizirella.one",
+        "diziwatch.app",
+        "dplayer68.site",
+        "dplayer82.site",
+        "dtpasn.asia",
+        "dudefilms.garden",
+        "dzen.ru",
+        "embedload.cfd",
+        "enc-dec.app",
+        "fastplay.mom",
+        "fibwatch.art",
+        "filemoon.sx",
+        "filese.me",
+        "filmboom.top",
+        "filmizletv.com",
+        "filmmakinesi.co",
+        "flixcloud.cc",
+        "flixnetwork.is",
+        "fmoviesunblocked.net",
+        "fsharetv.cc",
+        "github.com",
+        "gofile.io",
+        "graphicslab.io",
+        "hanatyury.online",
+        "hdfilm.us",
+        "hdfilmcehennemi.mobi",
+        "hdfilmdelisi.one",
+        "hdghartv.cc",
+        "hdmomplayer.com",
+        "hdmovie2a.cfd",
+        "hdplayersystem.com",
+        "hdstreamable.com",
+        "hexa.su",
+        "hindmovie.fit",
+        "hubcloud.cx",
+        "imagestoo.com",
+        "imgcdn.kim",
+        "ironsdk.net",
+        "jetfilmizle.eu",
+        "kisskh.nl",
+        "kultfilmler.net",
+        "kwik.cx",
+        "liderfilmizle.vip",
+        "lulustream.com",
+        "m4uhd.vip",
+        "mapple.fun",
+        "mappletv.uk",
+        "megaplay.buzz",
+        "mlsbd.co",
+        "molop.art",
+        "mostraguarda.stream",
+        "movies2watch.vc",
+        "moviesleech.art",
+        "moviesmod.zone",
+        "multiembed.mov",
+        "multimovies.makeup",
+        "net52.cc",
+        "netfilmizle.com",
+        "nextgencloudfabric.com",
+        "odnoklassniki.ru",
+        "otakuhg.site",
+        "otakuvid.online",
+        "oynatloload.top",
+        "pahe.win",
+        "peacemakerst.com",
+        "peachify.top",
+        "pepepeyo.xyz",
+        "pichive.online",
+        "pilavyerplay.top",
+        "playerdkorea.xyz",
+        "playerwish.com",
+        "playhydrax.com",
+        "playmogo.com",
+        "playru.net",
+        "primesrc.me",
+        "projectfreetv.sx",
+        "rapidvid.org",
+        "rarefilmm.com",
+        "reanime.to",
+        "rivestream.live",
+        "rivestream.org",
+        "rtally.link",
+        "rubyvidhub.com",
+        "rumble.com",
+        "selcukflix.app",
+        "setplay.sbs",
+        "setplay.shop",
+        "sezonlukdizi.cc",
+        "showbox.media",
+        "simkl.com",
+        "simkl.in",
+        "sinemacc.com",
+        "sinemakolik.com",
+        "skymovieshd.forex",
+        "sobreatsesuyp.com",
+        "speedrestapi.com",
+        "sprboxs.bar",
+        "sprspr.help",
+        "streameeeeee.site",
+        "streamplayer.club",
+        "streamxtv.sbs",
+        "streamzy.org",
+        "strmup.cc",
+        "supervideo.cc",
+        "tau-video.xyz",
+        "toon-stream.site",
+        "torrentsdb.com",
+        "tranimaci.com",
+        "trstx.org",
+        "turkanime.to",
+        "turkcealtyazi.net",
+        "tvdiziler.tv",
+        "twitter.com",
+        "uhdmovies.autos",
+        "urlshortlink.top",
+        "vcloud.fit",
+        "vibeplayer.site",
+        "vidcore.io",
+        "vidcore.net",
+        "videoplays.cfd",
+        "videoseyred.in",
+        "videostr.net",
+        "vidfast.pro",
+        "vidfast.vc",
+        "vidhideplus.com",
+        "vidlink.pro",
+        "vidlux.xyz",
+        "vidmixi.com",
+        "vidmody.com",
+        "vidmoly.biz",
+        "vidmoly.org",
+        "vidmoxy.com",
+        "vidora.su",
+        "vidpapi.xyz",
+        "vidrame.pro",
+        "vidrock.ru",
+        "vidsrc-embed.ru",
+        "vidsrc.cc",
+        "vidsrc.me",
+        "vidsrc.to",
+        "vidsync.xyz",
+        "vidtube.site",
+        "vidup.to",
+        "vidwish.live",
+        "vivibebe.site",
+        "vixsrc.to",
+        "vkvideo.ru",
+        "watch2movies.net",
+        "webdramaturkey2.com",
+        "webteizle.info",
+        "wfilmizle.pro",
+        "wsrv.nl",
+        "wyziesub.com",
+        "xyz.com",
+        "ybncidizi.com",
+        "yildizkisafilm.org",
+        "zinkmovies.org",
+        "zizicoi.online"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | SeyirTURK",
+      "added": [
+        "betmatiktv155.com",
+        "beyazelma78.com",
+        "beytepemanav.tk",
+        "daddylive.pk",
+        "dembed.top",
+        "dlhd.pk",
+        "dlhd.st",
+        "dlive.sx",
+        "dlstreams.st",
+        "example.invalid",
+        "filmmakinesi.to",
+        "fullhdfilmizle.now",
+        "intersportv1.live",
+        "kultfilmler.net",
+        "mahsunsports.com",
+        "seyirturk.net",
+        "streamea.st",
+        "taraftarium24.ch",
+        "vidmixi.com",
+        "vidmoly.net",
+        "vidpapi.xyz",
+        "zbahistv65.com"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | MRC-Plus",
+      "added": [
+        "brightpathsignals.com",
+        "dizilla.com",
+        "dutrag.com",
+        "fileru.net",
+        "filese.me",
+        "hdfilmcehennemi.direct",
+        "hdplayersystem.com",
+        "imagestoo.com",
+        "jessicaglassauthor.com",
+        "k2s.cc",
+        "mixdrop.co",
+        "odnoklassniki.ru",
+        "seyirturk.net",
+        "sezonlukdizi8.com",
+        "streamtape.com",
+        "vcdn.io",
+        "videoseyred.in",
+        "vidload.top",
+        "vidmoly.to",
+        "voe.sx"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | RecTVBC",
+      "added": [
+        "twitter.com"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | Sinefy",
+      "added": [
+        "contentx.me",
+        "dizilla.la",
+        "dplayer82.site",
+        "pichive.online",
+        "playru.net",
+        "selcukflix.app"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | HDFilmIzle",
+      "added": [
+        "vidrame.pro"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | RecTV",
+      "added": [
+        "codeberg.org",
+        "gitlab.com",
+        "twitter.com"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | InatBox",
+      "added": [
+        "codeberg.org",
+        "dizilabmedia.click",
+        "dzen.ru",
+        "gitlab.com",
+        "ironsdk.net",
+        "patronsports2.cfd",
+        "patronyayin35.cfd",
+        "selcuksporizle4.online",
+        "speedrestapi.com",
+        "sprboxs.bar",
+        "sprspr.help",
+        "twitter.com"
+      ],
+      "removed": []
+    },
+    {
+      "checkedAt": "2026-12-26T04:08:44.316895+00:00",
+      "plugin": "Yeliseyup | Gölge TV",
+      "added": [
+        "androidapi.site"
+      ],
+      "removed": []
     }
   ],
-  "errors": [
-    {
-      "plugin": "Yeliseyup | BuzFilmizle3",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | CanliTV",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | DDizimag",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | DiziLife",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | DiziMom",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | DiziRoll",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | DiziBox",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | DiziboxIzle",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | Diziizle",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | Dizilla",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | Dizimanya",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | DiziRella",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | FilmMakinesi2",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | FilmizleHell",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | FullHDFilmizlesene",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | HDFilmCehennemi2",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | HDFilmizleBest",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | IzleFilm",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | JetFilmizle",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | KanalD",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | KralFilmizle",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | KultFilmler",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | MinikaGO",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | OnlineDizi",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | SetFilmIzle",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | SinemaCX",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | StarTV",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | Tlctr",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | TV2",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | TV8",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | TurkceDizi",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | YouTubeDiziFilm",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | LiderFilmIzle",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | PowerSinema",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | TRGoals",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | HintFilmİzle",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup | HDFilmIzle",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    },
-    {
-      "plugin": "Yeliseyup Kontrol Paneli",
-      "error": "HTTP Error 503: Backend.max_conn reached"
-    }
-  ]
+  "errors": []
 }
