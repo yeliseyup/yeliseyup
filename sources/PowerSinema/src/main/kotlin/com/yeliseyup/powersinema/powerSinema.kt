@@ -15,7 +15,7 @@ import com.lagradost.cloudstream3.utils.AppUtils.toJson
 import java.io.InputStream
 
 class powerSinema : MainAPI() {
-    override var mainUrl              = "https://raw.githubusercontent.com/ramazansancar/GitLatte_patr0n/site/lists/power-sinema.m3u"
+    override var mainUrl              = "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/lists/power-sinema.m3u"
     override var name                 = "Yeliseyup | PowerSinema"
     override val hasMainPage          = true
     override var lang                 = "tr"

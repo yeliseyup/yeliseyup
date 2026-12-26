@@ -2166,14 +2166,14 @@
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/PowerSinema_yeni.cs3",
     "status": 1,
-    "version": 1,
+    "version": 4,
     "name": "Yeliseyup | PowerSinema",
     "internalName": "PowerSinema",
     "authors": [
       "Yeliseyup"
     ],
     "description": "Power Sinema · 9.000+ Yerli & Yabancı Sinema, Animasyon ve Seri Filmler | Telegram: t.me/root56k",
-    "fileSize": 40631,
+    "fileSize": 40623,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "language": "tr",
     "tvTypes": [
@@ -2183,7 +2183,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-bb98432524e5571db4655f68584225b9db2e2786ced6b8db42fe53343c6652ed",
+    "fileHash": "sha256-5eeba6c6ba66be1490ff55b66640fc6f86848efe701cc100886d28da40e87a13",
     "hash": "e55e59330b61b655ed8f8d60b9ac4b04"
   },
   {
@@ -2736,48 +2736,6 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AniArsiv_yeni.cs3",
     "name": "Yeliseyup | AniArsiv",
     "hash": "46cca787df02bf04a972f678a0854cb4"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-a4bbd9db1747f385535827300763d297772df306a10c82205baa793bd04f48cf",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 81158,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "TvSeries"
-    ],
-    "version": 30,
-    "internalName": "InatBox",
-    "description": "Yeliseyup | InatBox | Telegram: t.me/root56k",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/InatBox_yeni.cs3",
-    "name": "Yeliseyup | InatBox",
-    "hash": "f2d65d28f048abdaa29daf119a1a2494"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-a9b2b90a53823c0600fde9a10bf847bd84947dddd4bca97e66bf8b1717e0c932",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 64411,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "TvSeries"
-    ],
-    "version": 118,
-    "internalName": "RecTV",
-    "description": "Yeliseyup | RecTV | Telegram: t.me/root56k",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RecTV_yeni.cs3",
-    "name": "Yeliseyup | RecTV",
-    "hash": "c4eab5b85da3ec3fe7d087a5f5f5b9b3"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -3393,10 +3351,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-f63288ba74b2e08a15a871e6fa21281cd9bb4ad3deca65b6e22ed97a718e50a0",
+    "fileHash": "sha256-6f9b7b096c71f0a3ce56bbc5b3f4d4a7526ce732d5b2d73fdf2508a38fb64fda",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 41869,
+    "fileSize": 41873,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3406,7 +3364,7 @@
       "Live",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "powerDizi",
     "description": "Yeliseyup | powerDizi | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/powerDizi_yeni.cs3",
