@@ -174,7 +174,7 @@ class KultFilmler : MainAPI() {
                 val iSource = app.get(iframe, headers=headers, referer="${mainUrl}/").text
                 val m3uLink = Regex("""file:"([^"]+)""").find(iSource)?.groupValues?.get(1) ?: throw ErrorLoadingException("m3u link not found")
 
-                Log.d("Kekik_VidMoly", "m3uLink » $m3uLink")
+                Log.d("Yeliseyup_VidMoly", "m3uLink » $m3uLink")
 
                 callback.invoke(
                     ExtractorLink(

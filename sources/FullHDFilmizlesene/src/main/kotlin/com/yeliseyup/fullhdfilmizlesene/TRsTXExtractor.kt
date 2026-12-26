@@ -30,7 +30,7 @@ open class TRsTX : ExtractorApi() {
                 file  = mapItem["file"]  as? String
             )
         }
-        Log.d("Kekik_${this.name}", "postJson » $postJson")
+        Log.d("Yeliseyup_${this.name}", "postJson » $postJson")
 
         val vidLinks = mutableSetOf<String>()
         val vidMap   = mutableListOf<Map<String, String>>()
@@ -51,7 +51,7 @@ open class TRsTX : ExtractorApi() {
 
 
         for (mapEntry in vidMap) {
-            Log.d("Kekik_${this.name}", "mapEntry » $mapEntry")
+            Log.d("Yeliseyup_${this.name}", "mapEntry » $mapEntry")
             val title    = mapEntry["title"] ?: continue
             val m3uLink = mapEntry["videoData"] ?: continue
 

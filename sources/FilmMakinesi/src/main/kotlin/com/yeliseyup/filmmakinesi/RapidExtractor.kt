@@ -30,7 +30,7 @@ open class RapidExtractor : ExtractorApi() {
 
     override suspend fun getUrl(url: String, referer: String?, subtitleCallback: (SubtitleFile) -> Unit, callback: (ExtractorLink) -> Unit) {
         val extRef = referer ?: ""
-        Log.d("Kekik_${this.name}", "url » $url")
+        Log.d("Yeliseyup_${this.name}", "url » $url")
 
         val iSource = app.get(url, referer = extRef)
 
@@ -53,14 +53,14 @@ open class RapidExtractor : ExtractorApi() {
             }
         }
         val unpacked = JsUnpacker(script).unpack()
-        Log.d("Kekik_${this.name}", "unpacked » $unpacked")
+        Log.d("Yeliseyup_${this.name}", "unpacked » $unpacked")
         val encoded = unpacked?.substringAfter("file_link=\"")?.substringBefore("\";")
-        Log.d("Kekik_${this.name}", "encoded » $encoded")
+        Log.d("Yeliseyup_${this.name}", "encoded » $encoded")
         val decoded = base64Decode(encoded.toString().replace("\"", ""))
-        Log.d("Kekik_${this.name}", "decoded » $decoded")
+        Log.d("Yeliseyup_${this.name}", "decoded » $decoded")
         val bytes = decoded.toByteArray(Charsets.UTF_8)
         val converted = String(bytes, Charsets.UTF_8)
-        Log.d("Kekik_${this.name}", "converted » $converted")
+        Log.d("Yeliseyup_${this.name}", "converted » $converted")
         callback.invoke(
             ExtractorLink(
                 source  = this.name,

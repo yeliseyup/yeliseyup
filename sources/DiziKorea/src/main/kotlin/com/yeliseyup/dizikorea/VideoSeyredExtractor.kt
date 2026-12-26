@@ -17,7 +17,7 @@ open class VideoSeyred : ExtractorApi() {
     override suspend fun getUrl(url: String, referer: String?, subtitleCallback: (SubtitleFile) -> Unit, callback: (ExtractorLink) -> Unit) {
         val videoId  = url.substringAfter("embed/").substringBefore("?")
         val videoUrl = "${mainUrl}/playlist/${videoId}.json"
-        Log.d("Kekik_${this.name}", "videoUrl » $videoUrl")
+        Log.d("Yeliseyup_${this.name}", "videoUrl » $videoUrl")
 
         val responseRaw                          = app.get(videoUrl)
         val responseList:List<VideoSeyredSource> = jacksonObjectMapper().readValue(responseRaw.text) ?: throw ErrorLoadingException("VideoSeyred")

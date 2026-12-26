@@ -46,7 +46,7 @@ open class VidMoxy : ExtractorApi() {
             val bytes = extractedValue?.chunked(2)?.map { it.toInt(16).toByte() }?.toByteArray()
             decoded   = bytes?.toString(Charsets.UTF_8) ?: throw ErrorLoadingException("File not found")
         }
-        Log.d("Kekik_${this.name}", "decoded » $decoded")
+        Log.d("Yeliseyup_${this.name}", "decoded » $decoded")
 
         callback.invoke(
             ExtractorLink(

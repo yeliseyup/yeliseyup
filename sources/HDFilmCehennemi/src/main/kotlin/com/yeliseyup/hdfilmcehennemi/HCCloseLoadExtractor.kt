@@ -30,7 +30,7 @@ open class HCCloseLoadExtractor : ExtractorApi() {
 
     override suspend fun getUrl(url: String, referer: String?, subtitleCallback: (SubtitleFile) -> Unit, callback: (ExtractorLink) -> Unit) {
         val extRef = referer ?: ""
-        Log.d("Kekik_${this.name}", "url » $url")
+        Log.d("Yeliseyup_${this.name}", "url » $url")
 
         val iSource = app.get(url, referer = extRef)
         val obfuscatedScript = iSource.document.select("script").find { it.data().contains("eval(function(p,a,c,k,e") }?.data()?.trim()
@@ -53,11 +53,11 @@ open class HCCloseLoadExtractor : ExtractorApi() {
         }
         val track = obfuscatedScript?.substringAfter("tracks: ")?.substringBefore("]") + "]"
         if (track.startsWith("[") && track.endsWith("]")) {
-            Log.d("Kekik_${this.name}", "track -> $track")
+            Log.d("Yeliseyup_${this.name}", "track -> $track")
             val objectMapper = ObjectMapper().registerModule(KotlinModule.Builder().build())
             objectMapper.configure(DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES, false)
             val tracks: List<SubSource> = objectMapper.readValue(track)
-            Log.d("Kekik_${this.name}", "tracks -> $tracks")
+            Log.d("Yeliseyup_${this.name}", "tracks -> $tracks")
             tracks.forEach { it ->
                 subtitleCallback.invoke(
                     SubtitleFile(
@@ -80,16 +80,16 @@ open class HCCloseLoadExtractor : ExtractorApi() {
         val groupValues = match!!.groupValues[1]
 
         val lastUrl = if (helloVarmi) {
-            Log.d("Kekik_${this.name}", "groupValues » $groupValues")
+            Log.d("Yeliseyup_${this.name}", "groupValues » $groupValues")
             val dcUrl = dcHello(groupValues).substringAfter("http")
-            Log.d("Kekik_${this.name}", "dcUrl » $dcUrl")
+            Log.d("Yeliseyup_${this.name}", "dcUrl » $dcUrl")
             dcUrl
         } else{
             val parts = groupValues.split(",")
                 .map { it.trim().removeSurrounding("\"") }
-            Log.d("Kekik_${this.name}", "parts » $parts")
+            Log.d("Yeliseyup_${this.name}", "parts » $parts")
             val dcUrl = dcNew(parts)
-            Log.d("Kekik_${this.name}", "dcUrl » $dcUrl")
+            Log.d("Yeliseyup_${this.name}", "dcUrl » $dcUrl")
             dcUrl
         }
         callback.invoke(

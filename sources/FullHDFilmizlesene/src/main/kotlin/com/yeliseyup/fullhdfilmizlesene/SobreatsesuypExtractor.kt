@@ -30,7 +30,7 @@ open class Sobreatsesuyp : ExtractorApi() {
                 file  = mapItem["file"]  as? String
             )
         }
-        Log.d("Kekik_${this.name}", "postJson » $postJson")
+        Log.d("Yeliseyup_${this.name}", "postJson » $postJson")
 
         for (item in postJson) {
             if (item.file == null || item.title == null) continue

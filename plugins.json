@@ -473,10 +473,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-0736955a5427b137e9376d117b40d532849afc6d4c7fa5c2d5a7f4e00a005ab4",
+    "fileHash": "sha256-75c03f4b7b6862e0c2daa6af18226f06f98f4ac7358c056abc61d5d0c3ab75b3",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 67007,
+    "fileSize": 67011,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -538,7 +538,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-05bd974d867524e2490392aba453f5a0592d677f7df5150fcaac890df780262d",
+    "fileHash": "sha256-2426d33cf06511bd66198f899a99368991b5df390737ff8967840c36ddf5d907",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 40488,
@@ -749,10 +749,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-7f42644a8ee3bc2c315825f1db5c84b19f9a8e2f46865d4c807dc0af8e60334d",
+    "fileHash": "sha256-3b4d4507d31e4fe80ce735c13be7d5fc3abfff140b7f89d526c4f61ea2134ce5",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 53317,
+    "fileSize": 53321,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -897,10 +897,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-3fa29f01a985af90ea444ffce2aebe134d6356d102bfd3a5a9980c2e3c0b3531",
+    "fileHash": "sha256-0c57eefb24b4a4001a8cb8984b30ad1c9cd8f5cf996e438a48ff1e5e63ac4cb7",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 48024,
+    "fileSize": 48028,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1134,10 +1134,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-def7093cc61708b6fdfd29a5b27086f5a83b7464bbfe9dbcaf9775bb0a6a39bc",
+    "fileHash": "sha256-92e41762090a495de3fee384a3e250b71cdb91b00f80f45577ef0718acb6c201",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 71731,
+    "fileSize": 71735,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1155,10 +1155,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-da5aebfda89727a45f37c42f4c74c25f15f827bb95535e6e4751670bef04aade",
+    "fileHash": "sha256-5abef6bbd8194a18b7d66e6af87af7db4e3a177836b18dcefec24b35ba1ed0db",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 62413,
+    "fileSize": 62417,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1286,10 +1286,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-7d59d3497167ec2d5ae52a0de56a3cfa0ef65a389852773de0d3a037a9e6e105",
+    "fileHash": "sha256-c30c22811c736fece5141099ccbd9cc1e971175f64302c069084f3e6a66e6d5c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 30270,
+    "fileSize": 30274,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1371,10 +1371,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-044233dc3fdf26e1485d80b61143bdf72a0d27e01dbc292bb0ccf9cd661c0ebd",
+    "fileHash": "sha256-cc29bd297cc84f2091b9981d60b9d65524587fd3da59acb8feab545f1b84aa5a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 41161,
+    "fileSize": 41169,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1585,10 +1585,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-f135625b74c9966d70d6245c34728c9ad8675c7ea628237beff875a685b5bdf8",
+    "fileHash": "sha256-873263147e459f786cf363fdc58f65fa591cecf1e6f01c9eae5683897c8ca9de",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 48575,
+    "fileSize": 48579,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3437,10 +3437,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-24cea8d82330e20173e3bb84992250749a8f5c046abaf77de2ea733cd9af662a",
+    "fileHash": "sha256-0b5fff580c6a9a68693940aed686efd9a0a3b15556e6fe08320a035e2f4fe666",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 51203,
+    "fileSize": 51207,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3833,7 +3833,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-c781fafeba2e29a2dbc545f852fe761b14eeb421c45535854e2b7249b060e935",
+    "fileHash": "sha256-b529d21cf9a37bb34cbf532d2f315fbcc9bcce82e98ed517d53108cb7ad16439",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 41377,

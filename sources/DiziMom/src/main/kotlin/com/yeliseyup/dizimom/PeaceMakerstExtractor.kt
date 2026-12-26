@@ -18,7 +18,7 @@ open class PeaceMakerst : ExtractorApi() {
         val m3uLink:String?
         val extRef  = referer ?: ""
         val postUrl = "${url}?do=getVideo"
-        Log.d("Kekik_${this.name}", "postUrl » $postUrl")
+        Log.d("Yeliseyup_${this.name}", "postUrl » $postUrl")
 
         val response = app.post(
             postUrl,

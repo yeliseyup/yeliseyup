@@ -24,7 +24,7 @@ open class ContentX : ExtractorApi() {
     callback: (ExtractorLink) -> Unit
 ) {
     val extRef = referer ?: ""
-    Log.d("Kekik_${this.name}", "url » $url")
+    Log.d("Yeliseyup_${this.name}", "url » $url")
 
     val iSource = app.get(url, referer = extRef).text
     val iExtract = Regex("""window\.openPlayer\('([^']+)'""").find(iSource)!!.groups[1]?.value ?: throw ErrorLoadingException("iExtract is null")
