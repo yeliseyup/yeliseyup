@@ -2759,7 +2759,7 @@
   {
     "name": "Yeliseyup | Gölge TV",
     "internalName": "GolgeTV",
-    "version": 10,
+    "version": 9,
     "description": "Gölge TV — 259 canlı kanal (SPOR, ULUSAL, HABER, ÇOCUK, BELGESEL...) | Telegram: t.me/root56k",
     "authors": [
       "Yeliseyup"
@@ -2768,14 +2768,12 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/GolgeTV.cs3",
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "tvTypes": [
-      "Live",
-      "Movie",
-      "TvSeries"
+      "Live"
     ],
     "language": "tr",
     "status": 1,
-    "fileSize": 53183,
-    "fileHash": "sha256-e899a0d16945ed385c29d0503f741ba035067c993371e5007adf29de042ed969",
+    "fileSize": 31026,
+    "fileHash": "sha256-93f9b1ff1048782b5d31c295898b8553962b6ebb5ab048dec9551ee827dc7bd7",
     "apiVersion": 1
   }
 ]
