@@ -2714,7 +2714,7 @@
     "name": "Yeliseyup | RecTV",
     "internalName": "YeliseyupRecTV",
     "description": "RecTV - Canlı TV ve Sinema Platformu | Telegram: t.me/root56k",
-    "version": 27,
+    "version": 1,
     "tvTypes": [
       "Movie",
       "Live",
@@ -2727,17 +2727,17 @@
     "language": "tr",
     "status": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YeliseyupRecTV_yeni.cs3",
-    "fileSize": 36938,
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RecTV_yeni.cs3",
+    "fileSize": 64410,
     "apiVersion": 1,
-    "fileHash": "sha256-62195c0e828d5aee290313535291643b255766bee8ddefa2a826dd004b0ffc7d",
+    "fileHash": "sha256-95a008fe585e6e631ac2bc8cc63e7c0b119cb18a1f56dfd6920619cbd210c4a2",
     "hash": "467adb4de26041ee246342cdb11b717aa306c7b8ff3be19f5f046f9aa53cddc4"
   },
   {
     "name": "Yeliseyup | InatBox",
     "internalName": "YeliseyupInatBox",
     "description": "İnat Box Canlı TV, Spor, Film ve Dizi İçerikleri | Telegram: t.me/root56k",
-    "version": 15,
+    "version": 1,
     "tvTypes": [
       "Live",
       "Movie",
@@ -2750,10 +2750,10 @@
     "language": "tr",
     "status": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YeliseyupInatBox_yeni.cs3",
-    "fileSize": 90885,
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/InatBox_yeni.cs3",
+    "fileSize": 81157,
     "apiVersion": 1,
-    "fileHash": "sha256-3e6363f11c0b669a74b9f994722f52788a3d576c145e2b7715251009e71a78a8",
+    "fileHash": "sha256-09a81c8524a99c0406f8f0d4f0965ca6929a2b9218501836bbc3e7a628a80c2f",
     "hash": "5ce42c15314abe6f10030070675dcda6f41195bc95880e313505b09f520ed12b"
   }
 ]
