@@ -15,8 +15,8 @@
     ],
     "language": "tr",
     "status": 1,
-    "fileSize": 48832,
-    "fileHash": "sha256-bc1fe8edabe1fd42c461da15aa5cc1b02ec456756253150412dd17556adb6c72",
+    "fileSize": 47090,
+    "fileHash": "sha256-2d6bce0e62ea2ce06916a103a97a08dc537039e6465faba2778aef384941b7eb",
     "apiVersion": 1
   },
   {
@@ -2772,8 +2772,8 @@
     ],
     "language": "tr",
     "status": 1,
-    "fileSize": 46085,
-    "fileHash": "sha256-df389eea91d8bca579a721ff483d5cbbe732c1bbe5c6d51ea8f782ed5e2721c6",
+    "fileSize": 24933,
+    "fileHash": "sha256-82f06ae18a832b34ffb3675a7b8a2ea67c41527a98d80450a5f7dbc836410d24",
     "apiVersion": 1
   }
 ]
