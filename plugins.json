@@ -2636,7 +2636,7 @@
       "Yeliseyup"
     ],
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmIzleInk_yeni2.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmIzle_yeni.cs3",
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "tvTypes": [
       "Movie",
@@ -2644,8 +2644,8 @@
     ],
     "language": "tr",
     "status": 1,
-    "fileSize": 130550,
-    "fileHash": "sha256-fa7d8463174d12b0e37aa4600e7bd13263f61a4af3e60715a028d3696b6f7adf",
+    "fileSize": 66146,
+    "fileHash": "sha256-cf2ca23a55ece26fc084f8011df1cf30bb59541b42928771293b97c58c1aeb06",
     "apiVersion": 1,
     "hash": "9feff6e483cd75c39a6010658dedfd58"
   },
