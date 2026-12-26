@@ -45,7 +45,9 @@ build_one() {
   local ver
   ver=$(grep -oP '^version\s*=\s*\K[0-9]+' "$src/build.gradle.kts" 2>/dev/null | head -1)
   [ -z "$ver" ] && ver=1
-  python3 "$REPO/../aar_to_cs3.py" "$aar" "$OUT_DIR/${mod}_yeni.cs3" "Yeliseyup | $mod" "$ver" "$mod" "$fqcn" 2>&1 | tail -2
+    local isim="Yeliseyup | $mod"
+  [ "$mod" = "ControlPanel" ] && isim="Yeliseyup | 0 Kontrol Paneli"
+  python3 "$REPO/../aar_to_cs3.py" "$aar" "$OUT_DIR/${mod}_yeni.cs3" "$isim" "$ver" "$mod" "$fqcn" 2>&1 | tail -2
 
   python3 - "$OUT_DIR/${mod}_yeni.cs3" <<'PY'
 import zipfile, os, sys
