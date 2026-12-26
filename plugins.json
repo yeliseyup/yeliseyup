@@ -2651,7 +2651,7 @@
   },
   {
     "name": "Yeliseyup | RecTV",
-    "internalName": "YeliseyupRecTV",
+    "internalName": "RecTV",
     "description": "RecTV - Canlı TV ve Sinema Platformu | Telegram: t.me/root56k",
     "version": 1,
     "tvTypes": [
@@ -2674,7 +2674,7 @@
   },
   {
     "name": "Yeliseyup | InatBox",
-    "internalName": "YeliseyupInatBox",
+    "internalName": "InatBox",
     "description": "İnat Box Canlı TV, Spor, Film ve Dizi İçerikleri | Telegram: t.me/root56k",
     "version": 1,
     "tvTypes": [
