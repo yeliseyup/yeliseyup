@@ -20,3 +20,6 @@ server.log
 tmp_audit/
 __pycache__/
 tmp_papaz_clean/
+test-source/
+bigbullapp-source/
+yedek/kaynak-kodlu/
