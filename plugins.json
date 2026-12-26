@@ -707,28 +707,6 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-054ec6edbaa7f0234498f1b6ec7ef1bbc58f93649b74feff3289b033279c0365",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 38001,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 1,
-    "internalName": "Dizigom",
-    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizigom_yeni.cs3",
-    "name": "Yeliseyup | Dizigom",
-    "hash": "cc6c0b8e20ed861e39a217cb8097cc5c"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "fileHash": "sha256-3dffb94c5b3caf0a00cd2ae744c2500d933603428b56a1e5c61161905abe02fe",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
@@ -3346,27 +3324,6 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziRella_yeni.cs3",
     "name": "Yeliseyup | DiziRella",
     "hash": "c497f1e2f78f3081817435077ca481f9"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-32c69e647f2b0123bb9df8e0163326e9fca5f7089723929453ad5a8224d2feeb",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 77845,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "Yeliseyup"
-    ],
-    "tvTypes": [
-      "TvSeries"
-    ],
-    "version": 1,
-    "internalName": "YabanciDizi",
-    "description": "Yeliseyup | YabanciDizi | Telegram: t.me/root56k",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YabanciDizi_yeni.cs3",
-    "name": "Yeliseyup | YabanciDizi",
-    "hash": "f6fbe8361b42522bb2f9d274c3db12c4"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
