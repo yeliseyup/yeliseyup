@@ -3427,5 +3427,753 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YabanciDizi_yeni.cs3",
     "name": "Yeliseyup | YabanciDizi",
     "hash": "b4b5f548aba9916273901ab22623a211"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-0166d5cc061cb8de4a769f36b772f6e73737d5836a7fb14cef9bd4aeb61026dc",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 71707,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "IzleAI",
+    "description": "Yeliseyup | IzleAI | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/IzleAI_yeni.cs3",
+    "name": "Yeliseyup | IzleAI",
+    "hash": "4618d6fe4ce6a2227ff23015c1c59d06"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-7b89bbc9ff6ad47064ce475c1c6071e7043c358f851045685b9865489c47840a",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 28915,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "SporTV",
+    "description": "Yeliseyup | SporTV | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SporTV_yeni.cs3",
+    "name": "Yeliseyup | SporTV",
+    "hash": "ab540ed1653d2a78d419cf4fc8ff6033"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-d65cecfbaac1f79caebc4d076f0c33aff9b972c7075563d792abff5ceee04825",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 67273,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "XPrime",
+    "description": "Yeliseyup | XPrime | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/XPrime_yeni.cs3",
+    "name": "Yeliseyup | XPrime",
+    "hash": "668c7533efb8416db6d1f2d95af9b4cf"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-f63288ba74b2e08a15a871e6fa21281cd9bb4ad3deca65b6e22ed97a718e50a0",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 41869,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "powerDizi",
+    "description": "Yeliseyup | powerDizi | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/powerDizi_yeni.cs3",
+    "name": "Yeliseyup | powerDizi",
+    "hash": "9666c42912480d9045898b39f6e7b0d5"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-f6f7627ec3719d9c51d54ab62209580abec9ba1eaffb9719c1967d73f818efa7",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 44540,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "vavooSpor",
+    "description": "Yeliseyup | vavooSpor | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/vavooSpor_yeni.cs3",
+    "name": "Yeliseyup | vavooSpor",
+    "hash": "4a1d8f8740c3f47a4e7ca36a4ac79311"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-a3429cee81ddb0955059e69289d747483cca71695d3f35d762305e580a2a2dab",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 51203,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "DiziKorea",
+    "description": "Yeliseyup | DiziKorea | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziKorea_yeni.cs3",
+    "name": "Yeliseyup | DiziKorea",
+    "hash": "1029d5d5dafe0a03f2998715fc677eb8"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-0bb537b1d685a55366d575211f7c31bac8cbe14dc6cbfd6dc5f68cc4cb721f0e",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 103104,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "DiziPalOriginal",
+    "description": "Yeliseyup | DiziPalOriginal | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziPalOriginal_yeni.cs3",
+    "name": "Yeliseyup | DiziPalOriginal",
+    "hash": "e1eacf6e13e49e24fbfd730e71f5670a"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-30a5a32fdce1aeda8455ae4ba0cb678b739e0436bba9d0d62ccaa7004cfeeeff",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 50174,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "TurkAnime",
+    "description": "Yeliseyup | TurkAnime | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TurkAnime_yeni.cs3",
+    "name": "Yeliseyup | TurkAnime",
+    "hash": "62e753ea2f585c84746591850b09a1e6"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-d7e5d85730a7b1d6c790ec7ac4ea405c2b5975af885ac77ee80cf14a28205e59",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 51539,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "Watch2Movies",
+    "description": "Yeliseyup | Watch2Movies | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Watch2Movies_yeni.cs3",
+    "name": "Yeliseyup | Watch2Movies",
+    "hash": "4fd05853cdc95258730c9682dd53043d"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-9bfab853266299a973895565bdd6edf5f71ef5d6c463a6d8d83cc093f692cb24",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 59850,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "Sinewix",
+    "description": "Yeliseyup | Sinewix | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Sinewix_yeni.cs3",
+    "name": "Yeliseyup | Sinewix",
+    "hash": "4ca5df7989c496481cbaef06bfbd819b"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-a45163ff34d830d933a4621102363e882e0efdc34730645cfe9f3784ad434223",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 34421,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "RareFilmm",
+    "description": "Yeliseyup | RareFilmm | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RareFilmm_yeni.cs3",
+    "name": "Yeliseyup | RareFilmm",
+    "hash": "4ae0bb312bdbd23c80da5b781d72e0a7"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-f0dd1e4bc02c44dc6724933468f79695e16123ec59b57e4d4bb6fc1c7aae7588",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 32432,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "AtvDizi",
+    "description": "Yeliseyup | AtvDizi | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AtvDizi_yeni.cs3",
+    "name": "Yeliseyup | AtvDizi",
+    "hash": "ba5e566cd5ae2c5ab860aa12edbfd848"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-b4a128ac486a6a26a531139dfbe02b5d616885b056ad304b0aa2ae3abd644275",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 29184,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "BeyazTV",
+    "description": "Yeliseyup | BeyazTV | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BeyazTV_yeni.cs3",
+    "name": "Yeliseyup | BeyazTV",
+    "hash": "77b02ee368cc10a56e2c189903518689"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-3b7971721a1725d95bbd3907559cc5583f016e01b21adcf434056f88e512575c",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 24401,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "BloombergHT",
+    "description": "Yeliseyup | BloombergHT | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BloombergHT_yeni.cs3",
+    "name": "Yeliseyup | BloombergHT",
+    "hash": "999abd65303fc574564091f0184f56ab"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-7b6a08a7908774a915dd17342c12ffffe1d79e21d131a87d73771c1d07906589",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 23064,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "CNNTurk",
+    "description": "Yeliseyup | CNNTurk | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CNNTurk_yeni.cs3",
+    "name": "Yeliseyup | CNNTurk",
+    "hash": "503eb0069a42aca7c4359bc3cba7e2cf"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-a5dac11f103e192293ae9bf8e4f443ab429ea9ecacae94bdef3629aefaaf542d",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 28536,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "CumhuriyetTV",
+    "description": "Yeliseyup | CumhuriyetTV | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CumhuriyetTV_yeni.cs3",
+    "name": "Yeliseyup | CumhuriyetTV",
+    "hash": "4f2364841e3fd7568cdd5253bc410522"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-af8a5d2ebed75f5c8dcb6b6f56bf419ede31768d74d621129a1502ececba7bd7",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 35346,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "HaberGlobal",
+    "description": "Yeliseyup | HaberGlobal | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HaberGlobal_yeni.cs3",
+    "name": "Yeliseyup | HaberGlobal",
+    "hash": "9bfbe3a1ccac432b1d111b85e6aa6d09"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-1bc230b62b8f30617b4b582552b794898e5c35967554ab7dcc11af0af42ba9a3",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 25183,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "HaberTurk",
+    "description": "Yeliseyup | HaberTurk | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HaberTurk_yeni.cs3",
+    "name": "Yeliseyup | HaberTurk",
+    "hash": "351c1af82eda226a81c32d23531c10c3"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-2b90d70a6c8f27ed15ed027855679d212f05923f46385362138829196d432e46",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 30435,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "HurriyetTV",
+    "description": "Yeliseyup | HurriyetTV | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HurriyetTV_yeni.cs3",
+    "name": "Yeliseyup | HurriyetTV",
+    "hash": "e17444ff8fc6161802f4d358f02ed738"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-c336289a976af6b4438913ac45678b5ee1590e3b9f93b2a557acd601cb59ae7b",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 22802,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "InternetHaber",
+    "description": "Yeliseyup | InternetHaber | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/InternetHaber_yeni.cs3",
+    "name": "Yeliseyup | InternetHaber",
+    "hash": "9b6cecf1d2c497830832f2dcc8c4a9bf"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-3baec666cb9eca072c3954d82d918fe51d3f0b39e5ef3ca41e8337109129dcc6",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 32378,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "KRT",
+    "description": "Yeliseyup | KRT | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KRT_yeni.cs3",
+    "name": "Yeliseyup | KRT",
+    "hash": "83637cd0e4c8744f40b6c6aed7a70b86"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-44f2444df4fa19537b55731f20b1c086859e493ec4ed3fb6191dd72161b3095b",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 16617,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "Kanal7Canli",
+    "description": "Yeliseyup | Kanal7Canli | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Kanal7Canli_yeni.cs3",
+    "name": "Yeliseyup | Kanal7Canli",
+    "hash": "53b3e08fc54f37a54d185d3d55e949e4"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-6cfd231753bc878852ba7091b5b80c3a6424b55d59231aa3cac64d0a82ca35a0",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 24336,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "MedyaHaber",
+    "description": "Yeliseyup | MedyaHaber | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MedyaHaber_yeni.cs3",
+    "name": "Yeliseyup | MedyaHaber",
+    "hash": "e10b0f266bd028fe53064643a53175d5"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-c9af8a868af9b693913d62a62f7c638d7877dfc5dcb917f790a9ec64051d5095",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 29758,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "MilliyetTV",
+    "description": "Yeliseyup | MilliyetTV | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MilliyetTV_yeni.cs3",
+    "name": "Yeliseyup | MilliyetTV",
+    "hash": "56ac791edd8ac2a003dd99c029bff4b5"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-c781fafeba2e29a2dbc545f852fe761b14eeb421c45535854e2b7249b060e935",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 41377,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "SezonlukFilm",
+    "description": "Yeliseyup | SezonlukFilm | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SezonlukFilm_yeni.cs3",
+    "name": "Yeliseyup | SezonlukFilm",
+    "hash": "304864f7ffafe98ddd9e66b7c0edd065"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-abb9e8e6ea47cbb9b3aa6599368bf853ef91cd7d68f5034990a14487008df81e",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 22712,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "TGRTHaber",
+    "description": "Yeliseyup | TGRTHaber | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TGRTHaber_yeni.cs3",
+    "name": "Yeliseyup | TGRTHaber",
+    "hash": "8aced9ecf5043e846ce7526333638bc4"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-e331279437b17b635f50c63d68de6e1c6c1ea797ac855c5dcb3fed1dec77e0d4",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 19652,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "TRTCanli",
+    "description": "Yeliseyup | TRTCanli | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TRTCanli_yeni.cs3",
+    "name": "Yeliseyup | TRTCanli",
+    "hash": "d9487e54e506e5ffc5caf433eb8d71c2"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-ddb58907c361c569926896c1aea51003cebb6c0f498341f0c3d9011cf75a5d2f",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 21991,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "TV100",
+    "description": "Yeliseyup | TV100 | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TV100_yeni.cs3",
+    "name": "Yeliseyup | TV100",
+    "hash": "a8099a1e31084da7edd2ca825796066d"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-3c1b3cab3253e5b43af563fcb33be735e7c699885ebce9429f75c8a4307462da",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 12152,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "TVNET",
+    "description": "Yeliseyup | TVNET | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TVNET_yeni.cs3",
+    "name": "Yeliseyup | TVNET",
+    "hash": "f1a7e1fcddf4e01a48c8322f6e2d2983"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-98f42a79f483ec3ab0ca90f3cd741d385b44622816d98df52ce44c9f8dd43903",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 35348,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "Tabii",
+    "description": "Yeliseyup | Tabii | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Tabii_yeni.cs3",
+    "name": "Yeliseyup | Tabii",
+    "hash": "0a9ee031ba80c8d65f7f927a74f6dbd0"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-c22abd5bd3ad131b2f0bf66000c2daaf69d34e683e366621daffad5858fe9c8a",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 26405,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "Tele1",
+    "description": "Yeliseyup | Tele1 | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Tele1_yeni.cs3",
+    "name": "Yeliseyup | Tele1",
+    "hash": "61238cdd6f154762909a45320ba6393e"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-fb90fc9054234a6a261cee1f7f5ec2ac701afc267b45fee35647758ef8f5ffff",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 30551,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "TrtBelgesel",
+    "description": "Yeliseyup | TrtBelgesel | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TrtBelgesel_yeni.cs3",
+    "name": "Yeliseyup | TrtBelgesel",
+    "hash": "f5210cb5eccd9642c8efd790728a94c4"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-f023d9d8c213c46f3fde26d56222c0ba5bc673bd31fe3c04e0e649b469204329",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 23495,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "UlkeTV",
+    "description": "Yeliseyup | UlkeTV | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/UlkeTV_yeni.cs3",
+    "name": "Yeliseyup | UlkeTV",
+    "hash": "fb11eb08867892804da3aa3c1f9fdcd0"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-68c5e4932564126810be21cf30bc38b3a8f48e2dc3feeb04a4dce49b95c55216",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 19668,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "YirmidortTV",
+    "description": "Yeliseyup | YirmidortTV | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YirmidortTV_yeni.cs3",
+    "name": "Yeliseyup | YirmidortTV",
+    "hash": "8ec081e02a608a40364ba42f0c050926"
   }
 ]

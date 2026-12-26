@@ -1,0 +1,12 @@
+package com.yeliseyup.trtcanli
+
+import android.content.Context
+import com.lagradost.cloudstream3.plugins.CloudstreamPlugin
+import com.lagradost.cloudstream3.plugins.Plugin
+
+@CloudstreamPlugin
+class TRTCanliPlugin : Plugin() {
+    override fun load(context: Context) {
+        registerMainAPI(TRTCanli())
+    }
+}
