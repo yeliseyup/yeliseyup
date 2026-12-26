@@ -1,5 +1,5 @@
 @file:Suppress("DEPRECATION", "DEPRECATION_ERROR")
-// ! Bu arac @keyiflerolsun tarafindan | @KekikAkademi icin yazilmistir.
+
 // selcukflix.app (720PizleAI): site Next.js App Router + RSC'ye tasinan her turlu
 // veriyi flight (self.__next_f) icine koyuyor. Burada ayni zincir cevriliyor:
 //   liste  -> /film-izle, /dizi-izle  (+ ?page=N)

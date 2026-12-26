@@ -1,5 +1,5 @@
 @file:Suppress("DEPRECATION", "DEPRECATION_ERROR")
-// ! Bu arac @keyiflerolsun tarafindan | @KekikAkademi icin yazilmistir.
+
 // selcukflix.com (720PizleAI) - Next.js gecisinden sonraki sifreli JSON sozlesmesi.
 
 package com.yeliseyup.izleai
