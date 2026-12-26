@@ -1,4 +1,4 @@
-// ! Bu araç @keyiflerolsun tarafından | @KekikAkademi için yazılmıştır.
+
 
 @file:Suppress("DEPRECATION", "DEPRECATION_ERROR")
 
@@ -115,7 +115,7 @@ class DiziMom : MainAPI() {
             headers = ua,
             referer = "${mainUrl}/",
             data    = mapOf(
-                "log"         to "keyiflerolsun",
+                "log"         to "yeliseyup",
                 "pwd"         to "12345",
                 "rememberme"  to "forever",
                 "redirect_to" to mainUrl,

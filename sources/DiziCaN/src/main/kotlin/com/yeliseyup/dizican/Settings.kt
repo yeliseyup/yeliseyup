@@ -12,7 +12,7 @@ import android.widget.Spinner
 import android.widget.TextView
 
 object Settings {
-    private const val FILE = "bigbull_dizican"
+    private const val FILE = "yeliseyup_dizican"
     private const val ROW_KEY = "rows"
     private var prefs: SharedPreferences? = null
     private val qualityLabels = arrayOf("Sınırsız", "1080p", "720p", "480p", "360p")

@@ -1,7 +1,7 @@
 
 
 
-// ! Bu araç @kerimmkirac tarafından | @kerimmkirac için yazılmıştır. (ATV için uyarlanmıştır)
+
 
 package com.yeliseyup.atv
 

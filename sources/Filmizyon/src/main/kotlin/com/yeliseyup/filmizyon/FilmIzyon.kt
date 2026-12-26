@@ -1,7 +1,7 @@
 
 
 
-// ! Bu araç @Kraptor123 tarafından | @kekikanime için yazılmıştır.
+
 
 package com.yeliseyup.filmizyon
 
@@ -90,12 +90,12 @@ class FilmIzyon : MainAPI() {
             .select("div.filmsayfala a")
             .firstOrNull { it.text().equals("fragman", ignoreCase = true) }
         val fragmanHref: String? = fragmanElement?.attr("href")
-        Log.d("kraptor_","fragmanHref = $fragmanHref")
+        Log.d("yeliseyup_","fragmanHref = $fragmanHref")
 
         val fragmancek = app.get(fragmanHref.toString()).document
 
         val trailer         = fragmancek.selectFirst("iframe")?.attr("src")
-        Log.d("kraptor_","trailer = $trailer")
+        Log.d("yeliseyup_","trailer = $trailer")
 
         return newMovieLoadResponse(title, url, TvType.Movie, url) {
             this.posterUrl       = poster
@@ -117,7 +117,7 @@ class FilmIzyon : MainAPI() {
     }
 
     override suspend fun loadLinks(data: String, isCasting: Boolean, subtitleCallback: (SubtitleFile) -> Unit, callback: (ExtractorLink) -> Unit): Boolean {
-        Log.d("kraptor_${this.name}", "data = ${data}")
+        Log.d("yeliseyup_${this.name}", "data = ${data}")
         val document = app.get(data).document
 
         val iframe = document
@@ -128,7 +128,7 @@ class FilmIzyon : MainAPI() {
                 if (src.isNotBlank()) src else el.attr("data-src")
             }
             .orEmpty()   // null gelirse boş string
-        Log.d("kraptor_${this.name}", "iframe = ${iframe}")
+        Log.d("yeliseyup_${this.name}", "iframe = ${iframe}")
          loadExtractor(iframe, "${mainUrl}/", subtitleCallback, callback)
 
         return true

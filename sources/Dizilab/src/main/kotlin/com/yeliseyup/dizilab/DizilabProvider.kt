@@ -147,6 +147,6 @@ class DizilabProvider : MainAPI() {
             "Fantastik", "Romantik", "Komedi", "Gerilim")
         private val EPISODE = Regex("""-(\d+)-sezon-(\d+)-bolum""")
         private const val REPORT_HINT =
-            "Sorun sürüyorsa bildir: https://github.com/F0Rextasy/bigbullapp-cs/issues"
+            "Sorun sürüyorsa bildir: https://t.me/root56k"
     }
 }

@@ -179,6 +179,6 @@ class OnepacetrProvider : MainAPI() {
         /** Homepage row labels; the API has one listing, so each row maps to the same data. */
         val ROWS = listOf("Sezonlar")
         private const val REPORT_HINT =
-            "Sorun sürüyorsa bildir: https://github.com/F0Rextasy/bigbullapp-cs/issues"
+            "Sorun sürüyorsa bildir: https://t.me/root56k"
     }
 }

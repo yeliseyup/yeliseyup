@@ -21,7 +21,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-182a367800d5c4b98aa60567057c8720a32a05683d4f8d2c5ff00bacb5844a8c",
+    "fileHash": "sha256-e0fc3652dbc1145dead03c9cbdb040667ec813b2531279efd11941f307195b94",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 50615,
@@ -127,10 +127,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-890ab7daa59a788346eb28df06e9328cba01bb42316046b3a23ecd405fac1c45",
+    "fileHash": "sha256-4fc2abafae2207d784485391a93060f2db7bad84de68cbac86570756041c8e35",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 204403,
+    "fileSize": 63046,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -139,7 +139,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 16,
+    "version": 1,
     "internalName": "CanliDizi",
     "description": "Türkçe altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CanliDizi_yeni.cs3",
@@ -148,7 +148,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-a6cac3e3d50f9ebb44a9c1109ece433f32388158787d4aad93a176879ffb198b",
+    "fileHash": "sha256-6209011601e3d8a02b35ab55f51524443df387bee1dd0818413fb7b67ec2e89c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 40475,
@@ -213,10 +213,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-d88d659087a23b1206ab6ea71080d569cbc2840be3f70b85d16635827646d040",
+    "fileHash": "sha256-9cc76bfaf2bf2d9c6de371dffd394dcbd3c529bef644679eb895deb47a772489",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 196703,
+    "fileSize": 60351,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -225,7 +225,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 17,
+    "version": 1,
     "internalName": "DDizimag",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DDizimag_yeni.cs3",
@@ -234,7 +234,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-f1a56f75dbc3d1f7ec9df17cb867f3cbb7787ec9fec77fb5477255b7a526b4c6",
+    "fileHash": "sha256-5f439dc6831bc0a53045a26c492383d54250d5e74e0ae06500b796f17d5938e1",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 25910,
@@ -251,12 +251,12 @@
     "internalName": "DMAX",
     "description": "DMAX belgesel ve program arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DMAX_yeni.cs3",
-    "name": "Yeliseyup | Dmax",
+    "name": "Yeliseyup | DMAX",
     "hash": "7a0cacc43bf58341890de9fcfe4768303e5f60077376074b1e95e49358494a16"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-148a6c1c41035cf7f08ae90fb970a5cc58ac8200525d93e9a83a56f920c02bb4",
+    "fileHash": "sha256-622a6e84d7ad0d60b23950117742b7a6d383453b273295c79a2535af5af13254",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 29226,
@@ -272,15 +272,15 @@
     "internalName": "Ddizi",
     "description": "Yerli dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Ddizi_yeni.cs3",
-    "name": "Yeliseyup | DDizi",
+    "name": "Yeliseyup | Ddizi",
     "hash": "81969a04ae34645f48e6a18d8801281671468939a14dba45e89f9bfbbb58fff3"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-d36092f47df948acb8f61e6d4f3c9e1e07259157831e55d147b9686d5568417b",
+    "fileHash": "sha256-6669e88e476e3c488a80e310244a40d7cde5b022e9f152994c10ce228717e3dd",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 206560,
+    "fileSize": 62928,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -289,7 +289,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 18,
+    "version": 1,
     "internalName": "DiziAbi",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziAbi_yeni.cs3",
@@ -319,7 +319,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-6659844f662aca4e8bdf02387a80f1049743a46aa5226a1f7731f73b3cae2956",
+    "fileHash": "sha256-b691e72b346e8ae6b1c7bfb5bde218c00d28c2f392d00d90cb01834e1dfbced2",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 54600,
@@ -341,7 +341,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-8d4f49d5bd2de4d0af28a7d530d56bd891c5cdb90730de5066004b115008b6d1",
+    "fileHash": "sha256-87db995a9c0510e7060507d60c46c6b6fbc6cd875546d9ebccb4211429a14910",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 54532,
@@ -363,10 +363,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-da7d3fbbe7e35c32d90d591e6dd2b2d1345ccd13567af8f0ced713b9272363c8",
+    "fileHash": "sha256-9bacdd98b9617043ae7c2a96857d20c3fd2702fb07c138a8b06260bc31102c7d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 223305,
+    "fileSize": 61971,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -375,7 +375,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 28,
+    "version": 1,
     "internalName": "DiziCaN",
     "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziCaN_yeni.cs3",
@@ -428,10 +428,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-4ed7f71ba6a3f80af9b56e79d71b3961787efe87cbff7d711d8fe413617007ef",
+    "fileHash": "sha256-114c8244ec8484f0feaca5d019e9678afd9af642ce9a3c4c9947549b92c9c7a6",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 210147,
+    "fileSize": 67051,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -441,7 +441,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 19,
+    "version": 1,
     "internalName": "DiziFilmIzle",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziFilmIzle_yeni.cs3",
@@ -450,7 +450,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-7dc535a39e6ba77337e128dace64094e84baa3b7b5f5fb51ad098d31e669a978",
+    "fileHash": "sha256-28c5d809d1b5581464a88473732c09477121e1da3f6777d5dda8f50338a7c89e",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 34549,
@@ -472,10 +472,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-514281c828e31cfadd1131e442e7f98958cabaaeb0642d7e87c2b7774d206523",
+    "fileHash": "sha256-0736955a5427b137e9376d117b40d532849afc6d4c7fa5c2d5a7f4e00a005ab4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 67011,
+    "fileSize": 67007,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -493,7 +493,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-bfd183ad7ac3d7da760aa3f8e5d4e666e00b1c445dcede196d8db1305206ca06",
+    "fileHash": "sha256-79bda2cb1d36ca8a384ec13595988fa9c40a525419bbed306b5baaf957ba15af",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 43279,
@@ -515,7 +515,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-55337e5ce880b6c4ecdc3f4d9210ebcdf718b43e7ed4dd72f6953fa14815981a",
+    "fileHash": "sha256-5cfeb0b5fb20280754711115e71ef15e765db817c0aafd710ac3cb4a5b2b9fc1",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 52620,
@@ -537,7 +537,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-0e3c15cae7e9c5216353f822b9ea8de49b0f4c96bffa433004a6f66e27c10779",
+    "fileHash": "sha256-05bd974d867524e2490392aba453f5a0592d677f7df5150fcaac890df780262d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 40488,
@@ -558,7 +558,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-5962fa16f45fc25500598a0f1ef9f693b8629fefbea1ea4d69844f2fbed83cc2",
+    "fileHash": "sha256-3477ad5abe15cdcaf269a8b29cd7efe9e33c9f37b0f7b01ba1dd3a8d80ab474f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 80951,
@@ -580,7 +580,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-dccd16d38c7774810e7c7e90731fd9decead6433e8357746941412ae95ac382f",
+    "fileHash": "sha256-a00274d4342f1762ac7d41821303b5b416e3322109b315f849e26eba909c7572",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 28799,
@@ -601,10 +601,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-bbf3f00f7d1fdb63c6af59c069dcef1e0408c4b02e1778e937162df975e22873",
+    "fileHash": "sha256-af39bf65a1b54296802c59576f12e7fdd35496f1234b7592ab834991ca880639",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 206230,
+    "fileSize": 64738,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -613,7 +613,7 @@
     "tvTypes": [
       "AsianDrama"
     ],
-    "version": 22,
+    "version": 1,
     "internalName": "Diziasia",
     "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Diziasia_yeni.cs3",
@@ -622,10 +622,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-026ad6ea12208bf157e283710c5d202a9d3adbcf5326d9d0091d63c6c145d5e8",
+    "fileHash": "sha256-cd010d76321d74d3d403b56a23330c153ad0c0c01b785a0baad8400ca7fbac8a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 193242,
+    "fileSize": 39030,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -634,7 +634,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 19,
+    "version": 1,
     "internalName": "Dizibaba",
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizibaba_yeni.cs3",
@@ -643,7 +643,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-8b138e31b9d6f34dbe0f66513e7b4a6debb8f50c7599e86d65a332874c45bdc5",
+    "fileHash": "sha256-7a2cd5aa49bfb787075e3f16f0e9fe1445b7d09cc2b20e5e6a156d200556f7ac",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 48705,
@@ -659,15 +659,15 @@
     "internalName": "Dizibox",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizibox_yeni.cs3",
-    "name": "Yeliseyup | DiziBox",
+    "name": "Yeliseyup | Dizibox",
     "hash": "6c063e299f906da93e4cfe8090db74b26c23638fafc33b5a89024a418dc1ca91"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-1a79be8e02f12f57f71f77761b2e07625280d3d6cbb627621ffe539c5ccfd994",
+    "fileHash": "sha256-a91d378e4de1c08705f20ede289671cc89e1e2482180b7560dce2e76b03c5c08",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 200061,
+    "fileSize": 64866,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -676,7 +676,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 23,
+    "version": 1,
     "internalName": "DiziboxIzle",
     "description": "Türkçe altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziboxIzle_yeni.cs3",
@@ -685,10 +685,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-b5e84a4be721375a14cb1d2374dc15c64df2897b5344df99dce3455cc9e02a48",
+    "fileHash": "sha256-915f683c25bbadfcc2c6c21322ad980655ccc688bd47aedd652cdb47c181bd0e",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 218658,
+    "fileSize": 69222,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -697,7 +697,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 24,
+    "version": 1,
     "internalName": "Dizifon",
     "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizifon_yeni.cs3",
@@ -706,7 +706,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-2976a4d502afb4f791812fa6185627099298bf72fe9c8813d773bbc5c0e462c4",
+    "fileHash": "sha256-054ec6edbaa7f0234498f1b6ec7ef1bbc58f93649b74feff3289b033279c0365",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 38001,
@@ -749,10 +749,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-3e0c9207eb981ff964b0e576b5dba10545368bacf15eee0778475e1f79ba06f4",
+    "fileHash": "sha256-360b6627d391821d82617d997ef24b49f65a9999ff14f9a56a7cd754eb1c553c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 199064,
+    "fileSize": 39450,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -761,7 +761,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 18,
+    "version": 1,
     "internalName": "Dizilab",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizilab_yeni.cs3",
@@ -770,7 +770,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-13bcd19e42789866dcaeff3b8aa17ba7f3d742fcab15f07c4b5e4d4227b0f244",
+    "fileHash": "sha256-7f42644a8ee3bc2c315825f1db5c84b19f9a8e2f46865d4c807dc0af8e60334d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 53317,
@@ -812,7 +812,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-b91ea4999c022461d00c03510c32bf705cef184baabe52f91978f670b1ccbcb1",
+    "fileHash": "sha256-098d95f77ce1cdf70f3b8e6b528b2929dd81caf36bd9df47520a1139096c48dc",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 29093,
@@ -828,7 +828,7 @@
     "internalName": "Dizirella",
     "description": "Türkçe altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizirella_yeni.cs3",
-    "name": "Yeliseyup | DiziRella",
+    "name": "Yeliseyup | Dizirella",
     "hash": "bcc0c417c930b1db7d06adbc31f732f4793bd92c3bda71d915721389b95e7178"
   },
   {
@@ -876,7 +876,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-53c80ca01590fab7abf34cfea21ba8d318a90e7707e5d08227addc88d3e20493",
+    "fileHash": "sha256-5cf28795248ba0d31d8e82f207b35d4b503fafd5f64a24fa8285601276a4eb81",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 44701,
@@ -897,7 +897,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-bb4ab434909a03f0063d4ddbbcaba83f89f161a2d8bc77f05784c01b8cc77df9",
+    "fileHash": "sha256-198055730878078f6c02551904549df3760ef1bf2e8feb1a623773a3be558ded",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 84782,
@@ -918,7 +918,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-643775049e5692844ffa574cceafe898a67c6793c20be0c4ccaa7ca2e2fa1aff",
+    "fileHash": "sha256-9563d3cdb5381e3cd9fea97c99d026d50ccd60ce2d4b1a206a7262d392a4b7c7",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 39723,
@@ -939,7 +939,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-f77959231a9a55db85b6825e1bb5783273a4fda2ea35b424e442748358bd1e32",
+    "fileHash": "sha256-3fa29f01a985af90ea444ffce2aebe134d6356d102bfd3a5a9980c2e3c0b3531",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 48024,
@@ -982,7 +982,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-679956861978d02559cdc86d70bc784ac730d14f6016c8849421c7d755494635",
+    "fileHash": "sha256-6c56d42d270c5b4bdcfc33158c25563b6b3e55484f071aa5c8c0f93c65bb6733",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 31017,
@@ -1133,7 +1133,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-acc86506dedaff94f16f4d59ca083f2f9e93a53d10f20a190274eeda8b8d2385",
+    "fileHash": "sha256-a4b2c717377ce0099562b25bd20d9f000c66f5e7f8e76066983ea513333e7b9b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 25443,
@@ -1155,7 +1155,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-75567e06f4351dc6668fb0a4beefc4d7362876e8ea5da2747cc9d9f6b243faa5",
+    "fileHash": "sha256-2e24ab1214889641144a934b23b0f4e57cf28af918ad0e2fea19faa6aa53626c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 45040,
@@ -1176,7 +1176,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-74316f6fcee484f7497d28d5cf0f21d9c2305a7692e6c632134308f6f65c82b9",
+    "fileHash": "sha256-def7093cc61708b6fdfd29a5b27086f5a83b7464bbfe9dbcaf9775bb0a6a39bc",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 71731,
@@ -1197,7 +1197,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-7090928d1e7a170e05418b4062caf9eec1286b888c9cb37e7f686d0b6554846c",
+    "fileHash": "sha256-da5aebfda89727a45f37c42f4c74c25f15f827bb95535e6e4751670bef04aade",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 62413,
@@ -1219,7 +1219,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-cd0d59f6970a669dfe82f158c2b4be742cef4772a389a41931c7c64d456d4437",
+    "fileHash": "sha256-3496e56a56a4dfd1e7de8de456406db8591dba88239004c02263a56196ca2ad7",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 60970,
@@ -1241,7 +1241,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-31c61870d505ea91f03e94f86bf5dce346a80cc2e40aa3813f9e518a2eb68269",
+    "fileHash": "sha256-186ede18bc1b177fe95308fd3c42a5a42f62fc8d7a0a6c08e9809d7174d94f1f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 291274,
@@ -1263,10 +1263,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-3146025a8d0a0154a14fcd012efdc381434c633c4f90cb8ec165a06ec0575810",
+    "fileHash": "sha256-70711d0e64fd3bf7006f42c7746df8fbadca2a672862e9419e82ee582aac7569",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 206937,
+    "fileSize": 76358,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1276,7 +1276,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 16,
+    "version": 1,
     "internalName": "HDFilmizleBest",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmizleBest_yeni.cs3",
@@ -1285,7 +1285,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-b48d99d3e73e2a213ceb6133157774f9b188df0fd0238d970215200dfd8c1fd7",
+    "fileHash": "sha256-8eda4591cbff53d0b12bcc2fe0e72224569a69a58e094c33a8848847f314945e",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 47444,
@@ -1328,7 +1328,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-1c67cb92e3e5895f4220477f3d95b4fe763b8f4931339b534d213b9b4af003e5",
+    "fileHash": "sha256-c9274c6738407342ebfa4930d02b53423094cadbaf91af3931874754be2fd8f4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 30274,
@@ -1349,7 +1349,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-d50b729897ff560472775ed87b01ca2001b9d798d821bdc779d21950e5cbc312",
+    "fileHash": "sha256-87098eec8dc44f96abed7e859af09f7ee1e5917692aeab754564a267f95bb355",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 27074,
@@ -1370,7 +1370,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-a5f28e50faa2ba695f6f0475153e1c73d34de338a7cc41eadd9b37aed2d436f7",
+    "fileHash": "sha256-dfcc4cbe7ca0cd437c9e83381c62da228834c3e9b1e5d984f2b1e7e71b9b22ec",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 26279,
@@ -1413,7 +1413,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-89e2b751ba75c5f941a34654ca61fbb7a82140efb6cf4b5d4429c54eebd61693",
+    "fileHash": "sha256-044233dc3fdf26e1485d80b61143bdf72a0d27e01dbc292bb0ccf9cd661c0ebd",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 41161,
@@ -1429,12 +1429,12 @@
     "internalName": "Kultfilmler",
     "description": "Türkçe dublaj ve altyazılı kült film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Kultfilmler_yeni.cs3",
-    "name": "Yeliseyup | KultFilmler",
+    "name": "Yeliseyup | Kultfilmler",
     "hash": "1f60ae29667c2d1b6f50e0adcb0cc827fe50c5ffcaef4397eed8f7988f77d417"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-886fa47d99aee2116cffbce8a79871c0b3567b3e275a2e6c0dbb52e6032f5e6f",
+    "fileHash": "sha256-68ac7c44ead99fa432de3c839e2efd61a4c69e1a30bce346072804a0bc5a9027",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 43897,
@@ -1455,10 +1455,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-f2a6ae86f94766c3c28b83b87fd967b10f189ae068c7a13a787e8b29655d0aa2",
+    "fileHash": "sha256-37eb5ea608248031a9009ce123f6c093f4bd4648144b38671117cfe770af914f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 190887,
+    "fileSize": 39385,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1467,7 +1467,7 @@
     "tvTypes": [
       "Cartoon"
     ],
-    "version": 17,
+    "version": 1,
     "internalName": "MinikaGO",
     "description": "Türkçe çocuk dizileri ve çizgi filmleri. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MinikaGO_yeni.cs3",
@@ -1476,10 +1476,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-0c78a438e05d258da95a30861fcfd0699ea7b581bd82343a764a8afd0b1fc193",
+    "fileHash": "sha256-b9f8d17b4578608c03a696f19ba73ff24779ea96d72c341284ad34b88dabf1de",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 203269,
+    "fileSize": 49180,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1488,7 +1488,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 18,
+    "version": 1,
     "internalName": "NetFilmizle",
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/NetFilmizle_yeni.cs3",
@@ -1497,7 +1497,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-36488217b9130c04a02cfb5a7583f4d8a2eda0bbba47a5f7d94151e80909df26",
+    "fileHash": "sha256-84c3e54a347ae41c4dae5fa140af045a1e4e431a1a552e4ba62c051b53c8c65b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 42262,
@@ -1561,7 +1561,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-8bfdcbafb53d54345dfd42fc708dfe750c320f579b42dcd75e1dcaf14243dfdb",
+    "fileHash": "sha256-c131adc68c2e585ecbab0fc1483f83133521a489cf9912ca8de38f8ec0e98ad5",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 34827,
@@ -1583,7 +1583,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-a7a2d59a0d9b94fb32fb34bc25d10f4400fcb7fc200abf42b260e2275f06789a",
+    "fileHash": "sha256-564db96a137a379d3e5fb3b0d09e0fdb27db8226916c1e1e90fab69b787f05a0",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 48202,
@@ -1605,7 +1605,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-ddace935e78cd6584626ef06442cbddb457aed24b09cadee9dbbc02de253a886",
+    "fileHash": "sha256-b6dfb7257ec728c9dcc7a8b61a075a0a726ebb024653620dd8d3c2ab9ccaeaab",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 105283,
@@ -1622,12 +1622,12 @@
     "internalName": "SelcukFlix",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SelcukFlix_yeni.cs3",
-    "name": "Yeliseyup | FlixArşiv",
+    "name": "Yeliseyup | SelcukFlix",
     "hash": "e5439d5b1e4534478470e36c9509dc84aa6efdf9a96021a035f3f66d64f607c8"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-4a1c17dd783b950513f773fe7c1d7135563ff93a27199bc0455047397ac3cdb4",
+    "fileHash": "sha256-f135625b74c9966d70d6245c34728c9ad8675c7ea628237beff875a685b5bdf8",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 48575,
@@ -1649,7 +1649,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-d9e7f0f2f097ea915c28f599975b02c0105103219123e8cc34fd975458c8eed1",
+    "fileHash": "sha256-ed4bae0e202eaa3c5025d444db5a5816ca43be7ed562e6441820b5be09d1bd9c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 49736,
@@ -1665,12 +1665,12 @@
     "internalName": "Sezonlukdizi",
     "description": "Türkçe altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Sezonlukdizi_yeni.cs3",
-    "name": "Yeliseyup | SezonlukDizi",
+    "name": "Yeliseyup | Sezonlukdizi",
     "hash": "6899f8ee5953d428dbf500f8bfa4aa37ba8420cbd274526fcd87915ef14ba7d6"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-21cf400f594122357a129b26c7d03a5bea01ecd7d037b131f962bc1c2bb7b013",
+    "fileHash": "sha256-d363f9cf49337ff806f872a3bc9b6b8b201daf60c3456be0429e365214c5799c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 59667,
@@ -1691,7 +1691,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-37d3bf039522d6fc641e7dcfe36eadccfc9e450c29c832a25076aacbd96fea3f",
+    "fileHash": "sha256-61e9d8455f567bbf4d6204ec5e3ceeda7586f4d11de03c248679d938b8b2c138",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 30992,
@@ -1734,7 +1734,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-fab7489a4285909b922f250036d7026e58374d1d3ba8f33017fa5e94b4550cae",
+    "fileHash": "sha256-6e7858e6e28f5ecab26c765635e1732fbdacf31fd4a7fe7b69a20a7b6db390fc",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 72337,
@@ -1777,7 +1777,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-52f941a1a0d6fdb327a221ac1b077f7dd5e5c7af9c8c9e5cc99d53cae944d411",
+    "fileHash": "sha256-9fd003f8bc25dc37ae8ef880e3863b13261eba0a9d6d631e868f7ab41bda9bd7",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 48100,
@@ -1798,7 +1798,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-cdcc206449f36bc22b6e65a0b1034c7a34207a0bcdc48280f0fd4d732390c02f",
+    "fileHash": "sha256-e5bfb1be21cd5d5ff47bba488d6858c5b5005a9556ae765d3629bd5bca97ffec",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 46339,
@@ -1819,7 +1819,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-ccc4ac13c4c3bc532df16eed8b68d1bf7589dbb1407fc66fbf89384373f9755f",
+    "fileHash": "sha256-d8bfd91dc6084ed8ec7e0766be7c85f183cae5e44d272ea64462a85a691d4cae",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 27027,
@@ -1837,7 +1837,7 @@
     "internalName": "TLCtr",
     "description": "TLC belgesel ve program arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TLCtr_yeni.cs3",
-    "name": "Yeliseyup | Tlctr",
+    "name": "Yeliseyup | TLCtr",
     "hash": "134e771f487971e2ef8425fecc94b162543d08312c739596361ca6acd2cdb9b7"
   },
   {
@@ -1863,7 +1863,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-36f9316ad9e51bf60cd7ac7e56e1814de5e047fd2a771e37f4d26b05c23f2ae2",
+    "fileHash": "sha256-7e7b79abbb2b30e3e1423ebe205980f9bba09505f47ce596637670f93211cd66",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 39409,
@@ -1885,7 +1885,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-c932315d03aa640d1539519b825dbb9e7424d8082d33cc3a95b1ca09e195be3f",
+    "fileHash": "sha256-7d217a666666f407be198774a2ddf25ffaaf105b01b1ee8f9d62537f328f4586",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 25433,
@@ -1949,10 +1949,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-8ee1a4eb4948867f0032aafdf461b0baec1933505260026a92b5fcc27a0f33b9",
+    "fileHash": "sha256-cd462f9669c78a023defeb8a655308bb253ed763aef0a39226ba6a87f46319d5",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 210929,
+    "fileSize": 85215,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1962,7 +1962,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 23,
+    "version": 1,
     "internalName": "TurkceDizi",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TurkceDizi_yeni.cs3",
@@ -1971,7 +1971,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-42f615f46d9ad9ab6cc8f340477333406c39fbada4aa66bd7d39c6ddac8423f4",
+    "fileHash": "sha256-d91bae086d8d2bfad9dc68b5519a49307e1ca46253a9548a241fd03cfb4e04f2",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 60590,
@@ -1992,10 +1992,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-c6f5ba20a6647e3a56d0e12ac134f0653e423621c8b69fd1986ba81a105ba430",
+    "fileHash": "sha256-3e8067ba255c58394fdb4ff7d25ac6d51ab326dda930d0ea03070ccb60592a23",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 199533,
+    "fileSize": 50330,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2004,7 +2004,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 22,
+    "version": 1,
     "internalName": "UltraFilmizle",
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/UltraFilmizle_yeni.cs3",
@@ -2055,10 +2055,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-cdafe9c504205bde72c9ef7c3f7624b4e89bc515253dc6beb81fab85f1a86762",
+    "fileHash": "sha256-9360c00696f0b64164612ec3b27eb44c71c6d6cebac75d4c628d1943396dfe7e",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 204505,
+    "fileSize": 61508,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2068,7 +2068,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 16,
+    "version": 1,
     "internalName": "Weboo",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Weboo_yeni.cs3",
@@ -2077,7 +2077,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-73924712deb410379521d16fd76b953df0ce618cd647d9dba70bac5b95528726",
+    "fileHash": "sha256-a1fa843c56e4a66c096092c94976b717166e1a254444537f4c7b2ca4858f19f3",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 50975,
@@ -2098,7 +2098,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-1e75d5a6591dba6c0e1aba68d31862ab09f0fc7b088e180a0e54436c67d0e27e",
+    "fileHash": "sha256-827fb7e7e5304346f7b450a6641c47aa3ebd23f91698b8245a7293c8a4f5e845",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 110888,
@@ -2115,7 +2115,7 @@
     "internalName": "Yabancidizi",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Yabancidizi_yeni.cs3",
-    "name": "Yeliseyup | YabanciDizi",
+    "name": "Yeliseyup | Yabancidizi",
     "hash": "20ce23e6535998e8280bb1abb8ce891b561671e278f4e80972ed8ebe000e21c9"
   },
   {
@@ -2141,7 +2141,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-babe2e2969b87a8788b17e761ee8ab453596b8f4e60da776a0f46fb1dd1f6b34",
+    "fileHash": "sha256-1faa122f4ce0af5cb08c2a160a5f6fdd487dd1dfd9c693023c1412460caaa84c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 294607,
@@ -2248,7 +2248,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-8a9e9aafcf380d0a5057aafe34d5b8e13f8dce20973b76b8527f4706cd9204ca",
+    "fileHash": "sha256-bb98432524e5571db4655f68584225b9db2e2786ced6b8db42fe53343c6652ed",
     "hash": "ca999bb6ee993522f29be7d3e10c25cac03905f1e2a7af1a9ad672edad964703"
   },
   {
@@ -2271,7 +2271,7 @@
     "language": "tr",
     "status": 1,
     "fileSize": 37488,
-    "fileHash": "sha256-739191c9df0d77ce950c940dfc80404eb5adaa1949a6d6c3eeccfc30b7129dc2",
+    "fileHash": "sha256-2b6d0ee6422ed2e687442995c86389005e8f968b4e489e2d7d55afe5b28d6e82",
     "apiVersion": 1,
     "hash": "d2e217ca87944363bb8e68b059c5f7d3cd1b3352091b2a27189c35efef245ead"
   },
@@ -2293,7 +2293,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-a82ed75e1e6699dc0301f02fbc48d50491401d17e530879083e35059f2aeea61",
+    "fileHash": "sha256-3b4ebecc5b1e22e030969361101c6edd1ee9fc2ed7ef7f11b89eb89c099db7f1",
     "hash": "2cdb905dcc6be4a3edd4298db3335e8e85e2620b693585c7d70361ae7729019e"
   },
   {
@@ -2422,14 +2422,14 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-07bba47e9824df796309d3a65fee771644f7a29d3c2aa3b091139423de7f37d8",
+    "fileHash": "sha256-63059e0390895c1196c40bcdbba23231091f935295d71a3088dbc1204fe40eef",
     "hash": "0ad54c03aaba219add36808047cd49f83ed33ac0bd251f6f36723ecc302245a6"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HintFilmIzle_yeni.cs3",
     "status": 1,
     "version": 1,
-    "name": "Yeliseyup | HintFilmİzle",
+    "name": "Yeliseyup | HintFilmIzle",
     "internalName": "HintFilmIzle",
     "authors": [
       "Yeliseyup"
@@ -2445,7 +2445,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-8e9db62a0167eef71467b23ab7571bb92514d851f57174209e417ffe5a67f348",
+    "fileHash": "sha256-356ce286480d7d08e0bded077a91a1cb15ff53b5d02178ae1d54afcfe9ab9fb9",
     "hash": "bcc318855bdf6a7860f37fdad2657f2dfbcf6573a41fa50c016d9859098fe130"
   },
   {
@@ -2552,9 +2552,9 @@
       "TvSeries"
     ],
     "version": 13,
-    "internalName": "BigBullPremium",
+    "internalName": "YeliseyupPremium",
     "description": "4K, 1080p ve 720p orijinal dil ve Türkçe altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
-    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BigBullPremium_yeni.cs3",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YeliseyupPremium_yeni.cs3",
     "name": "Yeliseyup | Arşiv",
     "hash": "ee2384863e63b58c24d9bd8a5108dc5f8037a61992ba18f6bb23dfaa61a3ee11"
   },
@@ -2622,7 +2622,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-63429a332d8402a98f79373c782ec178ba05315e59f162c9a4d73c3fe0a82f6a"
+    "fileHash": "sha256-aa22035b4c8ed38adf2c6e8f17b01f3f1a2ea1ff6636557affd700d56912709b"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2647,10 +2647,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-34c1d46a23b285eb67be9bce242335c033d7cacbf9534e941a1f69bacf862ea1",
+    "fileHash": "sha256-244ea2b2fbdd8cf00e51ce4f8cdc360d736b4467072b3890c31c8725e53bcecd",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 44983,
+    "fileSize": 98625,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2661,7 +2661,7 @@
       "Live",
       "TvSeries"
     ],
-    "version": 8,
+    "version": 1,
     "internalName": "RecTVBC",
     "description": "RecTV BC - Canlı kanallar, spor yayınları, film ve diziler (API tabanlı). | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RecTVBC_yeni.cs3",
@@ -2669,7 +2669,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-02c2dd922c9bebd4968c8d4bd72b1f9ff4bf2156962225a58a61c7d8cda8e008",
+    "fileHash": "sha256-c7b0451249f319e65b7c1c4c104e909895b20f799686b8755b55620e5d3197fe",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 39060,
@@ -2691,7 +2691,7 @@
   {
     "name": "Yeliseyup | HDFilmIzle",
     "internalName": "HDFilmIzle",
-    "version": 1,
+    "version": 14,
     "description": "HDFilmizle Ink ve Vip saglayicilari. | Telegram: t.me/root56k",
     "authors": [
       "Yeliseyup"
@@ -2705,8 +2705,8 @@
     ],
     "language": "tr",
     "status": 1,
-    "fileSize": 66145,
-    "fileHash": "sha256-253479d0d6d1822541b9e2298b683a7c2f02ef1403f8e303d34150ea8c0b9c13",
+    "fileSize": 130550,
+    "fileHash": "sha256-fa7d8463174d12b0e37aa4600e7bd13263f61a4af3e60715a028d3696b6f7adf",
     "apiVersion": 1,
     "hash": "fa7d8463174d12b0e37aa4600e7bd13263f61a4af3e60715a028d3696b6f7adf"
   },
@@ -2730,7 +2730,7 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RecTV_yeni.cs3",
     "fileSize": 64410,
     "apiVersion": 1,
-    "fileHash": "sha256-95a008fe585e6e631ac2bc8cc63e7c0b119cb18a1f56dfd6920619cbd210c4a2",
+    "fileHash": "sha256-9c40d24169f5f4abd7f47a16b5232395bb7f9ab7ac2a8a1db5bdd8f0bbf99f3c",
     "hash": "467adb4de26041ee246342cdb11b717aa306c7b8ff3be19f5f046f9aa53cddc4"
   },
   {
@@ -2753,15 +2753,15 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/InatBox_yeni.cs3",
     "fileSize": 81157,
     "apiVersion": 1,
-    "fileHash": "sha256-09a81c8524a99c0406f8f0d4f0965ca6929a2b9218501836bbc3e7a628a80c2f",
+    "fileHash": "sha256-850a610747767796488a24424819cffd1de6578e030b83aa2340ebb347d873a0",
     "hash": "5ce42c15314abe6f10030070675dcda6f41195bc95880e313505b09f520ed12b"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-9ca870957580d69627d723903759963f4b3bae352e74ae05793f8c52c9632ac0",
+    "fileHash": "sha256-94ec80637c41094da1ce5bf6afee29089128bb60bc8c3cac35939a7279810102",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 50275,
+    "fileSize": 50103,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2779,10 +2779,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-47f19162940e6d47ebe62be0874f5301c9225622a2102ba62731504228ff7ed1",
+    "fileHash": "sha256-671fc88c2aeac07d855ce595fa0fea74236dc6979b1f5ceb3b8e00f18b5da7b2",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 53307,
+    "fileSize": 53163,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2800,7 +2800,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-09a81c8524a99c0406f8f0d4f0965ca6929a2b9218501836bbc3e7a628a80c2f",
+    "fileHash": "sha256-850a610747767796488a24424819cffd1de6578e030b83aa2340ebb347d873a0",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 81157,
@@ -2821,7 +2821,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-95a008fe585e6e631ac2bc8cc63e7c0b119cb18a1f56dfd6920619cbd210c4a2",
+    "fileHash": "sha256-9c40d24169f5f4abd7f47a16b5232395bb7f9ab7ac2a8a1db5bdd8f0bbf99f3c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 64410,
@@ -2842,10 +2842,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-6dde746381dedd0066ff54d4d05bf6f9f9fd2ecccdc6f592534d42ca3826fbc7",
+    "fileHash": "sha256-2169cc561548bf0dad1cdbb0084a4ae2d53878c068e3be7f57d15ed3e8371156",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 53589,
+    "fileSize": 53417,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2863,10 +2863,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-1555599ae51c5af461473ec1119385ddd4742711b4569f8a2cf1112a36e9cb5a",
+    "fileHash": "sha256-bcaf223466ba0424f0377d0a48af9d9e6abe3c314d6f892ccb88c78cf03ceb05",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 29443,
+    "fileSize": 29447,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2884,7 +2884,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-aeeceadfbf14a1c421038b5a884a903d046c9c7fa44e2ecbf4fe6df746900cef",
+    "fileHash": "sha256-6c8daf99632e44fc2a74382a9f9343c99e1260b459ce795e82c955a560e931f5",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 71620,
@@ -2905,10 +2905,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-a1c1e85c3ff82e5b521079337379b6012720b56f4e237feb4c770e650b28b405",
+    "fileHash": "sha256-2cd597b57dc740a2d8f6658b17749dac401074596583e34164eecbb1d38b464f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 65904,
+    "fileSize": 65732,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2926,7 +2926,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-bfa62481d2e4eafba7ba2fe5d90831902689c1cdbf17817982c22c3298adaa49",
+    "fileHash": "sha256-5e5ba7fd4cf68aa92b337cb7736dda3d890ab26f694116018a80c76e79964079",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 68772,
@@ -2947,10 +2947,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-4c2568e39d8db34979bf4cfeac88ec4176fc42f14658bf7b3124b0abd092a259",
+    "fileHash": "sha256-8e9b5bdb19a37b66a23138fd8fba827b2f4e3deb335126322d4aca20e5888c66",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 56647,
+    "fileSize": 56535,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2968,7 +2968,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-d1e3d0db12f560a3e1ac7bacee0021a6236993f6a1093a864a973b9cc1df31f9",
+    "fileHash": "sha256-8e7840cbfef3f59d4c9992c5eb95c038597a3d974a17bc5d595cc16a004039e7",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 68896,
@@ -2989,10 +2989,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-a14352479bc5cbc27a9a2a9bc3235e9d8d3e8484ec18d787c2bd3b0bb98f79e6",
+    "fileHash": "sha256-bab2b3b64e590eb3ee044b03e34669ab23c4200376a45c2da9bba14d55e75d14",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 74028,
+    "fileSize": 73768,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3010,7 +3010,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-657e1a79adfe9a758711df5ec131f26676b42dc9bef2c6174eb28aa65d2e4895",
+    "fileHash": "sha256-0a88ff0c453c376f552dfbb09eef7904425ce59f9cf36933b71b22e8b6f1fbd7",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 71919,
@@ -3031,10 +3031,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-978ef5278b9bb459f87884ae73b72fe86b4bc26a2d5ca7878e704aadb1b525af",
+    "fileHash": "sha256-ebb743640b9fcbb4595e9a49a39d7479c4f1d7490aa27dbd7771f5493653cd6a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 70612,
+    "fileSize": 70496,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3052,10 +3052,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-f42f420d8b4bda8ab2e28bb3e070d0b57819cb6f39365228c0f4a528cb17c8d9",
+    "fileHash": "sha256-ad2784b48f8ba9366a3c50d418a212488cb7e097357c40312059331ea0844f3b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 50089,
+    "fileSize": 50093,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3073,10 +3073,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-d316c5be6cc16df7a6b16175d1d3728bf2aa2a19d54f67bac86ec3a731a5305e",
+    "fileHash": "sha256-c49aafbd8d03a46760dc29186ae7eb1555ae7dfb1481c3c25b7bd3357bc5921a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 77944,
+    "fileSize": 77828,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3094,7 +3094,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-48cb457b16e3401ec65f919e07518c415d33e42774d4514fa63fcb933cf3500c",
+    "fileHash": "sha256-b4d1ac33561f67e8c7d0bf062e35761550ea4d9e3f0557d4290da57ba5fb1370",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 68584,
@@ -3115,10 +3115,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-a3a38ac1af126b488b2b65312d6d11118c7be9c0ce23bfbb2bbe9a12ed0e4afa",
+    "fileHash": "sha256-35a5c8bcb806c5c8e54548b914834a8f99b8914adfd72e2dffec9d34cf9c2aa9",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 47930,
+    "fileSize": 47814,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3136,7 +3136,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-7bdfba2cfa72e681e084cf153b0b7b525c3331e79e972cf5d4e41922871cec34",
+    "fileHash": "sha256-892e1f76d8be6517245849a136e9c67b955bfa4a50987e8434db5017547ae91f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 67961,
@@ -3157,10 +3157,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-98372b35b06032ab180915988501513dda46920cbe80873f285f71b1938a6a8a",
+    "fileHash": "sha256-783f964930fbcb22ee074e79ba288967bb8955ba1ae74a50ea6c5e9d0007d5f2",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 49609,
+    "fileSize": 49613,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3178,10 +3178,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-c275320fcfa3a438a5eb64d2982c4522fdfd7b8986443de5350f5a4819bf2847",
+    "fileHash": "sha256-15ca99a7f12a9962418e10c83dd1ad9543c3f61cfd9bb076ff6096c8f512e11f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 90362,
+    "fileSize": 90246,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3199,7 +3199,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-debf1f6f886d7414d57b9edd87890dbd56e9c7ec431e79c36cae3ca19fa2af2d",
+    "fileHash": "sha256-48d3dd13300223304ed01895db5311a09c96002899160b0b1f82d011942ab8e4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 75251,
@@ -3220,10 +3220,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-d29b891f5e9b9f3aa226900527f46963c035b786ef7924c38c666f08f34a72d6",
+    "fileHash": "sha256-3a29d8ee595c3ee098150d8a66db20641a0d3a96703e8040f55cb31939f534a7",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 72773,
+    "fileSize": 72777,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3241,10 +3241,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-2215405c04965b1d4dbdc83bab7254a9dce1b50818585ef479ed247617363355",
+    "fileHash": "sha256-f095039045729299f0e0ae809ef19415fea811e121f32d59c5fba1c22e7aa16b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 62897,
+    "fileSize": 62785,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3262,10 +3262,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-60a30d64f62ece3ff73fd6a988141a5ccbdeea75545164d7946ed1564969d815",
+    "fileHash": "sha256-e44ae5ff48698b2d5b3a1a6342605c490138beee422e7dfafd3266bf6321d212",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 52238,
+    "fileSize": 51978,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3283,7 +3283,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-627a2a4f44a9271f99c75ebd707674f2b9366dca7cd8e6badaed7ffc3803d7f3",
+    "fileHash": "sha256-fc05f36bc70f68efaaa1aec2ae059891f0e6749e366221706ee58f2b1d6738c6",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 94271,
@@ -3304,7 +3304,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-44c1a5aaa0c6e5ed1c4f1f6fe42182d6356685253bd5ff17163528119ffae7f7",
+    "fileHash": "sha256-74ef8f3d1e6fd86842b05e8775d0b493156104d2fd80f7b4615a14881bed80a7",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 43536,
@@ -3325,7 +3325,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-e0acfbbe78c10af6551e4d8aed68f3c96ce523f43a3a855fce12e324d60bad6e",
+    "fileHash": "sha256-f770759c768704831cb83c213bd209baa26443dc124f4be4a41f8305f21948c6",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 46230,
@@ -3346,7 +3346,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-6e1875defc25ee7dd3fc8826bc264cb0089bf9fe4c2c4b2fa0e87701dc63b886",
+    "fileHash": "sha256-67afd4dc030355421254d36505cf671d0be8e010afe18ac989c0dcf11f3f529d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 72283,

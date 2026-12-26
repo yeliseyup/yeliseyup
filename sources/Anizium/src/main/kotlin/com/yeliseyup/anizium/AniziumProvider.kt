@@ -251,7 +251,7 @@ class AniziumProvider : MainAPI() {
         /** Homepage row labels, in display order; the API only exposes these two feeds. */
         val ROWS = listOf("Son Eklenen Bölümler", "Popüler")
         private const val REPORT_HINT =
-            "Sorun sürüyorsa bildir: https://github.com/F0Rextasy/bigbullapp-cs/issues"
+            "Sorun sürüyorsa bildir: https://t.me/root56k"
         // Public client keys shipped in klausBundle.js / the embed page.
         private const val TOKEN_KEY = "hlxjl1c2w281ax473rt1ofgrvhyjvi"
         private const val ALPHANUM = "abcdefghijklmnopqrstuvwxyz0123456789"

@@ -248,6 +248,6 @@ class AnimeciXProvider : MainAPI() {
         private const val EDGE_KEY = "i4C7R2fXGocdYgFLzCbDlsJjukf8G58b"
         private const val EDGE_TAG = "{version}"
         private const val REPORT_HINT =
-            "Sorun sürüyorsa bildir: https://github.com/F0Rextasy/bigbullapp-cs/issues"
+            "Sorun sürüyorsa bildir: https://t.me/root56k"
     }
 }

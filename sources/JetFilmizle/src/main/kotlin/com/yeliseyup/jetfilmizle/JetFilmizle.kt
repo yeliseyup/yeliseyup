@@ -1,4 +1,4 @@
-// ! Bu araç @keyiflerolsun tarafından | @KekikAkademi için yazılmıştır.
+
 
 @file:Suppress("DEPRECATION", "DEPRECATION_ERROR")
 

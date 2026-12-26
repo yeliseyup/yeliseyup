@@ -1,7 +1,7 @@
 
 
 
-// ! Bu araç @Kraptor123 tarafından | @kekikanime için yazılmıştır.
+
 package com.yeliseyup.filmizyon
 
 import com.lagradost.cloudstream3.plugins.Plugin

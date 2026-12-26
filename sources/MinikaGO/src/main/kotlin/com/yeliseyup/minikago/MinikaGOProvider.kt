@@ -145,6 +145,6 @@ class MinikaGOProvider : MainAPI() {
         private val QUALITY = Regex("""[_-](\d{3,4})p[_-]""")
         private val SKIP = Regex("(?i)(tanıtım|tanitim|yakında|yakinda|fragman)")
         private const val REPORT_HINT =
-            "Sorun sürüyorsa bildir: https://github.com/F0Rextasy/bigbullapp-cs/issues"
+            "Sorun sürüyorsa bildir: https://t.me/root56k"
     }
 }

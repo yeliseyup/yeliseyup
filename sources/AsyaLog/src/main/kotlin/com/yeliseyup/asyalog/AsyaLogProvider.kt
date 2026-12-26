@@ -216,6 +216,6 @@ class AsyaLogProvider : MainAPI() {
             "Devam Eden Diziler",
         )
         private const val REPORT_HINT =
-            "Sorun sürüyorsa bildir: https://github.com/F0Rextasy/bigbullapp-cs/issues"
+            "Sorun sürüyorsa bildir: https://t.me/root56k"
     }
 }

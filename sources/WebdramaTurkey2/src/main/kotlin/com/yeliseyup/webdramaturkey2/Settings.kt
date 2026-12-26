@@ -13,7 +13,7 @@ import android.widget.TextView
 
 /** Per-plugin preferences: quality cap, subtitle language and homepage rows. */
 object Settings {
-    private const val FILE = "bigbull_webdramaturkey2"
+    private const val FILE = "yeliseyup_webdramaturkey2"
     private var prefs: SharedPreferences? = null
 
     private const val ROW_KEY = "rows"

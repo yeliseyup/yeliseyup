@@ -3,10 +3,10 @@ package com.yeliseyup.yesilcamtv
 import com.lagradost.cloudstream3.*
 import com.lagradost.cloudstream3.utils.*
 import com.lagradost.cloudstream3.LoadResponse.Companion.addActors
-import com.cloudstream.tr.core.concurrency.BoundedParallelResolver
-import com.cloudstream.tr.core.extractors.RumbleExtractor
-import com.cloudstream.tr.core.model.ProviderModels
-import com.cloudstream.tr.core.network.StreamValidator
+import com.yeliseyup.core.concurrency.BoundedParallelResolver
+import com.yeliseyup.core.extractors.RumbleExtractor
+import com.yeliseyup.core.model.ProviderModels
+import com.yeliseyup.core.network.StreamValidator
 import org.jsoup.nodes.Document
 import org.jsoup.nodes.Element
 

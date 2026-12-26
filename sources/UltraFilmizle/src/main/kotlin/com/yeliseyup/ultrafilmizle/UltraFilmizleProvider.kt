@@ -203,7 +203,7 @@ class UltraFilmizleProvider : MainAPI() {
     companion object {
         val ROWS = listOf("Ana Sayfa", "Filmler")
         private const val REPORT_HINT =
-            "Sorun sürüyorsa bildir: https://github.com/F0Rextasy/bigbullapp-cs/issues"
+            "Sorun sürüyorsa bildir: https://t.me/root56k"
         private val YEAR = Regex("""\b((?:19|20)\d{2})\b""")
         private val IFRAME_CODE = Regex("""ilkpartkod\s*=\s*'([^']+)'""")
         private val IFRAME_SRC = Regex("""src="([^"]+)"""")

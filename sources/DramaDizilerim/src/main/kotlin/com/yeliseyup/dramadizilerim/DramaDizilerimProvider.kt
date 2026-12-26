@@ -240,7 +240,7 @@ class DramaDizilerimProvider : MainAPI() {
         )
 
         private const val REPORT_HINT =
-            "Sorun sürüyorsa bildir: https://github.com/F0Rextasy/bigbullapp-cs/issues"
+            "Sorun sürüyorsa bildir: https://t.me/root56k"
 
         /** Katalog kartı, platform hub kartı ve arama satırı. */
         private const val CARD = "a.card-link, a.video-item-card, a.drama-card, a.video-link"

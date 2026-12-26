@@ -1,7 +1,7 @@
 
 
 
-// ! Bu araç @Kraptor123 tarafından | @kekikanime için yazılmıştır.
+
 
 package com.yeliseyup.sinezy
 
@@ -53,7 +53,7 @@ class Sinezy : MainAPI() {
             val home = document.select("div.container div.content div.movie_box.move_k").mapNotNull { it.toMainPageResult() }
             return newHomePageResponse(request.name, home)
         } catch (e: Exception) {
-            Log.e("kraptor_${this.name}", "getMainPage hatası: ${e.message}")
+            Log.e("yeliseyup_${this.name}", "getMainPage hatası: ${e.message}")
             return newHomePageResponse(request.name, listOf())
         }
     }
@@ -70,7 +70,7 @@ class Sinezy : MainAPI() {
                 this.score = Score.from10(puan)
             }
         } catch (e: Exception) {
-            Log.e("kraptor_Sinezy", "toMainPageResult hatası: ${e.message}")
+            Log.e("yeliseyup_Sinezy", "toMainPageResult hatası: ${e.message}")
             return null
         }
     }
@@ -80,7 +80,7 @@ class Sinezy : MainAPI() {
             val document = app.get("${mainUrl}/arama/?s=${query}").document
             return document.select("div.movie_box.move_k").mapNotNull { it.toSearchResult() }
         } catch (e: Exception) {
-            Log.e("kraptor_Sinezy", "search hatası: ${e.message}")
+            Log.e("yeliseyup_Sinezy", "search hatası: ${e.message}")
             return listOf()
         }
     }
@@ -97,7 +97,7 @@ class Sinezy : MainAPI() {
                 this.score = Score.from10(puan)
             }
         } catch (e: Exception) {
-            Log.e("kraptor_Sinezy", "toSearchResult hatası: ${e.message}")
+            Log.e("yeliseyup_Sinezy", "toSearchResult hatası: ${e.message}")
             return null
         }
     }
@@ -138,7 +138,7 @@ class Sinezy : MainAPI() {
                 addTrailer(trailer)
             }
         } catch (e: Exception) {
-            Log.e("kraptor_Sinezy", "load hatası: ${e.message}")
+            Log.e("yeliseyup_Sinezy", "load hatası: ${e.message}")
             return null
         }
     }
@@ -148,7 +148,7 @@ class Sinezy : MainAPI() {
         return try {
             String(Base64.decode(encoded, Base64.DEFAULT))
         } catch (e: Exception) {
-            Log.e("kraptor_Sinezy", "Base64 decode hatası: ${e.message}")
+            Log.e("yeliseyup_Sinezy", "Base64 decode hatası: ${e.message}")
             encoded
         }
     }
@@ -160,31 +160,31 @@ class Sinezy : MainAPI() {
         callback: (ExtractorLink) -> Unit
     ): Boolean {
         try {
-            Log.d("kraptor_Sinezy", "loadLinks başladı - data: $data")
+            Log.d("yeliseyup_Sinezy", "loadLinks başladı - data: $data")
             
             val htmlContent = app.get(data).text
-            Log.d("kraptor_Sinezy", "HTML içeriği alındı, uzunluk: ${htmlContent.length}")
+            Log.d("yeliseyup_Sinezy", "HTML içeriği alındı, uzunluk: ${htmlContent.length}")
             
             // 1. Yöntem: ilkpartkod ile iframe bulma
             val regex = Regex(pattern = """ilkpartkod = '([^']*)';""", options = setOf(RegexOption.IGNORE_CASE))
             val findreg = regex.find(htmlContent)?.groupValues?.get(1).toString()
             
             if (findreg.isNotEmpty()) {
-                Log.d("kraptor_Sinezy", "ilkpartkod bulundu: $findreg")
+                Log.d("yeliseyup_Sinezy", "ilkpartkod bulundu: $findreg")
                 
                 try {
                     val reqCoz = decodeBase64(findreg)
-                    Log.d("kraptor_Sinezy", "ilkpartkod decode edildi: $reqCoz")
+                    Log.d("yeliseyup_Sinezy", "ilkpartkod decode edildi: $reqCoz")
                     
                     val iframe = reqCoz.substringAfter("src=").substringBefore(" ").replace("\"", "")
-                    Log.d("kraptor_Sinezy", "iframe URL: $iframe")
+                    Log.d("yeliseyup_Sinezy", "iframe URL: $iframe")
                     
                     if (iframe.isNotEmpty() && iframe.startsWith("http")) {
                         loadExtractor(iframe, mainUrl, subtitleCallback, callback)
                         return true
                     }
                 } catch (e: Exception) {
-                    Log.e("kraptor_Sinezy", "ilkpartkod işlenirken hata: ${e.message}")
+                    Log.e("yeliseyup_Sinezy", "ilkpartkod işlenirken hata: ${e.message}")
                 }
             }
             
@@ -196,7 +196,7 @@ class Sinezy : MainAPI() {
                 for (match in iframeMatches) {
                     val iframeUrl = match.groupValues[1]
                     if (iframeUrl.isNotEmpty() && iframeUrl.startsWith("http")) {
-                        Log.d("kraptor_Sinezy", "iframe bulundu: $iframeUrl")
+                        Log.d("yeliseyup_Sinezy", "iframe bulundu: $iframeUrl")
                         loadExtractor(iframeUrl, mainUrl, subtitleCallback, callback)
                         return true
                     }
@@ -209,7 +209,7 @@ class Sinezy : MainAPI() {
             
             if (videoMatch != null) {
                 val videoUrl = videoMatch.groupValues[1]
-                Log.d("kraptor_Sinezy", "Doğrudan video bulundu: $videoUrl")
+                Log.d("yeliseyup_Sinezy", "Doğrudan video bulundu: $videoUrl")
                 
                 callback.invoke(
                     newExtractorLink(
@@ -232,7 +232,7 @@ class Sinezy : MainAPI() {
             if (m3u8Matches.isNotEmpty()) {
                 for (match in m3u8Matches) {
                     val m3u8Url = match.value
-                    Log.d("kraptor_Sinezy", "M3U8 link bulundu: $m3u8Url")
+                    Log.d("yeliseyup_Sinezy", "M3U8 link bulundu: $m3u8Url")
                     
                     callback.invoke(
                         newExtractorLink(
@@ -249,11 +249,11 @@ class Sinezy : MainAPI() {
                 }
             }
             
-            Log.e("kraptor_Sinezy", "Hiçbir video linki bulunamadı!")
+            Log.e("yeliseyup_Sinezy", "Hiçbir video linki bulunamadı!")
             return false
             
         } catch (e: Exception) {
-            Log.e("kraptor_Sinezy", "loadLinks hatası: ${e.message}", e)
+            Log.e("yeliseyup_Sinezy", "loadLinks hatası: ${e.message}", e)
             return false
         }
     }

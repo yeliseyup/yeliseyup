@@ -2,7 +2,7 @@
 
 
 
-// ! Bu araç @keyiflerolsun tarafından | @KekikAkademi için yazılmıştır.
+
 
 package com.yeliseyup.inatbox
 

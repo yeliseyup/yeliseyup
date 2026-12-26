@@ -1,7 +1,7 @@
 
 
 
-// ! Bu araç @Kraptor123 tarafından | @kekikanime için yazılmıştır.
+
 package com.yeliseyup.sinezy
 
 import com.lagradost.cloudstream3.ErrorLoadingException
@@ -25,11 +25,11 @@ open class PlayerFilmIzle : ExtractorApi() {
     ) {
         try {
             val extRef = mainUrl
-            Log.d("kraptor_$name", "getUrl başladı - url: $url")
+            Log.d("yeliseyup_$name", "getUrl başladı - url: $url")
             
             // Sayfayı al
             val videoReq = app.get(url, referer = extRef).text
-            Log.d("kraptor_$name", "Sayfa içeriği alındı, uzunluk: ${videoReq.length}")
+            Log.d("yeliseyup_$name", "Sayfa içeriği alındı, uzunluk: ${videoReq.length}")
             
             // 1. Altyazıları bul
             try {
@@ -40,7 +40,7 @@ open class PlayerFilmIzle : ExtractorApi() {
                     val subUrl = subYakala.substringAfter("]")
                     val subLang = subYakala.substringBefore("]").removePrefix("[")
                     
-                    Log.d("kraptor_$name", "Altyazı bulundu - URL: $subUrl, Dil: $subLang")
+                    Log.d("yeliseyup_$name", "Altyazı bulundu - URL: $subUrl, Dil: $subLang")
                     
                     subtitleCallback(
                         SubtitleFile(
@@ -50,7 +50,7 @@ open class PlayerFilmIzle : ExtractorApi() {
                     )
                 }
             } catch (e: Exception) {
-                Log.e("kraptor_$name", "Altyazı bulma hatası: ${e.message}")
+                Log.e("yeliseyup_$name", "Altyazı bulma hatası: ${e.message}")
             }
             
             // 2. Ana video linkini bul - FirePlayer yöntemi
@@ -59,7 +59,7 @@ open class PlayerFilmIzle : ExtractorApi() {
                 val data = regex.find(videoReq)?.groupValues?.get(1)
                 
                 if (!data.isNullOrEmpty()) {
-                    Log.d("kraptor_$name", "FirePlayer verisi bulundu: $data")
+                    Log.d("yeliseyup_$name", "FirePlayer verisi bulundu: $data")
                     
                     val urlPost = "https://player.filmizle.in/player/index.php?data=$data&do=getVideo"
                     
@@ -73,14 +73,14 @@ open class PlayerFilmIzle : ExtractorApi() {
                         data = mapOf("hash" to data, "r" to "")
                     ).text.replace("\\", "")
                     
-                    Log.d("kraptor_$name", "Post yanıtı: $getUrl")
+                    Log.d("yeliseyup_$name", "Post yanıtı: $getUrl")
                     
                     // securedLink'i bul
                     val urlYakala = Regex(pattern = """"securedLink":"([^"]*)"""", options = setOf(RegexOption.IGNORE_CASE))
                     val m3u8 = urlYakala.find(getUrl)?.groupValues?.get(1).toString()
                     
                     if (m3u8.isNotEmpty() && m3u8.startsWith("http")) {
-                        Log.d("kraptor_$name", "M3U8 linki bulundu: $m3u8")
+                        Log.d("yeliseyup_$name", "M3U8 linki bulundu: $m3u8")
                         
                         callback.invoke(
                             newExtractorLink(
@@ -100,7 +100,7 @@ open class PlayerFilmIzle : ExtractorApi() {
                     }
                 }
             } catch (e: Exception) {
-                Log.e("kraptor_$name", "FirePlayer yöntemi hatası: ${e.message}")
+                Log.e("yeliseyup_$name", "FirePlayer yöntemi hatası: ${e.message}")
             }
             
             // 3. Alternatif yöntem - Doğrudan M3U8 linki ara
@@ -112,7 +112,7 @@ open class PlayerFilmIzle : ExtractorApi() {
                     for (match in m3u8Matches) {
                         val m3u8Url = match.value
                         if (m3u8Url.isNotEmpty() && m3u8Url.startsWith("http")) {
-                            Log.d("kraptor_$name", "Alternatif M3U8 linki bulundu: $m3u8Url")
+                            Log.d("yeliseyup_$name", "Alternatif M3U8 linki bulundu: $m3u8Url")
                             
                             callback.invoke(
                                 newExtractorLink(
@@ -133,7 +133,7 @@ open class PlayerFilmIzle : ExtractorApi() {
                     }
                 }
             } catch (e: Exception) {
-                Log.e("kraptor_$name", "Alternatif M3U8 yöntemi hatası: ${e.message}")
+                Log.e("yeliseyup_$name", "Alternatif M3U8 yöntemi hatası: ${e.message}")
             }
             
             // 4. Son çare - Video elementlerini ara
@@ -144,7 +144,7 @@ open class PlayerFilmIzle : ExtractorApi() {
                 if (videoMatch != null) {
                     val videoUrl = videoMatch.groupValues[1]
                     if (videoUrl.isNotEmpty() && videoUrl.startsWith("http")) {
-                        Log.d("kraptor_$name", "Video elementi bulundu: $videoUrl")
+                        Log.d("yeliseyup_$name", "Video elementi bulundu: $videoUrl")
                         
                         callback.invoke(
                             newExtractorLink(
@@ -164,14 +164,14 @@ open class PlayerFilmIzle : ExtractorApi() {
                     }
                 }
             } catch (e: Exception) {
-                Log.e("kraptor_$name", "Video elementi yöntemi hatası: ${e.message}")
+                Log.e("yeliseyup_$name", "Video elementi yöntemi hatası: ${e.message}")
             }
             
-            Log.e("kraptor_$name", "Hiçbir video linki bulunamadı!")
+            Log.e("yeliseyup_$name", "Hiçbir video linki bulunamadı!")
             throw ErrorLoadingException("Video linki bulunamadı")
             
         } catch (e: Exception) {
-            Log.e("kraptor_$name", "getUrl genel hata: ${e.message}", e)
+            Log.e("yeliseyup_$name", "getUrl genel hata: ${e.message}", e)
             throw ErrorLoadingException("Video yüklenemedi: ${e.message}")
         }
     }

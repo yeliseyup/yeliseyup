@@ -335,7 +335,7 @@ class CizgimaxProvider : MainAPI() {
         val ROWS = listOf("Son Eklenenler", "Anime", "Popüler", "Aksiyon", "Aile", "Belgesel",
             "Bilim Kurgu", "Dram", "Fantastik", "Gerilim", "Komedi", "Korku", "Macera", "Romantik")
         private const val REPORT_HINT =
-            "Sorun sürüyorsa bildir: https://github.com/F0Rextasy/bigbullapp-cs/issues"
+            "Sorun sürüyorsa bildir: https://t.me/root56k"
         private val ServersRegex = Regex("""var servers\s*=\s*JSON\.parse\(atob\("([^"]+)"\)\)""")
         private val SeasonRegex = Regex("""-(\d+)-sezon-\d+-bolum-izle""")
     }

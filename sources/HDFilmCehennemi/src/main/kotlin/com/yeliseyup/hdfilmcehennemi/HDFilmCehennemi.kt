@@ -1,4 +1,4 @@
-// ! https://github.com/hexated/cloudstream-extensions-hexated/blob/master/Hdfilmcehennemi/src/main/kotlin/com/hexated/Hdfilmcehennemi.kt
+
 
 package com.yeliseyup.hdfilmcehennemi
 

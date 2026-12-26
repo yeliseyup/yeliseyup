@@ -293,7 +293,7 @@ class BelgeselXProvider : MainAPI() {
         )
 
         private const val REPORT_HINT =
-            "Sorun sürüyorsa bildir: https://github.com/F0Rextasy/bigbullapp-cs/issues"
+            "Sorun sürüyorsa bildir: https://t.me/root56k"
         private const val SEARCH_LIMIT = 8
         private const val CACHE_MS = 10 * 60 * 1000L
 

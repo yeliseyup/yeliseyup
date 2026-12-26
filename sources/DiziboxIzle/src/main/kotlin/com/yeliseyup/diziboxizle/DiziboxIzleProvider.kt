@@ -190,7 +190,7 @@ class DiziboxIzleProvider : MainAPI() {
 
         private var cachedQuickSearchNonce: String? = null
         private const val REPORT_HINT =
-            "Sorun sürüyorsa bildir: https://github.com/F0Rextasy/bigbullapp-cs/issues"
+            "Sorun sürüyorsa bildir: https://t.me/root56k"
     }
 
     private fun seriesUrl(episodeUrl: String): String? {
