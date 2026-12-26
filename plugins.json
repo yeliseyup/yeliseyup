@@ -17,7 +17,8 @@
     "status": 1,
     "fileSize": 47035,
     "fileHash": "sha256-38021d93930656b032294e5efad7ae9d8242e2024d3178e5a0ffc6913ae19875",
-    "apiVersion": 1
+    "apiVersion": 1,
+    "hash": "9ea1f3dd507595688c8676911bd0c299"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -38,7 +39,7 @@
     "description": "Güncel ve klasik ATV dizileri. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ATV_yeni.cs3",
     "name": "Yeliseyup | ATV",
-    "hash": "4dc50244e24c044046e0969754651970d3f48d8a291638ade411e56b3d06f4c7"
+    "hash": "b2294b73b520a759d5f19d5ae7b370c2"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -60,7 +61,7 @@
     "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AsyaFilmIzle_yeni.cs3",
     "name": "Yeliseyup | AsyaFilmIzle",
-    "hash": "cb61a4e65d5eaffcfff15bedbc45fefd6ad71ecde55346f5063e3e65a2bcdd51"
+    "hash": "fa106ff6b97ebeb851262f07b0de4262"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -81,7 +82,7 @@
     "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AsyaMax_yeni.cs3",
     "name": "Yeliseyup | AsyaMax",
-    "hash": "0bea2a18d55bfb53c50e5ab582196900061ba3c5190370aac9dc0911ba4c35c2"
+    "hash": "97c333acfbfd9c3aa9ef7d50bf53db6b"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -102,7 +103,7 @@
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BiCaps_yeni.cs3",
     "name": "Yeliseyup | BiCaps",
-    "hash": "e666359928fbe2420ac716b53afea959f2ddee8c2a6d4ebac2f5f00a1e04bf2b"
+    "hash": "c0281bfbd82d48be535ee983212e62f9"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -123,7 +124,7 @@
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BuzFilmizle3_yeni.cs3",
     "name": "Yeliseyup | BuzFilmizle3",
-    "hash": "6f1db3bbc175af81981cdb5e47ff617c729f4e97351e8ed011954fbc345ef4c7"
+    "hash": "68586bfba74ae4f3c9de9e02a35cc1ca"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -144,7 +145,7 @@
     "description": "Türkçe altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CanliDizi_yeni.cs3",
     "name": "Yeliseyup | CanliDizi",
-    "hash": "890ab7daa59a788346eb28df06e9328cba01bb42316046b3a23ecd405fac1c45"
+    "hash": "8c3dc84415ae443333edc1fa59d620b3"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -165,7 +166,7 @@
     "description": "Türkiye canlı TV kanalları. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CanliTV_yeni.cs3",
     "name": "Yeliseyup | CanliTV",
-    "hash": "6fe53a7227652cc3e2cf8062fc234cc5900ab038fa7db074373aa902dfa80d3c"
+    "hash": "b23c7ea832ea2dcffa0cc59877591cb1"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -187,7 +188,7 @@
     "description": "Türkçe çizgi dizi, anime ve film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CizgiVeDizi_yeni.cs3",
     "name": "Yeliseyup | CizgiVeDizi",
-    "hash": "533ceaa7c999b3f99d59946aab7012afee99db440ff5e37369ad698e0a73269c"
+    "hash": "a2a5fe3d1e938fe2b22e9eebe858f883"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -209,7 +210,7 @@
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DDiziBox_yeni.cs3",
     "name": "Yeliseyup | DDiziBox",
-    "hash": "30d3dac678459695e93e34fdcbdced630a1d6b7243fd76e88271a6618bd85b07"
+    "hash": "a75ef655736f31718483aaac0d8dc760"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -230,7 +231,7 @@
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DDizimag_yeni.cs3",
     "name": "Yeliseyup | DDizimag",
-    "hash": "d88d659087a23b1206ab6ea71080d569cbc2840be3f70b85d16635827646d040"
+    "hash": "888ca1a3de2dcd1cecbfe942c1821092"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -252,7 +253,7 @@
     "description": "DMAX belgesel ve program arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DMAX_yeni.cs3",
     "name": "Yeliseyup | DMAX",
-    "hash": "7a0cacc43bf58341890de9fcfe4768303e5f60077376074b1e95e49358494a16"
+    "hash": "2b111a10a21d1bb4c8af6f6d5113e427"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -273,7 +274,7 @@
     "description": "Yerli dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Ddizi_yeni.cs3",
     "name": "Yeliseyup | Ddizi",
-    "hash": "81969a04ae34645f48e6a18d8801281671468939a14dba45e89f9bfbbb58fff3"
+    "hash": "d2aacc5a108aa87747c32782cc50e527"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -294,7 +295,7 @@
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziAbi_yeni.cs3",
     "name": "Yeliseyup | DiziAbi",
-    "hash": "d36092f47df948acb8f61e6d4f3c9e1e07259157831e55d147b9686d5568417b"
+    "hash": "415f6b4f890d7f4aa66d8d708394acbe"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -315,7 +316,7 @@
     "description": "Türkçe altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziBak_yeni.cs3",
     "name": "Yeliseyup | DiziBak",
-    "hash": "19e8e3b6bf3ab0b180ad9087d28a0a84832e46cad6750b31334ed8d41b636ab8"
+    "hash": "4b565db3a212288968f3885eefeb51a0"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -337,7 +338,7 @@
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziBal_yeni.cs3",
     "name": "Yeliseyup | DiziBal",
-    "hash": "a3f02656c6ec1fec216c248f01dbee7f9207b6fc6882e75ee06d0763952cf422"
+    "hash": "9466d27b7fb27b8f01a69fd687afae15"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -359,7 +360,7 @@
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziBol_yeni.cs3",
     "name": "Yeliseyup | DiziBol",
-    "hash": "8cbea7a402ae51eec808ca6aede6c240ba524459ab917dad191a875b883da999"
+    "hash": "d59ef0f53dd6a85f814c34e5bceafd4e"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -380,7 +381,7 @@
     "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziCaN_yeni.cs3",
     "name": "Yeliseyup | DiziCaN",
-    "hash": "da7d3fbbe7e35c32d90d591e6dd2b2d1345ccd13567af8f0ced713b9272363c8"
+    "hash": "67e16544b1b7ec03be10c9ab4254b98c"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -403,7 +404,7 @@
     "description": "Türkçe film, dizi ve anime arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziCehennemi_yeni.cs3",
     "name": "Yeliseyup | DiziCehennemi",
-    "hash": "13141db55148f01e01920c0d9547851b2749e2ce93f438df3cbdfe51bd184632"
+    "hash": "fae14af5579ff274109094b6696f7e7d"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -424,7 +425,7 @@
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziDad_yeni.cs3",
     "name": "Yeliseyup | DiziDad",
-    "hash": "b470b489e472d9688c09081c294b37baae4e8e54f13858a51020c6405d48d811"
+    "hash": "d15b3338d40b470c6a514cfc22ec181c"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -446,7 +447,7 @@
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziFilmIzle_yeni.cs3",
     "name": "Yeliseyup | DiziFilmIzle",
-    "hash": "4ed7f71ba6a3f80af9b56e79d71b3961787efe87cbff7d711d8fe413617007ef"
+    "hash": "80170e5271a1d12fba2486680e391b24"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -468,7 +469,7 @@
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziLife_yeni.cs3",
     "name": "Yeliseyup | DiziLife",
-    "hash": "91a79b020125db11ad223b1d9ff3155f32965b66301327ab73052c788f921abe"
+    "hash": "9a9ff13e03b4cf5a045b4927a6743c95"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -489,7 +490,7 @@
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziMom_yeni.cs3",
     "name": "Yeliseyup | DiziMom",
-    "hash": "5e7760be597521b8603aebd91b47c1b3d788ccf635d16cc8a64f62ace19505f5"
+    "hash": "fdce48e8f63ef9f29f6679040b1acbcf"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -511,7 +512,7 @@
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziPal_yeni.cs3",
     "name": "Yeliseyup | DiziPal",
-    "hash": "44e85628a5c318c5740fdb60ee9ded60085b5c518dbcc56533cd1bb5fe011a84"
+    "hash": "d4836ee49363409be15c9f6c7708cebb"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -533,7 +534,7 @@
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziPod_yeni.cs3",
     "name": "Yeliseyup | DiziPod",
-    "hash": "9b9931cc9fe0895b95569a34a81f6cce63d0f9448778c3a0f32dba2c7aecfac5"
+    "hash": "d41a43bdd3e932079eb278b7438a4b81"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -554,7 +555,7 @@
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziRoll_yeni.cs3",
     "name": "Yeliseyup | DiziRoll",
-    "hash": "336fc631b79e14ea88add55ae8b465a29765bf268d1a4400c6402bcf10eeb5a3"
+    "hash": "c210f02fa5603d31cec435069c721a94"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -576,7 +577,7 @@
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziSol_yeni.cs3",
     "name": "Yeliseyup | DiziSol",
-    "hash": "f8d73b6271e788255b8d431a63b2db5d593d6cfb3fc4cff12e644dedfe0e9971"
+    "hash": "1eecdfbdf703e71b684e70ddbe5c30c0"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -597,7 +598,7 @@
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziYou_yeni.cs3",
     "name": "Yeliseyup | DiziYou",
-    "hash": "ef63bdb84b43f6e3298cec8c96f4eb3a46a9aa29a913ec2bdd305f7d7c128b5b"
+    "hash": "1263c2072e977c5e65aad6c07de6577b"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -618,7 +619,7 @@
     "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Diziasia_yeni.cs3",
     "name": "Yeliseyup | Diziasia",
-    "hash": "bbf3f00f7d1fdb63c6af59c069dcef1e0408c4b02e1778e937162df975e22873"
+    "hash": "e65e815cf376d543a131f87348309e21"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -639,7 +640,7 @@
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizibaba_yeni.cs3",
     "name": "Yeliseyup | Dizibaba",
-    "hash": "026ad6ea12208bf157e283710c5d202a9d3adbcf5326d9d0091d63c6c145d5e8"
+    "hash": "648bd9f1b17439a4452cf01aa0bd07ee"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -660,7 +661,7 @@
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizibox_yeni.cs3",
     "name": "Yeliseyup | Dizibox",
-    "hash": "6c063e299f906da93e4cfe8090db74b26c23638fafc33b5a89024a418dc1ca91"
+    "hash": "2de140b500b307a5b591c06edc7fb2ca"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -681,7 +682,7 @@
     "description": "Türkçe altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziboxIzle_yeni.cs3",
     "name": "Yeliseyup | DiziboxIzle",
-    "hash": "1a79be8e02f12f57f71f77761b2e07625280d3d6cbb627621ffe539c5ccfd994"
+    "hash": "ec4cbfe674df8f5036b3d000f809115e"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -702,7 +703,7 @@
     "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizifon_yeni.cs3",
     "name": "Yeliseyup | Dizifon",
-    "hash": "b5e84a4be721375a14cb1d2374dc15c64df2897b5344df99dce3455cc9e02a48"
+    "hash": "40113f9a5f1b58161ce53e9daa58e22f"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -724,7 +725,7 @@
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizigom_yeni.cs3",
     "name": "Yeliseyup | Dizigom",
-    "hash": "e3d4761f39755b06fe5feb47ebb76eb1174c78fd9aebda9fc0467c418c4843b3"
+    "hash": "cc6c0b8e20ed861e39a217cb8097cc5c"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -745,7 +746,7 @@
     "description": "Türkçe altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Diziizle_yeni.cs3",
     "name": "Yeliseyup | Diziizle",
-    "hash": "3dffb94c5b3caf0a00cd2ae744c2500d933603428b56a1e5c61161905abe02fe"
+    "hash": "55ab6ef76819d501609d4fadd954e3cf"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -766,7 +767,7 @@
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizilab_yeni.cs3",
     "name": "Yeliseyup | Dizilab",
-    "hash": "3e0c9207eb981ff964b0e576b5dba10545368bacf15eee0778475e1f79ba06f4"
+    "hash": "af26f27e9e77ada3497c49122d328a4b"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -787,7 +788,7 @@
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizilla_yeni.cs3",
     "name": "Yeliseyup | Dizilla",
-    "hash": "1b21bcf69f3a5969c6e66100465841f89170b6aaba7fe0ed28ef7fdecb1b07cb"
+    "hash": "ec392fb7eb5155614373a05313bd6a66"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -808,7 +809,7 @@
     "description": "Türkçe altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizimanya_yeni.cs3",
     "name": "Yeliseyup | Dizimanya",
-    "hash": "77046aae16bfaad47561fa5d7c75f16fb71134c9feb5f695133a8da21f4768af"
+    "hash": "135a106b4ff88cf3bef62432296ff6ab"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -829,7 +830,7 @@
     "description": "Türkçe altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizirella_yeni.cs3",
     "name": "Yeliseyup | Dizirella",
-    "hash": "bcc0c417c930b1db7d06adbc31f732f4793bd92c3bda71d915721389b95e7178"
+    "hash": "863881a0b582a811e3018468c1ac32e0"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -850,7 +851,7 @@
     "description": "Türkçe altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizist_yeni.cs3",
     "name": "Yeliseyup | Dizist",
-    "hash": "0c9c604efdf6efd8389402db650c713651223fa4383ecaa167935dd08987615b"
+    "hash": "40703357917b67fd7199b6017ad9fd66"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -872,7 +873,7 @@
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmBurada_yeni.cs3",
     "name": "Yeliseyup | FilmBurada",
-    "hash": "7b463dfab0c0b91759a85994b9ce9cf353f390f994da47482031af34fbd60f67"
+    "hash": "a1ab70ef3735e2dbf4c700c05d035408"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -893,7 +894,7 @@
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmDozu_yeni.cs3",
     "name": "Yeliseyup | FilmDozu",
-    "hash": "ce9137639d8a96012919329dd94768b2c636f3cf60959116e43ad21bc4ce8c02"
+    "hash": "fafa9cd3e8ef28e00592e9460d194a3b"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -914,7 +915,7 @@
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmEkseni_yeni.cs3",
     "name": "Yeliseyup | FilmEkseni",
-    "hash": "adaf9b4222dd593db0ba59023ad5e585552e75843aad6a48bfc76b7d4c90c236"
+    "hash": "9607d48e68175999e9b337dabb51fd68"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -935,7 +936,7 @@
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmKovasi_yeni.cs3",
     "name": "Yeliseyup | FilmKovasi",
-    "hash": "f78aea0ce9259170514f9acd4b06d50c78a43353c30b8f47651df3fd4f679fa8"
+    "hash": "a30b0f4b3886981f34e112198551a93b"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -957,7 +958,7 @@
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmMakinesi_yeni.cs3",
     "name": "Yeliseyup | FilmMakinesi",
-    "hash": "c1595f995be9f9dc01fa16651c3ea491da815af07bff67dfce517587e9cce5b7"
+    "hash": "44dc99ce340bb0d7f206e0bbf8879f80"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -978,7 +979,7 @@
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmMakinesi2_yeni.cs3",
     "name": "Yeliseyup | FilmMakinesi2",
-    "hash": "7fbb1f5f4d36b8b99f2ffd61c0a54830b703626c15f15343136551d9e4568247"
+    "hash": "fc7d52bc9276259533740f5dd666b2a2"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -999,7 +1000,7 @@
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmModu_yeni.cs3",
     "name": "Yeliseyup | FilmModu",
-    "hash": "60d8cbc6dc255b3af047dc6a9133662bfe2fbd86507af5e39e17e297f16bd429"
+    "hash": "4cb838aa85993fa29aa27043579a4d47"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1021,7 +1022,7 @@
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmciBaba_yeni.cs3",
     "name": "Yeliseyup | FilmciBaba",
-    "hash": "7338e3caf8d517e23455d8a79b9c3a82bb024c975b544d6bdef837abd7ce2399"
+    "hash": "302a5b356967274285b8587dab463a19"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1043,7 +1044,7 @@
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Filmgecesi_yeni.cs3",
     "name": "Yeliseyup | Filmgecesi",
-    "hash": "9cbbcc1878bec1226d48a27ffa7d4f4b56d41b7cd852b5f9f24e4bd427b50654"
+    "hash": "a8051eb39fcd0a0139f50024a7f0f782"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1064,7 +1065,7 @@
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmiFullizle_yeni.cs3",
     "name": "Yeliseyup | FilmiFullizle",
-    "hash": "626ab37d302895bbbbde3441ddc9ddf75d589a77067fdc946fa677e9c4cbf9dd"
+    "hash": "3b85c6c41b0b5b7cceea44c9c4fe7946"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1085,7 +1086,7 @@
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Filmizle_yeni.cs3",
     "name": "Yeliseyup | Filmizle",
-    "hash": "b0c5804248062df3cc0055d950a1073e27fd4907866ff0f546dc5e429f98e2dc"
+    "hash": "9c268288118b4a69e3af83654697255e"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1108,7 +1109,7 @@
     "description": "Türkçe film, dizi ve anime arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmizleCH_yeni.cs3",
     "name": "Yeliseyup | FilmizleCH",
-    "hash": "84259c92e25e1ef18670a9a69002106fc9262b970311bf83956ddcf80f0c9418"
+    "hash": "6814f644facb6d4adceca13951b9c4ce"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1129,7 +1130,7 @@
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmizleHell_yeni.cs3",
     "name": "Yeliseyup | FilmizleHell",
-    "hash": "8729c480f8e3688cbc26e4fcd5041af216cb14b85e4970936e73803602484e3c"
+    "hash": "08c7a6b3d3eac479d3ecced66bedbd6d"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1151,7 +1152,7 @@
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Filmizyon_yeni.cs3",
     "name": "Yeliseyup | Filmizyon",
-    "hash": "8c8a59148255d3f2a6ae8406e7af2ebc9d39b8ebee73358db31bcdf9c476cf22"
+    "hash": "a8f36801d6afa064652803af3393cbfb"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1172,7 +1173,7 @@
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FullHDFilm_yeni.cs3",
     "name": "Yeliseyup | FullHDFilm",
-    "hash": "97b58cd90924ffa2b19a8c282ce5df787da0ecca7b68989b13c9cf533ddf9b0e"
+    "hash": "6d2d7039d23aef21d486d3c8e17f1d15"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1193,7 +1194,7 @@
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FullHDFilmizlesene_yeni.cs3",
     "name": "Yeliseyup | FullHDFilmizlesene",
-    "hash": "c518ad62236a43c001d1730b5ff2ee26118890e1b7950cd8b7cfea7bc60ba02a"
+    "hash": "aa8f3940630e54a5f8b610ca592a77a7"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1215,7 +1216,7 @@
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmCehennemi_yeni.cs3",
     "name": "Yeliseyup | HDFilmCehennemi",
-    "hash": "e9666dc9d7773393de6e482983c054bef9047c35d6f865d36087812693354fe5"
+    "hash": "3ba20f14af67daab6eb7b53079301bdf"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1237,7 +1238,7 @@
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmCehennemi2_yeni.cs3",
     "name": "Yeliseyup | HDFilmCehennemi2",
-    "hash": "456b79c2215700c9606ad4ad6d9d361b70e87e4b7e9e4115f8373ed7135170e2"
+    "hash": "a1847489600ef6c7fdb5d64072ba5ec7"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1259,7 +1260,7 @@
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmDelisi_yeni.cs3",
     "name": "Yeliseyup | HDFilmDelisi",
-    "hash": "ea6e83ab4092ab0ece22f5dbc8587f363b41e6b83adb8230f1bb747dfe3f71a8"
+    "hash": "f66e8d23cebbbf5ae1105c8ed2720cbd"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1281,7 +1282,7 @@
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmizleBest_yeni.cs3",
     "name": "Yeliseyup | HDFilmizleBest",
-    "hash": "3146025a8d0a0154a14fcd012efdc381434c633c4f90cb8ec165a06ec0575810"
+    "hash": "c4810c371d05e3ebc628817e90ce3316"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1303,7 +1304,7 @@
     "description": "Kanal 7 dizi ve TV filmi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Izle7_yeni.cs3",
     "name": "Yeliseyup | Izle7",
-    "hash": "1280539d792e207521ab01973432c42c852cccc87baa25c4f8063d991e11b562"
+    "hash": "f5bdcc0ffc9ec1ca21e2b2a5b92cb40d"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1324,7 +1325,7 @@
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/IzleFilm_yeni.cs3",
     "name": "Yeliseyup | IzleFilm",
-    "hash": "5823515dd2cd88c5c4df07d070827be7286722ba9e1924a24d1c5a8466ffac71"
+    "hash": "88876bea347eeb50c84537c68432b923"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1345,7 +1346,7 @@
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/JetFilmizle_yeni.cs3",
     "name": "Yeliseyup | JetFilmizle",
-    "hash": "546ab4a4c501a30d2837e372013fdee0ba367c8bc553fbc1950a7394113f78ca"
+    "hash": "f3d989a28fb17a992d6fe7751d5bb709"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1366,7 +1367,7 @@
     "description": "Kanal D dizi ve program arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KanalD_yeni.cs3",
     "name": "Yeliseyup | KanalD",
-    "hash": "73c3932d7f3bf59da0817897d5ab5ca543eb29756ad828f997f1790d5f704161"
+    "hash": "1168a8198c92d607e0b6af61f1fee1d0"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1387,7 +1388,7 @@
     "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KoreanTurk_yeni.cs3",
     "name": "Yeliseyup | KoreanTurk",
-    "hash": "818bc8adf4866f763f904fa63018b93db4e6a7d866807fbd7bc61b621404c3be"
+    "hash": "b0f2fba3b196d23308c7923b64aa6a03"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1409,7 +1410,7 @@
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KralFilmizle_yeni.cs3",
     "name": "Yeliseyup | KralFilmizle",
-    "hash": "1001ca865a56440d3d62478683645aafb8045dd060c3658817c26f2bce7f512c"
+    "hash": "97e007a398eeca29d013fdf5e1b1853b"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1430,7 +1431,7 @@
     "description": "Türkçe dublaj ve altyazılı kült film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Kultfilmler_yeni.cs3",
     "name": "Yeliseyup | Kultfilmler",
-    "hash": "1f60ae29667c2d1b6f50e0adcb0cc827fe50c5ffcaef4397eed8f7988f77d417"
+    "hash": "0fc19f333f8ddce3ec2c48647a9f6636"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1451,7 +1452,7 @@
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/LoveFilm_yeni.cs3",
     "name": "Yeliseyup | LoveFilm",
-    "hash": "3f015aa736d0383317f9f68440d9c1b47aeb4bf2f7f0f8fbd0fa9066ba5256b9"
+    "hash": "3b44725d32fc5b5ed6b7ad52654f9f00"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1472,7 +1473,7 @@
     "description": "Türkçe çocuk dizileri ve çizgi filmleri. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MinikaGO_yeni.cs3",
     "name": "Yeliseyup | MinikaGO",
-    "hash": "f2a6ae86f94766c3c28b83b87fd967b10f189ae068c7a13a787e8b29655d0aa2"
+    "hash": "d57cd295b5de895a90c50f7c7257e312"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1493,7 +1494,7 @@
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/NetFilmizle_yeni.cs3",
     "name": "Yeliseyup | NetFilmizle",
-    "hash": "0c78a438e05d258da95a30861fcfd0699ea7b581bd82343a764a8afd0b1fc193"
+    "hash": "13cb64db0605110d09f636c7df177d02"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1515,7 +1516,7 @@
     "description": "NOW dizi, program ve film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/NowTV_yeni.cs3",
     "name": "Yeliseyup | NowTV",
-    "hash": "9e67bd22786222dcd73bb5631b905f8854ea25f8cf438b1945c57e6d4a0c10c2"
+    "hash": "fbcc3df48f6d772e4ca8b4c2534bbad7"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1536,7 +1537,7 @@
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/OnlineDizi_yeni.cs3",
     "name": "Yeliseyup | OnlineDizi",
-    "hash": "5d9c85cf28d26eee95d7a41a0eef5d99e3862e0bc295e0f42a5bf1a6037e96e8"
+    "hash": "7fe4e5563145deb0cbb4eebbbfcb431e"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1557,7 +1558,7 @@
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/OnlineFilmizle_yeni.cs3",
     "name": "Yeliseyup | OnlineFilmizle",
-    "hash": "52d67a18c3a7929d7807bc472518a92f01ad071971c8979a8e2a3228e070ab9d"
+    "hash": "5c13ad6007c562308b4e64d81de92a65"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1579,7 +1580,7 @@
     "description": "Yerli dizi, orijinal yapım ve film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/PuhuTV_yeni.cs3",
     "name": "Yeliseyup | PuhuTV",
-    "hash": "07b95cd6dfdec7f091da1545d2d201e60a5a29bc23687a31c03de507f4fc1119"
+    "hash": "1bda548651e5a25c11c756f939241c24"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1601,7 +1602,7 @@
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RoketDizi_yeni.cs3",
     "name": "Yeliseyup | RoketDizi",
-    "hash": "0eb94290cc6257ef22879b8ea9976c078dfda3386048d13a26a162b1f1b30229"
+    "hash": "fe2b5fa2544a0e18279260b8e7220c1b"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1623,7 +1624,7 @@
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SelcukFlix_yeni.cs3",
     "name": "Yeliseyup | SelcukFlix",
-    "hash": "e5439d5b1e4534478470e36c9509dc84aa6efdf9a96021a035f3f66d64f607c8"
+    "hash": "cd21d8f2b499b4bacfeba2c49ee69214"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1645,7 +1646,7 @@
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SetFilmIzle_yeni.cs3",
     "name": "Yeliseyup | SetFilmIzle",
-    "hash": "e1979aa9624234948607b0352729da566d0050aebf0d93e4bada3938344f2cb0"
+    "hash": "ac21b4db3af282c243e403514737b2da"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1666,7 +1667,7 @@
     "description": "Türkçe altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Sezonlukdizi_yeni.cs3",
     "name": "Yeliseyup | Sezonlukdizi",
-    "hash": "6899f8ee5953d428dbf500f8bfa4aa37ba8420cbd274526fcd87915ef14ba7d6"
+    "hash": "01ea6a73deb5a5f4678356608bab40f8"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1687,7 +1688,7 @@
     "description": "Show TV dizi ve program arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ShowTV_yeni.cs3",
     "name": "Yeliseyup | ShowTV",
-    "hash": "e66b3db1684354b893b47fddd9c61fab4b9e01c27670594bc8e4a899435527df"
+    "hash": "33c83ee94ea1684fcbf0869ac76a2ef2"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1708,7 +1709,7 @@
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SinemaCX_yeni.cs3",
     "name": "Yeliseyup | SinemaCX",
-    "hash": "52f37bfbc777a079f4855ddb9f231ad743a36978f63b2e2314832a87d8857976"
+    "hash": "4655e3045d4bcf7ba9c0ca306f444193"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1730,7 +1731,7 @@
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SinemaIzle_yeni.cs3",
     "name": "Yeliseyup | SinemaIzle",
-    "hash": "8b1f027b6fc78980c00f4f264891f984da6d95cc9cddd81fec5a53854b31b427"
+    "hash": "3800d53e1c90341509cb54e4f14e6a69"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1751,7 +1752,7 @@
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Sinemakolik_yeni.cs3",
     "name": "Yeliseyup | Sinemakolik",
-    "hash": "72b851578f501645554afd0844d2226025702ff772123849179b9ac98bbb0032"
+    "hash": "fb77a4453a4f093ba3650b30ba4acb8e"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1773,7 +1774,7 @@
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Sinemetrik_yeni.cs3",
     "name": "Yeliseyup | Sinemetrik",
-    "hash": "7dbfbf7149eaca44f42cac42f92c4b157fb956f865ed7d73169178247ea4230f"
+    "hash": "d2b6f89a1e4df0f7ceb1bda4806fd2ab"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1794,7 +1795,7 @@
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Sinezy_yeni.cs3",
     "name": "Yeliseyup | Sinezy",
-    "hash": "28e9e44ca8f6a8f16f5544bbd1792d2f63a9f7a2239d0ef2dae7ab3acf4cf4be"
+    "hash": "4b2a1dbaf17cbdf032ab048dc1c95e53"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1815,7 +1816,7 @@
     "description": "Star TV dizi ve program arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/StarTV_yeni.cs3",
     "name": "Yeliseyup | StarTV",
-    "hash": "fb9011d36b4d68c3d1eff51d3f952627cb1f5a8a37d19db7604c72ce7cb8cd24"
+    "hash": "e32ca89bbc7bb96e48f55d7e7dcdc0e7"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1838,7 +1839,7 @@
     "description": "TLC belgesel ve program arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TLCtr_yeni.cs3",
     "name": "Yeliseyup | TLCtr",
-    "hash": "134e771f487971e2ef8425fecc94b162543d08312c739596361ca6acd2cdb9b7"
+    "hash": "24cbe43cba3afe77b18714a38ee488ac"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1859,7 +1860,7 @@
     "description": "TRT 1 dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TRT1_yeni.cs3",
     "name": "Yeliseyup | TRT1",
-    "hash": "62f3176bdf3390ac4b7984dc145c32d5e54d81a5dd1f3463a56b8e0eb321fb90"
+    "hash": "71c16985b9285518f5f27c4d7db6d4f6"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1881,7 +1882,7 @@
     "description": "TV2 dizi ve film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TV2_yeni.cs3",
     "name": "Yeliseyup | TV2",
-    "hash": "70f72a49c9797e1cf093f1adddfa73d53f067d0fe23ccbdcfbd1af2faadf1259"
+    "hash": "909f3b3a2412c9773d67419d319096d4"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1902,7 +1903,7 @@
     "description": "TV8 program ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TV8_yeni.cs3",
     "name": "Yeliseyup | TV8",
-    "hash": "b4d24a5b87cce0ffd68f832fd130f7c7ecf8caa87b42b5d0bcc1b7b0d526fc1c"
+    "hash": "045394d7515fc50315fbd272d0e1366a"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1923,7 +1924,7 @@
     "description": "Yerli dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TrDiziIzle_yeni.cs3",
     "name": "Yeliseyup | TrDiziIzle",
-    "hash": "00a88d14ceb5b86854752c380a62db71fdaa828abb13d02928f63b0e8450760d"
+    "hash": "6d8312396e588059f5d8092445e54762"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1945,7 +1946,7 @@
     "description": "Türkçe dublajlı çizgi film ve çizgi dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TurkceCizgiFilmArsivi_yeni.cs3",
     "name": "Yeliseyup | TurkceCizgiFilmArsivi",
-    "hash": "9b52abc154d55b6e2d370d47412c2b2053ba1b5bf448cc529279cea27b5cea02"
+    "hash": "fc3531f5bfa0253667635e3b6e0ad89f"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1967,7 +1968,7 @@
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TurkceDizi_yeni.cs3",
     "name": "Yeliseyup | TurkceDizi",
-    "hash": "8ee1a4eb4948867f0032aafdf461b0baec1933505260026a92b5fcc27a0f33b9"
+    "hash": "ba7fa1b6411970ad5161580cd638fbef"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -1988,7 +1989,7 @@
     "description": "Yerli dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TvDiziler_yeni.cs3",
     "name": "Yeliseyup | TvDiziler",
-    "hash": "9a1c651b1bbcd6ae9a128c0470c09658190623310b18b4e70f7a9d1a5e3c40d3"
+    "hash": "9d3bd704141dfdcaf574a9fca5d60eb9"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2009,7 +2010,7 @@
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/UltraFilmizle_yeni.cs3",
     "name": "Yeliseyup | UltraFilmizle",
-    "hash": "c6f5ba20a6647e3a56d0e12ac134f0653e423621c8b69fd1986ba81a105ba430"
+    "hash": "e3d0285f5bc7a8fa6504a6e86a68956d"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2030,7 +2031,7 @@
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/VenusFilmizle_yeni.cs3",
     "name": "Yeliseyup | VenusFilmizle",
-    "hash": "4d80a39c1c4424a919ce1fda208b665f87c09da1efeccae6dd05bf8d50006d93"
+    "hash": "2d4be1478097787bc1d225a152263c5b"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2051,7 +2052,7 @@
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WebFilmizle_yeni.cs3",
     "name": "Yeliseyup | WebFilmizle",
-    "hash": "9758208c21da8e305380e8b853d8f14c0c7ceba82dd325ca82e92fcda8e12f13"
+    "hash": "d3c368affa55e7aef760deb96c25f82b"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2073,7 +2074,7 @@
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Weboo_yeni.cs3",
     "name": "Yeliseyup | Weboo",
-    "hash": "cdafe9c504205bde72c9ef7c3f7624b4e89bc515253dc6beb81fab85f1a86762"
+    "hash": "48a2752eda30de0ec4b420fbdce28620"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2094,7 +2095,7 @@
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WebteIzle_yeni.cs3",
     "name": "Yeliseyup | WebteIzle",
-    "hash": "b0425364f9506229fbe2312ebb5f771b1a80476f134d49b6553500af7b854c19"
+    "hash": "f00b8670ce810dc6a090eb146f715683"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2116,7 +2117,7 @@
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Yabancidizi_yeni.cs3",
     "name": "Yeliseyup | Yabancidizi",
-    "hash": "20ce23e6535998e8280bb1abb8ce891b561671e278f4e80972ed8ebe000e21c9"
+    "hash": "29508478ea45a3525605f918d5a3e43e"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2137,7 +2138,7 @@
     "description": "Yerli dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YerliDiziler_yeni.cs3",
     "name": "Yeliseyup | YerliDiziler",
-    "hash": "1116568d4044defd66b9f7882aad9affeb1b64d218532d030bafe21b6314527b"
+    "hash": "fd2d2781a15a070fa3064c8560a17872"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2159,7 +2160,7 @@
     "description": "Klasik Yeşilçam filmleri arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YesilCamTv_yeni.cs3",
     "name": "Yeliseyup | YesilCamTv",
-    "hash": "97f456a346171885353f55f32619f7f716c1b3c71f6029043de9423607693a2a"
+    "hash": "86d9782c10d607488c1e412569f60a7c"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2181,7 +2182,7 @@
     "description": "Resmî Türkçe dizi ve film oynatma listeleri. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YouTubeDiziFilm_yeni.cs3",
     "name": "Yeliseyup | YouTubeDiziFilm",
-    "hash": "8ab8d43d9eb2b877429e0d672cacffb64ff4ffc58b67c01d9fecf8ca2d7d466a"
+    "hash": "cc8b9e2b8622b883aaf99f346fe48c8d"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2202,7 +2203,7 @@
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ZipFilmizle_yeni.cs3",
     "name": "Yeliseyup | ZipFilmizle",
-    "hash": "59c4a09ec43552422957efbbf263707563275541a5c42d340fa1059aa0294215"
+    "hash": "37be89c8343897937e6fbec939cc93be"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/LiderFilmIzle_yeni.cs3",
@@ -2226,7 +2227,7 @@
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-da335494932dc9dc7d5b2b89865231f1d6ad30f995fd00d1746cc6ef3aca5421",
-    "hash": "da335494932dc9dc7d5b2b89865231f1d6ad30f995fd00d1746cc6ef3aca5421"
+    "hash": "78c63280f315f38a38d811f49504d261"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/PowerSinema_yeni.cs3",
@@ -2249,7 +2250,7 @@
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-bb98432524e5571db4655f68584225b9db2e2786ced6b8db42fe53343c6652ed",
-    "hash": "ca999bb6ee993522f29be7d3e10c25cac03905f1e2a7af1a9ad672edad964703"
+    "hash": "e55e59330b61b655ed8f8d60b9ac4b04"
   },
   {
     "name": "Yeliseyup | TRanimaci",
@@ -2273,7 +2274,7 @@
     "fileSize": 37488,
     "fileHash": "sha256-2b6d0ee6422ed2e687442995c86389005e8f968b4e489e2d7d55afe5b28d6e82",
     "apiVersion": 1,
-    "hash": "d2e217ca87944363bb8e68b059c5f7d3cd1b3352091b2a27189c35efef245ead"
+    "hash": "9ee6a8771b924f06f883b814cb43d223"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Wfilmizle_yeni.cs3",
@@ -2294,7 +2295,7 @@
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-3b4ebecc5b1e22e030969361101c6edd1ee9fc2ed7ef7f11b89eb89c099db7f1",
-    "hash": "2cdb905dcc6be4a3edd4298db3335e8e85e2620b693585c7d70361ae7729019e"
+    "hash": "f9fc8171623154dd4af7b06b53683d49"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ArdaSpor_yeni.cs3",
@@ -2315,7 +2316,7 @@
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-c1203f281bfb6d7b1d8af500106081dda734408246d7ee8b52aad43b6c6a4116",
-    "hash": "c1203f281bfb6d7b1d8af500106081dda734408246d7ee8b52aad43b6c6a4116"
+    "hash": "c7aec2405736e42222e360c97d1be724"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MahsunSports_yeni.cs3",
@@ -2336,7 +2337,7 @@
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-ce2a510bafb71413f761a9444aff60e62243d5a1a62128aa210830b3ab38bea0",
-    "hash": "ce2a510bafb71413f761a9444aff60e62243d5a1a62128aa210830b3ab38bea0"
+    "hash": "1b2505124e3eda13d8bed7da227f1950"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/PapazSports_yeni.cs3",
@@ -2357,7 +2358,7 @@
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-9ab96ee89fedb2e3d7f88c6d72e0f33c0df24743660b21917176789a6b902c4a",
-    "hash": "9ab96ee89fedb2e3d7f88c6d72e0f33c0df24743660b21917176789a6b902c4a"
+    "hash": "dfd19fed022fa4f4c8c60dddfc967970"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TRGoals_yeni.cs3",
@@ -2378,7 +2379,7 @@
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-847df8cc719ff6186b6e1ee48869e06e97e32a0fded3bf5f906e94d4aabb4689",
-    "hash": "847df8cc719ff6186b6e1ee48869e06e97e32a0fded3bf5f906e94d4aabb4689"
+    "hash": "ae23dd36f72d275a4f4acf7abfc31e52"
   },
   {
     "name": "Yeliseyup | AtomSpor (Arşiv)",
@@ -2399,7 +2400,7 @@
     "fileSize": 158165,
     "fileHash": "sha256-aa1b7adfe8d0a1907a2c4f3d0a4f827f391af7705b645d33683b0bfcd9c0ced9",
     "apiVersion": 1,
-    "hash": "aa1b7adfe8d0a1907a2c4f3d0a4f827f391af7705b645d33683b0bfcd9c0ced9"
+    "hash": "2fe15e497f76e298d19b47cfd6294e72"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TRasyalog_yeni.cs3",
@@ -2423,7 +2424,7 @@
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-63059e0390895c1196c40bcdbba23231091f935295d71a3088dbc1204fe40eef",
-    "hash": "0ad54c03aaba219add36808047cd49f83ed33ac0bd251f6f36723ecc302245a6"
+    "hash": "dd20f4bedacb3ac160c40e8d48f7d816"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HintFilmIzle_yeni.cs3",
@@ -2446,7 +2447,7 @@
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-356ce286480d7d08e0bded077a91a1cb15ff53b5d02178ae1d54afcfe9ab9fb9",
-    "hash": "bcc318855bdf6a7860f37fdad2657f2dfbcf6573a41fa50c016d9859098fe130"
+    "hash": "f3eea30f07107cf81e8b623b8728d6d5"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/IzleOyna_yeni.cs3",
@@ -2469,7 +2470,7 @@
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-8661cb65aa7a17a86a48db53829db194550b0a06e5db26675db7627263b1bc41",
-    "hash": "8661cb65aa7a17a86a48db53829db194550b0a06e5db26675db7627263b1bc41"
+    "hash": "ae7931c3d10b3daca497d2b8aaedd20f"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DomatesTV_yeni.cs3",
@@ -2490,7 +2491,7 @@
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-7f052754e830e19d6c2704613842d1dad21acbbd7335c085ee363dc0f98e3a45",
-    "hash": "7f052754e830e19d6c2704613842d1dad21acbbd7335c085ee363dc0f98e3a45"
+    "hash": "41540c2cd31bbdbd301c451115d90472"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/NetVGold_yeni.cs3",
@@ -2511,7 +2512,7 @@
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-776535fc7fcfe2d3e04de9c7d322d21ff176f74222fe4a57667196ae7340ab52",
-    "hash": "776535fc7fcfe2d3e04de9c7d322d21ff176f74222fe4a57667196ae7340ab52"
+    "hash": "75eb37668527a9e83020ff5f4948dc56"
   },
   {
     "name": "Yeliseyup | MienArşiv",
@@ -2534,7 +2535,7 @@
     "fileHash": "sha256-8ac3568e790876c73ad5f2dcdd5e3ca0f82252618d22785581b155606eadefc0",
     "apiVersion": 1,
     "filesize": 160859,
-    "hash": "8ac3568e790876c73ad5f2dcdd5e3ca0f82252618d22785581b155606eadefc0"
+    "hash": "46069a620dfc7ddaffe4c89aa2c474a2"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2556,7 +2557,7 @@
     "description": "4K, 1080p ve 720p orijinal dil ve Türkçe altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YeliseyupPremium_yeni.cs3",
     "name": "Yeliseyup | Arşiv",
-    "hash": "ee2384863e63b58c24d9bd8a5108dc5f8037a61992ba18f6bb23dfaa61a3ee11"
+    "hash": "0fa308d83de236f211bda14de9f4d969"
   },
   {
     "name": "Yeliseyup | Sinema",
@@ -2579,7 +2580,7 @@
     "fileSize": 2442799,
     "fileHash": "sha256-2973990ef5bc7241fcf80157d2b256be97072fdb49fad4cabde2d8db7c644229",
     "apiVersion": 1,
-    "hash": "2973990ef5bc7241fcf80157d2b256be97072fdb49fad4cabde2d8db7c644229"
+    "hash": "f7e948475963125398591910700aeef8"
   },
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SeyirTURK_yeni.cs3",
@@ -2601,7 +2602,7 @@
     ],
     "apiVersion": 1,
     "fileHash": "sha256-4fd4ac98227aa7e569754a21714c85a3798fe681e988d2cd1965639663688d75",
-    "hash": "4fd4ac98227aa7e569754a21714c85a3798fe681e988d2cd1965639663688d75",
+    "hash": "d4f44be92db7d21e3726c484d767338a",
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png"
   },
   {
@@ -2622,7 +2623,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-aa22035b4c8ed38adf2c6e8f17b01f3f1a2ea1ff6636557affd700d56912709b"
+    "fileHash": "sha256-aa22035b4c8ed38adf2c6e8f17b01f3f1a2ea1ff6636557affd700d56912709b",
+    "hash": "ab77b0e75824145468f3bd1b4d123c6c"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2643,7 +2645,8 @@
     "internalName": "MRC-Plus",
     "description": "MRC-Plus - Çok kaynaklı Türkçe film ve dizi kataloğu. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MRC-Plus_yeni.cs3",
-    "name": "Yeliseyup | MRC-Plus"
+    "name": "Yeliseyup | MRC-Plus",
+    "hash": "9dc30dffef5d0f8301a2c620e7a1f7b1"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2665,7 +2668,8 @@
     "internalName": "RecTVBC",
     "description": "RecTV BC - Canlı kanallar, spor yayınları, film ve diziler (API tabanlı). | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RecTVBC_yeni.cs3",
-    "name": "Yeliseyup | RecTVBC"
+    "name": "Yeliseyup | RecTVBC",
+    "hash": "e90848e8bf4658e0d6bf9b1a41bbb84d"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2686,12 +2690,13 @@
     "internalName": "Sinefy",
     "description": "Sinefy - Vizyondaki yabancı filmler ve diziler Türkçe dublaj ve altyazılı. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Sinefy_yeni.cs3",
-    "name": "Yeliseyup | Sinefy"
+    "name": "Yeliseyup | Sinefy",
+    "hash": "7894ee4319abf9bbedb32a4f468fad2b"
   },
   {
     "name": "Yeliseyup | HDFilmIzle",
     "internalName": "HDFilmIzle",
-    "version": 14,
+    "version": 1,
     "description": "HDFilmizle Ink ve Vip saglayicilari. | Telegram: t.me/root56k",
     "authors": [
       "Yeliseyup"
@@ -2705,10 +2710,10 @@
     ],
     "language": "tr",
     "status": 1,
-    "fileSize": 130550,
-    "fileHash": "sha256-fa7d8463174d12b0e37aa4600e7bd13263f61a4af3e60715a028d3696b6f7adf",
+    "fileSize": 66145,
+    "fileHash": "sha256-c81d2fbb85cae44e74f977506b55f6d550df26688d71a12adc6b126780b08620",
     "apiVersion": 1,
-    "hash": "fa7d8463174d12b0e37aa4600e7bd13263f61a4af3e60715a028d3696b6f7adf"
+    "hash": "9feff6e483cd75c39a6010658dedfd58"
   },
   {
     "name": "Yeliseyup | RecTV",
@@ -2775,7 +2780,7 @@
     "description": "Yeliseyup | AnimeciX | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AnimeciX_yeni.cs3",
     "name": "Yeliseyup | AnimeciX",
-    "hash": "59257ad4d9f0665f5671be6164dd6ca7"
+    "hash": "c66eaa0794c058cee6e45ff2b476ac36"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2796,7 +2801,7 @@
     "description": "Yeliseyup | AniArsiv | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AniArsiv_yeni.cs3",
     "name": "Yeliseyup | AniArsiv",
-    "hash": "00e0aa583626f3bca5996e88bbe3f283"
+    "hash": "46cca787df02bf04a972f678a0854cb4"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2817,7 +2822,7 @@
     "description": "Yeliseyup | InatBox | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/InatBox_yeni.cs3",
     "name": "Yeliseyup | InatBox",
-    "hash": "b7d4590693f566d4f0e145d94a19e865"
+    "hash": "f2d65d28f048abdaa29daf119a1a2494"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2838,7 +2843,7 @@
     "description": "Yeliseyup | RecTV | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RecTV_yeni.cs3",
     "name": "Yeliseyup | RecTV",
-    "hash": "03faf23d83115250f21f8aba1eb34503"
+    "hash": "c4eab5b85da3ec3fe7d087a5f5f5b9b3"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2859,7 +2864,7 @@
     "description": "Yeliseyup | Anizium | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Anizium_yeni.cs3",
     "name": "Yeliseyup | Anizium",
-    "hash": "e815cfa5081039b4de75d250752adb99"
+    "hash": "04fa0f4846ed90c5acc6b1fb359582fa"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2880,7 +2885,7 @@
     "description": "Yeliseyup | CanliYayinKanallari | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CanliYayinKanallari_yeni.cs3",
     "name": "Yeliseyup | CanliYayinKanallari",
-    "hash": "536a42e6004fa0f5085bf1fe0c142063"
+    "hash": "9826d240f28d1799a4535308c1bf52c5"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2901,7 +2906,7 @@
     "description": "Yeliseyup | WebdramaTurkey2 | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WebdramaTurkey2_yeni.cs3",
     "name": "Yeliseyup | WebdramaTurkey2",
-    "hash": "63cbe0135627ef2f174b8d8ece71edea"
+    "hash": "3bb8b3a6a2ffecfed063566976084c72"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2922,7 +2927,7 @@
     "description": "Yeliseyup | Anizm | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Anizm_yeni.cs3",
     "name": "Yeliseyup | Anizm",
-    "hash": "6efc8dcf7ef4eb78d2a7bd44c1e42057"
+    "hash": "ebc09c13b9256f9cfafcbc870660cc8b"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2943,7 +2948,7 @@
     "description": "Yeliseyup | AsyaBox | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AsyaBox_yeni.cs3",
     "name": "Yeliseyup | AsyaBox",
-    "hash": "1a25e9747b40a56f469bceab5ad76e30"
+    "hash": "c150fbd1423672c6e96f2c3811d44f8d"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2964,7 +2969,7 @@
     "description": "Yeliseyup | AsyaLog | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AsyaLog_yeni.cs3",
     "name": "Yeliseyup | AsyaLog",
-    "hash": "6d4e26987359db69aba6680cf5b5683f"
+    "hash": "dadb90e65432e54984d031d1d4ee3791"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -2985,7 +2990,7 @@
     "description": "Yeliseyup | AsyaLuna | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AsyaLuna_yeni.cs3",
     "name": "Yeliseyup | AsyaLuna",
-    "hash": "6cadbea202256e82c1df172ec1582808"
+    "hash": "bbda33191ce8b952086b0ad6a3f1ad2b"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -3006,7 +3011,7 @@
     "description": "Yeliseyup | BelgeselX | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BelgeselX_yeni.cs3",
     "name": "Yeliseyup | BelgeselX",
-    "hash": "5ffe255d53554b1300a6d8ef047c5933"
+    "hash": "5076d22b92e2369d5c0fc80fa5c02999"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -3027,7 +3032,7 @@
     "description": "Yeliseyup | BirAsyaDizi | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BirAsyaDizi_yeni.cs3",
     "name": "Yeliseyup | BirAsyaDizi",
-    "hash": "b9c55ab0c26116041bd77cb4702e344b"
+    "hash": "09a4a229cae591e6ba55655bffc61704"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -3048,7 +3053,7 @@
     "description": "Yeliseyup | Dizigecesi | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizigecesi_yeni.cs3",
     "name": "Yeliseyup | Dizigecesi",
-    "hash": "432172fca73812fed0d10524fe8c9ece"
+    "hash": "526d3b39a2c6a7aaa58ed3296699d9dd"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -3069,7 +3074,7 @@
     "description": "Yeliseyup | Animeler | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Animeler_yeni.cs3",
     "name": "Yeliseyup | Animeler",
-    "hash": "aff4f860faa4eed6bdc8303d9d56005d"
+    "hash": "af91d19f259fa373d72ad81606205a58"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -3090,7 +3095,7 @@
     "description": "Yeliseyup | AsyaAnimeleri | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AsyaAnimeleri_yeni.cs3",
     "name": "Yeliseyup | AsyaAnimeleri",
-    "hash": "1abf0d06bf0e17464ccea428fd4bd5fb"
+    "hash": "1ca3e98985f62033cdf09d99c42c5262"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -3111,7 +3116,7 @@
     "description": "Yeliseyup | AsyaDizi | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AsyaDizi_yeni.cs3",
     "name": "Yeliseyup | AsyaDizi",
-    "hash": "76537de2d2a35b66e629246dfe93943e"
+    "hash": "900b39c669c024d713540f95ef9711e5"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -3132,7 +3137,7 @@
     "description": "Yeliseyup | AsyaWatch | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AsyaWatch_yeni.cs3",
     "name": "Yeliseyup | AsyaWatch",
-    "hash": "4b5ceb28e0cc9d3abe1b7e971a16f579"
+    "hash": "41197ab8e696416809522f68907dcf84"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -3153,7 +3158,7 @@
     "description": "Yeliseyup | Asyadizileriizle | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Asyadizileriizle_yeni.cs3",
     "name": "Yeliseyup | Asyadizileriizle",
-    "hash": "e9f34f33ac28959f92a04cb28660c167"
+    "hash": "4685814a62ffd15b44718e1aab9f5a52"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -3174,7 +3179,7 @@
     "description": "Yeliseyup | CizgiSite | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CizgiSite_yeni.cs3",
     "name": "Yeliseyup | CizgiSite",
-    "hash": "fe76ae0b7a758758d8227d70779be3c6"
+    "hash": "6ae82b6c687190591aa75e7c77104853"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -3195,7 +3200,7 @@
     "description": "Yeliseyup | Cizgimax | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Cizgimax_yeni.cs3",
     "name": "Yeliseyup | Cizgimax",
-    "hash": "9515521055392a049edb5ac30fa74dd6"
+    "hash": "3d0dafe008ee9b1629d107baef766bab"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -3216,7 +3221,7 @@
     "description": "Yeliseyup | Deokwave | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Deokwave_yeni.cs3",
     "name": "Yeliseyup | Deokwave",
-    "hash": "ab76598d6b911e1e342415a978fa4e0b"
+    "hash": "371283fb0046cfb1fa0c341501391822"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -3237,7 +3242,7 @@
     "description": "Yeliseyup | DiziBoxTv | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziBoxTv_yeni.cs3",
     "name": "Yeliseyup | DiziBoxTv",
-    "hash": "be7e0b4fe1f7d7833ee2b3801a7bf33e"
+    "hash": "c3c667b518345c567246d6057e648f20"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -3258,7 +3263,7 @@
     "description": "Yeliseyup | Dizikorea3 | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizikorea3_yeni.cs3",
     "name": "Yeliseyup | Dizikorea3",
-    "hash": "a721c09cc132fc5551b9e3ad04db470b"
+    "hash": "06d97ee3d628b712b5453f2e5700315a"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -3279,7 +3284,7 @@
     "description": "Yeliseyup | DramaDizilerim | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DramaDizilerim_yeni.cs3",
     "name": "Yeliseyup | DramaDizilerim",
-    "hash": "431fd20be8517ad7c4fd5ac1e9b1d1b2"
+    "hash": "0274a25b70003e28d778671108e838aa"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -3300,7 +3305,7 @@
     "description": "Yeliseyup | HDFilmDiziIzle | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmDiziIzle_yeni.cs3",
     "name": "Yeliseyup | HDFilmDiziIzle",
-    "hash": "8810e2a1f1e11f49f2172c6b0ac538d5"
+    "hash": "ee7d0159e8b020edf431f6e7a56808b3"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -3321,7 +3326,7 @@
     "description": "Yeliseyup | MinikaCocuk | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MinikaCocuk_yeni.cs3",
     "name": "Yeliseyup | MinikaCocuk",
-    "hash": "fc0e70fe30c074efc7c03daebb05615b"
+    "hash": "67587ee6e3d849a22ed4c88bdb82b396"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -3342,7 +3347,7 @@
     "description": "Yeliseyup | Onepacetr | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Onepacetr_yeni.cs3",
     "name": "Yeliseyup | Onepacetr",
-    "hash": "445d95c5cfcb1ee4526ca10bba864467"
+    "hash": "9f747a84c3c6e74a1125cb7265a9e72b"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -3363,7 +3368,7 @@
     "description": "Yeliseyup | SonAnime | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SonAnime_yeni.cs3",
     "name": "Yeliseyup | SonAnime",
-    "hash": "620503df351f09d5e05a5af000ea294e"
+    "hash": "048c8341e6a9deb3f2f0bae58d022b7a"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
@@ -3426,7 +3431,7 @@
     "description": "Yeliseyup | YabanciDizi | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YabanciDizi_yeni.cs3",
     "name": "Yeliseyup | YabanciDizi",
-    "hash": "b4b5f548aba9916273901ab22623a211"
+    "hash": "f6fbe8361b42522bb2f9d274c3db12c4"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
