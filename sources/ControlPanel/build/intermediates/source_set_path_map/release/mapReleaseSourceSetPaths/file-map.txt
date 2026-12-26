@@ -1,0 +1,7 @@
+com.yeliseyup.controlpanel.ControlPanel-pngs-0 /data/data/com.termux/files/home/yeliseyup/tmp/plugin-template/ControlPanel/build/generated/res/pngs/release
+com.yeliseyup.controlpanel.ControlPanel-resValues-1 /data/data/com.termux/files/home/yeliseyup/tmp/plugin-template/ControlPanel/build/generated/res/resValues/release
+com.yeliseyup.controlpanel.ControlPanel-mergeReleaseResources-2 /data/data/com.termux/files/home/yeliseyup/tmp/plugin-template/ControlPanel/build/intermediates/incremental/release/mergeReleaseResources/merged.dir
+com.yeliseyup.controlpanel.ControlPanel-mergeReleaseResources-3 /data/data/com.termux/files/home/yeliseyup/tmp/plugin-template/ControlPanel/build/intermediates/incremental/release/mergeReleaseResources/stripped.dir
+com.yeliseyup.controlpanel.ControlPanel-release-4 /data/data/com.termux/files/home/yeliseyup/tmp/plugin-template/ControlPanel/build/intermediates/merged_res/release/mergeReleaseResources
+com.yeliseyup.controlpanel.ControlPanel-main-5 /data/data/com.termux/files/home/yeliseyup/tmp/plugin-template/ControlPanel/src/main/res
+com.yeliseyup.controlpanel.ControlPanel-release-6 /data/data/com.termux/files/home/yeliseyup/tmp/plugin-template/ControlPanel/src/release/res
