@@ -11,7 +11,7 @@ import com.lagradost.cloudstream3.utils.*
 import com.lagradost.cloudstream3.LoadResponse.Companion.addActors
 
 class JetFilmizle : MainAPI() {
-    override var mainUrl              = "https://jetfilmizle.website"
+    override var mainUrl              = "https://jetfilmizle.uk"
     override var name                 = "Yeliseyup | JetFilmizle"
     override val hasMainPage          = true
     override var lang                 = "tr"
