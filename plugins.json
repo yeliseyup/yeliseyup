@@ -1221,10 +1221,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-70711d0e64fd3bf7006f42c7746df8fbadca2a672862e9419e82ee582aac7569",
+    "fileHash": "sha256-55b17c1f74d1621a032761dbb3574c8905e0356e09dae17828ec4903c9d812fa",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 76358,
+    "fileSize": 76374,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1990,10 +1990,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-9360c00696f0b64164612ec3b27eb44c71c6d6cebac75d4c628d1943396dfe7e",
+    "fileHash": "sha256-69e92bca5eca85ae0b15d023b54210b61f41ca862eadf97731287d03765fe30b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 61508,
+    "fileSize": 61528,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2526,7 +2526,7 @@
       "Yeliseyup"
     ],
     "description": "SeyirTURK · Yerli ve yabancı filmler, diziler ve canlı TV kanalları. | Telegram: t.me/root56k",
-    "fileSize": 261749,
+    "fileSize": 591194,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "language": "tr",
     "tvTypes": [
@@ -2535,7 +2535,7 @@
       "Live"
     ],
     "apiVersion": 1,
-    "fileHash": "sha256-4fd4ac98227aa7e569754a21714c85a3798fe681e988d2cd1965639663688d75",
+    "fileHash": "sha256-f03cd8bf2bf8abaa4efa2d460732887233587e92c8b59df12e6be60d51879d12",
     "hash": "d4f44be92db7d21e3726c484d767338a",
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png"
   },
