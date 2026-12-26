@@ -10,9 +10,11 @@ import com.lagradost.cloudstream3.LoadResponse.Companion.addActors
 import com.lagradost.cloudstream3.LoadResponse.Companion.addTrailer
 import com.fasterxml.jackson.annotation.JsonProperty
 import com.lagradost.cloudstream3.network.WebViewResolver
+import com.lagradost.cloudstream3.network.CloudflareKiller
 import java.net.URLEncoder
 
 class YabanciDizi : MainAPI() {
+    private val cloudflareKiller by lazy { CloudflareKiller() }
     override var mainUrl              = "https://yabancidizi.news"
     override var name                 = "YabanciDizi"
     override val hasMainPage          = true

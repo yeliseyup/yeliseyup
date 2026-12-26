@@ -6,6 +6,7 @@ import com.lagradost.cloudstream3.HomePageResponse
 import com.lagradost.cloudstream3.LoadResponse
 import com.lagradost.cloudstream3.LoadResponse.Companion.addActors
 import com.lagradost.cloudstream3.MainAPI
+import com.lagradost.cloudstream3.network.CloudflareKiller
 import com.lagradost.cloudstream3.MainPageRequest
 import com.lagradost.cloudstream3.SearchResponse
 import com.lagradost.cloudstream3.SubtitleFile
@@ -44,6 +45,7 @@ import java.net.URLEncoder
  * (VK, vidmoly, …) is handed to the core extractors.
  */
 class WebdramaTurkey2Provider : MainAPI() {
+    private val cloudflareKiller by lazy { CloudflareKiller() }
     override var mainUrl = "https://webdramaturkey2.com"
     override var name = "Yeliseyup | WebdramaTurkey2"
     override var lang = "tr"

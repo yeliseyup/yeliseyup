@@ -2,10 +2,12 @@ package com.yeliseyup.dizibox
 
 import com.lagradost.cloudstream3.*
 import com.lagradost.cloudstream3.utils.*
+import com.lagradost.cloudstream3.network.CloudflareKiller
 import org.jsoup.nodes.Element
 import java.net.URLEncoder
 
 class DiziboxProvider : MainAPI() {
+    private val cloudflareKiller by lazy { CloudflareKiller() }
     override var mainUrl = "https://www.dizibox.live"
     override var name = "Yeliseyup | Dizibox"
     override val hasMainPage = true
