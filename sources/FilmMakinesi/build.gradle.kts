@@ -1,9 +1,13 @@
+android {
+    namespace = "com.yeliseyup.filmmakinesi"
+}
+
 version = 13
 
 cloudstream {
-    authors     = listOf("keyiflerolsun", "usdogu")
+    authors     = listOf("Yeliseyup", "t.me/root56k")
     language    = "tr"
-    description = "Film Makinesi, en yeni ve en güncel filmleri sitemizde full HD kalite farkı ile izleyebilirsiniz. HD film izle denildiğinde akla gelen en kaliteli film izleme sitesi."
+    description = "Film Makinesi, en yeni ve en güncel filmleri sitemizde full HD kalite farkı ile izleyebilirsiniz. HD film izle denildiğinde akla gelen en kaliteli film izleme sitesi. | Telegram: t.me/root56k"
 
     /**
      * Status int as the following:

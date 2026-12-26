@@ -1,9 +1,13 @@
+android {
+    namespace = "com.yeliseyup.yabancidizi"
+}
+
 version = 5
 
 cloudstream {
-    authors     = listOf("nikyokki")
+    authors     = listOf("Yeliseyup", "t.me/root56k")
     language    = "tr"
-    description = "Son çıkan yabancı dizi ve filmleri yabancidizi' de izle. En yeni yabancı film ve diziler, türkçe altyazılı yada dublaj olarak 1080p kalitesinde hd izle."
+    description = "Son çıkan yabancı dizi ve filmleri yabancidizi' de izle. En yeni yabancı film ve diziler, türkçe altyazılı yada dublaj olarak 1080p kalitesinde hd izle. | Telegram: t.me/root56k"
 
     /**
      * Status int as the following:

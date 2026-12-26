@@ -1,9 +1,13 @@
+android {
+    namespace = "com.yeliseyup.filmekseni"
+}
+
 version = 1
 
 cloudstream {
-    authors     = listOf("blackhope01")
+    authors     = listOf("Yeliseyup", "t.me/root56k")
     language    = "tr"
-    description = "Film Ekseni Vizyonda ki, en güncel ve en yeni filmleri full hd kalitesinde türkçe dublaj ve altyazı seçenekleriyle 1080p olarak izleyebileceğiniz adresiniz."
+    description = "Film Ekseni Vizyonda ki, en güncel ve en yeni filmleri full hd kalitesinde türkçe dublaj ve altyazı seçenekleriyle 1080p olarak izleyebileceğiniz adresiniz. | Telegram: t.me/root56k"
 
     /**
      * Status int as the following:

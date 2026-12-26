@@ -1,9 +1,13 @@
+android {
+    namespace = "com.yeliseyup.webteizle"
+}
+
 version = 26
 
 cloudstream {
-    authors     = listOf("keyiflerolsun")
+    authors     = listOf("Yeliseyup", "t.me/root56k")
     language    = "tr"
-    description = "Her türlü filmi ister dublaj ister altyazılı, en kaliteli bir şekilde izleyebileceğiniz arşivi en geniş gerçek film izleme siteniz."
+    description = "Her türlü filmi ister dublaj ister altyazılı, en kaliteli bir şekilde izleyebileceğiniz arşivi en geniş gerçek film izleme siteniz. | Telegram: t.me/root56k"
 
     /**
      * Status int as the following:

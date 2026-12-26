@@ -1,9 +1,13 @@
+android {
+    namespace = "com.yeliseyup.tvdiziler"
+}
+
 version = 3
 
 cloudstream {
-    authors     = listOf("nikyokki")
+    authors     = listOf("Yeliseyup", "t.me/root56k")
     language    = "tr"
-    description = "Ücretsiz yerli dizi izleme sitesi en popüler dizileri tek parça hd kalitesiyle ve reklamsız bedava olarak buradan tv dizileri izleyin."
+    description = "Ücretsiz yerli dizi izleme sitesi en popüler dizileri tek parça hd kalitesiyle ve reklamsız bedava olarak buradan tv dizileri izleyin. | Telegram: t.me/root56k"
 
     /**
      * Status int as the following:

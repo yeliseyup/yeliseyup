@@ -1,9 +1,13 @@
+android {
+    namespace = "com.yeliseyup.dizipal"
+}
+
 version = 43
 
 cloudstream {
-    authors     = listOf("keyiflerolsun", "muratcesmecioglu")
+    authors     = listOf("Yeliseyup", "t.me/root56k")
     language    = "tr"
-    description = "en yeni dizileri güvenli ve hızlı şekilde sunar."
+    description = "en yeni dizileri güvenli ve hızlı şekilde sunar. | Telegram: t.me/root56k"
 
     /**
      * Status int as the following:

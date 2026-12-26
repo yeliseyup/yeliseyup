@@ -1,9 +1,13 @@
+android {
+    namespace = "com.yeliseyup.roketdizi"
+}
+
 version = 11
 
 cloudstream {
-    authors     = listOf("nikyokki", "ramazansancar")
+    authors     = listOf("Yeliseyup", "t.me/root56k")
     language    = "tr"
-    description = "Türkiye'nin en tatlış yabancı dizi izleme sitesi. Türkçe dublaj, altyazılı, eski ve yeni yabancı dizilerin yanı sıra kore (asya) dizileri izleyebilirsiniz."
+    description = "Türkiye'nin en tatlış yabancı dizi izleme sitesi. Türkçe dublaj, altyazılı, eski ve yeni yabancı dizilerin yanı sıra kore (asya) dizileri izleyebilirsiniz. | Telegram: t.me/root56k"
 
     /**
      * Status int as the following:

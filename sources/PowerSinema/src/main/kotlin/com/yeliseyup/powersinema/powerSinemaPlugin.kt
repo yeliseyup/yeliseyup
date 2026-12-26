@@ -1,0 +1,12 @@
+package com.yeliseyup.powersinema
+
+import com.lagradost.cloudstream3.plugins.CloudstreamPlugin
+import com.lagradost.cloudstream3.plugins.Plugin
+import android.content.Context
+
+@CloudstreamPlugin
+class powerSinemaPlugin: Plugin() {
+    override fun load(context: Context) {
+        registerMainAPI(powerSinema())
+    }
+}

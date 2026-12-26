@@ -1,9 +1,13 @@
+android {
+    namespace = "com.yeliseyup.hdfilmcehennemi"
+}
+
 version = 26
 
 cloudstream {
-    authors     = listOf("hexated", "keyiflerolsun")
+    authors     = listOf("Yeliseyup", "t.me/root56k")
     language    = "tr"
-    description = "Türkiye'nin en hızlı hd film izleme sitesi"
+    description = "Türkiye'nin en hızlı hd film izleme sitesi | Telegram: t.me/root56k"
 
     /**
      * Status int as the following:

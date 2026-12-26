@@ -1,9 +1,13 @@
+android {
+    namespace = "com.yeliseyup.kultfilmler"
+}
+
 version = 11
 
 cloudstream {
-    authors     = listOf("keyiflerolsun")
+    authors     = listOf("Yeliseyup", "t.me/root56k")
     language    = "tr"
-    description = "Kült Filmler özenle en iyi filmleri derler ve iyi bir altyazılı film izleme deneyimi sunmayı amaçlar"
+    description = "Kült Filmler özenle en iyi filmleri derler ve iyi bir altyazılı film izleme deneyimi sunmayı amaçlar | Telegram: t.me/root56k"
 
     /**
      * Status int as the following:

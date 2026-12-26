@@ -1,9 +1,13 @@
+android {
+    namespace = "com.yeliseyup.trasyalog"
+}
+
 version = 52
 
 cloudstream {
-    authors     = listOf("keyiflerolsun")
+    authors     = listOf("Yeliseyup", "t.me/root56k")
     language    = "tr"
-    description = "TRasyalog izleme sitesi."
+    description = "TRasyalog izleme sitesi. | Telegram: t.me/root56k"
 
     /**
      * Status int as the following:

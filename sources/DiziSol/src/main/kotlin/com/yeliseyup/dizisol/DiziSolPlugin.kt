@@ -1,0 +1,12 @@
+package com.yeliseyup.dizisol
+
+import android.content.Context
+import com.lagradost.cloudstream3.plugins.CloudstreamPlugin
+import com.lagradost.cloudstream3.plugins.Plugin
+
+@CloudstreamPlugin
+class DiziSolPlugin : Plugin() {
+    override fun load(context: Context) {
+        registerMainAPI(DiziSol())
+    }
+}

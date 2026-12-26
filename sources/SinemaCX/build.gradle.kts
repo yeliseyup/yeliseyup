@@ -1,9 +1,13 @@
+android {
+    namespace = "com.yeliseyup.sinemacx"
+}
+
 version = 13
 
 cloudstream {
-    authors     = listOf("keyiflerolsun")
+    authors     = listOf("Yeliseyup", "t.me/root56k")
     language    = "tr"
-    description = "Güncel ve en iyi yabancı filmleri yüksek görüntü kalitesinde, Türkçe dublaj ve altyazı seçenekleriyle filmleri full izleyin."
+    description = "Güncel ve en iyi yabancı filmleri yüksek görüntü kalitesinde, Türkçe dublaj ve altyazı seçenekleriyle filmleri full izleyin. | Telegram: t.me/root56k"
 
     /**
      * Status int as the following:

@@ -1,9 +1,13 @@
+android {
+    namespace = "com.yeliseyup.dizibal"
+}
+
 version = 1
 
 cloudstream {
-    authors     = listOf("NeO")
+    authors     = listOf("Yeliseyup", "t.me/root56k")
     language    = "tr"
-    description = "dizibaL — online dizi arşivi, altyazılı yabancı diziler"
+    description = "dizibaL — online dizi arşivi, altyazılı yabancı diziler | Telegram: t.me/root56k"
 
     /**
      * Status int as the following:

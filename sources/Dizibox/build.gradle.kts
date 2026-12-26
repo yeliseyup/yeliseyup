@@ -1,9 +1,13 @@
+android {
+    namespace = "com.yeliseyup.dizibox"
+}
+
 version = 9
 
 cloudstream {
-    authors     = listOf("keyiflerolsun")
+    authors     = listOf("Yeliseyup", "t.me/root56k")
     language    = "tr"
-    description = "Yabancı Dizi izle, Tüm yabancı dizilerin yeni ve eski sezonlarını full hd izleyebileceğiniz elit site."
+    description = "Yabancı Dizi izle, Tüm yabancı dizilerin yeni ve eski sezonlarını full hd izleyebileceğiniz elit site. | Telegram: t.me/root56k"
 
     /**
      * Status int as the following:

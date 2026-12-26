@@ -1,9 +1,13 @@
+android {
+    namespace = "com.yeliseyup.sezonlukdizi"
+}
+
 version = 8
 
 cloudstream {
-    authors     = listOf("keyiflerolsun","JustRelaxable")
+    authors     = listOf("Yeliseyup", "t.me/root56k")
     language    = "tr"
-    description = "Güncel ve eski dizileri en iyi görüntü kalitesiyle bulabileceğiniz yabancı dizi izleme siteniz."
+    description = "Güncel ve eski dizileri en iyi görüntü kalitesiyle bulabileceğiniz yabancı dizi izleme siteniz. | Telegram: t.me/root56k"
 
     /**
      * Status int as the following:

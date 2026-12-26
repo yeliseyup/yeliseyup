@@ -1,9 +1,13 @@
+android {
+    namespace = "com.yeliseyup.ddizi"
+}
+
 version = 2
 
 cloudstream {
-    authors     = listOf("keyiflerolsun")
+    authors     = listOf("Yeliseyup", "t.me/root56k")
     language    = "tr"
-    description = "DDizi.im için Cloudstream eklentisi"
+    description = "DDizi.im için Cloudstream eklentisi | Telegram: t.me/root56k"
     
     /**
      * Status int as the following:

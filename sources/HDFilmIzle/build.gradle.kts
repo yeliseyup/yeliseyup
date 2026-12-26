@@ -1,9 +1,13 @@
+android {
+    namespace = "com.yeliseyup.hdfilmizle"
+}
+
 version = 4
 
 cloudstream {
-    authors     = listOf("nikyokki")
+    authors     = listOf("Yeliseyup", "t.me/root56k")
     language    = "tr"
-    description = "HDFilmizle ile Full HD izle, 1080p kalitede Yerli ve Yabancı filmlerle Türkçe dublaj veya Altyazı olarak kesintisiz film izlemenin tadını çıkarın."
+    description = "HDFilmizle ile Full HD izle, 1080p kalitede Yerli ve Yabancı filmlerle Türkçe dublaj veya Altyazı olarak kesintisiz film izlemenin tadını çıkarın. | Telegram: t.me/root56k"
 
     /**
      * Status int as the following:

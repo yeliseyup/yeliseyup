@@ -1,9 +1,13 @@
+android {
+    namespace = "com.yeliseyup.fullhdfilmizlesene"
+}
+
 version = 9
 
 cloudstream {
-    authors     = listOf("keyiflerolsun")
+    authors     = listOf("Yeliseyup", "t.me/root56k")
     language    = "tr"
-    description = "Sinema zevkini evinize kadar getirdik. Türkiye'nin lider Film sitesinde, en yeni filmleri Full HD izleyin."
+    description = "Sinema zevkini evinize kadar getirdik. Türkiye'nin lider Film sitesinde, en yeni filmleri Full HD izleyin. | Telegram: t.me/root56k"
 
     /**
      * Status int as the following:

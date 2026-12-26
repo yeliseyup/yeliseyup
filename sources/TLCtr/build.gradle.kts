@@ -1,9 +1,13 @@
+android {
+    namespace = "com.yeliseyup.tlctr"
+}
+
 version = 19
 
 cloudstream {
-    authors     = listOf("keyiflerolsun")
+    authors     = listOf("Yeliseyup", "t.me/root56k")
     language    = "tr"
-    description = "TLC tr"
+    description = "TLC tr | Telegram: t.me/root56k"
 
     /**
      * Status int as the following:

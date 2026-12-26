@@ -1,9 +1,13 @@
+android {
+    namespace = "com.yeliseyup.showtv"
+}
+
 version = 1
 
 cloudstream {
-    authors     = listOf("PARS")
+    authors     = listOf("Yeliseyup", "t.me/root56k")
     language    = "tr"
-    description = "Show TV dizilerini ve bölümlerini doğrudan ShowTV üzerinden otomatik listeler."
+    description = "Show TV dizilerini ve bölümlerini doğrudan ShowTV üzerinden otomatik listeler. | Telegram: t.me/root56k"
 
     /**
      * Status:

@@ -1,9 +1,13 @@
+android {
+    namespace = "com.yeliseyup.wfilmizle"
+}
+
 version = 5
 
 cloudstream {
-    authors     = listOf("nikyokki", "kerimmkirac")
+    authors     = listOf("Yeliseyup", "t.me/root56k")
     language    = "tr"
-    description = "Aile Filmleri izle, Yerli ve yabancı en yeni Aile filmlerini Full HD 1080p görüntü kalitesiyle Türkçe Dublaj ve Türkçe Altyazı seçenekleriyle izleyin."
+    description = "Aile Filmleri izle, Yerli ve yabancı en yeni Aile filmlerini Full HD 1080p görüntü kalitesiyle Türkçe Dublaj ve Türkçe Altyazı seçenekleriyle izleyin. | Telegram: t.me/root56k"
 
     /**
      * Status int as the following:

@@ -1,9 +1,13 @@
+android {
+    namespace = "com.yeliseyup.jetfilmizle"
+}
+
 version = 26
 
 cloudstream {
-    authors     = listOf("keyiflerolsun")
+    authors     = listOf("Yeliseyup", "t.me/root56k")
     language    = "tr"
-    description = "Binlerce Film İzleme Seçeneğiyle En İyi Film İzleme Sitesi"
+    description = "Binlerce Film İzleme Seçeneğiyle En İyi Film İzleme Sitesi | Telegram: t.me/root56k"
 
     /**
      * Status int as the following:

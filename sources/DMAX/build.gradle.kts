@@ -1,9 +1,13 @@
+android {
+    namespace = "com.yeliseyup.dmax"
+}
+
 version = 2
 
 cloudstream {
-    authors     = listOf("nikyokki")
+    authors     = listOf("Yeliseyup", "t.me/root56k")
     language    = "tr"
-    description = "DMAX dizi ve programlarını takip etmek için ziyaret edin. DMAX dizi ve programlarını tek parça ve hd kalitesiyle izleyin."
+    description = "DMAX dizi ve programlarını takip etmek için ziyaret edin. DMAX dizi ve programlarını tek parça ve hd kalitesiyle izleyin. | Telegram: t.me/root56k"
 
     /**
      * Status int as the following:

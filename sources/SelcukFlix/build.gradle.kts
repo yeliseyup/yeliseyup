@@ -1,9 +1,13 @@
+android {
+    namespace = "com.yeliseyup.selcukflix"
+}
+
 version = 7
 
 cloudstream {
-    authors     = listOf("NeO")
+    authors     = listOf("Yeliseyup", "t.me/root56k")
     language    = "tr"
-    description = "Selcukflix — yabancı dizi ve film izle (Türkçe dublaj & altyazı)"
+    description = "Selcukflix — yabancı dizi ve film izle (Türkçe dublaj & altyazı) | Telegram: t.me/root56k"
 
     /**
      * Status int as the following:

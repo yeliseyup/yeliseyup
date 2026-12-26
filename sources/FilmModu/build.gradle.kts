@@ -1,9 +1,13 @@
+android {
+    namespace = "com.yeliseyup.filmmodu"
+}
+
 version = 14
 
 cloudstream {
-    authors     = listOf("keyiflerolsun")
+    authors     = listOf("Yeliseyup", "t.me/root56k")
     language    = "tr"
-    description = "Film modun geldiyse yüksek kalitede en yeni filmleri izle, 1080p izleyebileceğiniz reklamsiz film sitesi."
+    description = "Film modun geldiyse yüksek kalitede en yeni filmleri izle, 1080p izleyebileceğiniz reklamsiz film sitesi. | Telegram: t.me/root56k"
 
     /**
      * Status int as the following:

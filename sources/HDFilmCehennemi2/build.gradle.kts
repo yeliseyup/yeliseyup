@@ -1,9 +1,13 @@
+android {
+    namespace = "com.yeliseyup.hdfilmcehennemi2"
+}
+
 version = 7
 
 cloudstream {
-    authors     = listOf("nikyokki")
+    authors     = listOf("Yeliseyup", "t.me/root56k")
     language    = "tr"
-    description = "Full hd film izleme keyfini hdfilmcehennemi2 ile yaşayın. Türkiyenin en güncel yüksek hd kalitede film izleme sitesi."
+    description = "Full hd film izleme keyfini hdfilmcehennemi2 ile yaşayın. Türkiyenin en güncel yüksek hd kalitede film izleme sitesi. | Telegram: t.me/root56k"
 
     /**
      * Status int as the following:

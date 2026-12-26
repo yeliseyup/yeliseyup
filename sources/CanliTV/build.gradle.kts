@@ -1,9 +1,13 @@
+android {
+    namespace = "com.yeliseyup.canlitv"
+}
+
 version = 9
 
 cloudstream {
-    authors     = listOf("Adippe", "keyiflerolsun")
+    authors     = listOf("Yeliseyup", "t.me/root56k")
     language    = "tr"
-    description = "Canlı TV"
+    description = "Canlı TV | Telegram: t.me/root56k"
 
     /**
      * Status int as the following:

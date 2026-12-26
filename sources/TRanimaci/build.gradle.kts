@@ -1,9 +1,13 @@
+android {
+    namespace = "com.yeliseyup.tranimaci"
+}
+
 version = 21
 
 cloudstream {
-    authors     = listOf("keyiflerolsun","patr0n")
+    authors     = listOf("Yeliseyup", "t.me/root56k")
     language    = "tr"
-    description = "TRanimeci - Türkiye'nin Online Anime izleme sitesi."
+    description = "TRanimeci - Türkiye'nin Online Anime izleme sitesi. | Telegram: t.me/root56k"
 
     /**
      * Status int as the following:

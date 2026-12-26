@@ -1,9 +1,13 @@
+android {
+    namespace = "com.yeliseyup.dizilife"
+}
+
 version = 19
 
 cloudstream {
-    authors     = listOf("blackhope01")
+    authors     = listOf("Yeliseyup", "t.me/root56k")
     language    = "tr"
-    description = "Dizi.life Türkçe dizi/film izleme platformu — yabancı diziler, yeni filmler, son bölümler."
+    description = "Dizi.life Türkçe dizi/film izleme platformu — yabancı diziler, yeni filmler, son bölümler. | Telegram: t.me/root56k"
 
     /**
      * Status int as the following:

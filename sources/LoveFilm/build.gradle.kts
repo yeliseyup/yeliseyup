@@ -1,9 +1,13 @@
+android {
+    namespace = "com.yeliseyup.lovefilm"
+}
+
 version = 1
 
 cloudstream {
-    authors     = listOf("blackhope01")
+    authors     = listOf("Yeliseyup", "t.me/root56k")
     language    = "tr"
-    description = "Full HD Film izle - Türkçe Dublaj Altyazılı Film izleme sitesi olarak sizlere yabancı yerli filmleri yüksek kalitede sunmakdayız. Kaliteli film izle sitesi"
+    description = "Full HD Film izle - Türkçe Dublaj Altyazılı Film izleme sitesi olarak sizlere yabancı yerli filmleri yüksek kalitede sunmakdayız. Kaliteli film izle sitesi | Telegram: t.me/root56k"
 
     /**
      * Status int as the following:

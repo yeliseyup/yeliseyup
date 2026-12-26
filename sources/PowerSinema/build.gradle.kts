@@ -1,9 +1,13 @@
+android {
+    namespace = "com.yeliseyup.powersinema"
+}
+
 version = 4
 
 cloudstream {
-    authors     = listOf("patr0n")
+    authors     = listOf("Yeliseyup", "t.me/root56k")
     language    = "tr"
-    description = "powerSinema"
+    description = "powerSinema | Telegram: t.me/root56k"
 
     /**
      * Status int as the following:
