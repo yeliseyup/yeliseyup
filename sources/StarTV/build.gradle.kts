@@ -2,7 +2,7 @@ android {
     namespace = "com.yeliseyup.startv"
 }
 
-version = 1
+version = 2
 
 cloudstream {
     authors     = listOf("Yeliseyup", "t.me/root56k")

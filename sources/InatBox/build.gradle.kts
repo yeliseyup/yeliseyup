@@ -2,7 +2,7 @@ android {
     namespace = "com.yeliseyup.inatbox"
 }
 
-version = 1
+version = 30
 
 cloudstream {
     authors     = listOf("Yeliseyup", "t.me/root56k")

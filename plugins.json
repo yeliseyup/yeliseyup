@@ -22,7 +22,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-e0fc3652dbc1145dead03c9cbdb040667ec813b2531279efd11941f307195b94",
+    "fileHash": "sha256-19c4305f242896b8ca7ace5b7c96e00ffbe6f83175420017afff44f23a0df6d1",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 50615,
@@ -34,7 +34,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 3,
     "internalName": "ATV",
     "description": "Güncel ve klasik ATV dizileri. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ATV_yeni.cs3",
@@ -320,7 +320,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-b691e72b346e8ae6b1c7bfb5bde218c00d28c2f392d00d90cb01834e1dfbced2",
+    "fileHash": "sha256-eb87c1b7228b3dfecaf83f345ff82143535ed7eea1da31532f507836b1d7fb97",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 54600,
@@ -333,7 +333,7 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 1,
+    "version": 5,
     "internalName": "DiziBal",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziBal_yeni.cs3",
@@ -342,7 +342,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-87db995a9c0510e7060507d60c46c6b6fbc6cd875546d9ebccb4211429a14910",
+    "fileHash": "sha256-aedc3cb1d9d7f513b707dbd11613491c9e55274a6de5a0417f17d591fe8bbbd6",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 54532,
@@ -355,7 +355,7 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "DiziBol",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziBol_yeni.cs3",
@@ -494,10 +494,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-c9b0d8b25d207f060dfada7bdb3cdb8dd028af7caddcad2304950c8c68d3b66b",
+    "fileHash": "sha256-3a2b3cee8a4c74e5124548858520d0367d32d839cecdb6fec0a5fd33bd4101d6",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 61879,
+    "fileSize": 61882,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -507,7 +507,7 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 1,
+    "version": 138,
     "internalName": "DiziPal",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziPal_yeni.cs3",
@@ -855,7 +855,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-198055730878078f6c02551904549df3760ef1bf2e8feb1a623773a3be558ded",
+    "fileHash": "sha256-8d67bd2c44bd17b9dc76c1a7e196556d1e7ba5b89ba5279c99ad41b2b35f0a58",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 84782,
@@ -867,7 +867,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 1,
+    "version": 4,
     "internalName": "FilmEkseni",
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmEkseni_yeni.cs3",
@@ -1091,7 +1091,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-a4b2c717377ce0099562b25bd20d9f000c66f5e7f8e76066983ea513333e7b9b",
+    "fileHash": "sha256-2d94fb1845eb1b29ba9be7e57332b9c48399459c9394b7dbb098f852e0232faf",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 25443,
@@ -1104,7 +1104,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 3,
     "internalName": "Filmizyon",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Filmizyon_yeni.cs3",
@@ -1307,7 +1307,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-87098eec8dc44f96abed7e859af09f7ee1e5917692aeab754564a267f95bb355",
+    "fileHash": "sha256-c72ccdf534579861096c298020b7fbdbde68e01b82c5c5a3128624b5d386e17f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 27074,
@@ -1319,7 +1319,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "KanalD",
     "description": "Kanal D dizi ve program arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KanalD_yeni.cs3",
@@ -1392,7 +1392,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-68ac7c44ead99fa432de3c839e2efd61a4c69e1a30bce346072804a0bc5a9027",
+    "fileHash": "sha256-74aefc7c35dbd2e1a0b394a0ac2215fcacbbc71ca94c26126ca9d366dbcea6e7",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 43897,
@@ -1404,7 +1404,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 1,
+    "version": 5,
     "internalName": "LoveFilm",
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/LoveFilm_yeni.cs3",
@@ -1628,7 +1628,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-d363f9cf49337ff806f872a3bc9b6b8b201daf60c3456be0429e365214c5799c",
+    "fileHash": "sha256-92ae67bdce8ede0ff8dceb3c3a5afca14d2f70f4db937a2a8e5d1dfa0a65f96a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 59667,
@@ -1640,7 +1640,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "ShowTV",
     "description": "Show TV dizi ve program arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/ShowTV_yeni.cs3",
@@ -1692,7 +1692,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-6e7858e6e28f5ecab26c765635e1732fbdacf31fd4a7fe7b69a20a7b6db390fc",
+    "fileHash": "sha256-3dd0b0dcf4bcee2f2159475dfc77937d027339194658acbb42d763130c76b7eb",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 72337,
@@ -1704,7 +1704,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "Sinemakolik",
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Sinemakolik_yeni.cs3",
@@ -1735,10 +1735,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-9fd003f8bc25dc37ae8ef880e3863b13261eba0a9d6d631e868f7ab41bda9bd7",
+    "fileHash": "sha256-b4ea14201b3742efedccfa7dc846102d4f82e71d98447aaee9e887126aa99df1",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 48100,
+    "fileSize": 48105,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1747,7 +1747,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 1,
+    "version": 3,
     "internalName": "Sinezy",
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Sinezy_yeni.cs3",
@@ -1756,7 +1756,7 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-e5bfb1be21cd5d5ff47bba488d6858c5b5005a9556ae765d3629bd5bca97ffec",
+    "fileHash": "sha256-9b3d906e32872b9938c53676a1edeb2c1e5af0dc70ccd78421623eda59e68446",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
     "fileSize": 46339,
@@ -1768,7 +1768,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "StarTV",
     "description": "Star TV dizi ve program arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/StarTV_yeni.cs3",
@@ -2739,10 +2739,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-850a610747767796488a24424819cffd1de6578e030b83aa2340ebb347d873a0",
+    "fileHash": "sha256-a4bbd9db1747f385535827300763d297772df306a10c82205baa793bd04f48cf",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 81157,
+    "fileSize": 81158,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2751,7 +2751,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 30,
     "internalName": "InatBox",
     "description": "Yeliseyup | InatBox | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/InatBox_yeni.cs3",
@@ -2760,10 +2760,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-9c40d24169f5f4abd7f47a16b5232395bb7f9ab7ac2a8a1db5bdd8f0bbf99f3c",
+    "fileHash": "sha256-a9b2b90a53823c0600fde9a10bf847bd84947dddd4bca97e66bf8b1717e0c932",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 64410,
+    "fileSize": 64411,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2772,7 +2772,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 118,
     "internalName": "RecTV",
     "description": "Yeliseyup | RecTV | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RecTV_yeni.cs3",
@@ -3285,10 +3285,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-de8787ed742657002c7a888b2a72567ee0e156c4b13c4eb6047d2b9822aaec2a",
+    "fileHash": "sha256-292d5c709e52f0e632aaa45c9aeb20c855ca738f8248ffa5055a55aa5ebf17a2",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 36491,
+    "fileSize": 36492,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3297,7 +3297,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 3,
     "internalName": "DiziGom",
     "description": "Yeliseyup | DiziGom | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziGom_yeni.cs3",

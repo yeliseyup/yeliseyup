@@ -2,7 +2,7 @@ android {
     namespace = "com.yeliseyup.dizigom"
 }
 
-version = 1
+version = 3
 
 cloudstream {
     authors     = listOf("Yeliseyup", "t.me/root56k")
