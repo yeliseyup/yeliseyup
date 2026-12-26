@@ -1,14 +1,12 @@
-@file:Suppress("DEPRECATION", "DEPRECATION_ERROR")
-
 package com.yeliseyup.dizibox
 
+import android.content.Context
 import com.lagradost.cloudstream3.plugins.CloudstreamPlugin
 import com.lagradost.cloudstream3.plugins.Plugin
-import android.content.Context
 
 @CloudstreamPlugin
-class DiziBoxPlugin: Plugin() {
+class DiziboxPlugin : Plugin() {
     override fun load(context: Context) {
-        registerMainAPI(DiziBox())
+        registerMainAPI(DiziboxProvider())
     }
 }

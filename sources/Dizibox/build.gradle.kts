@@ -2,21 +2,13 @@ android {
     namespace = "com.yeliseyup.dizibox"
 }
 
-version = 9
+version = 2
 
 cloudstream {
+    description = "Dizibox - Yabanci dizi ve sezon arsivi | Telegram: t.me/root56k"
     authors     = listOf("Yeliseyup", "t.me/root56k")
-    language    = "tr"
-    description = "Yabancı Dizi izle, Tüm yabancı dizilerin yeni ve eski sezonlarını full hd izleyebileceğiniz elit site. | Telegram: t.me/root56k"
-
-    /**
-     * Status int as the following:
-     * 0: Down
-     * 1: Ok
-     * 2: Slow
-     * 3: Beta only
-    **/
-    status  = 1 // will be 3 if unspecified
+    status = 3 // 0: Bakimda, 1: Calisiyor, 2: Yavas, 3: Beta
     tvTypes = listOf("TvSeries")
-    iconUrl = "https://www.google.com/s2/favicons?domain=www.dizibox.de&sz=%size%"
+    language = "tr"
+    iconUrl = "https://www.google.com/s2/favicons?domain=https://www.dizibox.live&sz=%size%"
 }

@@ -493,10 +493,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-79bda2cb1d36ca8a384ec13595988fa9c40a525419bbed306b5baaf957ba15af",
+    "fileHash": "sha256-75a556944a58a5fdfd1ea6ad69c944a4877ad5ce6d516130b64b5055c72fcd32",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 43279,
+    "fileSize": 61879,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -643,10 +643,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
-    "fileHash": "sha256-7a2cd5aa49bfb787075e3f16f0e9fe1445b7d09cc2b20e5e6a156d200556f7ac",
+    "fileHash": "sha256-47d4588da4951e13a616356f87588d3925910d9bfa03dd572bdabc69fb0dbe6d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 48705,
+    "fileSize": 41426,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3385,5 +3385,47 @@
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziGom_yeni.cs3",
     "name": "Yeliseyup | DiziGom",
     "hash": "231a5c52fee4c8ad68d945671b83d086"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-23a87634a184d645bb75377775b75566ea1947d7276125641fc9bc63ef7eb925",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 41285,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "DiziRella",
+    "description": "Yeliseyup | DiziRella | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziRella_yeni.cs3",
+    "name": "Yeliseyup | DiziRella",
+    "hash": "c497f1e2f78f3081817435077ca481f9"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+    "fileHash": "sha256-173aef3bf90dcd1238421b1dc91cbddf41828bcc1fb65442786012a20f787767",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
+    "fileSize": 76977,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Yeliseyup"
+    ],
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "YabanciDizi",
+    "description": "Yeliseyup | YabanciDizi | Telegram: t.me/root56k",
+    "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YabanciDizi_yeni.cs3",
+    "name": "Yeliseyup | YabanciDizi",
+    "hash": "b4b5f548aba9916273901ab22623a211"
   }
 ]

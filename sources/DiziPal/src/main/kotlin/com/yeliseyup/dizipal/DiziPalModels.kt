@@ -1,11 +1,6 @@
-
-
-@file:Suppress("DEPRECATION", "DEPRECATION_ERROR")
-
 package com.yeliseyup.dizipal
 
 import com.fasterxml.jackson.annotation.JsonProperty
-
 
 data class SearchItem(
     @JsonProperty("id") val id: String,
