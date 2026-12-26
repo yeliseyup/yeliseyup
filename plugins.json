@@ -140,7 +140,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "CanliDizi",
     "description": "Türkçe altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CanliDizi_yeni.cs3",
@@ -161,7 +161,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 1,
+    "version": 9,
     "internalName": "CanliTV",
     "description": "Türkiye canlı TV kanalları. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CanliTV_yeni.cs3",
@@ -226,7 +226,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 3,
     "internalName": "DDizimag",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DDizimag_yeni.cs3",
@@ -248,7 +248,7 @@
       "Documentary",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "DMAX",
     "description": "DMAX belgesel ve program arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DMAX_yeni.cs3",
@@ -269,7 +269,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "Ddizi",
     "description": "Yerli dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Ddizi_yeni.cs3",
@@ -290,7 +290,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "DiziAbi",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziAbi_yeni.cs3",
@@ -376,7 +376,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 4,
     "internalName": "DiziCaN",
     "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziCaN_yeni.cs3",
@@ -442,7 +442,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "DiziFilmIzle",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziFilmIzle_yeni.cs3",
@@ -464,7 +464,7 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 1,
+    "version": 19,
     "internalName": "DiziLife",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziLife_yeni.cs3",
@@ -485,7 +485,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 23,
     "internalName": "DiziMom",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziMom_yeni.cs3",
@@ -529,7 +529,7 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 1,
+    "version": 4,
     "internalName": "DiziPod",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziPod_yeni.cs3",
@@ -593,7 +593,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 17,
     "internalName": "DiziYou",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziYou_yeni.cs3",
@@ -614,7 +614,7 @@
     "tvTypes": [
       "AsianDrama"
     ],
-    "version": 1,
+    "version": 6,
     "internalName": "Diziasia",
     "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Diziasia_yeni.cs3",
@@ -635,7 +635,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 1,
+    "version": 3,
     "internalName": "Dizibaba",
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizibaba_yeni.cs3",
@@ -656,7 +656,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "Dizibox",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizibox_yeni.cs3",
@@ -677,7 +677,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 8,
     "internalName": "DiziboxIzle",
     "description": "Türkçe altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziboxIzle_yeni.cs3",
@@ -698,7 +698,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 3,
     "internalName": "Dizifon",
     "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizifon_yeni.cs3",
@@ -740,7 +740,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 4,
     "internalName": "Dizilab",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizilab_yeni.cs3",
@@ -761,7 +761,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 19,
     "internalName": "Dizilla",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizilla_yeni.cs3",
@@ -846,7 +846,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "FilmDozu",
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmDozu_yeni.cs3",
@@ -888,7 +888,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 1,
+    "version": 5,
     "internalName": "FilmKovasi",
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmKovasi_yeni.cs3",
@@ -910,7 +910,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 13,
     "internalName": "FilmMakinesi",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmMakinesi_yeni.cs3",
@@ -952,7 +952,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 1,
+    "version": 14,
     "internalName": "FilmModu",
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FilmModu_yeni.cs3",
@@ -1125,7 +1125,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 1,
+    "version": 16,
     "internalName": "FullHDFilm",
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FullHDFilm_yeni.cs3",
@@ -1146,7 +1146,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 1,
+    "version": 9,
     "internalName": "FullHDFilmizlesene",
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/FullHDFilmizlesene_yeni.cs3",
@@ -1168,7 +1168,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 26,
     "internalName": "HDFilmCehennemi",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmCehennemi_yeni.cs3",
@@ -1190,7 +1190,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 7,
     "internalName": "HDFilmCehennemi2",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmCehennemi2_yeni.cs3",
@@ -1212,7 +1212,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 15,
     "internalName": "HDFilmDelisi",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmDelisi_yeni.cs3",
@@ -1298,7 +1298,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 1,
+    "version": 26,
     "internalName": "JetFilmizle",
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/JetFilmizle_yeni.cs3",
@@ -1340,7 +1340,7 @@
     "tvTypes": [
       "AsianDrama"
     ],
-    "version": 1,
+    "version": 6,
     "internalName": "KoreanTurk",
     "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/KoreanTurk_yeni.cs3",
@@ -1383,7 +1383,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 1,
+    "version": 11,
     "internalName": "Kultfilmler",
     "description": "Türkçe dublaj ve altyazılı kült film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Kultfilmler_yeni.cs3",
@@ -1425,7 +1425,7 @@
     "tvTypes": [
       "Cartoon"
     ],
-    "version": 1,
+    "version": 5,
     "internalName": "MinikaGO",
     "description": "Türkçe çocuk dizileri ve çizgi filmleri. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MinikaGO_yeni.cs3",
@@ -1446,7 +1446,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 1,
+    "version": 3,
     "internalName": "NetFilmizle",
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/NetFilmizle_yeni.cs3",
@@ -1554,7 +1554,7 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 1,
+    "version": 11,
     "internalName": "RoketDizi",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RoketDizi_yeni.cs3",
@@ -1576,7 +1576,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 7,
     "internalName": "SelcukFlix",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SelcukFlix_yeni.cs3",
@@ -1598,7 +1598,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 13,
     "internalName": "SetFilmIzle",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SetFilmIzle_yeni.cs3",
@@ -1619,7 +1619,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 8,
     "internalName": "Sezonlukdizi",
     "description": "Türkçe altyazılı yabancı dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Sezonlukdizi_yeni.cs3",
@@ -1661,7 +1661,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 1,
+    "version": 13,
     "internalName": "SinemaCX",
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SinemaCX_yeni.cs3",
@@ -1897,7 +1897,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 3,
     "internalName": "TurkceDizi",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TurkceDizi_yeni.cs3",
@@ -1918,7 +1918,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 3,
     "internalName": "TvDiziler",
     "description": "Yerli dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TvDiziler_yeni.cs3",
@@ -1939,7 +1939,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 1,
+    "version": 4,
     "internalName": "UltraFilmizle",
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/UltraFilmizle_yeni.cs3",
@@ -2024,7 +2024,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 1,
+    "version": 26,
     "internalName": "WebteIzle",
     "description": "Türkçe dublaj ve altyazılı film arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WebteIzle_yeni.cs3",
@@ -2046,7 +2046,7 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 1,
+    "version": 5,
     "internalName": "Yabancidizi",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Yabancidizi_yeni.cs3",
@@ -2089,7 +2089,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 26,
     "internalName": "YesilCamTv",
     "description": "Klasik Yeşilçam filmleri arşivi. | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/YesilCamTv_yeni.cs3",
@@ -2189,7 +2189,7 @@
   {
     "name": "Yeliseyup | TRanimaci",
     "internalName": "TRanimaci",
-    "version": 1,
+    "version": 21,
     "description": "TRanimaci · Anime sağlayıcısı | Telegram: t.me/root56k",
     "authors": [
       "Yeliseyup"
@@ -2213,7 +2213,7 @@
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Wfilmizle_yeni.cs3",
     "status": 1,
-    "version": 1,
+    "version": 5,
     "name": "Yeliseyup | Wfilmizle",
     "internalName": "Wfilmizle",
     "authors": [
@@ -2339,7 +2339,7 @@
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TRasyalog_yeni.cs3",
     "status": 1,
-    "version": 1,
+    "version": 52,
     "name": "Yeliseyup | TRasyalog",
     "internalName": "TRasyalog",
     "authors": [
@@ -2363,7 +2363,7 @@
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HintFilmIzle_yeni.cs3",
     "status": 1,
-    "version": 1,
+    "version": 50,
     "name": "Yeliseyup | HintFilmIzle",
     "internalName": "HintFilmIzle",
     "authors": [
@@ -2542,7 +2542,7 @@
   {
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TLC_yeni.cs3",
     "status": 1,
-    "version": 1,
+    "version": 2,
     "name": "Yeliseyup | TLC",
     "internalName": "TLC",
     "authors": [
@@ -2630,7 +2630,7 @@
   {
     "name": "Yeliseyup | HDFilmIzle",
     "internalName": "HDFilmIzle",
-    "version": 1,
+    "version": 4,
     "description": "HDFilmizle Ink ve Vip saglayicilari. | Telegram: t.me/root56k",
     "authors": [
       "Yeliseyup"
@@ -2653,7 +2653,7 @@
     "name": "Yeliseyup | RecTV",
     "internalName": "RecTV",
     "description": "RecTV - Canlı TV ve Sinema Platformu | Telegram: t.me/root56k",
-    "version": 1,
+    "version": 118,
     "tvTypes": [
       "Movie",
       "Live",
@@ -2676,7 +2676,7 @@
     "name": "Yeliseyup | InatBox",
     "internalName": "InatBox",
     "description": "İnat Box Canlı TV, Spor, Film ve Dizi İçerikleri | Telegram: t.me/root56k",
-    "version": 1,
+    "version": 30,
     "tvTypes": [
       "Live",
       "Movie",
@@ -2709,7 +2709,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 3,
     "internalName": "AnimeciX",
     "description": "Yeliseyup | AnimeciX | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AnimeciX_yeni.cs3",
@@ -2730,7 +2730,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 3,
     "internalName": "AniArsiv",
     "description": "Yeliseyup | AniArsiv | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AniArsiv_yeni.cs3",
@@ -2751,7 +2751,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 5,
     "internalName": "Anizium",
     "description": "Yeliseyup | Anizium | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Anizium_yeni.cs3",
@@ -2772,7 +2772,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 4,
     "internalName": "CanliYayinKanallari",
     "description": "Yeliseyup | CanliYayinKanallari | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CanliYayinKanallari_yeni.cs3",
@@ -2793,7 +2793,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 5,
     "internalName": "WebdramaTurkey2",
     "description": "Yeliseyup | WebdramaTurkey2 | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/WebdramaTurkey2_yeni.cs3",
@@ -2814,7 +2814,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 9,
     "internalName": "Anizm",
     "description": "Yeliseyup | Anizm | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Anizm_yeni.cs3",
@@ -2835,7 +2835,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "AsyaBox",
     "description": "Yeliseyup | AsyaBox | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AsyaBox_yeni.cs3",
@@ -2856,7 +2856,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 7,
     "internalName": "AsyaLog",
     "description": "Yeliseyup | AsyaLog | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AsyaLog_yeni.cs3",
@@ -2877,7 +2877,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 3,
     "internalName": "AsyaLuna",
     "description": "Yeliseyup | AsyaLuna | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AsyaLuna_yeni.cs3",
@@ -2898,7 +2898,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 4,
     "internalName": "BelgeselX",
     "description": "Yeliseyup | BelgeselX | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BelgeselX_yeni.cs3",
@@ -2919,7 +2919,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 3,
     "internalName": "BirAsyaDizi",
     "description": "Yeliseyup | BirAsyaDizi | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/BirAsyaDizi_yeni.cs3",
@@ -2940,7 +2940,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 7,
     "internalName": "Dizigecesi",
     "description": "Yeliseyup | Dizigecesi | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Dizigecesi_yeni.cs3",
@@ -2961,7 +2961,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 5,
     "internalName": "Animeler",
     "description": "Yeliseyup | Animeler | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Animeler_yeni.cs3",
@@ -2982,7 +2982,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 9,
     "internalName": "AsyaAnimeleri",
     "description": "Yeliseyup | AsyaAnimeleri | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AsyaAnimeleri_yeni.cs3",
@@ -3003,7 +3003,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "AsyaDizi",
     "description": "Yeliseyup | AsyaDizi | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AsyaDizi_yeni.cs3",
@@ -3024,7 +3024,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 4,
     "internalName": "AsyaWatch",
     "description": "Yeliseyup | AsyaWatch | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/AsyaWatch_yeni.cs3",
@@ -3045,7 +3045,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "Asyadizileriizle",
     "description": "Yeliseyup | Asyadizileriizle | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Asyadizileriizle_yeni.cs3",
@@ -3066,7 +3066,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 7,
     "internalName": "CizgiSite",
     "description": "Yeliseyup | CizgiSite | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/CizgiSite_yeni.cs3",
@@ -3087,7 +3087,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 9,
     "internalName": "Cizgimax",
     "description": "Yeliseyup | Cizgimax | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Cizgimax_yeni.cs3",
@@ -3129,7 +3129,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 3,
     "internalName": "DiziBoxTv",
     "description": "Yeliseyup | DiziBoxTv | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziBoxTv_yeni.cs3",
@@ -3150,7 +3150,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 6,
     "internalName": "DramaDizilerim",
     "description": "Yeliseyup | DramaDizilerim | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DramaDizilerim_yeni.cs3",
@@ -3171,7 +3171,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 3,
     "internalName": "HDFilmDiziIzle",
     "description": "Yeliseyup | HDFilmDiziIzle | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/HDFilmDiziIzle_yeni.cs3",
@@ -3192,7 +3192,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 7,
     "internalName": "MinikaCocuk",
     "description": "Yeliseyup | MinikaCocuk | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/MinikaCocuk_yeni.cs3",
@@ -3213,7 +3213,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 6,
     "internalName": "Onepacetr",
     "description": "Yeliseyup | Onepacetr | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Onepacetr_yeni.cs3",
@@ -3234,7 +3234,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 3,
     "internalName": "SonAnime",
     "description": "Yeliseyup | SonAnime | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SonAnime_yeni.cs3",
@@ -3276,7 +3276,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "DiziRella",
     "description": "Yeliseyup | DiziRella | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziRella_yeni.cs3",
@@ -3298,7 +3298,7 @@
       "Live",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 8,
     "internalName": "IzleAI",
     "description": "Yeliseyup | IzleAI | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/IzleAI_yeni.cs3",
@@ -3320,7 +3320,7 @@
       "Live",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "SporTV",
     "description": "Yeliseyup | SporTV | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/SporTV_yeni.cs3",
@@ -3342,7 +3342,7 @@
       "Live",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "XPrime",
     "description": "Yeliseyup | XPrime | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/XPrime_yeni.cs3",
@@ -3386,7 +3386,7 @@
       "Live",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 3,
     "internalName": "vavooSpor",
     "description": "Yeliseyup | vavooSpor | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/vavooSpor_yeni.cs3",
@@ -3408,7 +3408,7 @@
       "Live",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 43,
     "internalName": "DiziKorea",
     "description": "Yeliseyup | DiziKorea | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziKorea_yeni.cs3",
@@ -3430,7 +3430,7 @@
       "Live",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 121,
     "internalName": "DiziPalOriginal",
     "description": "Yeliseyup | DiziPalOriginal | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziPalOriginal_yeni.cs3",
@@ -3452,7 +3452,7 @@
       "Live",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 37,
     "internalName": "TurkAnime",
     "description": "Yeliseyup | TurkAnime | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/TurkAnime_yeni.cs3",
@@ -3474,7 +3474,7 @@
       "Live",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 6,
     "internalName": "Watch2Movies",
     "description": "Yeliseyup | Watch2Movies | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Watch2Movies_yeni.cs3",
@@ -3496,7 +3496,7 @@
       "Live",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 5,
     "internalName": "Sinewix",
     "description": "Yeliseyup | Sinewix | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/Sinewix_yeni.cs3",
@@ -3518,7 +3518,7 @@
       "Live",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "RareFilmm",
     "description": "Yeliseyup | RareFilmm | Telegram: t.me/root56k",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/RareFilmm_yeni.cs3",
