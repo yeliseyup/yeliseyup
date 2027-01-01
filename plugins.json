@@ -1,10 +1,10 @@
 [
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/atv.webp",
-    "fileHash": "sha256-08baa5029e8c649022283858dc35d74e7c937f6e281d7500b76a10a94f5bca38",
+    "fileHash": "sha256-c2bd251643da70fca23f4d7c5331eccb97d80366a569438058db97d2fb25a97a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 262393,
+    "fileSize": 261745,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -43,10 +43,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-6b6f07be6bd9d694967a85d7f653e2ab68ccac82551b0faffdb3d16efb2893e4",
+    "fileHash": "sha256-f7531398a165a43a6a59c27551583968183441d4f6dd113a314df1c3950ae59e",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 266358,
+    "fileSize": 265322,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -65,10 +65,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/animetr.webp",
-    "fileHash": "sha256-bb15803eba250b0862e929167b757d432d9705907766ed398f7e455e61548f27",
+    "fileHash": "sha256-c617219ab1ac8a9a612424e4e8737c052e1f57f481796a6030b3757b8ba88671",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 274064,
+    "fileSize": 273050,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -86,10 +86,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/animeler.webp",
-    "fileHash": "sha256-c277e7a2c11b2bf48de96d2400ef2fb7024cc139f172144c955621979f99c368",
+    "fileHash": "sha256-2a5f5044e8e6742f94cbfc4323e3836035d56491674b79c4885c09526974e8a8",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 262807,
+    "fileSize": 262187,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -107,10 +107,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/animexe.webp",
-    "fileHash": "sha256-1592ef48e40073342d52c1ab253acfcc6fd2956fcbd0277017b7639cff08688c",
+    "fileHash": "sha256-f67f36d2370a8121b64d798f34e4eb9c7abd717bfe91aa00e24c9da4c3b67377",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 269015,
+    "fileSize": 267909,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -128,10 +128,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/anizm.webp",
-    "fileHash": "sha256-bcb4488a68b15bdfe8b010e8343c0ae6368d957be9e24f5174166d9e07e995cf",
+    "fileHash": "sha256-5c0540d1c9197cbea0355b06c95a5b76c0b8e9bf8a1948a693642068f35ce7ec",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 272514,
+    "fileSize": 271616,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -149,10 +149,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-9dc6ab48adc234c3110ca8a2b76801468ff722d0fd56b9ae98ba18d7fe5db643",
+    "fileHash": "sha256-c4373c954616f53422d13f73cc97111ed254cc494a6870d51fc23711a444fcad",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 263891,
+    "fileSize": 263146,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -171,10 +171,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/asyaanimeleri.webp",
-    "fileHash": "sha256-69a14a2d962d89dfbf1ed420bf0752eff5815933831897339145c746c324743a",
+    "fileHash": "sha256-749ebdcbbfb496c567b5d77ab23eedf8faa3821b271db8a7f17c9e51a4470e62",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 274458,
+    "fileSize": 273579,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -192,10 +192,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/asyadizi.webp",
-    "fileHash": "sha256-7cbb7a128705a24a9fafd562c6d3ffa1a4a211b88d07fa0f454b2d7267d92972",
+    "fileHash": "sha256-eeef44626aef4c4abe1919cb2b8e12f7296a7dafa1edc4c3c551cb6af1d54480",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 274183,
+    "fileSize": 273468,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -234,10 +234,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/asyafilmizle.webp",
-    "fileHash": "sha256-bec910b6b7fce5d4fdee1eda53cb288da664de5ca9f7c376aa86b8cd37d6614f",
+    "fileHash": "sha256-231a823f8cadecdf237a7a82acb416d438806201842842a0bb3ce0572370c5c2",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 260733,
+    "fileSize": 259853,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -256,10 +256,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/asyamax.webp",
-    "fileHash": "sha256-cc229cf78e299ca55b314b37fc3f44d5bb075a5831c9e88436865aea354dd532",
+    "fileHash": "sha256-47aa3c99f14c16d02d741411f5adad09576a5d5fa3fae09308f5e96dc2730b38",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 266266,
+    "fileSize": 265423,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -277,10 +277,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/asyawatch.webp",
-    "fileHash": "sha256-c49887269eaefe874040b6755d492c57aad3f29bac60e020948dd9af4d944876",
+    "fileHash": "sha256-713158e8990cc8bdaee5691f8dac522ca35b66f728186d20fae8ad10cac8dab7",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 276438,
+    "fileSize": 275345,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -298,10 +298,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/asyadizileriizle.webp",
-    "fileHash": "sha256-6e482738d632ea73c36fe998aebe26f76bce6faedaca0f6604a10c2780b4a12a",
+    "fileHash": "sha256-a51db736365dde2113c6502e2f54b8447fd4117c921df6425d1e65b74d8bc10b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 278778,
+    "fileSize": 277489,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -341,10 +341,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/bicaps.webp",
-    "fileHash": "sha256-12f86f8d95a47a091a6649164f73ca66cdf286540474eaa3edfd42d0e81885b9",
+    "fileHash": "sha256-16e6b4fd3b2c23091d1fde1ef70a6d34425ebd3062437a9ff16a7cba8a4adce3",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 266685,
+    "fileSize": 265773,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -384,10 +384,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/birasyadizi.webp",
-    "fileHash": "sha256-dbc13d4c6d0b9e8f5fa9ec11f6687c210a8cce55062c133af4faf9e6436951e2",
+    "fileHash": "sha256-e5620e74126631cb49a846acd26e6ab6f1dfbfe7085511153f77ba61a59040ce",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 278391,
+    "fileSize": 277274,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -405,10 +405,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/buzfilmizle3.webp",
-    "fileHash": "sha256-296ded0cb159fcd19f7482957ebd986c97fed40efcb8be1a1146d45a446189b1",
+    "fileHash": "sha256-291c339aef28b8132dd30f7f815397d9e552a00b3950e1fe4605abffd2f15793",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 263456,
+    "fileSize": 262811,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -426,10 +426,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/canlidizi.webp",
-    "fileHash": "sha256-9d5230954d0dbfcaafbd8e0771399549873d69f7f1aa911d215712769fedd5d6",
+    "fileHash": "sha256-e16cdb047a236e7326522d23e1f2edcd9a4f71ecde705a7ec2cbf99667187a9d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 266861,
+    "fileSize": 266174,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -447,10 +447,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/canlitv.webp",
-    "fileHash": "sha256-f8625d17e9fe05fac7d3a4c86a84a689bddfca28028c2391d35a34015da0ca25",
+    "fileHash": "sha256-c002da96eb8cb7b45fafdcddb923454f888219a5cb9754a9ad1161a94ee1cd7f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 392852,
+    "fileSize": 391409,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -468,10 +468,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/cizgivedizi.webp",
-    "fileHash": "sha256-7b456ae3ffa378a23694c802bed50a6df1f851fb393be885ce0405777529499d",
+    "fileHash": "sha256-47b7cb9a46425d81ee676ceafed44716afe539833333c207cfe0dc9f16287cd5",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 285018,
+    "fileSize": 284106,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -511,10 +511,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/ddizibox.webp",
-    "fileHash": "sha256-7a7d97eede1295bfde19a887c14f8d31772ab6e13956d34e8831e0cde6aa3a90",
+    "fileHash": "sha256-2c6fb42c47ba42b08366b8f7dd7ac1c19178f53b444836c8aebe227baca69990",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 260270,
+    "fileSize": 259084,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -533,10 +533,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/ddizimag.webp",
-    "fileHash": "sha256-efea8b0e8ef6ff5ebfda49e824f4c7a61d7e4c2799f083f9012bf571a69f5627",
+    "fileHash": "sha256-a2f2cc051899b7108ac494b3666d14993d0dcf97536f439b32585a1248c5f910",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 260830,
+    "fileSize": 259746,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -554,10 +554,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dmax.webp",
-    "fileHash": "sha256-75860c6ac5f0b3b972a66fd13ca4ba74d9ce89b8e6a1e3821a38aef649f0a6b2",
+    "fileHash": "sha256-40a37dc2a77bdb4da0ce04b3c2665902969f19ae3445ce8dcfa6e94e159b067d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 267983,
+    "fileSize": 267086,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -577,10 +577,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/daoban.webp",
-    "fileHash": "sha256-c4508a6712fa1bc69482aefc082fbf916218e26e1f4c453bcb024c4e088e0a3b",
+    "fileHash": "sha256-d9ecd0d437b8705d0973ed246cceb88b4dd9b4aa3b6a10feb7a44e4ecdf0edde",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 268248,
+    "fileSize": 267234,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -599,10 +599,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/ddizi.webp",
-    "fileHash": "sha256-9bf15a6460370c6f96caba26bad8f4fed430893fbbcc801824361762ae4a87e6",
+    "fileHash": "sha256-d8742895cf77346f7c25c0a12365a6fdca4506a87e453797f93e34620635934c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 279757,
+    "fileSize": 278627,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -620,10 +620,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/diziabi.webp",
-    "fileHash": "sha256-b51aabe68b46681216c5e9ff9d6ac93213d4c818f7dc9611b6e4b2a5dacf314b",
+    "fileHash": "sha256-5fa156719207191b3750541a9d6b01c62f4c1fdcc55bd39604f5fd7aa3196926",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 272130,
+    "fileSize": 271240,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -641,10 +641,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-f823be4629aaaf54c9357f807eebb2b61a1247e52f655c310b446e560d5a1e6c",
+    "fileHash": "sha256-ca67a4ba29ce8d70cfaf5c154e246b234c1089e824102a483928795a0b16c5ea",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 277184,
+    "fileSize": 276128,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -662,10 +662,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizibal.webp",
-    "fileHash": "sha256-c1b9f189e147177d18a7804dd529d8df79eac12cee97e471406191dfe9186b6c",
+    "fileHash": "sha256-f64aceda7c1890055a6abef1dcb777bccf0b8b9014ef0a9ef6f59b6b694077eb",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 266998,
+    "fileSize": 266147,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -684,10 +684,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizibol.webp",
-    "fileHash": "sha256-96c4ebc6c178d82ab1b5784f53b9689b5797ad17d1273e12b4ba69e366a472fa",
+    "fileHash": "sha256-3963f203f81bec8a6ff90b30334203df1b9cd56ba4b658e0e7cf81692cf3a89f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 268024,
+    "fileSize": 267107,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -706,10 +706,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizican.webp",
-    "fileHash": "sha256-2d22075c8b6fc60ae599db14ed67ae2fef831932e9cbd74af42c08690aae837c",
+    "fileHash": "sha256-c87ea45792fdace3f4050e0c51270c5967b67116b3f004762023f4f20ec81028",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 285955,
+    "fileSize": 285141,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -727,10 +727,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizicehennemi.webp",
-    "fileHash": "sha256-2d89ed915c8e48067fdffd7354ab69826c2d2c0cbbcbc32969dc1b84ab56ec7c",
+    "fileHash": "sha256-45bacf570ba331998911dc8b5c54042581141be5369cc66f37f4b2225dfb20ee",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 272128,
+    "fileSize": 271357,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -750,10 +750,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizidad.webp",
-    "fileHash": "sha256-d5cfb4efb6b37a5e171f4abe0d5b7a11c94f207095e95159385c1d541deba420",
+    "fileHash": "sha256-54a92a29ba742391e6714fc35e014b03129eeda9cd640663cff6a2022a7cf274",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 262543,
+    "fileSize": 261832,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -771,10 +771,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizifilmizle.webp",
-    "fileHash": "sha256-a24c04ab596f399d98173eaae83ad9ec8ced83cb66f2ebefbb0a195135e3f987",
+    "fileHash": "sha256-ca181ed46d426d2c199e235675fbc09e5cb600fc1fec93dd364deb650bdbeb2d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 273583,
+    "fileSize": 272640,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -793,10 +793,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizifilmnow.webp",
-    "fileHash": "sha256-5cf1c017abb28ff44a33ce6470d14bbd00e1dc75c6f65320bdbd5618bec4a175",
+    "fileHash": "sha256-3958c4378741f35e9a468f8555e1c67ac22fd85f7e2db0448426977bdef91d8a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 266006,
+    "fileSize": 265055,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -815,10 +815,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizimom.webp",
-    "fileHash": "sha256-f18a4a0eb25cf0cf33cca3a83dc1ee370bfae0ae26e9985cb9f80272b0fd49cb",
+    "fileHash": "sha256-6dfc93dea37b2016b6a61bdecfd1ba6f5af2acd1d35f1c0fd1f0af1d4f8138e9",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 264142,
+    "fileSize": 263421,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -836,10 +836,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizipal.webp",
-    "fileHash": "sha256-5058ab326e1c60265ff12d636f43fc95a5c90ef638661fe2326ebdd24ad8fcb0",
+    "fileHash": "sha256-cb81ed6069f9989daea4376a69848f0173a1da846518e5dfa80f25a9d6ab914f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 288573,
+    "fileSize": 287868,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -880,10 +880,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizipod.webp",
-    "fileHash": "sha256-d8a5d16aab6118fd634a5dc584d6ddf87dfd5eedb097f3be26a5c1eca2075001",
+    "fileHash": "sha256-669bcf91543da374769d39a1ffde8e61188e6de8208d0be37d981abb72a8da44",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 278124,
+    "fileSize": 277046,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -902,10 +902,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/diziroll.webp",
-    "fileHash": "sha256-48763c94be3344b35e8adafab3ee86a966137beb2584aa8d4c19869c8769539b",
+    "fileHash": "sha256-cefe45c343cbf371de37d92ea2de8e9c283d6e6ba41d2e9260a47c7785315a71",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 269517,
+    "fileSize": 268709,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -923,10 +923,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizisol.webp",
-    "fileHash": "sha256-627cff49ac21d671783757b3d28cae586d8b9e0f751b79e4382ab042a86314f4",
+    "fileHash": "sha256-f5ea3d03bb20bb1018b0bb7a8ec9f61639d227156dacd8ec2ddd8b0abcfa8f7a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 269601,
+    "fileSize": 268624,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -945,10 +945,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/diziwatch.webp",
-    "fileHash": "sha256-68bf3da30959d46e29aea8d023feb0aa367bf0c80f5edbaa34c443f6e31f0c7d",
+    "fileHash": "sha256-4b28f89b7696cc3ecbac5887548affc17b12072812c29eaec5b32c4244c96573",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 267579,
+    "fileSize": 266665,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -966,10 +966,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/diziyou.webp",
-    "fileHash": "sha256-628c64a316523b2cc54938400ff1e2814e909296e1eadf5596e93091f995031b",
+    "fileHash": "sha256-9489c3c993941532785eaf3958ee5620bad4aac6d4a3b92b5f988202fa59d1a4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 261150,
+    "fileSize": 260099,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1008,10 +1008,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizibaba.webp",
-    "fileHash": "sha256-8e9c355e305b9bfbccd98cc30dcc85f4e9dd51ac907bcbb4b879034e534f62c1",
+    "fileHash": "sha256-64155e73a091f7fabdd638f45fab18b8d466de4e68f10d5e3db59a2f0256f19a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 256463,
+    "fileSize": 255290,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1050,10 +1050,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/diziboxizle.webp",
-    "fileHash": "sha256-431a52b387b754d3efbfac8122b3f932b5c6fb778e4adba1d8eaa8c21b83944a",
+    "fileHash": "sha256-2d60b3de7847daff17692513441111f2e09d04a26bf33ff3b7c6b5b961ec887f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 262861,
+    "fileSize": 262180,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1071,10 +1071,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizifon.webp",
-    "fileHash": "sha256-0231f10970d5d84302537112db89c649f455bfacbc5b7f203fbdeb79cd4f8d20",
+    "fileHash": "sha256-96b42f9da234b2ab602cff9f861aba31dceac4055c20f0be130830e68886be7e",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 281470,
+    "fileSize": 279919,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1092,10 +1092,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizigom.webp",
-    "fileHash": "sha256-d234d835c1a0920d7ac910e27cb253a7b6393e2ec54e1b264a550808aef82c0e",
+    "fileHash": "sha256-f113fdf80f18d5fe2aa70cdd1639b090418e0c17ef3da5227a7e2286c5fd8547",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 268513,
+    "fileSize": 267669,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1114,10 +1114,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/diziizle.webp",
-    "fileHash": "sha256-88d6d4cf0f7a4aa10e5466e8c4827c79f358d32056021a09479bc3447109139a",
+    "fileHash": "sha256-e9f24b4226508da4b54f4eefc533b0e9e875c3d94778440cbfdb011527ef94af",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 261249,
+    "fileSize": 260107,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1135,10 +1135,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizikorea3.webp",
-    "fileHash": "sha256-1f6fbcd71efa760bcaf34c5a292958dbcc0501c685cc109ae63048c396d3871d",
+    "fileHash": "sha256-b99a74d37d89774835ea1153eba90d79777bdf48f00745d93c7cff46b37e859f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 270422,
+    "fileSize": 269425,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1156,10 +1156,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizilab.webp",
-    "fileHash": "sha256-78795bb07db9534c4f08ed6c7838865e0854bbd661ceb07203db99c7e4b617ac",
+    "fileHash": "sha256-e574087935acf81518b1e5270ffbf886fc6321feab147c5175d784a191b8b101",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 261970,
+    "fileSize": 261251,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1177,10 +1177,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizilla.webp",
-    "fileHash": "sha256-eeb66223684b27265f75b7b614be426e4d0017fd9cc5307828dd7cc20522a2ab",
+    "fileHash": "sha256-99bf43d0935e26ff027fb633469187bef337925df072bf25a9d43b8bdce35eb0",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 276897,
+    "fileSize": 276051,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1198,10 +1198,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizimanya.webp",
-    "fileHash": "sha256-9642e586bba271799cba4b61fd35453337dee876ccf8a6fe6da5f93356bf70a7",
+    "fileHash": "sha256-b48e39c27cada96398b6ae2b0651032b316fbfcbdab530afa38bfcc941501be7",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 264457,
+    "fileSize": 263773,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1219,10 +1219,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizirella.webp",
-    "fileHash": "sha256-4fb32cf74f4c730f6093f3051e3a69d10269a148fee85f339c8b4a88ad9d094e",
+    "fileHash": "sha256-16a27dc639d77fb4a3ee8f93f3af5d5c28fb57d22defb94a5738a90600198b8d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 271855,
+    "fileSize": 270960,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1240,10 +1240,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizist.webp",
-    "fileHash": "sha256-163efac80591c3c3b15a25149f705d93443356bf73a3a044cc42fa5a19fa4e35",
+    "fileHash": "sha256-e57b59aff51cc338e9846cd98ef1d80fa6d6260ee2a7a948b63361e285eba911",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 279354,
+    "fileSize": 278270,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1261,10 +1261,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dramadizilerim.webp",
-    "fileHash": "sha256-387792c429b2c39ebcf5af380fa38d87f271911b395288156a9f135c0cd56bcd",
+    "fileHash": "sha256-a26d89624d519c53feb7ac97918681768b4fa7247c808e8fa8bf61aac4931fe4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 267865,
+    "fileSize": 266991,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1282,10 +1282,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dramadunyam.webp",
-    "fileHash": "sha256-e5709e2f0372213f08a69230877a272eab42178ef21ab7db3fc50494195542c0",
+    "fileHash": "sha256-d08c6295740309dd8fb1fd18da010f565bd69e94c8ff4ee7964aa8cb2e47ae6a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 256417,
+    "fileSize": 255277,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1304,10 +1304,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dramavakti.webp",
-    "fileHash": "sha256-6162d83874bf027e5e4882ed85913a82cfd1161f87ea9ecd4a97497f930287d7",
+    "fileHash": "sha256-f701f42d78e13b18bc9553bd5238f1f41b420979ed73843e8167de001464da2e",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 257476,
+    "fileSize": 256142,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1369,10 +1369,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmburada.webp",
-    "fileHash": "sha256-887ef97c71116ff03d8c943d1285f3d058d765d27f606cb4a0a51e0c7aa6c6db",
+    "fileHash": "sha256-378fdf1080e4e4bc17a89372ddaf76588f46ade2edc84b9cc57016dc49370f10",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 265548,
+    "fileSize": 264725,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1391,10 +1391,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmdozu.webp",
-    "fileHash": "sha256-afcab50ce53ce39bfc6b7225d2b2d41f0011f289da329de9807869a5b19e2136",
+    "fileHash": "sha256-03442dd040c116b960d1d9d61fce5ef256b25f89ecbae9961c44cc6027518c4f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 255326,
+    "fileSize": 254185,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1412,10 +1412,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmekseni.webp",
-    "fileHash": "sha256-56e5978601cc028a8affb9225073e6ed7c44b87081ce96e55abbba79c697abc8",
+    "fileHash": "sha256-010478afa9575763a655b72667acfb257039475ed12582d18b37ef1d96569446",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 271368,
+    "fileSize": 270629,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1454,10 +1454,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-ca2a59e150cf487e8e9d8f90951e77ed6d29cf459deacfbcd3f18c61a0da4cee",
+    "fileHash": "sha256-d8f11f5179cafb8c1d83acdd688da07c810b3a066506d839920b5dd57fe3074f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 260935,
+    "fileSize": 259678,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1496,10 +1496,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmmakinesi.webp",
-    "fileHash": "sha256-a5f6e78258e7d41e7ccd8bc70eef6f932dce244e2bdbbf4094e55a70b2c41686",
+    "fileHash": "sha256-bc02279736f3ba3fc2ac1010ad905f9d14676f0151be476b0f236608ad80f49a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 311784,
+    "fileSize": 310768,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1518,10 +1518,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmmakinesi2.webp",
-    "fileHash": "sha256-338bef681557ac1cffc2ce7bd35eaf00529c561622edfebd1964f7823d8e24ad",
+    "fileHash": "sha256-9d7888c0d0cb306b9f52bdd38e7f0cb58304253144b6c2b476449d54a800d1d6",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 262982,
+    "fileSize": 262311,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1561,10 +1561,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmania.webp",
-    "fileHash": "sha256-346ec61019da4f09d0b1a5a62ecdb090514f26656326908847fae1c852d1354d",
+    "fileHash": "sha256-4523f07ce93570bf6e063eaf979b27ac72307a4fc99dd8349501e055d2761fdf",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 282702,
+    "fileSize": 281386,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1605,10 +1605,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmgecesi.webp",
-    "fileHash": "sha256-f03f8be912004b237a874178b20890fac986b3dc987ae70dd6e411338f37f420",
+    "fileHash": "sha256-06ed46722e0b59cdcc81e8b2c5127b0e776d30bc2af5a0971686c27628e5fcff",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 262562,
+    "fileSize": 261743,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1627,10 +1627,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmifullizle.webp",
-    "fileHash": "sha256-37ee0a4f963b6adcbd0ddde4d40b8edcbf4954052d2b4783650ed7c5514e78ea",
+    "fileHash": "sha256-860ad447d7b42a2c7298299ebaab8bd5d0b08304e746821b1fed7609fad182cf",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 261882,
+    "fileSize": 260970,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1648,10 +1648,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-5a90ad4bfa6eecd526ea5e6340e2336119c3cf7f21777b41cb99a546b57ea52c",
+    "fileHash": "sha256-c5d9b032524469f75353bfe41a605172a81462f5485f499a8d0c6d2abc01f292",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 261237,
+    "fileSize": 260508,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1669,10 +1669,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-51b267d16dc7cade16e5e18b64be7fb519758e14c44b7727c90a559466bca914",
+    "fileHash": "sha256-5b74453cca5de6554604adc2642d57f07b57f8cc549bf4a733543d0b8a446760",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 294098,
+    "fileSize": 293227,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1692,10 +1692,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmizlehell.webp",
-    "fileHash": "sha256-c29559e037086ec7e91c170ae1b74734b20556b229491ebd592985c888f05198",
+    "fileHash": "sha256-e440d56c23bf4dfd22d7f17d9a347ea1cc3d0e78625aebc7eb184786a7337bd6",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 258887,
+    "fileSize": 257438,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1713,10 +1713,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-5bf9d4f50b25e1c806f8656556120a7748959dee0f6d6e32005b5015ba90102f",
+    "fileHash": "sha256-e64aaa20d3a499ed8a7c1ba9e8cd356529c3d2cef337c22bec8aa82a87db62ae",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 257441,
+    "fileSize": 256150,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1734,10 +1734,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-b73d87dccea0dd22bf14ced69272f5675ad6e5bfcf459f0252597d90edc15609",
+    "fileHash": "sha256-27b6547dfc3e47d1cb67d778096ef8cd46b7ce5123a7c8f087b4fe0562151b3a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 270636,
+    "fileSize": 269803,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1756,10 +1756,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmizyon.webp",
-    "fileHash": "sha256-799e997306ee010d03d72d0e15510d02ce638ea66578bdc7d0036ca110993774",
+    "fileHash": "sha256-2fa54fab4ca731cd4e169d901dd849888dc330a7fc51187ddd03935271811bcf",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 263399,
+    "fileSize": 262730,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1800,10 +1800,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-bc3833ee9167f1ff0022079a54c2c9e1fe159298618d3ef9cc8483c76b31e8c0",
+    "fileHash": "sha256-cb6362cc894fc1b8ce464868c145958b272c34a82d9b386de7e8e63665061265",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 259676,
+    "fileSize": 258368,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1821,10 +1821,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/fullhddiziizle.webp",
-    "fileHash": "sha256-5fd23693206bb49b51215255affe617b913ff0312259430f2e748bf3b1cde4f9",
+    "fileHash": "sha256-56baf7c891607c5e5bb4b1e6a4087346692b6b6d7b31bb93d02073fcda69572f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 266414,
+    "fileSize": 265388,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1842,10 +1842,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/fullhdfilm.webp",
-    "fileHash": "sha256-b41528ed41a8ec0cc7d0b51beadbd5d11971973b308383aa71f56e08aa75a1d6",
+    "fileHash": "sha256-ab08ee35397d20d64a88fe3bb9e2259864976dbde16ad34f586d2fe172f98ecf",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 271632,
+    "fileSize": 270810,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1863,10 +1863,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/fullhdfilmorg.webp",
-    "fileHash": "sha256-76f55ad8f12c73a4ee3481e39fc5d232af76339ca4dce96795a1b01f0165bdbf",
+    "fileHash": "sha256-a96a773e9af8f7b905139d3b84ebc57ad5fb080e7ffa805bfd039588259e3c58",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 272623,
+    "fileSize": 271602,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1884,10 +1884,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/fullhdfilmizlesene.webp",
-    "fileHash": "sha256-3ae2e80bcd2209f9fcc7b23a21b9d397b1b6ef319f882c76983f7ec8e8618f0d",
+    "fileHash": "sha256-1742baf93f1908ab6175535a9bedc47c68e2a8c58a197c489677f3879b1d2ac1",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 261872,
+    "fileSize": 260867,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1905,10 +1905,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-acb682e3b3fb1d84753045163648d46543fea3ae753352472749141e1cacb097",
+    "fileHash": "sha256-c1334be759cba8511880f4d0a45239c37389bc7a952e94e56800b56ca95199b7",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 263351,
+    "fileSize": 262582,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1927,10 +1927,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/hdfilmcehennemi.webp",
-    "fileHash": "sha256-504e639a4327f07259de7b2bc50d5a0ebf78bbca33fddaec5b96fd22be37c60a",
+    "fileHash": "sha256-280536a3a8f5679975529c2a07dd11cf3687f0d53f9e86da380f99cafad4dcc5",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 343516,
+    "fileSize": 342356,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1949,10 +1949,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/hdfilmcehennemi2.webp",
-    "fileHash": "sha256-da232c4e26607e30f1f5337c03525fb540500f375bab2ac1f87550647d4419f2",
+    "fileHash": "sha256-61cf1c8d539c8cafd3ed68c0eb2e4f00f0357e7db688cd37bedf0643175088ae",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 286015,
+    "fileSize": 285116,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1971,10 +1971,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/hdfilmdelisi.webp",
-    "fileHash": "sha256-a015ed63a24f099333f0bf0937b47a6c4857684d0415b57945dd743681ebaf1d",
+    "fileHash": "sha256-35857cb673417fa25e814a8348928841547eb7508c83eec464ed93fb8b2bf9bc",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 269468,
+    "fileSize": 268738,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1993,10 +1993,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/hdfilmdiziizle.webp",
-    "fileHash": "sha256-7e8ca410427d357db3a6cfa86c3610169984f14f88a90d47b089d469105187b7",
+    "fileHash": "sha256-34b8c830fb9a5f6eeb220c48b79a9a0a046035fb8925b7af0177c4d838b3d025",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 286322,
+    "fileSize": 285603,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2015,10 +2015,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-dcaefb069cc508421973a7225e39770c1f3b689860160f0e168706ee3cb03c3d",
+    "fileHash": "sha256-36139feb34c80a7b04ad3417dec400cbe31c0345fce7b4c6f7f1c82b2bb821a0",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 273936,
+    "fileSize": 273000,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2036,10 +2036,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/hdfilmizlebest.webp",
-    "fileHash": "sha256-25470db95f8bccbeecafda6f513a46c6f89ba38369c4e094c9d7114f6917ef8c",
+    "fileHash": "sha256-aa5d2df781906c5b4aeba6c6dacff32d502a61f01a334e620d6b4a1a7c662b88",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 270167,
+    "fileSize": 269284,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2058,10 +2058,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-ff20fef7839e1c3885fa3889a587848ac46449e90851060239a60b047dcae349",
+    "fileHash": "sha256-20056d525d342406178aacf613418fef6130235c11ad340000afcfe5266b2825",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 276243,
+    "fileSize": 275366,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2102,10 +2102,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/izlefilm.webp",
-    "fileHash": "sha256-2ce5583dbdc977a0867d1c18077755ac655d39088aff41e4364c7c490c90d220",
+    "fileHash": "sha256-af2c46d658e3bba1805beb8c30ba04c67093d124a0f5c8183b62a17c140043d5",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 254707,
+    "fileSize": 253668,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2123,10 +2123,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/jetfilmizle.webp",
-    "fileHash": "sha256-45443dd19440549690f8e96fa9e420d68557b89d2a66ba23bb4faf24f817d942",
+    "fileHash": "sha256-df732a8958d9d1393880a21d3b2b389d3c26802f88c6e36455f6fe8a9007489a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 289779,
+    "fileSize": 289046,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2144,10 +2144,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/koreanturk.webp",
-    "fileHash": "sha256-60c3a41d5c7d3fb6a9d4dbddc114f0998bdd65e876c4514a7ae038fb548d2830",
+    "fileHash": "sha256-43c35b7c481f11fc7d60e713194dcea03d12a8203dee3de8a782b3bea5838f99",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 264382,
+    "fileSize": 263748,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2186,10 +2186,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/kralfilmizle.webp",
-    "fileHash": "sha256-6d2c06ea2bbc5b1825d12589a96120aac857d0d619d8eab41440e9331898338f",
+    "fileHash": "sha256-a0a1079d811253e0536101ee4b6c8c01fb23a012604fc295018a8a4ca6dd899b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 261089,
+    "fileSize": 260091,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2229,10 +2229,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/liderfilm.webp",
-    "fileHash": "sha256-cbbb8ff9acde9763a62119083317aa73652a1af6fa4fed9996e05460a5dc87d5",
+    "fileHash": "sha256-f184cc6d789fc281e2b6301eb7ff091c349c1d00b5bb1e277cfc2a01cd583e89",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 275539,
+    "fileSize": 274717,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2251,10 +2251,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/lovefilm.webp",
-    "fileHash": "sha256-965c2e58799401adf84843821a7ce8a7fc7381cdf1e4e2186f35fa6f27400dee",
+    "fileHash": "sha256-dbc6d1d8e721022e92916309726b64ddd1496b6a81ccc804a2945ca8ca02202c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 269068,
+    "fileSize": 268142,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2294,10 +2294,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/minikacocuk.webp",
-    "fileHash": "sha256-a0428a63c96dfe23b6ae062819f13c6b41eb4ffc2eb4ca3bcce5173373ee086b",
+    "fileHash": "sha256-2b9ca6d5af01d682837bc69f8f0524a90fc3292a68c9f6286dca4f61b8c8dffd",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 258152,
+    "fileSize": 256759,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2315,10 +2315,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/minikago.webp",
-    "fileHash": "sha256-dc9e135e0ab9faa9ae2618d220a93a272c4e753de7b884d2366f0dce831e9e4d",
+    "fileHash": "sha256-1cab04d520b7c2dd95e1981d8df35df45ed731c1eebbc669f002b094734fdc7f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 256419,
+    "fileSize": 255190,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2337,10 +2337,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/netfilmizle.webp",
-    "fileHash": "sha256-89793f3a6514a1aa2a3346f4ebcbc9f4bd5cb4092b1b8f734f8254f1cc9c5c13",
+    "fileHash": "sha256-1bba745dfcb445147512862526298905204296da2937f98facf21416b9be58ac",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 269841,
+    "fileSize": 268910,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2380,10 +2380,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/onlinedizi.webp",
-    "fileHash": "sha256-6dca50926e87634d527f660b313ab359a716ef750e70751e5acf9caa778efeb4",
+    "fileHash": "sha256-dc7280bd79d7074460fd86d09eee24ac79f6dfd294954b43174d760b823558ee",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 266169,
+    "fileSize": 265340,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2401,10 +2401,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/onlinefilmizle.webp",
-    "fileHash": "sha256-e26cd8bf9deb644f30246a59d1cfc4cf2a1e7e61904872bfadfd1a75276946e1",
+    "fileHash": "sha256-fce39d470df8d71ab03cdfeff6e28aafcb640d4b0402f36dd70c6c9230f1234c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 252905,
+    "fileSize": 252008,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2422,10 +2422,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/openanime.webp",
-    "fileHash": "sha256-2d60f2f0b86a7a658e02034d03bf0a4461c6090f73db0bf08c1d90fbac3de037",
+    "fileHash": "sha256-99cf4ac54e100bead3765471ae6df5349198f924dcab6053430b478d6bd69f88",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 269610,
+    "fileSize": 268616,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2486,10 +2486,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/roketdizi.webp",
-    "fileHash": "sha256-15dc7e414e3cd46f1ebdd8f1d80c2046fbca9e3361ae12f50cf6bd8ef50cb1b6",
+    "fileHash": "sha256-bd3585e127aa308fb93738224105438829148fe0db4422843c8b9eec63a9021b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 272217,
+    "fileSize": 271282,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2508,10 +2508,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-7c69e56e45c79b7e9425629e5378174204e393f71a6da8b78bfb2040b2a30307",
+    "fileHash": "sha256-bbb7860cea83e41b87d66a8896e7f102bbe876535da44c73b0c65f618084beff",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 264566,
+    "fileSize": 263795,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2530,10 +2530,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/seicode.webp",
-    "fileHash": "sha256-6d194ee0d2101de4a846195c0560ba3ab2ca23829f6e05c5cba8dbcf01a1fe12",
+    "fileHash": "sha256-90d078b1531dc74f5c37b809e4442f34dbc61b3ff5a1f1d212ecfc74d81ec34a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 263007,
+    "fileSize": 262394,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2551,10 +2551,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/selcukflix.webp",
-    "fileHash": "sha256-5e3fb3721eeac5e7134ea4fc6811e54f5c97d80ac78e791189e63cfcd82d713a",
+    "fileHash": "sha256-860b2ab294ba9586b33a94500b1ff41cd549351bad6dab1d56406ce586ba16d6",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 279985,
+    "fileSize": 278827,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2573,10 +2573,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/setfilmizle.webp",
-    "fileHash": "sha256-5d73db9afb4b1375d8dc259d71d0d9b763b4d82979ee543bd1a28a4abb4c3fb0",
+    "fileHash": "sha256-027e39c67ca73676cd7b55e6a0860cf71e54000a8a7a430e689a3d0291aacb43",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 264828,
+    "fileSize": 263987,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2616,10 +2616,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/shortizle.webp",
-    "fileHash": "sha256-792637d3daa029aabc667de05143316daeca97fa4cd61ff89d4ab68cf60f10da",
+    "fileHash": "sha256-cd69fcdeae7510f39378c617bbb7f89999a10da144062317c5d62a851794cfb7",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 258933,
+    "fileSize": 257745,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2638,10 +2638,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/sinemaizle.webp",
-    "fileHash": "sha256-e79b0a3bf9974bc5342d4e53c47eae57b3b47acda3406c1cb843f306c6422f54",
+    "fileHash": "sha256-c1f987c80fc04a7ff03c22e9b7dbc60c9b942547f703a9378fe1601979aa69b8",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 268389,
+    "fileSize": 267482,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2660,10 +2660,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/sinemakolik.webp",
-    "fileHash": "sha256-d8472cccfa3b1e1f54a07195b3b7c308fdc5cf09199f84db9686182670a43a6e",
+    "fileHash": "sha256-2c71baf559135411df17b9c62132794435d39914e885cefd5dbfd6d75309325d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 258719,
+    "fileSize": 257495,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2681,10 +2681,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/sinemetrik.webp",
-    "fileHash": "sha256-a27bbb24b454ca358f7a0e50611db3da00a5319e1915a6971ac8cdebb8ebcc9c",
+    "fileHash": "sha256-0c5e424047345cc77b0e19ec131b9e7d32db51e0fe07c661ca00e1ca5a34735a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 277930,
+    "fileSize": 276967,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2703,10 +2703,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/sinezy.webp",
-    "fileHash": "sha256-41bfe371e74bc3e59ddbb50e40bff0bacad0d3cf28402e994cf78ece3ee4ac21",
+    "fileHash": "sha256-8cd1373f2c6202e4cb26bb620e2022582ddfa3cbef3a0a391ff6e046dae0579b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 261715,
+    "fileSize": 260935,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2724,10 +2724,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-e04eb3deefb668c50207e5d0f75036f3533c6956383ba133d436c3be52905dea",
+    "fileHash": "sha256-fe00c544deffb4779949d8dc6babcab1825068853f5eeb6a1769b4f5e7cb2681",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 260251,
+    "fileSize": 258986,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2746,10 +2746,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/tlctr.webp",
-    "fileHash": "sha256-1d6bbec8834a172af8d0c4ffdde6ae6f441e5d6dd060a24a2c22d4f2284d6239",
+    "fileHash": "sha256-987a81a5dffa60aa4cbacdff772cd2f5c2f2e96d47cdb246184d76ec210276d5",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 268068,
+    "fileSize": 267219,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2790,10 +2790,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/trdiziizle.webp",
-    "fileHash": "sha256-d9ea552de2e1e9541de719870c507a54be77f98df6af2c2c1470d1a2581e1c29",
+    "fileHash": "sha256-920430d910034f586aff6e18aae0ecd1ba5b1b4d93aba3e015136962e443bfdb",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 268509,
+    "fileSize": 267427,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2811,10 +2811,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/turkanimetv.webp",
-    "fileHash": "sha256-ebbff72c4e892433cfbd7795b35ab4ea8d251255498df66e8d4258a4741944bd",
+    "fileHash": "sha256-8aece37a987c19c0275993fa66e8c8d9053d9b1dd6812a173d3055e92e9e5ef3",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 265657,
+    "fileSize": 264729,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2877,10 +2877,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/turkcedizi.webp",
-    "fileHash": "sha256-a4ac5fd76d55f8285909e7384be52055017dabab78d163d20682e5dfcc022175",
+    "fileHash": "sha256-84f85c3a56b045f1406cd5dd85a513f6405f637b5c44fd7d38728f0772a8521e",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 274480,
+    "fileSize": 273774,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2920,10 +2920,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/tvdiziler.webp",
-    "fileHash": "sha256-fb299d7c15c1a2b07306c9d96f830277e5f2e18d99b41c42d68abfd945294b40",
+    "fileHash": "sha256-0973f24452fdb053b818df98e7cb41371d043c695782e6cc6c39dec2a3b5ed42",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 263691,
+    "fileSize": 263096,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2941,10 +2941,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/ultrafilmizle.webp",
-    "fileHash": "sha256-2c88f9ec697601d888d15daa6595a91c4e197f264880ca747772f95981f08443",
+    "fileHash": "sha256-da72bcab1124218180696c77b6f00ade9e215c3b6a35baf63595bd6665826a2c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 262178,
+    "fileSize": 261441,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2962,10 +2962,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-334a69a5cbdf89c6c7707a3c4dba82b3945639be32058abeeee0af193a7c0eb0",
+    "fileHash": "sha256-57311499b911b1088b59cbe7f7c72b87916de945d746af50219a04cbd1442bc6",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 263583,
+    "fileSize": 262993,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2983,10 +2983,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/webfilmizle.webp",
-    "fileHash": "sha256-d24522e6048611e53bd68d8905747f0f89ab983d3c8f11b4ab8a8cae1471304c",
+    "fileHash": "sha256-5175f6ccaf4681d4eb3d4492b43eb32a7ab9ef4897dbd9c6ae0280d102af4c89",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 261435,
+    "fileSize": 260350,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3004,10 +3004,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/webdramaturkey2.webp",
-    "fileHash": "sha256-3dbc604dfbb625ae2b69e0808b64576ec6b24df5620c73d35a4a48defaa82865",
+    "fileHash": "sha256-9b2370330df68ad9a0256f652c9e9d97663a2a4290d66bd5da0dc900a0c849a7",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 279804,
+    "fileSize": 278520,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3026,10 +3026,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/weboo.webp",
-    "fileHash": "sha256-2c0006933e4d4ebd285190e95772a314f04fa22ed1f0f4a94f58ccbb105db803",
+    "fileHash": "sha256-eeb18a6128c0c0aebefd809cee4e3e77a294aeb8caac749f305c00be3ba59212",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 267488,
+    "fileSize": 266656,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3048,10 +3048,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/webteizle.webp",
-    "fileHash": "sha256-ac7046384f25407e3fdd940390ad41ef11229428de91b2b818869a6527f05162",
+    "fileHash": "sha256-524e429749c4f4505f3c71a9aaa1f4a3b7bf72d4764b673075ee80c2bda6f069",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 266056,
+    "fileSize": 265162,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3091,10 +3091,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/yenikaynak.webp",
-    "fileHash": "sha256-d9b9661a8cb2adbabd24c399273f0a7f8c96d362230056b430badd87b7b09f42",
+    "fileHash": "sha256-9e779b1974dfd9a6914e2a848bd7ea2ea28d04a0c0b65c4b841a79d688e1cbf1",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 261354,
+    "fileSize": 260474,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3113,10 +3113,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/yerlidiziler.webp",
-    "fileHash": "sha256-bdeaf9234e0c83bee0f2b0e98089fa517dce22130d272bd79fd240c67a9415d7",
+    "fileHash": "sha256-7c6a6ce597b91bbc9d554bbd9bf818777d7fb5919b00e10ae529d80381909b9a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 268174,
+    "fileSize": 267195,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3156,10 +3156,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/zipfilmizle.webp",
-    "fileHash": "sha256-886d545f2f3ee3c946797757ec9a582ed4bce60270e7b42b233886064b0bb4ca",
+    "fileHash": "sha256-8a8fe72eb39a75d91835c49e346d75ad0d1a631f927b8673ad7a032aae295525",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 263352,
+    "fileSize": 262653,
     "status": 1,
     "language": "tr",
     "authors": [
