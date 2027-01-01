@@ -26,7 +26,6 @@ SMALI = os.path.join(SMALI_DIR, "smali.jar")
 
 
 def _dex_already_patched(cs3_path):
-    """Hizli kontrol: dex icinde Yeliseyup oneki var mi?"""
     try:
         with zipfile.ZipFile(cs3_path) as z:
             if "classes.dex" not in z.namelist():
@@ -37,7 +36,6 @@ def _dex_already_patched(cs3_path):
 
 
 def _patch_cs3_manifest(cs3_path, prefix=PREFIX):
-    """manifest.json name alanina onek ekler."""
     tmpdir = tempfile.mkdtemp()
     new_path = cs3_path + ".tmp"
     changed = False
@@ -70,7 +68,6 @@ def _patch_cs3_manifest(cs3_path, prefix=PREFIX):
 
 
 def _patch_cs3_dex(cs3_path, prefix=PREFIX):
-    """classes.dex icindeki name string'ine smali ile onek ekler."""
     if not os.path.exists(BAKSMALI) or not os.path.exists(SMALI):
         print("  UYARI: smali/baksmali yok, dex yamalanamadi")
         return False
@@ -140,6 +137,7 @@ def _patch_cs3_dex(cs3_path, prefix=PREFIX):
 
 
 def main():
+    # 1. BigBull listesini cek
     try:
         req = urllib.request.urlopen(
             'https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/plugins.json',
@@ -156,6 +154,7 @@ def main():
     if isinstance(d, dict):
         d = d.get('plugins', [])
 
+    # 2. EXCLUDE_LIST temizligi
     temizlenen = 0
     yeni_liste = []
     for item in d:
@@ -165,12 +164,55 @@ def main():
         yeni_liste.append(item)
     d = yeni_liste
 
+    os.makedirs('plugins', exist_ok=True)
+
+    # 3. YENI EKLENTILER: BigBull'da olup bizde olmayanlari ekle
+    mevcut_isimler = {i.get('internalName', '') for i in d}
+    yeni_eklenen = 0
+    for bb_name, bb_item in bb_map.items():
+        if bb_name in mevcut_isimler:
+            continue
+        if bb_name.lower() in EXCLUDE_LOWER:
+            continue
+        try:
+            data = urllib.request.urlopen(bb_item['url'], timeout=30).read()
+            cs3_path = os.path.join('plugins', f'{bb_name}.cs3')
+            with open(cs3_path, 'wb') as f:
+                f.write(data)
+            yeni_item = dict(bb_item)
+            yeni_item['internalName'] = bb_name
+            nm = str(yeni_item.get('name', bb_name)).strip()
+            if not nm.startswith(PREFIX):
+                yeni_item['name'] = PREFIX + nm
+            yeni_item['version'] = bb_item.get('version', 0)
+            yeni_item['fileSize'] = len(data)
+            yeni_item['fileHash'] = f'sha256-{hashlib.sha256(data).hexdigest()}'
+            yeni_item['url'] = f'{REPO_RAW}/plugins/{bb_name}.cs3'
+            yeni_item['repositoryUrl'] = 'https://github.com/yeliseyup/yeliseyup'
+            d.append(yeni_item)
+            _patch_cs3_manifest(cs3_path)
+            if not _dex_already_patched(cs3_path):
+                _patch_cs3_dex(cs3_path)
+            yeni_eklenen += 1
+            print(f'  + YENI: {bb_name}')
+        except Exception as e:
+            print(f'  {bb_name}: yeni eklenemedi: {e}')
+
+    # 4. SILINEN EKLENTILER: BigBull'da olmayanlari plugins.json'dan cikar
+    silinen_isimler = []
+    for item in d:
+        iname = item.get('internalName', '')
+        if iname and iname not in bb_map and iname.lower() not in EXCLUDE_LOWER:
+            silinen_isimler.append(iname)
+    if silinen_isimler:
+        d = [i for i in d if i.get('internalName', '') not in silinen_isimler]
+        print(f'  - {len(silinen_isimler)} silinen plugins.json\'dan cikarildi: {silinen_isimler[:5]}')
+
+    # 5. GUNCELLEMELER: version farki olanlari indir
     source_dirs_lower = {n.lower() for n in os.listdir('sources')} if os.path.isdir('sources') else set()
     kaynaksiz = {i['internalName']: i for i in d if i.get('internalName', '').lower() not in source_dirs_lower}
 
-    os.makedirs('plugins', exist_ok=True)
     guncellenen = 0
-    yeni_dosyalar = []
     for name, local in kaynaksiz.items():
         bb_item = bb_map.get(name)
         if not bb_item or bb_item.get('version', 0) <= local.get('version', 0):
@@ -184,11 +226,11 @@ def main():
                 f.write(data)
             local['version'] = bb_item['version']
             guncellenen += 1
-            yeni_dosyalar.append((name, cs3_path))
-            print(f'  {name}: v{local["version"]} indirildi')
+            print(f'  {name}: v{local["version"]} guncellendi')
         except Exception as e:
             print(f'  {name}: HATA {e}')
 
+    # 6. YAMALAMA + hash/size/url guncelle
     cs3_map = {os.path.splitext(os.path.basename(p))[0].lower(): p for p in
                [os.path.join('plugins', fn) for fn in os.listdir('plugins') if fn.endswith('.cs3')]}
 
@@ -218,7 +260,7 @@ def main():
     with open('plugins.json', 'w', encoding='utf-8') as f:
         json.dump(d, f, indent=2, ensure_ascii=False)
 
-    print(f'Tamam: indirilen={guncellenen}, dex_yamalanan={yamalanan_dex}')
+    print(f'Tamam: yeni_eklenen={yeni_eklenen}, silinen={len(silinen_isimler)}, indirilen={guncellenen}, dex_yamalanan={yamalanan_dex}')
 
 
 if __name__ == '__main__':
