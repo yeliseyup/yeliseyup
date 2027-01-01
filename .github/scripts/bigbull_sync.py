@@ -12,7 +12,8 @@ def _prefix_cs3_manifest(cs3_path, prefix="Yeliseyup | "):
             zin.extractall(tmpdir)
         mp = _os.path.join(tmpdir, "manifest.json")
         if _os.path.exists(mp):
-            import json as _json
+            import json
+KEEP_LOCAL_URL = True  # yerel plugins/*.cs3 URL'lerini koru as _json
             with open(mp, "r", encoding="utf-8") as mf:
                 m = _json.load(mf)
             n = m.get("name", "")
