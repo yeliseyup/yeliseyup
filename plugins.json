@@ -1,14 +1,15 @@
 [
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/atv.webp",
-    "fileHash": "sha256-c2bd251643da70fca23f4d7c5331eccb97d80366a569438058db97d2fb25a97a",
+    "fileHash": "sha256-51289c5ccdc793f093314138ba994a678eda7adcf782bb83fe7b1d2aac0d79c1",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 261745,
+    "fileSize": 261776,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries"
@@ -22,14 +23,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/aniarsiv.webp",
-    "fileHash": "sha256-320c1604479e33a62e02ce4c9f74aadf3aeb13709b0134975216be3a0ff4b092",
+    "fileHash": "sha256-48b7b4125722ab5420ba16d4a036f7539bd1e1df52a1b2a8b6d3f61a3756913d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 264630,
+    "fileSize": 264514,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Anime"
@@ -43,14 +45,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-f7531398a165a43a6a59c27551583968183441d4f6dd113a314df1c3950ae59e",
+    "fileHash": "sha256-4618e66fd28fc5656d697e9cec8175bd32b525b09590681866d13e32c6ae298f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 265322,
+    "fileSize": 265352,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries",
@@ -65,14 +68,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/animetr.webp",
-    "fileHash": "sha256-c617219ab1ac8a9a612424e4e8737c052e1f57f481796a6030b3757b8ba88671",
+    "fileHash": "sha256-937bd0611946d8cea9a088778d3409aa84943930277ed49d91cc8df4d35f125d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 273050,
+    "fileSize": 273079,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Anime"
@@ -86,14 +90,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/animeler.webp",
-    "fileHash": "sha256-2a5f5044e8e6742f94cbfc4323e3836035d56491674b79c4885c09526974e8a8",
+    "fileHash": "sha256-191611fb9698f63c955115678f017e8832342386d33bbc9fdc07c4b2ab848f67",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 262187,
+    "fileSize": 262217,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Anime"
@@ -107,14 +112,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/animexe.webp",
-    "fileHash": "sha256-f67f36d2370a8121b64d798f34e4eb9c7abd717bfe91aa00e24c9da4c3b67377",
+    "fileHash": "sha256-4092c01239f80330e878f37463ff2e2dea0c8fd881161e434bf29eb9b0b7f2c5",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 267909,
+    "fileSize": 267940,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Anime"
@@ -128,14 +134,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/anizm.webp",
-    "fileHash": "sha256-5c0540d1c9197cbea0355b06c95a5b76c0b8e9bf8a1948a693642068f35ce7ec",
+    "fileHash": "sha256-1ab4118c87cb60a08906d126f8a16a9114187fac6f338611bd5db3f5e2dee6e9",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 271616,
+    "fileSize": 271645,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Anime"
@@ -149,14 +156,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-c4373c954616f53422d13f73cc97111ed254cc494a6870d51fc23711a444fcad",
+    "fileHash": "sha256-0b23255fb7dd8ff33371048f56fe0c12cf9775d02eeaed2d15af3d41c125d258",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 263146,
+    "fileSize": 263176,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Anime",
@@ -171,14 +179,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/asyaanimeleri.webp",
-    "fileHash": "sha256-749ebdcbbfb496c567b5d77ab23eedf8faa3821b271db8a7f17c9e51a4470e62",
+    "fileHash": "sha256-39df4ddbc0ab9b7915d99fe806844309f385f65e5fa5f35bcd1264a2fb55fc9d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 273579,
+    "fileSize": 273609,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Anime"
@@ -192,14 +201,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/asyadizi.webp",
-    "fileHash": "sha256-eeef44626aef4c4abe1919cb2b8e12f7296a7dafa1edc4c3c551cb6af1d54480",
+    "fileHash": "sha256-f769f1b9ed8c92c34429d6d59ecded4e05b28750a6b3840f1606d03d2d4c834b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 273468,
+    "fileSize": 273499,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "AsianDrama"
@@ -213,14 +223,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/asyafanatikleri.webp",
-    "fileHash": "sha256-65e1eb2132bef83ec5be15bce656e4e73477345d8ce7def9cef1f302cd14d58e",
+    "fileHash": "sha256-7359a72f49a60d5fb9de5c386af2a5131f05ee8b25d1b8f681559a45dec0417b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 288901,
+    "fileSize": 288930,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "AsianDrama"
@@ -234,14 +245,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/asyafilmizle.webp",
-    "fileHash": "sha256-231a823f8cadecdf237a7a82acb416d438806201842842a0bb3ce0572370c5c2",
+    "fileHash": "sha256-1e4e178e3830776e197c44b9f6b5737fb5037cba7d21253140491f7d79308a1c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 259853,
+    "fileSize": 259881,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "AsianDrama",
@@ -256,14 +268,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/asyamax.webp",
-    "fileHash": "sha256-47aa3c99f14c16d02d741411f5adad09576a5d5fa3fae09308f5e96dc2730b38",
+    "fileHash": "sha256-1e931922460e9af29e5fd782fa740cd559396d898925f5f0c9dff9913e15d3ae",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 265423,
+    "fileSize": 265452,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "AsianDrama"
@@ -277,14 +290,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/asyawatch.webp",
-    "fileHash": "sha256-713158e8990cc8bdaee5691f8dac522ca35b66f728186d20fae8ad10cac8dab7",
+    "fileHash": "sha256-47e7154323fd6781af6be18d5aeb30c9cdd137c9fd6ca6efed21d61d534be0d6",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 275345,
+    "fileSize": 275374,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "AsianDrama"
@@ -298,14 +312,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/asyadizileriizle.webp",
-    "fileHash": "sha256-a51db736365dde2113c6502e2f54b8447fd4117c921df6425d1e65b74d8bc10b",
+    "fileHash": "sha256-769deaee4e87ae20262dc4a2c927b22f9d10112a2fc9edab1c558c179c0ee97b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 277489,
+    "fileSize": 277520,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "AsianDrama"
@@ -319,14 +334,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-133d3b2f0a673dab1243db0019076c4c399873d302e803ef6450acb65e508c45",
+    "fileHash": "sha256-02349bab1e4418a2d58ce85e9b34ef2822546a8bf3b354e5ca35a49c86fcaf02",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 256603,
+    "fileSize": 256633,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -341,14 +357,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/bicaps.webp",
-    "fileHash": "sha256-16e6b4fd3b2c23091d1fde1ef70a6d34425ebd3062437a9ff16a7cba8a4adce3",
+    "fileHash": "sha256-2c0db58a9c3eb4df9b0709032ce6a811189b67ebb81bf40b8679927173021e8c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 265773,
+    "fileSize": 265802,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie"
@@ -362,14 +379,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-c28807570af77b6bf8063e223fdde5f1095208bdcbf2d02f1d40d154d88c2cf8",
+    "fileHash": "sha256-1a9110edce05bdb466e498e9bad059b39c67987144986afc506bfda051180a45",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 364504,
+    "fileSize": 364534,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -384,14 +402,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/birasyadizi.webp",
-    "fileHash": "sha256-e5620e74126631cb49a846acd26e6ab6f1dfbfe7085511153f77ba61a59040ce",
+    "fileHash": "sha256-86692510b44e2632ca30d56cb49788d4142ceb103468c5cabd8ed252e7b71073",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 277274,
+    "fileSize": 277303,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "AsianDrama"
@@ -405,14 +424,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/buzfilmizle3.webp",
-    "fileHash": "sha256-291c339aef28b8132dd30f7f815397d9e552a00b3950e1fe4605abffd2f15793",
+    "fileHash": "sha256-4e01a70a5f0c276f20cf714e45998a919694d404495dd5ca37fda7dbd038b396",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 262811,
+    "fileSize": 262841,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie"
@@ -426,14 +446,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/canlidizi.webp",
-    "fileHash": "sha256-e16cdb047a236e7326522d23e1f2edcd9a4f71ecde705a7ec2cbf99667187a9d",
+    "fileHash": "sha256-e7f3003b9fd833abbebe5d6129394bb554e4546ee6ab27c34e3b0aa2a6cc828f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 266174,
+    "fileSize": 266204,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries"
@@ -447,14 +468,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/canlitv.webp",
-    "fileHash": "sha256-c002da96eb8cb7b45fafdcddb923454f888219a5cb9754a9ad1161a94ee1cd7f",
+    "fileHash": "sha256-afa9e988e98a89cc041236c109f2ad5be431bc900ce6b2f686faf99f0e62bb34",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 391409,
+    "fileSize": 391438,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Live"
@@ -468,14 +490,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/cizgivedizi.webp",
-    "fileHash": "sha256-47b7cb9a46425d81ee676ceafed44716afe539833333c207cfe0dc9f16287cd5",
+    "fileHash": "sha256-f192993892af2b39a55e25eb0313761928c357d243e80e7f987c7be9d1963a83",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 284106,
+    "fileSize": 284136,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Cartoon",
@@ -490,14 +513,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/cizgimax.webp",
-    "fileHash": "sha256-a494ac82b2771412c3e8f7cc982453aaef13ddc915df45216d811a0b16314266",
+    "fileHash": "sha256-eb36fe573b8199e87d397d1e90a3150b66fc43f5a5d7aa30559b89c93515ef27",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 289185,
+    "fileSize": 289214,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Cartoon"
@@ -511,14 +535,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/ddizibox.webp",
-    "fileHash": "sha256-2c6fb42c47ba42b08366b8f7dd7ac1c19178f53b444836c8aebe227baca69990",
+    "fileHash": "sha256-6f8c05a6373843567ac1b92c290689e75fe9f1e79c9ea9a9d89ccd381664e747",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 259084,
+    "fileSize": 259113,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries",
@@ -533,14 +558,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/ddizimag.webp",
-    "fileHash": "sha256-a2f2cc051899b7108ac494b3666d14993d0dcf97536f439b32585a1248c5f910",
+    "fileHash": "sha256-e9a3909d21232ad70dbc34d6cce33e21f7333c217fc2b502838bce738aa62695",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 259746,
+    "fileSize": 259776,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries"
@@ -554,14 +580,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dmax.webp",
-    "fileHash": "sha256-40a37dc2a77bdb4da0ce04b3c2665902969f19ae3445ce8dcfa6e94e159b067d",
+    "fileHash": "sha256-098fa76b6d1fce2e8c5a8ae032e8c4d29e4e51c65a9f3f0fa9aff79e515e1afb",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 267086,
+    "fileSize": 267116,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Documentary",
@@ -577,14 +604,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/daoban.webp",
-    "fileHash": "sha256-d9ecd0d437b8705d0973ed246cceb88b4dd9b4aa3b6a10feb7a44e4ecdf0edde",
+    "fileHash": "sha256-a72465289bbf1d8916fa1923194bc74e4c9837744bb33220fc033c9dc408c4b3",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 267234,
+    "fileSize": 267263,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -599,14 +627,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/ddizi.webp",
-    "fileHash": "sha256-d8742895cf77346f7c25c0a12365a6fdca4506a87e453797f93e34620635934c",
+    "fileHash": "sha256-a8c818361cd72ddb376228c3f9ac0454011ea3257e81320afcd014aa17a1e0dc",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 278627,
+    "fileSize": 278657,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries"
@@ -620,14 +649,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/diziabi.webp",
-    "fileHash": "sha256-5fa156719207191b3750541a9d6b01c62f4c1fdcc55bd39604f5fd7aa3196926",
+    "fileHash": "sha256-3a8c18ec2a350450fcebc0412ce2f60c9e3d0e38ff87e0c15b61bbbb5df2e323",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 271240,
+    "fileSize": 271270,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries"
@@ -641,14 +671,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-ca67a4ba29ce8d70cfaf5c154e246b234c1089e824102a483928795a0b16c5ea",
+    "fileHash": "sha256-7d94455e98ffb7d87d880ff534c26b7ca61957c354a673fa2391d9313f074048",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 276128,
+    "fileSize": 276157,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries"
@@ -662,14 +693,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizibal.webp",
-    "fileHash": "sha256-f64aceda7c1890055a6abef1dcb777bccf0b8b9014ef0a9ef6f59b6b694077eb",
+    "fileHash": "sha256-2e4167da1d3f0ffa33e45ab7f307bc7ec12e230f4c4d393fd6238acce7060c49",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 266147,
+    "fileSize": 266176,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries",
@@ -684,14 +716,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizibol.webp",
-    "fileHash": "sha256-3963f203f81bec8a6ff90b30334203df1b9cd56ba4b658e0e7cf81692cf3a89f",
+    "fileHash": "sha256-a1567e0138bd68a2eecb25a6deea8f82af090680fc23f546ff70b9c9a89ca893",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 267107,
+    "fileSize": 267136,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries",
@@ -706,14 +739,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizican.webp",
-    "fileHash": "sha256-c87ea45792fdace3f4050e0c51270c5967b67116b3f004762023f4f20ec81028",
+    "fileHash": "sha256-a3a216be4b6483d9df5111d08009185acb81970acadc0aabc650a182c58a8d37",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 285141,
+    "fileSize": 285170,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries"
@@ -727,14 +761,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizicehennemi.webp",
-    "fileHash": "sha256-45bacf570ba331998911dc8b5c54042581141be5369cc66f37f4b2225dfb20ee",
+    "fileHash": "sha256-aa984e4a392bfeee06c1cf741d76ffd1c65de2c679b502af2a483bd12d851deb",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 271357,
+    "fileSize": 271386,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries",
@@ -750,14 +785,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizidad.webp",
-    "fileHash": "sha256-54a92a29ba742391e6714fc35e014b03129eeda9cd640663cff6a2022a7cf274",
+    "fileHash": "sha256-827eeeb287bf8cec4dced722ccb378168125eaa8e0bad7be12d8f2234aaea6ce",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 261832,
+    "fileSize": 261861,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries"
@@ -771,14 +807,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizifilmizle.webp",
-    "fileHash": "sha256-ca181ed46d426d2c199e235675fbc09e5cb600fc1fec93dd364deb650bdbeb2d",
+    "fileHash": "sha256-3fbdad7d0faf6d9543fb94385f22398a82f6fc029c339c7309b28ac9d8ff2ace",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 272640,
+    "fileSize": 272669,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -793,14 +830,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizifilmnow.webp",
-    "fileHash": "sha256-3958c4378741f35e9a468f8555e1c67ac22fd85f7e2db0448426977bdef91d8a",
+    "fileHash": "sha256-59874ce3f1c7efa55446b82eee1dffbda64639ec2e732a01fc351571e9bd053c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 265055,
+    "fileSize": 265084,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -815,14 +853,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizimom.webp",
-    "fileHash": "sha256-6dfc93dea37b2016b6a61bdecfd1ba6f5af2acd1d35f1c0fd1f0af1d4f8138e9",
+    "fileHash": "sha256-b0981b3c086e5fe06d0faf8e1d26a8d4aa89babe053b4115759283760a9156bd",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 263421,
+    "fileSize": 263452,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries"
@@ -836,14 +875,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizipal.webp",
-    "fileHash": "sha256-cb81ed6069f9989daea4376a69848f0173a1da846518e5dfa80f25a9d6ab914f",
+    "fileHash": "sha256-624db9fdb19238dbc3084fad18a2e699e73ca4cb5e3488daff16b55b5bafc7ec",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 287868,
+    "fileSize": 287896,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries",
@@ -858,14 +898,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-b31821cf35594ae45c83c41d90ba3b5f023f35aa78755ae948b1bd4049f22113",
+    "fileHash": "sha256-a0380f9af6ba0de35c491c7d89311671d8f3c61ac4bd08689ee834c13212ae5b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 265679,
+    "fileSize": 265709,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries",
@@ -880,14 +921,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizipod.webp",
-    "fileHash": "sha256-669bcf91543da374769d39a1ffde8e61188e6de8208d0be37d981abb72a8da44",
+    "fileHash": "sha256-82f86ae6514ef32f20e7f8bf172854060afdd03c4de6a952c22f7b45a12dfb61",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 277046,
+    "fileSize": 277075,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries",
@@ -902,14 +944,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/diziroll.webp",
-    "fileHash": "sha256-cefe45c343cbf371de37d92ea2de8e9c283d6e6ba41d2e9260a47c7785315a71",
+    "fileHash": "sha256-0c21db0e65775d9c3d86c49bedf2756413d3559b35fa35bc437862ed615c2bc4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 268709,
+    "fileSize": 268739,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries"
@@ -923,14 +966,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizisol.webp",
-    "fileHash": "sha256-f5ea3d03bb20bb1018b0bb7a8ec9f61639d227156dacd8ec2ddd8b0abcfa8f7a",
+    "fileHash": "sha256-744f75fbdd719173461d71db3e3ce5de3bd5104a87481bea977c3a4902af7b08",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 268624,
+    "fileSize": 268653,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -945,14 +989,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/diziwatch.webp",
-    "fileHash": "sha256-4b28f89b7696cc3ecbac5887548affc17b12072812c29eaec5b32c4244c96573",
+    "fileHash": "sha256-d11dc09738b1180316f3a98a98406167527d210064409ebf4ec9863760358fd3",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 266665,
+    "fileSize": 266695,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Anime"
@@ -966,14 +1011,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/diziyou.webp",
-    "fileHash": "sha256-9489c3c993941532785eaf3958ee5620bad4aac6d4a3b92b5f988202fa59d1a4",
+    "fileHash": "sha256-1ca7410d2845b94a42fc0c5eeccf35a3cdefa47a1cf501c90cb90b43d9c3b1ba",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 260099,
+    "fileSize": 260129,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries"
@@ -987,14 +1033,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/diziasia.webp",
-    "fileHash": "sha256-f94ed56c58b50ffff3acf28ded287d7a6dd0bb66db82a51221730fd1d570b777",
+    "fileHash": "sha256-b891cd7d3f51892ff9d32ede32c389328ea2cf5e4f36a27269955c9560be8316",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 267794,
+    "fileSize": 267823,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "AsianDrama"
@@ -1008,14 +1055,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizibaba.webp",
-    "fileHash": "sha256-64155e73a091f7fabdd638f45fab18b8d466de4e68f10d5e3db59a2f0256f19a",
+    "fileHash": "sha256-358df61719ca720b161c97de7fda96e568add5dc2f565dd414c8790bfe51663a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 255290,
+    "fileSize": 255320,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie"
@@ -1029,14 +1077,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizibox.webp",
-    "fileHash": "sha256-61175b0a732e15c5fb7a4342bd19dd9d81edf343f2c5b98952fb4aeb32a5cf05",
+    "fileHash": "sha256-87fa5b2058b90fbff74d7a79a0501c20a9da3a864eb05f524800307d4ab6e363",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 268200,
+    "fileSize": 268230,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries"
@@ -1050,14 +1099,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/diziboxizle.webp",
-    "fileHash": "sha256-2d60b3de7847daff17692513441111f2e09d04a26bf33ff3b7c6b5b961ec887f",
+    "fileHash": "sha256-da973f0c3e76a60edffba5935d724f1fadbded70050d8759ae7d0c8419d4675b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 262180,
+    "fileSize": 262211,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries"
@@ -1071,14 +1121,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizifon.webp",
-    "fileHash": "sha256-96b42f9da234b2ab602cff9f861aba31dceac4055c20f0be130830e68886be7e",
+    "fileHash": "sha256-5cea62eb51f82ae2ceb07b88547567b4f8f7a4d7d5d22d627043050e56a1c3bb",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 279919,
+    "fileSize": 279949,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries"
@@ -1092,14 +1143,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizigom.webp",
-    "fileHash": "sha256-f113fdf80f18d5fe2aa70cdd1639b090418e0c17ef3da5227a7e2286c5fd8547",
+    "fileHash": "sha256-01e60e5d535bca41b298318ead8e97ef6eeccc225ff34b480d3e62506223e83e",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 267669,
+    "fileSize": 267701,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -1114,14 +1166,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/diziizle.webp",
-    "fileHash": "sha256-e9f24b4226508da4b54f4eefc533b0e9e875c3d94778440cbfdb011527ef94af",
+    "fileHash": "sha256-e174d74e7e2b25b9425980d223db5e7f610179e0055979199b48b2d790c36749",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 260107,
+    "fileSize": 260136,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries"
@@ -1135,14 +1188,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizikorea3.webp",
-    "fileHash": "sha256-b99a74d37d89774835ea1153eba90d79777bdf48f00745d93c7cff46b37e859f",
+    "fileHash": "sha256-d5cfde0cb91021d73129de87974c355f086892516132a2d5d6cb5927a79b6402",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 269425,
+    "fileSize": 269454,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "AsianDrama"
@@ -1156,14 +1210,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizilab.webp",
-    "fileHash": "sha256-e574087935acf81518b1e5270ffbf886fc6321feab147c5175d784a191b8b101",
+    "fileHash": "sha256-03bf5021ff02183380053162a215a158402c64078e09397d2ac8144b913dce5f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 261251,
+    "fileSize": 261281,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries"
@@ -1177,14 +1232,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizilla.webp",
-    "fileHash": "sha256-99bf43d0935e26ff027fb633469187bef337925df072bf25a9d43b8bdce35eb0",
+    "fileHash": "sha256-9ccdb85bfbcf9b2f31eee304179fc41e93d7cf2f1deff6c5d4d7744e6ebd2e02",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 276051,
+    "fileSize": 276081,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries"
@@ -1198,14 +1254,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizimanya.webp",
-    "fileHash": "sha256-b48e39c27cada96398b6ae2b0651032b316fbfcbdab530afa38bfcc941501be7",
+    "fileHash": "sha256-a05e134e08e801eb967c4e7e8491fc4fbabaf7a670e7a2360ad358cae01b1659",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 263773,
+    "fileSize": 263803,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries"
@@ -1219,14 +1276,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizirella.webp",
-    "fileHash": "sha256-16a27dc639d77fb4a3ee8f93f3af5d5c28fb57d22defb94a5738a90600198b8d",
+    "fileHash": "sha256-ce974a159c4acb621e80ca0594894d403c9ea934d47b075e300f0822dae8c123",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 270960,
+    "fileSize": 270991,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries"
@@ -1240,14 +1298,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizist.webp",
-    "fileHash": "sha256-e57b59aff51cc338e9846cd98ef1d80fa6d6260ee2a7a948b63361e285eba911",
+    "fileHash": "sha256-b16fbaa67ff6862894fbc805875b255227668cee1a0a8220d55958e4af40ee00",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 278270,
+    "fileSize": 278299,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries"
@@ -1261,14 +1320,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dramadizilerim.webp",
-    "fileHash": "sha256-a26d89624d519c53feb7ac97918681768b4fa7247c808e8fa8bf61aac4931fe4",
+    "fileHash": "sha256-4cbeb3971b0469a6eea166a2ac27842e6ed3e5944a50e9b92431253f307bd22b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 266991,
+    "fileSize": 267021,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "AsianDrama"
@@ -1282,14 +1342,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dramadunyam.webp",
-    "fileHash": "sha256-d08c6295740309dd8fb1fd18da010f565bd69e94c8ff4ee7964aa8cb2e47ae6a",
+    "fileHash": "sha256-f3231a070da4b63ee7f476b9533622a8ceac7213c27539279b2f450d651e88a5",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 255277,
+    "fileSize": 255306,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "AsianDrama",
@@ -1304,14 +1365,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dramavakti.webp",
-    "fileHash": "sha256-f701f42d78e13b18bc9553bd5238f1f41b420979ed73843e8167de001464da2e",
+    "fileHash": "sha256-f5bd0552993a013c08c6ab10b8b2a583ba5ef93d3b2c168cca86c368c6ce1a00",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 256142,
+    "fileSize": 256171,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "AsianDrama",
@@ -1326,14 +1388,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-2375f0e03845c2fcde6e33ddfac927a06eafd1db180405098f785f11461131c2",
+    "fileHash": "sha256-80a3c238f7b7171a42f5887dc5cb70d9a4da3ce83c6f5ed6bfef1dffaba8badc",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 269998,
+    "fileSize": 270028,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -1348,14 +1411,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-f0be33082a6a3b2dc9a7555fbe27c2ec6bf6e47867d90fdc952af891a6346ae4",
+    "fileHash": "sha256-41e1d6da268783d1b51fc4f0512fdbc95a252ad01b54529372946c322dd28dde",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 253428,
+    "fileSize": 253459,
     "status": 1,
     "language": "en",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie"
@@ -1369,14 +1433,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmburada.webp",
-    "fileHash": "sha256-378fdf1080e4e4bc17a89372ddaf76588f46ade2edc84b9cc57016dc49370f10",
+    "fileHash": "sha256-1866c6b709db055d9bdbf5e868202da8e900f6c1125262ff998161d55fd826be",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 264725,
+    "fileSize": 264755,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -1391,14 +1456,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmdozu.webp",
-    "fileHash": "sha256-03442dd040c116b960d1d9d61fce5ef256b25f89ecbae9961c44cc6027518c4f",
+    "fileHash": "sha256-1ff927c5c1e54aba2f7b93503a471adef494baaff9d2b80386287151a0142ebc",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 254185,
+    "fileSize": 254215,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie"
@@ -1412,14 +1478,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmekseni.webp",
-    "fileHash": "sha256-010478afa9575763a655b72667acfb257039475ed12582d18b37ef1d96569446",
+    "fileHash": "sha256-d43e76d5a9f37ff877f8bc49e1d0316c51fd7f559e715036a1fa7cb3a5126e4c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 270629,
+    "fileSize": 270659,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie"
@@ -1433,14 +1500,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmizlesene4k.webp",
-    "fileHash": "sha256-7a85e912192ab242748343662b3868cc1d7b715f4dfe3921ca848e871db9e06e",
+    "fileHash": "sha256-6609d3269196c8160bc81e11b3ec37fdb53cb6c9cee7fe2d89b51cad420f769c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 273486,
+    "fileSize": 273515,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie"
@@ -1454,14 +1522,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-d8f11f5179cafb8c1d83acdd688da07c810b3a066506d839920b5dd57fe3074f",
+    "fileHash": "sha256-a84dd71833532799567fb5c2b9daaa56c98454c42bb6f168fb0ee1060e6ab03c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 259678,
+    "fileSize": 259708,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie"
@@ -1475,14 +1544,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmkovasi.webp",
-    "fileHash": "sha256-6a9a0cbff79050c07f4b9ed8312ed77d1272c0f740a8ae075a7a108075fd9da7",
+    "fileHash": "sha256-32bc84063bdd7237f45020f568fa956cd6819ef56efa9514d853655206b3d76e",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 262758,
+    "fileSize": 262788,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie"
@@ -1496,14 +1566,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmmakinesi.webp",
-    "fileHash": "sha256-bc02279736f3ba3fc2ac1010ad905f9d14676f0151be476b0f236608ad80f49a",
+    "fileHash": "sha256-0c40c2b0be3efbe7c5155ae27f673c1ff6fa9c34fe7f32ca0aba4332f1d4761d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 310768,
+    "fileSize": 310796,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -1518,14 +1589,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmmakinesi2.webp",
-    "fileHash": "sha256-9d7888c0d0cb306b9f52bdd38e7f0cb58304253144b6c2b476449d54a800d1d6",
+    "fileHash": "sha256-14046f90eb59d6dc99aee2cced9a92662d1f2499bb8712d80136ec4ddf664bc9",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 262311,
+    "fileSize": 262340,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie"
@@ -1539,14 +1611,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmmodu.webp",
-    "fileHash": "sha256-0cd978f0b3614d0fa3e5f21170b04955af0161f49b5b8cdaef3f3c24bd6f3d5c",
+    "fileHash": "sha256-0ae5c2fb6b4ed5f2e87be78fd26bd94b0d2a79356a2726f57007485bf2ca31ce",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 264533,
+    "fileSize": 264564,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -1561,14 +1634,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmania.webp",
-    "fileHash": "sha256-4523f07ce93570bf6e063eaf979b27ac72307a4fc99dd8349501e055d2761fdf",
+    "fileHash": "sha256-8c29dce8fd837fe51403369b43af4683ae744c45ec65d0ae4d796867a18d758d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 281386,
+    "fileSize": 281416,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -1583,14 +1657,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmcibaba.webp",
-    "fileHash": "sha256-2023bbaec5c2037fbcf18b0232ebef4b2b1df3cc4df138044a2f4b7c76b094c1",
+    "fileHash": "sha256-3513711713ba1ba5e69c218d5d44a253ef1981f57ce5004adb6a91f9aa7ec5a7",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 264424,
+    "fileSize": 264455,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -1605,14 +1680,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmgecesi.webp",
-    "fileHash": "sha256-06ed46722e0b59cdcc81e8b2c5127b0e776d30bc2af5a0971686c27628e5fcff",
+    "fileHash": "sha256-d49b3edbdb2ae2c007c366b8734e9b6112edda78d170b2d8650a70bc5c0bd654",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 261743,
+    "fileSize": 261774,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -1627,14 +1703,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmifullizle.webp",
-    "fileHash": "sha256-860ad447d7b42a2c7298299ebaab8bd5d0b08304e746821b1fed7609fad182cf",
+    "fileHash": "sha256-7568e2a8c9e51132e5828eab5fbbd91f728defcbd0f98dfb8f7527c4ad0f6257",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 260970,
+    "fileSize": 261000,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie"
@@ -1648,14 +1725,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-c5d9b032524469f75353bfe41a605172a81462f5485f499a8d0c6d2abc01f292",
+    "fileHash": "sha256-82ab254aa13c439c9a19d3d907f23586ec5b64fbd2e5efc969e83490292aa0c0",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 260508,
+    "fileSize": 260538,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie"
@@ -1669,14 +1747,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-5b74453cca5de6554604adc2642d57f07b57f8cc549bf4a733543d0b8a446760",
+    "fileHash": "sha256-99830ddcde44abe1d5c87deca9d2a25da2053232dcc4847753dc47ce651d4ed2",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 293227,
+    "fileSize": 293257,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Anime",
@@ -1692,14 +1771,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmizlehell.webp",
-    "fileHash": "sha256-e440d56c23bf4dfd22d7f17d9a347ea1cc3d0e78625aebc7eb184786a7337bd6",
+    "fileHash": "sha256-f9615e06a82bc882e3e8304bec8aa7bf0ff4d4dd502aff51e1ed03984e5bb9e8",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 257438,
+    "fileSize": 257467,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie"
@@ -1713,14 +1793,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-e64aaa20d3a499ed8a7c1ba9e8cd356529c3d2cef337c22bec8aa82a87db62ae",
+    "fileHash": "sha256-abf499ece1de8c97f4ca07cdeb71a0aad2817d0f123c1a886555314fe815ea8f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 256150,
+    "fileSize": 256180,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie"
@@ -1734,14 +1815,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-27b6547dfc3e47d1cb67d778096ef8cd46b7ce5123a7c8f087b4fe0562151b3a",
+    "fileHash": "sha256-1ce23eea298a619f481d779d361f24bf4adf385df482dda730b862bc4cb4d17c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 269803,
+    "fileSize": 269833,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -1756,14 +1838,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmizyon.webp",
-    "fileHash": "sha256-2fa54fab4ca731cd4e169d901dd849888dc330a7fc51187ddd03935271811bcf",
+    "fileHash": "sha256-c3b77fd06ba68cc4e9c4132cd0f2dae0cfb0c6b4c487bf95f2a2e30619eb499a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 262730,
+    "fileSize": 262760,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -1778,14 +1861,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmmirasim.webp",
-    "fileHash": "sha256-aa08707041da9fc83ccc3a0f8db6ca49157bdc639e583710a636e03f75ff89be",
+    "fileHash": "sha256-b68397ce6d68509d8e696e99d30c8bbb09e8a3d9c449ad6bd8a254c7ca2e7df7",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 253292,
+    "fileSize": 253321,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -1800,14 +1884,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-cb6362cc894fc1b8ce464868c145958b272c34a82d9b386de7e8e63665061265",
+    "fileHash": "sha256-c224fa38682690187d960e7b66018e3e6741bf6e33da16a8e350d230891fd9cd",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 258368,
+    "fileSize": 258398,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie"
@@ -1821,14 +1906,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/fullhddiziizle.webp",
-    "fileHash": "sha256-56baf7c891607c5e5bb4b1e6a4087346692b6b6d7b31bb93d02073fcda69572f",
+    "fileHash": "sha256-55d793b5f793852207534f5e9f4badba3ab762cbe6438114b4b19fa71edab278",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 265388,
+    "fileSize": 265418,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries"
@@ -1842,14 +1928,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/fullhdfilm.webp",
-    "fileHash": "sha256-ab08ee35397d20d64a88fe3bb9e2259864976dbde16ad34f586d2fe172f98ecf",
+    "fileHash": "sha256-c9fcbab2666518b05e46fe3ce90f78d7bd5ca096ace25a061974385203e49860",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 270810,
+    "fileSize": 270840,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie"
@@ -1863,14 +1950,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/fullhdfilmorg.webp",
-    "fileHash": "sha256-a96a773e9af8f7b905139d3b84ebc57ad5fb080e7ffa805bfd039588259e3c58",
+    "fileHash": "sha256-a93d935fa42e0ab043efc736e3f794b12aa198f350ddf0116cd0d019cb6cbe6b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 271602,
+    "fileSize": 271632,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie"
@@ -1884,14 +1972,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/fullhdfilmizlesene.webp",
-    "fileHash": "sha256-1742baf93f1908ab6175535a9bedc47c68e2a8c58a197c489677f3879b1d2ac1",
+    "fileHash": "sha256-852ec627270b1a12126a0670f0ec2bf33b4ef2eaecbf77205cfa75dd53b08416",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 260867,
+    "fileSize": 260898,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie"
@@ -1905,14 +1994,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-c1334be759cba8511880f4d0a45239c37389bc7a952e94e56800b56ca95199b7",
+    "fileHash": "sha256-8b95b092f19c1bc0684d51515226b1468024aae038b7ef31d083e8e94909fd74",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 262582,
+    "fileSize": 262611,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -1927,14 +2017,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/hdfilmcehennemi.webp",
-    "fileHash": "sha256-280536a3a8f5679975529c2a07dd11cf3687f0d53f9e86da380f99cafad4dcc5",
+    "fileHash": "sha256-b4aff806233c0fa08ee6aeec09aaff133b4412ccde47a87e3496a46fdef7f5f9",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 342356,
+    "fileSize": 342386,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -1949,14 +2040,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/hdfilmcehennemi2.webp",
-    "fileHash": "sha256-61cf1c8d539c8cafd3ed68c0eb2e4f00f0357e7db688cd37bedf0643175088ae",
+    "fileHash": "sha256-dbb8af7386e1ef41e7b152388c388305e792570fa8c21682217f8ce25c279127",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 285116,
+    "fileSize": 285146,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -1971,14 +2063,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/hdfilmdelisi.webp",
-    "fileHash": "sha256-35857cb673417fa25e814a8348928841547eb7508c83eec464ed93fb8b2bf9bc",
+    "fileHash": "sha256-9c09910e05d0ef445a5165412edf03ba1bf1150433f4066cd006222fa1dd1488",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 268738,
+    "fileSize": 268768,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -1993,14 +2086,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/hdfilmdiziizle.webp",
-    "fileHash": "sha256-34b8c830fb9a5f6eeb220c48b79a9a0a046035fb8925b7af0177c4d838b3d025",
+    "fileHash": "sha256-32613339fd5c36326826220e37cc9240c7ce6374ad2db9a044013df5fad339d3",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 285603,
+    "fileSize": 285633,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -2015,14 +2109,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-36139feb34c80a7b04ad3417dec400cbe31c0345fce7b4c6f7f1c82b2bb821a0",
+    "fileHash": "sha256-d45ae6b0e3aa3db33c1d622b1aed130c2b79c5af4d1c886edd2c532fe299d7b2",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 273000,
+    "fileSize": 273030,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie"
@@ -2036,14 +2131,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/hdfilmizlebest.webp",
-    "fileHash": "sha256-aa5d2df781906c5b4aeba6c6dacff32d502a61f01a334e620d6b4a1a7c662b88",
+    "fileHash": "sha256-9ea0d0ebe7584d5ea8c7eb3afd5068f1076f9f195628a7cb34970e3cb862e463",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 269284,
+    "fileSize": 269315,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -2058,14 +2154,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-20056d525d342406178aacf613418fef6130235c11ad340000afcfe5266b2825",
+    "fileHash": "sha256-e7a2593e9c47eb9eaba6df796edbea27b27c612722f729fd545c47b71ea2aff7",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 275366,
+    "fileSize": 275397,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -2080,14 +2177,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-e7acdae7f4484de1843cbec22002026097dfe7b3fb1eca31d6958f1c8bdc6d1b",
+    "fileHash": "sha256-20d7e020f7aca762f83d5f6974603b46f2b8b2c661609618c1406116945bde54",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 340680,
+    "fileSize": 340711,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries",
@@ -2102,14 +2200,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/izlefilm.webp",
-    "fileHash": "sha256-af2c46d658e3bba1805beb8c30ba04c67093d124a0f5c8183b62a17c140043d5",
+    "fileHash": "sha256-eb93c1a5322783cb1cc342d10bcbb92e0856e56ae99d4682a663ca02f05f8779",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 253668,
+    "fileSize": 253699,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie"
@@ -2123,14 +2222,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/jetfilmizle.webp",
-    "fileHash": "sha256-df732a8958d9d1393880a21d3b2b389d3c26802f88c6e36455f6fe8a9007489a",
+    "fileHash": "sha256-7cfaa60ac14a1eb00877a99aa3d3aa583d639df17b91d79fbdd2707e63559784",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 289046,
+    "fileSize": 289076,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie"
@@ -2144,14 +2244,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/koreanturk.webp",
-    "fileHash": "sha256-43c35b7c481f11fc7d60e713194dcea03d12a8203dee3de8a782b3bea5838f99",
+    "fileHash": "sha256-77d6f66428ea7def51bd84525bb2138c69b2d8ce409a12169548c3e6a1dca199",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 263748,
+    "fileSize": 263777,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "AsianDrama"
@@ -2165,14 +2266,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-b352c11e4e91245813b55083878eb45395e427cd8d94b07aeb4200d53927e75e",
+    "fileHash": "sha256-38aa6cce43608d6890d1595deeb565a053960bc4fe48060b34ac6d8bcf5e470f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 256411,
+    "fileSize": 256441,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries"
@@ -2186,14 +2288,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/kralfilmizle.webp",
-    "fileHash": "sha256-a0a1079d811253e0536101ee4b6c8c01fb23a012604fc295018a8a4ca6dd899b",
+    "fileHash": "sha256-1b669762e91e3c4ef9a2a77d231ee0d1ec9c3854dd343d39fc864f3cb3f94482",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 260091,
+    "fileSize": 260120,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -2208,14 +2311,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/kultfilmler.webp",
-    "fileHash": "sha256-33a8ed2f002d238318b13512c2b389d83b9edf64a598a3b3a6dd142376306dda",
+    "fileHash": "sha256-e1bc437f115cbb823c6afedcb9719a44ad26ba27ba6ebd5127d21e0801d7dba9",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 265870,
+    "fileSize": 265900,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie"
@@ -2229,14 +2333,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/liderfilm.webp",
-    "fileHash": "sha256-f184cc6d789fc281e2b6301eb7ff091c349c1d00b5bb1e277cfc2a01cd583e89",
+    "fileHash": "sha256-43be5c94fe3a107da53a83533f022d7b1ed405cd811aa43ced5457ab13cacd44",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 274717,
+    "fileSize": 274747,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -2251,14 +2356,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/lovefilm.webp",
-    "fileHash": "sha256-dbc6d1d8e721022e92916309726b64ddd1496b6a81ccc804a2945ca8ca02202c",
+    "fileHash": "sha256-1cad98a029d8ec326bf6f371c134cba4ec6f2eebad52e94fe35d1ffa157ad05d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 268142,
+    "fileSize": 268172,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie"
@@ -2272,14 +2378,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/minidiziizle.webp",
-    "fileHash": "sha256-a1e284e3b9ab2a127182cb163d2792173151f93eb6eae3de594168e61d6bdb72",
+    "fileHash": "sha256-11b947abf56967d07461958939deda76dd0e67f882db937f34d36f36ab8d62fa",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 257614,
+    "fileSize": 257643,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "AsianDrama",
@@ -2294,14 +2401,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/minikacocuk.webp",
-    "fileHash": "sha256-2b9ca6d5af01d682837bc69f8f0524a90fc3292a68c9f6286dca4f61b8c8dffd",
+    "fileHash": "sha256-a3fe1db95e05a6363913f265ae3db8ce667f79a218b7e04d21b823fa7598251d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 256759,
+    "fileSize": 256788,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Cartoon"
@@ -2315,14 +2423,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/minikago.webp",
-    "fileHash": "sha256-1cab04d520b7c2dd95e1981d8df35df45ed731c1eebbc669f002b094734fdc7f",
+    "fileHash": "sha256-4931088f0616b8eea6031276a51c00f40e601a82743d5c0f3c604e9f9380e95d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 255190,
+    "fileSize": 255220,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Cartoon",
@@ -2337,14 +2446,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/netfilmizle.webp",
-    "fileHash": "sha256-1bba745dfcb445147512862526298905204296da2937f98facf21416b9be58ac",
+    "fileHash": "sha256-257587038b73c6b4730343917fa95087afd6192a709140c13b86b7ad21dbf289",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 268910,
+    "fileSize": 268939,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -2359,14 +2469,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/onepacetr.webp",
-    "fileHash": "sha256-5a37a6277cd51da1b33ad475e88ffbbc708537c813aec5abbdf1fb16a8630cef",
+    "fileHash": "sha256-56342c3314144c9aec59ed3897ca1074e232e1665aa4ad6c91b58b85c9d234c9",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 256175,
+    "fileSize": 256203,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Anime"
@@ -2380,14 +2491,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/onlinedizi.webp",
-    "fileHash": "sha256-dc7280bd79d7074460fd86d09eee24ac79f6dfd294954b43174d760b823558ee",
+    "fileHash": "sha256-4e0ed7828992465ed23ba6ec7adcc6edaebe39c1c63ca1deb4eca2024a4bcd9a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 265340,
+    "fileSize": 265370,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries"
@@ -2401,14 +2513,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/onlinefilmizle.webp",
-    "fileHash": "sha256-fce39d470df8d71ab03cdfeff6e28aafcb640d4b0402f36dd70c6c9230f1234c",
+    "fileHash": "sha256-70da9c1f56c9745843289f7f299cbe04b1a692b976cb321f1ccc6acf33dd36b4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 252008,
+    "fileSize": 252037,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie"
@@ -2422,14 +2535,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/openanime.webp",
-    "fileHash": "sha256-99cf4ac54e100bead3765471ae6df5349198f924dcab6053430b478d6bd69f88",
+    "fileHash": "sha256-1abdb2d011b5393acbb0e6e78e98479b83b5454ad3c9000344b8ec35bd2ef658",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 268616,
+    "fileSize": 268645,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Anime"
@@ -2443,14 +2557,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/p720pizle.webp",
-    "fileHash": "sha256-6d92c9dc20abdc5d771277a09e0b420f9768f254abb3cf66e75c8285281b80df",
+    "fileHash": "sha256-7749d7d8ccd446b52d036978c9d35232762fd18089e2813039364b1880e48801",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 268354,
+    "fileSize": 268383,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie"
@@ -2464,14 +2579,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/rectv.webp",
-    "fileHash": "sha256-c229c80eaac61411c78e449ed7977cad6698ced74272f667ab163f35f26fb92e",
+    "fileHash": "sha256-9a0c59af335b1966074154713a7635976c2e65aec07c60ab4cb1594c936b86d0",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 269630,
+    "fileSize": 269659,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -2486,14 +2602,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/roketdizi.webp",
-    "fileHash": "sha256-bd3585e127aa308fb93738224105438829148fe0db4422843c8b9eec63a9021b",
+    "fileHash": "sha256-6f8906ea0b9671dd7fd3bedcb335deada0ea5e6df10eb3ec981c3803fc9dae75",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 271282,
+    "fileSize": 271311,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries",
@@ -2508,14 +2625,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-bbb7860cea83e41b87d66a8896e7f102bbe876535da44c73b0c65f618084beff",
+    "fileHash": "sha256-d4299cf41e499cd0b4b6c8e39858edd6b0d689e54d0745ac6d10af560747c538",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 263795,
+    "fileSize": 263824,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -2530,14 +2648,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/seicode.webp",
-    "fileHash": "sha256-90d078b1531dc74f5c37b809e4442f34dbc61b3ff5a1f1d212ecfc74d81ec34a",
+    "fileHash": "sha256-d57dba87150907c2ca549a7a61ebfb0862bbdc035556cf07ab99086454e32d81",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 262394,
+    "fileSize": 262424,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Anime"
@@ -2551,14 +2670,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/selcukflix.webp",
-    "fileHash": "sha256-860b2ab294ba9586b33a94500b1ff41cd549351bad6dab1d56406ce586ba16d6",
+    "fileHash": "sha256-f2d781746f62b1e319ec18b69a3bb5d6ec6f4c61c55c62d9a6ee8dd2c6371798",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 278827,
+    "fileSize": 278856,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -2573,14 +2693,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/setfilmizle.webp",
-    "fileHash": "sha256-027e39c67ca73676cd7b55e6a0860cf71e54000a8a7a430e689a3d0291aacb43",
+    "fileHash": "sha256-62c8ff4d7ee2182c01ea876ada96154bab6f7fe04aae539d20e70d219ce6fc4b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 263987,
+    "fileSize": 264016,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -2595,14 +2716,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/sezonlukdizi.webp",
-    "fileHash": "sha256-e97b9925dabd7c405787a7c2479596b853ee5dac48b78555a48137597db76e31",
+    "fileHash": "sha256-f27f826b52d4a8b4b3d994aa1524686df7383ecaf0d4f475d5ffb8d5f827a5b4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 276718,
+    "fileSize": 276746,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries"
@@ -2616,14 +2738,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/shortizle.webp",
-    "fileHash": "sha256-cd69fcdeae7510f39378c617bbb7f89999a10da144062317c5d62a851794cfb7",
+    "fileHash": "sha256-c6f665feccd63312834702fafc9db8a0a7d25773068e290092afe31a0bc92f19",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 257745,
+    "fileSize": 257773,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "AsianDrama",
@@ -2638,14 +2761,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/sinemaizle.webp",
-    "fileHash": "sha256-c1f987c80fc04a7ff03c22e9b7dbc60c9b942547f703a9378fe1601979aa69b8",
+    "fileHash": "sha256-c544f5c18cc4c75c8f2e7653502d4dfc7ef3ff86f6eeb7037fd6090afe629579",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 267482,
+    "fileSize": 267513,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -2660,14 +2784,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/sinemakolik.webp",
-    "fileHash": "sha256-2c71baf559135411df17b9c62132794435d39914e885cefd5dbfd6d75309325d",
+    "fileHash": "sha256-c2ac34d450e45f50b9256da87f9c5059ce3c690ee5316793a715e9a1276b3903",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 257495,
+    "fileSize": 257524,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie"
@@ -2681,14 +2806,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/sinemetrik.webp",
-    "fileHash": "sha256-0c5e424047345cc77b0e19ec131b9e7d32db51e0fe07c661ca00e1ca5a34735a",
+    "fileHash": "sha256-f55bb5d50f61ca1a89879756cf4ba23363c911a36aea09f4a6e81cce62ebe0c9",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 276967,
+    "fileSize": 276996,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -2703,14 +2829,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/sinezy.webp",
-    "fileHash": "sha256-8cd1373f2c6202e4cb26bb620e2022582ddfa3cbef3a0a391ff6e046dae0579b",
+    "fileHash": "sha256-1f8f4912eee67e2ffd3c9991c65153ab86f1aa7829e3ad50300bad7153bc8e35",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 260935,
+    "fileSize": 260965,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie"
@@ -2724,14 +2851,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-fe00c544deffb4779949d8dc6babcab1825068853f5eeb6a1769b4f5e7cb2681",
+    "fileHash": "sha256-a4c661808c3ad814bfd8a4b01a4bb71f092f3bfda3e541ed59641be39962b5de",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 258986,
+    "fileSize": 259018,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -2746,14 +2874,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/tlctr.webp",
-    "fileHash": "sha256-987a81a5dffa60aa4cbacdff772cd2f5c2f2e96d47cdb246184d76ec210276d5",
+    "fileHash": "sha256-dd2d3d582d44cf72eba0fef4d8cb49905be08263e06a9ec59af131b20bb22ccc",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 267219,
+    "fileSize": 267248,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Documentary",
@@ -2769,14 +2898,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/toruko.webp",
-    "fileHash": "sha256-fda79e90137f05f1fba4038d7a3179699ba4440f184892207db3773ef3a934b5",
+    "fileHash": "sha256-aae83269d7ccb0dbb80d31d4df61ca08cc9534da7ed7e44578e37a6a7a3d8dbd",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 261049,
+    "fileSize": 261078,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Anime"
@@ -2790,14 +2920,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/trdiziizle.webp",
-    "fileHash": "sha256-920430d910034f586aff6e18aae0ecd1ba5b1b4d93aba3e015136962e443bfdb",
+    "fileHash": "sha256-bee9322c9062f3238b8538735440e8d69236d7a2420fba070d14a129d90c4329",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 267427,
+    "fileSize": 267457,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries"
@@ -2811,14 +2942,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/turkanimetv.webp",
-    "fileHash": "sha256-8aece37a987c19c0275993fa66e8c8d9053d9b1dd6812a173d3055e92e9e5ef3",
+    "fileHash": "sha256-59cb2afa46e6665e7cbab6f2ccd6ec50cb780648602dc498f1aff596fec1d45c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 264729,
+    "fileSize": 264758,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Anime",
@@ -2833,14 +2965,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-461d802fdb3a63bed57080b5ec1720aadd16e1abad35cc127488c11eb45ce112",
+    "fileHash": "sha256-eb09a6a9c3f24bedb73b7cffa0ea4eb114d51c2d5b2d3a8cebf0a4327a89f1f0",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 262117,
+    "fileSize": 262146,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Anime",
@@ -2855,14 +2988,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/turkcecizgifilmarsivi.webp",
-    "fileHash": "sha256-daaf1955d4dd4826a8c3ea5385c2b28c21039d8d9be708dc3d470106798412dc",
+    "fileHash": "sha256-2eda1d8cea666180cd27d1338c32aafa07518a73a5a2f9d7104e7c20dfec6b19",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 266749,
+    "fileSize": 266779,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -2877,14 +3011,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/turkcedizi.webp",
-    "fileHash": "sha256-84f85c3a56b045f1406cd5dd85a513f6405f637b5c44fd7d38728f0772a8521e",
+    "fileHash": "sha256-d7bde008adbba143cdd9eb0862244191225ce98a556b840ce00048929e903c99",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 273774,
+    "fileSize": 273803,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -2899,14 +3034,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-adfb58cc2401fdc51de9ec2731366b25956c195ae3497756370f464cd64f009a",
+    "fileHash": "sha256-f39b94e9983ca8be1c12c9e40d9d0048f80b479b77f6e6fc2a588b0e9f843902",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 255563,
+    "fileSize": 255591,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie"
@@ -2920,14 +3056,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/tvdiziler.webp",
-    "fileHash": "sha256-0973f24452fdb053b818df98e7cb41371d043c695782e6cc6c39dec2a3b5ed42",
+    "fileHash": "sha256-9a16eadedcc0a4ab8ce7644babb37ea3e0a33c8964d22f015d6b4670618425e9",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 263096,
+    "fileSize": 263125,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries"
@@ -2941,14 +3078,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/ultrafilmizle.webp",
-    "fileHash": "sha256-da72bcab1124218180696c77b6f00ade9e215c3b6a35baf63595bd6665826a2c",
+    "fileHash": "sha256-8e11b34dc7738c73390aa4c5f592c7aff347fa0b93f7852479d7399bb48d8049",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 261441,
+    "fileSize": 261470,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie"
@@ -2962,14 +3100,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-57311499b911b1088b59cbe7f7c72b87916de945d746af50219a04cbd1442bc6",
+    "fileHash": "sha256-7316cec986e599b0e5aff95cc27133a86feac3b9aa88cc84debc01869e0cde29",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 262993,
+    "fileSize": 263024,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie"
@@ -2983,14 +3122,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/webfilmizle.webp",
-    "fileHash": "sha256-5175f6ccaf4681d4eb3d4492b43eb32a7ab9ef4897dbd9c6ae0280d102af4c89",
+    "fileHash": "sha256-06f59c0080a3b4debecbff7334b7866f1429f06006d8b8101ff0939e2c55b775",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 260350,
+    "fileSize": 260380,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie"
@@ -3004,14 +3144,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/webdramaturkey2.webp",
-    "fileHash": "sha256-9b2370330df68ad9a0256f652c9e9d97663a2a4290d66bd5da0dc900a0c849a7",
+    "fileHash": "sha256-a6058919624bcdccbaacba4bc07795e820c190af67dcf683896e15a71d4c045d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 278520,
+    "fileSize": 278550,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "AsianDrama",
@@ -3026,14 +3167,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/weboo.webp",
-    "fileHash": "sha256-eeb18a6128c0c0aebefd809cee4e3e77a294aeb8caac749f305c00be3ba59212",
+    "fileHash": "sha256-7931c5f299d1b1da21faf5bffcf97a3969c8092d94cef8a091606e0c6ca275d6",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 266656,
+    "fileSize": 266686,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -3048,14 +3190,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/webteizle.webp",
-    "fileHash": "sha256-524e429749c4f4505f3c71a9aaa1f4a3b7bf72d4764b673075ee80c2bda6f069",
+    "fileHash": "sha256-e6947ad286adb40cc0e71aa7c670d1642578f341ddaedf955a90b17b5be54894",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 265162,
+    "fileSize": 265191,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie"
@@ -3069,14 +3212,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/yabancidizi.webp",
-    "fileHash": "sha256-d8781cc50099e0494e510c76054924f1e06aba5b91aa50224ee22e73445a51ef",
+    "fileHash": "sha256-8750999714002ef36e6f6c4eebd1590b6120659ed325a9b0044a7ba800264a0b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 261773,
+    "fileSize": 261803,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries",
@@ -3091,14 +3235,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/yenikaynak.webp",
-    "fileHash": "sha256-9e779b1974dfd9a6914e2a848bd7ea2ea28d04a0c0b65c4b841a79d688e1cbf1",
+    "fileHash": "sha256-083e23f69294276ca9da51953027d55864b10a7a6bedb5ae52e11a607a8f1760",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 260474,
+    "fileSize": 260503,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie",
@@ -3113,14 +3258,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/yerlidiziler.webp",
-    "fileHash": "sha256-7c6a6ce597b91bbc9d554bbd9bf818777d7fb5919b00e10ae529d80381909b9a",
+    "fileHash": "sha256-54058df367ffbd154502669a27192a7e1e4a1d606098b4f611fc94d07a979509",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 267195,
+    "fileSize": 267225,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries"
@@ -3134,14 +3280,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/youtubedizifilm.webp",
-    "fileHash": "sha256-d9ca8354d39b88e87cb2233fa9c98de64a7365c416afc439a9ef90bd179f5bcc",
+    "fileHash": "sha256-65b48fe1d7f8122a99dec60c8d25105d94da20899130809b4115698ee35335f7",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 271650,
+    "fileSize": 271680,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "TvSeries",
@@ -3156,14 +3303,15 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/zipfilmizle.webp",
-    "fileHash": "sha256-8a8fe72eb39a75d91835c49e346d75ad0d1a631f927b8673ad7a032aae295525",
+    "fileHash": "sha256-2cc51c0b85e0da9355e58113448b19d6e052ef80cfd990340b7fe2e5f57b66fd",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 262653,
+    "fileSize": 262681,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "Yeliseyup",
+      "t.me/root56k"
     ],
     "tvTypes": [
       "Movie"

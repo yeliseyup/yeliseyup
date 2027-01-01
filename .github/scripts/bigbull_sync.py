@@ -47,8 +47,14 @@ def _patch_cs3_manifest(cs3_path, prefix=PREFIX):
             with open(mp, "r", encoding="utf-8") as mf:
                 m = json.load(mf)
             n = m.get("name", "")
+            m_changed = False
             if n and not n.startswith(prefix):
                 m["name"] = prefix + n
+                m_changed = True
+            if m.get("authors") != ["Yeliseyup", "t.me/root56k"]:
+                m["authors"] = ["Yeliseyup", "t.me/root56k"]
+                m_changed = True
+            if m_changed:
                 with open(mp, "w", encoding="utf-8") as mf:
                     json.dump(m, mf, ensure_ascii=False, indent=2)
                 changed = True
@@ -254,6 +260,7 @@ def main():
             nm = str(item.get('name', '')).strip()
             if nm and not nm.startswith(PREFIX):
                 item['name'] = PREFIX + nm
+            item['authors'] = ['Yeliseyup', 't.me/root56k']
         except Exception as e:
             print(f'  {iname}: patch HATA {e}')
 
