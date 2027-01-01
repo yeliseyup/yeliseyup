@@ -1,0 +1,9 @@
+{
+  "name": "Yeliseyup",
+  "description": "CloudStream Türkçe eklentileri | Telegram: t.me/root56k",
+  "iconUrl": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/logo.png",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins.json"
+  ]
+}
