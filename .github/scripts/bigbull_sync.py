@@ -1,4 +1,39 @@
 # Silinen eklentiler - geri getirilmesin
+
+import zipfile as _zf, tempfile as _tf, shutil as _sh, os as _os
+
+def _prefix_cs3_manifest(cs3_path, prefix="Yeliseyup | "):
+    """İndirilen .cs3 içindeki manifest.json adına kalıcı ön ek ekler."""
+    tmpdir = _tf.mkdtemp()
+    new_path = cs3_path + ".tmp"
+    changed = False
+    try:
+        with _zf.ZipFile(cs3_path, "r") as zin:
+            zin.extractall(tmpdir)
+        mp = _os.path.join(tmpdir, "manifest.json")
+        if _os.path.exists(mp):
+            import json as _json
+            with open(mp, "r", encoding="utf-8") as mf:
+                m = _json.load(mf)
+            n = m.get("name", "")
+            if n and not n.startswith(prefix):
+                m["name"] = prefix + n
+                with open(mp, "w", encoding="utf-8") as mf:
+                    _json.dump(m, mf, ensure_ascii=False, indent=2)
+                changed = True
+        with _zf.ZipFile(new_path, "w", _zf.ZIP_DEFLATED) as zout:
+            for root, dirs, files in _os.walk(tmpdir):
+                for fn in files:
+                    full = _os.path.join(root, fn)
+                    rel = _os.path.relpath(full, tmpdir)
+                    zout.write(full, rel)
+        if changed:
+            _os.replace(new_path, cs3_path)
+            return True
+        _os.remove(new_path)
+        return False
+    finally:
+        _sh.rmtree(tmpdir, ignore_errors=True)
 EXCLUDE_LIST = [
     'StarTV', 'ShowTV', 'KanalD', 'TV8', 'NowTV', 'Izle7', 'TRT1',
     'TV100', 'BeyazTV', 'HaberTürk', 'CNNTurk', 'HaberGlobal', 'BloombergHT',
@@ -66,6 +101,7 @@ for name, local in kaynaksiz.items():
         local['fileHash'] = f'sha256-{hashlib.sha256(data).hexdigest()}'
         local['hash'] = hashlib.md5(data).hexdigest()
         guncellenen += 1
+        _prefix_cs3_manifest(cs3_path)
         print(f'  {name}: v{local["version"]} güncellendi -> {cs3_path}')
     except Exception as e:
         print(f'  {name}: HATA {e}')
