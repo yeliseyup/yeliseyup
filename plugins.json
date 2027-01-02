@@ -875,10 +875,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizipal.webp",
-    "fileHash": "sha256-624db9fdb19238dbc3084fad18a2e699e73ca4cb5e3488daff16b55b5bafc7ec",
+    "fileHash": "sha256-3bacf1090e91c8c9c7e02c641ab5eca7b61d6a3d439565325242fc44aa9c9225",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yeliseyup/yeliseyup",
-    "fileSize": 287896,
+    "fileSize": 287904,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -889,7 +889,7 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 51,
+    "version": 52,
     "internalName": "DiziPal",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/yeliseyup/yeliseyup/builds/plugins/DiziPal.cs3",
